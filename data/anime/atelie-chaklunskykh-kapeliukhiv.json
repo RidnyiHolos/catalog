@@ -80,7 +80,10 @@
       "sources": [
         "https://t.me/ridnyiholos/9339",
         "https://t.me/ridnyiholos/8234"
-      ]
+      ],
+      "poster": "assets/posters/archive-tg-9339.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/9339"
     }
   ]
 }

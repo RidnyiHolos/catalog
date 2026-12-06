@@ -33,7 +33,10 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9048"
-      ]
+      ],
+      "poster": "assets/posters/archive-tg-9048.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/9048"
     }
   ]
 }
