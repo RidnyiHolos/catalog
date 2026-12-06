@@ -55,7 +55,7 @@
           "role": "voice"
         },
         {
-          "personId": "goderik",
+          "personId": "goderig",
           "role": "voice"
         },
         {
@@ -79,16 +79,8 @@
           "role": "sound"
         },
         {
-          "personId": "kotyavr-razyrx",
-          "role": "sound"
-        },
-        {
           "personId": "razyrx",
           "role": "sound"
-        },
-        {
-          "personId": "vortex",
-          "role": "poster"
         },
         {
           "personId": "vortexd",

@@ -155,10 +155,6 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
-          "role": "poster"
-        },
-        {
           "personId": "vortexd",
           "role": "poster"
         }

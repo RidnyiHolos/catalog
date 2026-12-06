@@ -2,7 +2,12 @@
   "id": "eydzh",
   "name": "Ейдж",
   "aliases": [
-    "Ейдж "
+    "Ейдж ",
+    "Age",
+    "Age "
   ],
-  "socials": []
+  "socials": [],
+  "redirects": [
+    "age"
+  ]
 }

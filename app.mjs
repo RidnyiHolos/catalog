@@ -350,6 +350,7 @@ function route(focus = false) {
   const active = redirect && !anime.releases.some(release => release.id === targetRelease) ? '' : targetRelease;
   if (redirect) history.replaceState(history.state, '', animeHref(anime, active ? { id: active } : null));
   const person = page === 'person' && byPerson.get(id);
+  if (person && id !== person.id) history.replaceState(history.state, '', personHref(person));
   if (anime && (!active || anime.releases.some(release => release.id === active))) {
     label = anime.title;
     renderAnime(anime, active);
@@ -395,7 +396,8 @@ async function start() {
     animeRedirects = new Map(data.anime.flatMap(anime => (anime.redirects ?? []).map(id => [id, {
       animeId: anime.id, releases: anime.releaseRedirects?.[id] ?? {},
     }])));
-    byPerson = new Map(data.people.map(person => [person.id, person]));
+    byPerson = new Map(data.people.flatMap(person =>
+      [person.id, ...(person.redirects ?? [])].map(id => [id, person])));
     workByPerson = new Map();
     for (const anime of data.anime) {
       for (const release of anime.releases) {

@@ -48,6 +48,15 @@ function strings(value) {
   return Array.isArray(value) && value.every(nonempty);
 }
 
+function validateRedirects(record, ids, redirects) {
+  assert(strings(record.redirects ?? []), `${record.id}: invalid redirects`);
+  for (const redirect of record.redirects ?? []) {
+    assert(idPattern.test(redirect) && !ids.has(redirect) && !redirects.has(redirect),
+      `${record.id}: conflicting redirect ${redirect}`);
+    redirects.add(redirect);
+  }
+}
+
 function originalName(value) {
   return originalScript.test(value) && !cyrillic.test(value);
 }
@@ -128,10 +137,12 @@ const [anime, people] = await Promise.all([records('anime'), records('people')])
 const peopleIds = new Set(people.map(person => person.id));
 const animeIds = new Set(anime.map(item => item.id));
 const animeRedirects = new Set();
+const personRedirects = new Set();
 const tagCounts = new Map();
 
 for (const person of people) {
   const owner = `profile ${person.id}`;
+  validateRedirects(person, peopleIds, personRedirects);
   person.aliases ??= [];
   person.socials ??= [];
   assert(nonempty(person.name) && strings(person.aliases), `${owner}: invalid name or aliases`);
@@ -150,11 +161,7 @@ for (const item of anime) {
   item.tags ??= [];
   assert(nonempty(item.title) && strings(item.names) && strings(item.tags), `${item.id}: invalid title, names or tags`);
   assert(item.originalTitle === undefined || nonempty(item.originalTitle), `${item.id}: invalid original title`);
-  assert(strings(item.redirects ?? []), `${item.id}: invalid redirects`);
-  for (const redirect of item.redirects ?? []) {
-    assert(idPattern.test(redirect) && !animeIds.has(redirect) && !animeRedirects.has(redirect), `${item.id}: conflicting redirect ${redirect}`);
-    animeRedirects.add(redirect);
-  }
+  validateRedirects(item, animeIds, animeRedirects);
   await asset(item.poster, 'posters', item.id);
   assert(item.posterHasWordmark === undefined || (item.poster && typeof item.posterHasWordmark === 'boolean'),
     `${item.id}: posterHasWordmark requires a poster`);

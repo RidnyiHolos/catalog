@@ -31,10 +31,6 @@
       ],
       "credits": [
         {
-          "personId": "age",
-          "role": "translation"
-        },
-        {
           "personId": "eydzh",
           "role": "translation"
         },
@@ -59,7 +55,7 @@
           "role": "voice"
         },
         {
-          "personId": "tonton",
+          "personId": "ton-ton",
           "role": "voice"
         },
         {

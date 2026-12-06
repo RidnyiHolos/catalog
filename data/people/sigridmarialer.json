@@ -2,7 +2,11 @@
   "id": "sigridmarialer",
   "name": "SigridMarialer",
   "aliases": [
-    "SigridMarialer﻿ "
+    "SigridMarialer﻿ ",
+    "SigridMariale"
   ],
-  "socials": []
+  "socials": [],
+  "redirects": [
+    "sigridmariale"
+  ]
 }

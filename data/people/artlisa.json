@@ -1,6 +1,13 @@
 {
   "id": "artlisa",
   "name": "ArtЛіса",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "АrtЛіса",
+    "ArtLisa"
+  ],
+  "socials": [],
+  "redirects": [
+    "artlisa-1849",
+    "artlisa-6155"
+  ]
 }

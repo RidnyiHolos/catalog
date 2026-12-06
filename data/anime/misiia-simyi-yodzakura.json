@@ -38,10 +38,6 @@
       ],
       "credits": [
         {
-          "personId": "age",
-          "role": "translation"
-        },
-        {
           "personId": "eydzh",
           "role": "translation"
         },
@@ -121,7 +117,7 @@
           "role": "voice"
         },
         {
-          "personId": "ninjanya",
+          "personId": "ninja-nya",
           "role": "voice"
         },
         {

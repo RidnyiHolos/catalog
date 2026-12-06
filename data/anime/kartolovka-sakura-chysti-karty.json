@@ -34,7 +34,7 @@
       ],
       "credits": [
         {
-          "personId": "aspid-135",
+          "personId": "aspid",
           "role": "translation"
         },
         {
@@ -46,7 +46,7 @@
           "role": "voice"
         },
         {
-          "personId": "hrey",
+          "personId": "diadko-grey",
           "role": "voice"
         },
         {
@@ -62,27 +62,11 @@
           "role": "poster"
         },
         {
-          "personId": "aspid",
-          "role": "translation"
-        },
-        {
-          "personId": "diadko-grey",
-          "role": "voice"
-        },
-        {
           "personId": "ninja-nya",
           "role": "voice"
         },
         {
-          "personId": "ninja-nyaa",
-          "role": "voice"
-        },
-        {
           "personId": "smile2you",
-          "role": "voice"
-        },
-        {
-          "personId": "uta",
           "role": "voice"
         }
       ],

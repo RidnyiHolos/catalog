@@ -67,13 +67,16 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/10333"
-      ]
+      ],
+      "poster": "assets/posters/archive-tg-10333.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/10333"
     }
   ],
   "description": "Спокійне життя колонії вибухає яскравими барвами, коли з гастролями прибуває недосяжна суперзірка — «Галактична Фея» Шерил Ном. Але грандіозне шоу обертається справжнім жахом: на флот зненацька здійснює напад невідома та безжальна інопланетна раса — Ваджра."

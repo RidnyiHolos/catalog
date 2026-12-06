@@ -2,12 +2,16 @@
   "id": "kotyavr",
   "name": "Kotyavr",
   "aliases": [
-    "Kotyavr "
+    "Kotyavr ",
+    "Котявр"
   ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/KotyarRH"
     }
+  ],
+  "redirects": [
+    "kotiavr"
   ]
 }

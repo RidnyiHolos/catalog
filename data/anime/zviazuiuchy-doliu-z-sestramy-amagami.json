@@ -60,11 +60,11 @@
           "role": "voice"
         },
         {
-          "personId": "orchei-kotyavr",
+          "personId": "orchei",
           "role": "sound"
         },
         {
-          "personId": "orchey-kotyavr",
+          "personId": "kotyavr",
           "role": "sound"
         }
       ],

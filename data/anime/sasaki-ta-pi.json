@@ -28,10 +28,6 @@
       ],
       "credits": [
         {
-          "personId": "davoust",
-          "role": "translation"
-        },
-        {
           "personId": "davust",
           "role": "translation"
         },
@@ -40,7 +36,7 @@
           "role": "translation"
         },
         {
-          "personId": "davoust",
+          "personId": "davust",
           "role": "voice"
         },
         {

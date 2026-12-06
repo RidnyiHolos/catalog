@@ -1,11 +1,16 @@
 {
   "id": "artymko",
   "name": "Artymko",
-  "aliases": [],
+  "aliases": [
+    "Артимко"
+  ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/arteamko"
     }
+  ],
+  "redirects": [
+    "artymko-385"
   ]
 }

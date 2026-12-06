@@ -1,6 +1,11 @@
 {
   "id": "rosava",
   "name": "Rosava",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Росава"
+  ],
+  "socials": [],
+  "redirects": [
+    "rosava-107"
+  ]
 }

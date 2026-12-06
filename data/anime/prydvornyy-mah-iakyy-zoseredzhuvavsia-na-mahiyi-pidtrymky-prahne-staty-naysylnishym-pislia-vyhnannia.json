@@ -46,10 +46,6 @@
           "role": "voice"
         },
         {
-          "personId": "sind-aritiy",
-          "role": "voice"
-        },
-        {
           "personId": "sind-arytiy",
           "role": "voice"
         },
@@ -64,10 +60,6 @@
         {
           "personId": "atomi",
           "role": "sound"
-        },
-        {
-          "personId": "vortex",
-          "role": "poster"
         },
         {
           "personId": "vortexd",

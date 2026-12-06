@@ -64,7 +64,7 @@
           "role": "translation"
         },
         {
-          "personId": "akhrimova-11074",
+          "personId": "akhrimova",
           "role": "voice"
         },
         {
@@ -144,7 +144,7 @@
           "role": "voice"
         },
         {
-          "personId": "ninjanya",
+          "personId": "ninja-nya",
           "role": "voice"
         },
         {
@@ -172,7 +172,10 @@
         "https://t.me/ridnyiholos/9530",
         "https://t.me/ridnyiholos/9083",
         "https://t.me/ridnyiholos/8173"
-      ]
+      ],
+      "poster": "assets/posters/archive-tg-9530.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/9530"
     }
   ]
 }

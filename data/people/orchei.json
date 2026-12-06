@@ -1,11 +1,16 @@
 {
   "id": "orchei",
   "name": "Orchei",
-  "aliases": [],
+  "aliases": [
+    "Orchey"
+  ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/Orcheis_bed"
     }
+  ],
+  "redirects": [
+    "orchey"
   ]
 }

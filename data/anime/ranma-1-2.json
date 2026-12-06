@@ -171,7 +171,11 @@
           "role": "voice"
         },
         {
-          "personId": "aliceinhunterlnd-hajime",
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
           "role": "voice"
         },
         {

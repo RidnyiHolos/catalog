@@ -1,6 +1,11 @@
 {
   "id": "naturaldrifter",
   "name": "NaturalDrifter",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Natural Drifter"
+  ],
+  "socials": [],
+  "redirects": [
+    "natural-drifter"
+  ]
 }

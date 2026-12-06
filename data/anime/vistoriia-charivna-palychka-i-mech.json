@@ -47,7 +47,11 @@
           "role": "voice"
         },
         {
-          "personId": "madmax-chemna",
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
           "role": "voice"
         },
         {
@@ -67,7 +71,7 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         }
       ],

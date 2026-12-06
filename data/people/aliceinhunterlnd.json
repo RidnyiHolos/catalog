@@ -2,12 +2,18 @@
   "id": "aliceinhunterlnd",
   "name": "aliceinhunterlnd",
   "aliases": [
-    "Aliceinhunterlnd"
+    "Aliceinhunterlnd",
+    "Aliceinhunterd",
+    "Aliceinhunerlnd"
   ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/aliceinhunterlnd"
     }
+  ],
+  "redirects": [
+    "aliceinhunterd",
+    "aliceinhunerlnd"
   ]
 }

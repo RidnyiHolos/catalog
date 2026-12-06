@@ -1,11 +1,16 @@
 {
   "id": "dzhek-riden",
   "name": "Джек Ріден",
-  "aliases": [],
+  "aliases": [
+    "ДжекРіден"
+  ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/PerekladyRidena"
     }
+  ],
+  "redirects": [
+    "dzhekriden"
   ]
 }

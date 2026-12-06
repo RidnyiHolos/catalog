@@ -1,0 +1,154 @@
+{
+  "id": "doktor-stoun-nauka-maybutnoho",
+  "title": "Доктор Стоун: Наука Майбутнього",
+  "names": [
+    "Доктор Стоун: Наука Майбутнього Ч.2",
+    "Доктор Стоун: Наука Майбутнього Ч.3"
+  ],
+  "tags": [
+    "Dr Stone Science Future Part 2",
+    "Доктор Стоун Наука Майбутнього",
+    "Доктор Стоун 4",
+    "Dr Stone Science Future Part 3"
+  ],
+  "releases": [
+    {
+      "id": "season-4-part-2",
+      "title": "Сезон 4, частина 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2170"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sxv4vro"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2156"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5515",
+        "https://t.me/ridnyiholos/4773"
+      ]
+    },
+    {
+      "id": "season-4-part-3",
+      "title": "Сезон 4, частина 3",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Доктор Стоун: Наука Майбутнього Ч.3"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sxv4vro"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2242"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2237"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9528",
+        "https://t.me/ridnyiholos/9384",
+        "https://t.me/ridnyiholos/8770"
+      ]
+    }
+  ],
+  "originalTitle": "Dr. Stone: Science Future",
+  "releaseRedirects": {
+    "doktor-stoun-nauka-maybutnoho-ch-2": {
+      "season-1": "season-4-part-2"
+    },
+    "doktor-stoun-nauka-maybutnoho-ch-3": {
+      "season-1": "season-4-part-3"
+    }
+  },
+  "redirects": [
+    "doktor-stoun-nauka-maybutnoho-ch-2",
+    "doktor-stoun-nauka-maybutnoho-ch-3"
+  ]
+}

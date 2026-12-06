@@ -4,7 +4,9 @@
   "names": [
     "Ультрамен 2",
     "Ultraman 2",
-    "Ultraman"
+    "Ultraman",
+    "Ультрамен Фінал",
+    "Ultraman Final"
   ],
   "tags": [
     "Ультрамен",
@@ -96,6 +98,55 @@
       "sources": [
         "https://t.me/ridnyiholos/1255"
       ]
+    },
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Ультрамен Фінал"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ebzb7r5"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1202"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "liubystok",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1762"
+      ]
     }
+  ],
+  "originalTitle": "Ultraman",
+  "releaseRedirects": {
+    "ultramen-final": {
+      "season-1": "season-3"
+    }
+  },
+  "redirects": [
+    "ultramen-final"
   ]
 }

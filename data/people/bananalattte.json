@@ -1,11 +1,16 @@
 {
   "id": "bananalattte",
   "name": "BananaLattte",
-  "aliases": [],
+  "aliases": [
+    "BananaLatte"
+  ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/BananaLattte"
     }
+  ],
+  "redirects": [
+    "bananalatte"
   ]
 }

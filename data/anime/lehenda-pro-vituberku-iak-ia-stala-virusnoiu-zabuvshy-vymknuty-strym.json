@@ -2,10 +2,15 @@
   "id": "lehenda-pro-vituberku-iak-ia-stala-virusnoiu-zabuvshy-vymknuty-strym",
   "title": "Легенда про ВіТуберку. Як я стала вірусною, забувши вимкнути стрим",
   "names": [
-    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta"
+    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+    "Легенда про віртуальну ютуберку як я стала вірусною, забувши вимкнути стрім"
   ],
   "tags": [
-    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta"
+    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+    "Vtube",
+    "VTuber nanda ga Haishin Kiriwasuretara Densetsu ni Nattta",
+    "комедія",
+    "щоденність"
   ],
   "releases": [
     {
@@ -14,7 +19,8 @@
       "kind": "season",
       "brand": "ridnyi-holos",
       "names": [
-        "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta"
+        "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+        "Легенда про віртуальну ютуберку як я стала вірусною, забувши вимкнути стрім"
       ],
       "links": [
         {
@@ -28,13 +34,13 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/mky31za"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2473"
         }
       ],
       "credits": [
-        {
-          "personId": "eydzh",
-          "role": "translation"
-        },
         {
           "personId": "ainary",
           "role": "voice"
@@ -66,13 +72,31 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "dzhek-riden",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/11992"
+        "https://t.me/ridnyiholos/11992",
+        "https://t.me/ridnyiholos/1871"
       ],
       "posterSource": "https://t.me/ridnyiholos/11992",
       "poster": "assets/posters/tg-11992.webp"
     }
+  ],
+  "originalTitle": "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
+  "description": "Двадцятирічна колишня наймана працівниця Юкі Танака тепер працює серед своїх кумирок: стрімерок Live-On, однієї з провідних японських компаній Вітуберів. Як вишукана, ввічлива Аваюкі Кокороне, вона створює тільки найвитонченіший контент. На жаль, кількість її підписників і заощаджень знаходиться на найнижчому рівні серед усіх.",
+  "redirects": [
+    "lehenda-pro-virtualnu-iutuberku-iak-ia-stala-virusnoiu-zabuvshy-vymknuty-strim"
   ]
 }

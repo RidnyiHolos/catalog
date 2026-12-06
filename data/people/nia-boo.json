@@ -2,12 +2,16 @@
   "id": "nia-boo",
   "name": "Nia_boo",
   "aliases": [
-    "Nia boo"
+    "Nia boo",
+    "Niaboo_chan"
   ],
   "socials": [
     {
       "platform": "twitch",
       "url": "https://twitch.tv/niaboo_34"
     }
+  ],
+  "redirects": [
+    "niaboo-chan"
   ]
 }

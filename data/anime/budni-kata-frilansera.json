@@ -33,7 +33,7 @@
           "role": "translation"
         },
         {
-          "personId": "akhrimova-11074",
+          "personId": "akhrimova",
           "role": "voice"
         },
         {
@@ -61,7 +61,7 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         }
       ],

@@ -2,7 +2,8 @@
   "id": "razyrx",
   "name": "RazyRx",
   "aliases": [
-    "RazyRX"
+    "RazyRX",
+    "Razy"
   ],
   "socials": [
     {
@@ -13,5 +14,8 @@
       "platform": "tiktok",
       "url": "https://tiktok.com/@razyrx.anime"
     }
+  ],
+  "redirects": [
+    "razy"
   ]
 }

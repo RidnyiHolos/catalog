@@ -53,7 +53,11 @@
           "role": "voice"
         },
         {
-          "personId": "tanchik-vaal",
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
           "role": "voice"
         },
         {
@@ -61,7 +65,7 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         }
       ],
@@ -134,16 +138,12 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         },
         {
           "personId": "razyrx",
           "role": "sound"
-        },
-        {
-          "personId": "vortexd",
-          "role": "poster"
         }
       ],
       "sources": [

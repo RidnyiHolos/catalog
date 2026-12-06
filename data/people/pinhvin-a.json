@@ -1,6 +1,15 @@
 {
   "id": "pinhvin-a",
   "name": "Пінгвін А",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "ПінґвінА",
+    "ПінгвінА",
+    "Пінгвин А"
+  ],
+  "socials": [],
+  "redirects": [
+    "pingvina",
+    "pinhvina",
+    "pinhvyn-a"
+  ]
 }

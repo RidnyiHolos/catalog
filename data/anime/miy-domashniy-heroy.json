@@ -29,19 +29,15 @@
       ],
       "credits": [
         {
-          "personId": "age",
-          "role": "translation"
-        },
-        {
           "personId": "eydzh",
           "role": "translation"
         },
         {
-          "personId": "age",
+          "personId": "eydzh",
           "role": "voice"
         },
         {
-          "personId": "apilinor",
+          "personId": "apolinor",
           "role": "voice"
         },
         {

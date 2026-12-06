@@ -1,11 +1,16 @@
 {
   "id": "ainary",
   "name": "Ainary",
-  "aliases": [],
+  "aliases": [
+    "Ainari"
+  ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/ainarium_room"
     }
+  ],
+  "redirects": [
+    "ainari"
   ]
 }

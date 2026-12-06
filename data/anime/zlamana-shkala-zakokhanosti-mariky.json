@@ -41,7 +41,11 @@
           "role": "voice"
         },
         {
-          "personId": "madmax-vaal",
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
           "role": "voice"
         },
         {
@@ -53,13 +57,16 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/9671"
-      ]
+      ],
+      "poster": "assets/posters/archive-tg-9671.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/9671"
     }
   ]
 }

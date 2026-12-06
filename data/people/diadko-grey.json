@@ -1,11 +1,18 @@
 {
   "id": "diadko-grey",
   "name": "Дядько Ґрей",
-  "aliases": [],
+  "aliases": [
+    "Дядько Грей",
+    "Грей"
+  ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/uncleGreymind"
     }
+  ],
+  "redirects": [
+    "diadko-hrey",
+    "hrey"
   ]
 }

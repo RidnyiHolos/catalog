@@ -1,6 +1,15 @@
 {
   "id": "akhrimova",
   "name": "Ахрімова",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Akhri_mova",
+    "Akhrimova",
+    "khrimova"
+  ],
+  "socials": [],
+  "redirects": [
+    "akhri-mova",
+    "akhrimova-11074",
+    "khrimova"
+  ]
 }

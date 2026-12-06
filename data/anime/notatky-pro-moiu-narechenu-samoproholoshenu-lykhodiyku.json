@@ -33,10 +33,6 @@
           "role": "translation"
         },
         {
-          "personId": "ainari",
-          "role": "voice"
-        },
-        {
           "personId": "ainary",
           "role": "voice"
         },
@@ -77,7 +73,7 @@
           "role": "sound"
         },
         {
-          "personId": "vortex",
+          "personId": "vortexd",
           "role": "poster"
         }
       ],

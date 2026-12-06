@@ -33,7 +33,7 @@
           "role": "translation"
         },
         {
-          "personId": "age",
+          "personId": "eydzh",
           "role": "voice"
         },
         {
@@ -46,10 +46,6 @@
         },
         {
           "personId": "astrolev",
-          "role": "voice"
-        },
-        {
-          "personId": "eydzh",
           "role": "voice"
         },
         {
@@ -126,10 +122,6 @@
         },
         {
           "personId": "hornist",
-          "role": "voice"
-        },
-        {
-          "personId": "kotiavr",
           "role": "voice"
         },
         {

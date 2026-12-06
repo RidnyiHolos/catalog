@@ -35,7 +35,7 @@
       ],
       "credits": [
         {
-          "personId": "age",
+          "personId": "eydzh",
           "role": "translation"
         },
         {
@@ -43,15 +43,7 @@
           "role": "translation"
         },
         {
-          "personId": "eydzh",
-          "role": "translation"
-        },
-        {
           "personId": "akula",
-          "role": "voice"
-        },
-        {
-          "personId": "davoust",
           "role": "voice"
         },
         {
@@ -72,10 +64,6 @@
         },
         {
           "personId": "pinhvin-a",
-          "role": "voice"
-        },
-        {
-          "personId": "pinhvyn-a",
           "role": "voice"
         },
         {

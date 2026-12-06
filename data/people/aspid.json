@@ -1,6 +1,11 @@
 {
   "id": "aspid",
   "name": "Aspid",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Аспід"
+  ],
+  "socials": [],
+  "redirects": [
+    "aspid-135"
+  ]
 }

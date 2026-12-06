@@ -1,6 +1,13 @@
 {
   "id": "vortexd",
   "name": "VortexD",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "VorteX D",
+    "VorteX"
+  ],
+  "socials": [],
+  "redirects": [
+    "vortex-d",
+    "vortex"
+  ]
 }

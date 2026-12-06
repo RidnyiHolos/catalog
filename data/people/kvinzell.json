@@ -2,7 +2,11 @@
   "id": "kvinzell",
   "name": "kvinzell",
   "aliases": [
-    "Kvinzell"
+    "Kvinzell",
+    "Kvinzel"
   ],
-  "socials": []
+  "socials": [],
+  "redirects": [
+    "kvinzel"
+  ]
 }

@@ -1,6 +1,11 @@
 {
   "id": "sind-arytiy",
   "name": "Sind_Arytiy",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Sind_Aritiy"
+  ],
+  "socials": [],
+  "redirects": [
+    "sind-aritiy"
+  ]
 }

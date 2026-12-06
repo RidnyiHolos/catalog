@@ -2,7 +2,11 @@
   "id": "andrekriv",
   "name": "Andrekriv",
   "aliases": [
-    "andrekriv"
+    "andrekriv",
+    "Andrekrıv"
   ],
-  "socials": []
+  "socials": [],
+  "redirects": [
+    "andrekrv"
+  ]
 }

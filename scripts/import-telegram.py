@@ -247,7 +247,8 @@ def run(args):
     posts, topics = records(args)
     topic_lookup = forum_index(topics)
     rules, manual = load_rules(args.rules)
-    renames = rules.get('people', {})
+    renames = {normalize(name): preferred for name, preferred in rules.get('people', {}).items()}
+    credit_splits = {normalize(name): names for name, names in rules.get('creditSplits', {}).items()}
     excluded = {normalize(title) for title in rules.get('exclude', [])}
     numbered_seasons = {normalize(title) for title in rules.get('numberedSeasons', [])}
     title_aliases = {normalize(title): replacement for title, replacement in rules.get('titleAliases', {}).items()}
@@ -272,7 +273,9 @@ def run(args):
     for post in posts:
         text = post['text']
         title = fixed_posts.get(post['id']) or parse_title(text)
-        credits = list(credit_rows(text))
+        raw_credits = list(credit_rows(text))
+        credits = [(name, role) for raw_name, role in raw_credits
+                   for name in credit_splits.get(normalize(raw_name), [raw_name])]
         if not title or not credits or len(title) > 245:
             continue
         mode = 'SUB' if not any(role == 'voice' for _, role in credits) and re.search(r'субтитр|UKR SUB|(?:_| )SUB\b', text, re.I) else 'MVO' if any(role == 'voice' for _, role in credits) else ''

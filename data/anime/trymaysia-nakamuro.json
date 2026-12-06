@@ -65,7 +65,11 @@
           "role": "voice"
         },
         {
-          "personId": "vaal-hajime",
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
           "role": "voice"
         },
         {

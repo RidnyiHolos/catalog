@@ -38,10 +38,6 @@
           "role": "voice"
         },
         {
-          "personId": "kvinzel",
-          "role": "voice"
-        },
-        {
           "personId": "kvinzell",
           "role": "voice"
         },
@@ -64,10 +60,6 @@
         {
           "personId": "kotyavr",
           "role": "sound"
-        },
-        {
-          "personId": "vortex",
-          "role": "poster"
         },
         {
           "personId": "vortexd",

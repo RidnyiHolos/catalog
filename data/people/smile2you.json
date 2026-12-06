@@ -2,12 +2,16 @@
   "id": "smile2you",
   "name": "Smile2you",
   "aliases": [
-    "Smile2You"
+    "Smile2You",
+    "Smile2you[Glass Moon]"
   ],
   "socials": [
     {
       "platform": "telegram",
       "url": "https://t.me/Smile2youNya"
     }
+  ],
+  "redirects": [
+    "smile2you-glass-moon"
   ]
 }

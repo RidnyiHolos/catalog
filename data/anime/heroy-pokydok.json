@@ -57,7 +57,7 @@
           "role": "voice"
         },
         {
-          "personId": "natural-drifter",
+          "personId": "naturaldrifter",
           "role": "voice"
         },
         {
@@ -79,10 +79,6 @@
         {
           "personId": "eydzh",
           "role": "sound"
-        },
-        {
-          "personId": "vortex",
-          "role": "poster"
         },
         {
           "personId": "vortexd",

@@ -3,7 +3,11 @@
   "name": "Vidma_project",
   "aliases": [
     "vidma_project",
-    "Vidma_Project"
+    "Vidma_Project",
+    "Vidma"
   ],
-  "socials": []
+  "socials": [],
+  "redirects": [
+    "vidma"
+  ]
 }

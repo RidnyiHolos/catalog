@@ -2,7 +2,11 @@
   "id": "ton-ton",
   "name": "Ton-Ton",
   "aliases": [
-    "Ton Ton"
+    "Ton Ton",
+    "TonTon"
   ],
-  "socials": []
+  "socials": [],
+  "redirects": [
+    "tonton"
+  ]
 }

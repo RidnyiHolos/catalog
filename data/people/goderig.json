@@ -1,6 +1,11 @@
 {
   "id": "goderig",
   "name": "Goderig",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Goderik"
+  ],
+  "socials": [],
+  "redirects": [
+    "goderik"
+  ]
 }

@@ -33,7 +33,7 @@
           "role": "translation"
         },
         {
-          "personId": "akhrimova-11074",
+          "personId": "akhrimova",
           "role": "voice"
         },
         {
@@ -41,11 +41,7 @@
           "role": "voice"
         },
         {
-          "personId": "davu",
-          "role": "voice"
-        },
-        {
-          "personId": "khrimova",
+          "personId": "davust",
           "role": "voice"
         },
         {

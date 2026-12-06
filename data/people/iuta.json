@@ -1,6 +1,11 @@
 {
   "id": "iuta",
   "name": "Юта",
-  "aliases": [],
-  "socials": []
+  "aliases": [
+    "Uta"
+  ],
+  "socials": [],
+  "redirects": [
+    "uta"
+  ]
 }
