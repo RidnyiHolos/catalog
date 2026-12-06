@@ -1,0 +1,70 @@
+{
+  "id": "detektyvy-v-tsi-dni-prosto",
+  "title": "Детективи в ці дні просто",
+  "names": [],
+  "tags": [
+    "Детективи в ці дні",
+    "Detectives these days are crazy"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6698"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tm5zxdd"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6696"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5400"
+      ]
+    }
+  ],
+  "description": "Наґумо Кейічіро був геніальним детективом ще зі школи. Жодна справа не була для нього занадто складною. Але що стається з геніальними детективами, коли вони стають старшими?"
+}

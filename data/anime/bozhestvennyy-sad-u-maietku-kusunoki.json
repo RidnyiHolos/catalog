@@ -1,0 +1,40 @@
+{
+  "id": "bozhestvennyy-sad-u-maietku-kusunoki",
+  "title": "Божественний сад у маєтку Кусунокі",
+  "names": [],
+  "tags": [
+    "Божественний сад у маєтку Кусунокі",
+    "Kami no Niwatsuki Kusunoki tei",
+    "Комедія",
+    "Щодення"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1000"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9498"
+      ]
+    }
+  ],
+  "description": "У глибинці Мінато Кусунокі доручають доглядати моторошний будинок, переповнений злими духами. Принаймні так було — доки його надзвичайна сила не очистила оселю від нечисті!"
+}

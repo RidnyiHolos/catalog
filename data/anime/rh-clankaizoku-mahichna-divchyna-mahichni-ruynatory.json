@@ -1,0 +1,94 @@
+{
+  "id": "rh-clankaizoku-mahichna-divchyna-mahichni-ruynatory",
+  "title": "РГ&ClanKaizoku] Магічна дівчина: Магічні руйнатори",
+  "names": [
+    "Mahou Shoujo: Magical Destroyers"
+  ],
+  "tags": [
+    "Mahou Shoujo Magical Destroyers",
+    "ClanKaizoku",
+    "Магічна дівчина Магічні руйнатори"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Mahou Shoujo: Magical Destroyers"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/4r3da7v"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/244/1304"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "apolinor",
+          "role": "voice"
+        },
+        {
+          "personId": "astrolev",
+          "role": "voice"
+        },
+        {
+          "personId": "diadko-hrey",
+          "role": "voice"
+        },
+        {
+          "personId": "edencraft",
+          "role": "voice"
+        },
+        {
+          "personId": "kora-clankaizoku",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lovka-miko-clankaizoku",
+          "role": "voice"
+        },
+        {
+          "personId": "markus-clankaizoku",
+          "role": "voice"
+        },
+        {
+          "personId": "redhotmama",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "volodymyr-vovk",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1370"
+      ]
+    }
+  ]
+}

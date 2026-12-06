@@ -1,0 +1,71 @@
+{
+  "id": "ruky-het-kotesashi",
+  "title": "Руки геть Котесаші!",
+  "names": [],
+  "tags": [
+    "Хлопчик хтиві ручки",
+    "Руки геть Котесаші",
+    "Sawaranaide Kotesashi kun"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4500"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/elnroxc"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4430"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "zmiona",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6756"
+      ]
+    }
+  ],
+  "description": "Койо Котесаші володіє видатними навичками масажу та мріє стати спортивним лікарем. Щоб отримати стипендію до медичної школи, він вступає до спортивної старшої школи Сейва — справжньої спортивної кузні талантів."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "mayster-na-vsi-ruky-vyhnanyy-z-hrupy-heroyiv",
+  "title": "Майстер на всі руки, вигнаний з групи героїв",
+  "names": [],
+  "tags": [
+    "Майстер на всі руки вигнаний з групи героїв",
+    "Yuusya Party wo Oidasareta Kiyou Bimbou",
+    "Майстер на праву руку",
+    "чергова імба яку вигнали з юша паті"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4092"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ydxf3sf"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4078"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7983"
+      ]
+    }
+  ]
+}

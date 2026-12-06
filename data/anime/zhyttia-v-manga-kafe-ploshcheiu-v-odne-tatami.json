@@ -1,0 +1,84 @@
+{
+  "id": "zhyttia-v-manga-kafe-ploshcheiu-v-odne-tatami",
+  "title": "Життя в манґа-кафе площею в одне татамі!",
+  "names": [],
+  "tags": [
+    "Життя в манґа кафе площею в одне татамі",
+    "Ichijouma Mankitsugurashi",
+    "Комедія",
+    "Еччі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/959"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/covzsfm"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/944"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "ninja-nya",
+          "role": "voice"
+        },
+        {
+          "personId": "raico",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9698"
+      ]
+    }
+  ],
+  "description": "Мейко, дівчина з провінції, вступає до престижної школи для дівчат за умови участі у волонтерській програмі. Та замість звичайної шкільної діяльності вона опиняється жити й працювати в манґа-кафе."
+}

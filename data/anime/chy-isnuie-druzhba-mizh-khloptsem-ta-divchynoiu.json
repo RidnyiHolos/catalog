@@ -1,0 +1,65 @@
+{
+  "id": "chy-isnuie-druzhba-mizh-khloptsem-ta-divchynoiu",
+  "title": "Чи існує дружба між хлопцем та дівчиною?",
+  "names": [],
+  "tags": [
+    "Чи існує дружба між хлопцем і дівчиною",
+    "Danjo no Yujo wa Seiritsu Suru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8168"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tzd30bo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8166"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "ari",
+          "role": "translation"
+        },
+        {
+          "personId": "artlisa",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4415"
+      ]
+    }
+  ]
+}

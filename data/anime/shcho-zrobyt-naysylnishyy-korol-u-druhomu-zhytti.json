@@ -1,0 +1,166 @@
+{
+  "id": "shcho-zrobyt-naysylnishyy-korol-u-druhomu-zhytti",
+  "title": "Що зробить найсильніший король у другому житті?",
+  "names": [
+    "Що зробить найсильніший король у другому житті? 2"
+  ],
+  "tags": [
+    "Найсильніший король",
+    "Початок після кінця",
+    "The Beginning After The End",
+    "Saikyô no Ôsama Nidome no Jinsei wa Nani wo Suru",
+    "Що зробить найсильніший король у другому житті 2 сезон 2",
+    "Saikyou no Ousama Nidome no Jinsei wa Nani o Suru Season 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2510"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tvsdxpn"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2493"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4326"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Що зробить найсильніший король у другому житті? 2",
+        "Що зробить найсильніший король у другому житті? 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2581"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xys2dae"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2566"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9376",
+        "https://t.me/ridnyiholos/9372"
+      ],
+      "description": "У другому сезоні історія Артура Лейвіна продовжується після його переродження з могутнього короля в новому магічному світі. Він стає сильнішим, опановує нові здібності та поступово дізнається правду про небезпеки, що загрожують континенту."
+    }
+  ]
+}

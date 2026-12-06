@@ -1,0 +1,80 @@
+{
+  "id": "nevzhe-dobrykh-do-otaku-giaru-ne-isnuie",
+  "title": "Невже добрих до отаку ґяру не існує!?",
+  "names": [],
+  "tags": [
+    "Невже добрих до отаку ґяру не існує",
+    "Otaku ni Yasashii Gal wa Inai",
+    "Комедія",
+    "Романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2761"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tzyveee"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2757"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "golderen",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9652"
+      ]
+    }
+  ],
+  "description": "Такуя Сео — типовий отаку, який сидить позаду найпопулярніших дівчат класу, Іджічі та Амане. Здається, вони з абсолютно різних «світів»."
+}

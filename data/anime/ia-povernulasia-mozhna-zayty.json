@@ -1,0 +1,86 @@
+{
+  "id": "ia-povernulasia-mozhna-zayty",
+  "title": "Я повернулася… можна зайти",
+  "names": [],
+  "tags": [
+    "Я повернулася можна зайти",
+    "Tadaima Ojamasaremasu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3382"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dbsx5xz"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3378"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9420",
+        "https://t.me/ridnyiholos/9355"
+      ]
+    }
+  ]
+}

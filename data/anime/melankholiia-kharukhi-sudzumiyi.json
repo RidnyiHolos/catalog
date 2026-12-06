@@ -1,0 +1,50 @@
+{
+  "id": "melankholiia-kharukhi-sudzumiyi",
+  "title": "Меланхолія Харухі Судзумії",
+  "names": [],
+  "tags": [
+    "Меланхолія Харухі Сузумії",
+    "The melancholy of Haruhi Suzumiya",
+    "Haruhi Suzumiya no yuuutsu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vs5ba2d"
+        },
+        {
+          "label": "ТГ · архів",
+          "url": "https://t.me/rhHaruhi"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "malnormalulo",
+          "role": "translation"
+        },
+        {
+          "personId": "tenebris",
+          "role": "editing"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "pan-oleksandr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kulturnyy-obmin-z-divchynoiu-z-ihrovoho-tsentru",
+  "title": "Культурний обмін з дівчиною, з ігрового центру",
+  "names": [],
+  "tags": [
+    "Культурний обмін з дівчиною з ігрового центру",
+    "Cultural exchange vith a game cent e girl",
+    "Культурний обмін з дівнчиною з ігрового центру"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/7726"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cnyn6ye"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/7699/7701"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "artlisa-6155",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6155",
+        "https://t.me/ridnyiholos/5564"
+      ]
+    }
+  ]
+}

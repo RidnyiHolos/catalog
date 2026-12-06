@@ -1,0 +1,82 @@
+{
+  "id": "pryntsesa-lytsarka-narechena-vozhdia-varvariv",
+  "title": "Принцеса-лицарка — наречена вождя варварів",
+  "names": [],
+  "tags": [
+    "Принцеса лицарка наречена вождя варварів",
+    "Himekishi wa Barbaroi no Yome",
+    "Комедія",
+    "Романтика",
+    "Фентезі",
+    "Еччі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2319"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/o1nvlmb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2309"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9388"
+      ]
+    }
+  ],
+  "description": "Просто вбий мене!» — це слова Серафіни де Лавіянт, найсильнішої лицарки Заходу. Після поразки у війні зі Сходом вона потрапляє в полон до варварів."
+}

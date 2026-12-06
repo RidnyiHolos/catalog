@@ -1,0 +1,65 @@
+{
+  "id": "rozhadka-pislia-vecheri",
+  "title": "Розгадка — після вечері",
+  "names": [],
+  "tags": [
+    "Розгадка після вечері",
+    "Nazotoki wa dina no ato de"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8196"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ptylbez"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8194"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4344"
+      ]
+    }
+  ]
+}

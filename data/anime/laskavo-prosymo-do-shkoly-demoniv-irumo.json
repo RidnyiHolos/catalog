@@ -1,0 +1,109 @@
+{
+  "id": "laskavo-prosymo-do-shkoly-demoniv-irumo",
+  "title": "Ласкаво просимо до школи демонів, Ірумо",
+  "names": [],
+  "tags": [
+    "Ласкаво просимо до школи демонів Ірумо",
+    "Mairimashita Iruma kun"
+  ],
+  "releases": [
+    {
+      "id": "season-4",
+      "title": "Сезон 4",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Ласкаво просимо до школи демонів, Ірумо. 4 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1499"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1483"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/04vfems"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderik",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr-razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11072",
+        "https://t.me/ridnyiholos/11039",
+        "https://t.me/ridnyiholos/10478",
+        "https://t.me/ridnyiholos/10271",
+        "https://t.me/ridnyiholos/9342"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11072",
+      "poster": "assets/posters/tg-11072.webp"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "taiemnytsi-movchaznoyi-vidmy",
+  "title": "Таємниці мовчазної відьми",
+  "names": [],
+  "tags": [
+    "Таємниці мовчазної відьми",
+    "Secrets of the Silent Witch"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7083"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zftzzbs"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7079"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5683"
+      ]
+    }
+  ]
+}

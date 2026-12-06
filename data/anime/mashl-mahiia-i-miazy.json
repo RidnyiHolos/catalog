@@ -1,0 +1,41 @@
+{
+  "id": "mashl-mahiia-i-miazy",
+  "title": "Машл: магія і м'язи",
+  "names": [
+    "Mashle: Magic and Muscles"
+  ],
+  "tags": [
+    "MASHLE",
+    "МАШЛ"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Mashle: Magic and Muscles"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "age",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/697",
+        "https://t.me/ridnyiholos/516"
+      ]
+    }
+  ]
+}

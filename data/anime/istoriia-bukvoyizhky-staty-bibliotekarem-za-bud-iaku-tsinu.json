@@ -1,0 +1,87 @@
+{
+  "id": "istoriia-bukvoyizhky-staty-bibliotekarem-za-bud-iaku-tsinu",
+  "title": "Історія буквоїжки: Стати бібліотекарем за будь-яку ціну",
+  "names": [],
+  "tags": [
+    "Історія буквоїжки Стати бібліотекарем за будь яку ціну",
+    "Honzuki no Gekokujou Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Ryoushu no Youjo",
+    "Історія буквоїжки Стати бібліотекарем за будь яку ціну 4 сезон"
+  ],
+  "releases": [
+    {
+      "id": "season-4",
+      "title": "Сезон 4",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Історія буквоїжки: Стати бібліотекарем за будь-яку ціну, 4 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/254"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/295"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nnzocnv"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "ninjanya",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11143",
+        "https://t.me/ridnyiholos/11103"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11143",
+      "poster": "assets/posters/tg-11143.webp"
+    }
+  ]
+}

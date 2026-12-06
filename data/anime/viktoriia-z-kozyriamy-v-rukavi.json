@@ -1,0 +1,41 @@
+{
+  "id": "viktoriia-z-kozyriamy-v-rukavi",
+  "title": "Вікторія з козирями в рукаві",
+  "names": [],
+  "tags": [
+    "Вікторія з козирями в рукаві",
+    "Tefuda ga Oome no Victoria",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1334"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10552"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10552",
+      "poster": "assets/posters/tg-10552.webp"
+    }
+  ],
+  "description": "У світі шпигунів Хлоя була майстринею маскування й виконувала найскладніші місії. Але після зради керівництва вона зникає й починає нове життя як звичайна дівчина на ім’я Вікторія в сусідньому королівстві."
+}

@@ -1,0 +1,69 @@
+{
+  "id": "tamone-iakyy-ty-zaraz",
+  "title": "Тамоне, який ти зараз?",
+  "names": [],
+  "tags": [
+    "Тамоне який ти зараз",
+    "Tamon Kun Sma Docchi"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3955"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mrnfdoc"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3926"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "tenebris",
+          "role": "translation"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7984"
+      ]
+    }
+  ]
+}

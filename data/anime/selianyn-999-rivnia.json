@@ -1,0 +1,83 @@
+{
+  "id": "selianyn-999-rivnia",
+  "title": "Селянин 999 рівня",
+  "names": [],
+  "tags": [
+    "Селянин 999 рівня",
+    "Level 999 no Murabito"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/848"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mleyd4o"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/875"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10831"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10831",
+      "poster": "assets/posters/tg-10831.webp"
+    }
+  ]
+}

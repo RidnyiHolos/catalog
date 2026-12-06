@@ -1,0 +1,69 @@
+{
+  "id": "nove-zhyttia-blyskuchoho-tsilytelia-v-tini",
+  "title": "Нове життя блискучого цілителя в тіні",
+  "names": [],
+  "tags": [
+    "Нове життя блискучого цілителя в тіні",
+    "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi Yami Healer toshite Tanoshiku Ikiru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8065"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tmytdlf"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8051"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4340"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "pererodzhennia-zhyttia-z-nulia-v-inshomu-sviti",
+  "title": "Переродження: Життя з нуля в іншому світі",
+  "names": [],
+  "tags": [
+    "Переродження Життя з нуля в іншому світі",
+    "Re Zero kara Hajimeru Isekai Seikatsu"
+  ],
+  "releases": [
+    {
+      "id": "season-4",
+      "title": "Сезон 4",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Переродження: Життя з нуля в іншому світі, 4 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/871"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vlx6yzc"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/922"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunerlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11110",
+        "https://t.me/ridnyiholos/10866",
+        "https://t.me/ridnyiholos/10432",
+        "https://t.me/ridnyiholos/10188",
+        "https://t.me/ridnyiholos/9176"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11110",
+      "poster": "assets/posters/tg-11110.webp"
+    }
+  ]
+}

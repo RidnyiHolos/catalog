@@ -1,0 +1,37 @@
+{
+  "id": "v-nastupnomu-zhytti-krashche-buty-neznayomtsiamy",
+  "title": "В наступному житті краще бути незнайомцями",
+  "names": [],
+  "tags": [
+    "Raise wa Tanin ga Ii",
+    "Yakuza Fiance",
+    "комедія",
+    "романтика",
+    "драма"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2719"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2479"
+      ]
+    }
+  ],
+  "description": "Йошіно Сомеї, спадкоємиця клану якудза з Осаки. Її дідусь вирішує видати її заміж за Кірішіму Міяму, спадкоємця конкуруючого клану з Токіо, щоб укласти між ними мир."
+}

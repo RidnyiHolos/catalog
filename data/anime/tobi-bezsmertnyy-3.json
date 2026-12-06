@@ -1,0 +1,87 @@
+{
+  "id": "tobi-bezsmertnyy-3",
+  "title": "Тобі безсмертний 3",
+  "names": [],
+  "tags": [
+    "Тобі безсмертний 3",
+    "To You Eternity Season 3",
+    "Fumetsu no Anata e Season 3",
+    "Хлопчик в кожушку 3"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lapsydt"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5902"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5835"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8442"
+      ]
+    }
+  ]
+}

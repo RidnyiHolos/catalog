@@ -1,0 +1,79 @@
+{
+  "id": "vershnyk-apokalipsysu-minogra-zavoiuvannia-svitu-pochynaietsia-z-tsyvilizatsiyi-ruyin",
+  "title": "Вершник апокаліпсису Міноґра: Завоювання світу починається з цивілізації руїн",
+  "names": [],
+  "tags": [
+    "Хлопчик в топіку",
+    "Міноґра",
+    "Mynoghra"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7420"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7375"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/p27vcft"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5561",
+        "https://t.me/ridnyiholos/5504"
+      ]
+    }
+  ]
+}

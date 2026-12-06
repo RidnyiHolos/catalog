@@ -1,0 +1,34 @@
+{
+  "id": "liudyna-pavuk-marvels-spider-man",
+  "title": "Людина-павук (Marvel's Spider-Man)",
+  "names": [],
+  "tags": [],
+  "releases": [
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Людина-павук (Marvel's Spider-Man) (3 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/rhspiderman"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12073"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12073",
+      "poster": "assets/posters/tg-12073.webp"
+    }
+  ]
+}

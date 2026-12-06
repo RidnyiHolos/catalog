@@ -1,0 +1,114 @@
+{
+  "id": "dlia-tebe-u-povnotsviti",
+  "title": "Для тебе, у повноцвіті",
+  "names": [],
+  "tags": [
+    "Для тебе у повноцвіті",
+    "Hanazakari no Kimitachi",
+    "романтика.",
+    "Hanazakari no Kimitachi e"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4669"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7888"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Для тебе, у повноцвіті, 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1805"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/eembppv"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/408"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10983"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10983",
+      "poster": "assets/posters/tg-10983.webp",
+      "description": "Після подій першого сезону Мідзукі продовжує приховувати свою справжню особу, навчаючись у школі для хлопців. Попереду на героїв чекають шкільна поїздка, танцювальна вечірка, нові знайомства та безліч кумедних ситуацій. Тим часом почуття між Мідзукі, Сано та Накацу стають дедалі сильнішими, а їхні стосунки проходять через нові випробування, поєднуючи романтику, дружбу й гумор."
+    }
+  ]
+}

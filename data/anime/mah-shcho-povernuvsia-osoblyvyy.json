@@ -1,0 +1,91 @@
+{
+  "id": "mah-shcho-povernuvsia-osoblyvyy",
+  "title": "Маг, що повернувся, — особливий",
+  "names": [
+    "Kikansha no Mahou wa Tokubetsu desu"
+  ],
+  "tags": [
+    "Маг що повернувся особливий 2"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Kikansha no Mahou wa Tokubetsu desu (2 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11881"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/rntczlx"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/30"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11882"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12268",
+        "https://t.me/ridnyiholos/12217"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12268",
+      "poster": "assets/posters/returners-magic-s2.webp"
+    }
+  ]
+}

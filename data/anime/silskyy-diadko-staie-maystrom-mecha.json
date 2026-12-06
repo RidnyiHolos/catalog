@@ -1,0 +1,148 @@
+{
+  "id": "silskyy-diadko-staie-maystrom-mecha",
+  "title": "Сільський дядько стає майстром меча",
+  "names": [],
+  "tags": [
+    "Сільський дядько стає майстром меча 2",
+    "Katainaka no Ossan Kensei ni Naru 2",
+    "фентезі",
+    "бойовик",
+    "Сільський дядько стає майстром меча",
+    "Katainaka no Ossan Kensei ni Naru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7921"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/pkb1c9y"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7891"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4413"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Сільський дядько стає майстром меча 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/393"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/s4mddym"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/606"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11076"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11076",
+      "poster": "assets/posters/tg-11076.webp",
+      "description": "Продовження пригод Берила Ґардинанта, скромного майстра меча з провінційного села, який став наставником лицарів у столиці. Попри те, що Берил вважає себе звичайним учителем, його колишні учні — елітні воїни та маги — продовжують захоплюватися його навичками. У другому сезоні на героя чекають нові битви, небезпечні вороги та ще більше випробувань, які вкотре доведуть силу «сільського мечника»."
+    }
+  ]
+}

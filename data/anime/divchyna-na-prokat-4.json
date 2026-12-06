@@ -1,0 +1,48 @@
+{
+  "id": "divchyna-na-prokat-4",
+  "title": "Дівчина на прокат 4",
+  "names": [],
+  "tags": [
+    "Дівчина на прокат 4",
+    "Rent a Girlfriend",
+    "Крінжа4"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/7511"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortex-d",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5391",
+        "https://t.me/ridnyiholos/4745",
+        "https://t.me/ridnyiholos/4585"
+      ]
+    }
+  ]
+}

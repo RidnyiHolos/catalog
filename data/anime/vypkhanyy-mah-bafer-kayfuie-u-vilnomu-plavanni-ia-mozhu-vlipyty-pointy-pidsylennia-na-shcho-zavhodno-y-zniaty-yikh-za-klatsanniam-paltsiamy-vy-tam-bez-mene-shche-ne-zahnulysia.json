@@ -1,0 +1,89 @@
+{
+  "id": "vypkhanyy-mah-bafer-kayfuie-u-vilnomu-plavanni-ia-mozhu-vlipyty-pointy-pidsylennia-na-shcho-zavhodno-y-zniaty-yikh-za-klatsanniam-paltsiamy-vy-tam-bez-mene-shche-ne-zahnulysia",
+  "title": "Випханий маг-бафер кайфує у вільному плаванні. Я можу вліпити поінти підсилення на що завгодно й зняти їх за клацанням пальцями — ви там без мене ще не загнулися?",
+  "names": [],
+  "tags": [
+    "екшн",
+    "пригоди",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11845"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yxn4xom"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11846"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11325",
+        "https://t.me/ridnyiholos/11315"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11325",
+      "poster": "assets/posters/tg-11325.webp"
+    }
+  ]
+}

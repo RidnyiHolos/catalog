@@ -1,0 +1,160 @@
+{
+  "id": "ofisnyk-v-isekayi",
+  "title": "Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба",
+  "names": [
+    "Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба OVA"
+  ],
+  "tags": [
+    "Офісник в ісекаї Справи Іншого Світу залежать від Корпоративного Раба",
+    "Isekai no Sata wa Shachiku Shidai"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3482"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/plttyr4"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3438"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7948",
+        "https://t.me/ridnyiholos/7943"
+      ]
+    },
+    {
+      "id": "ova",
+      "title": "OVA",
+      "kind": "ova",
+      "brand": "robota-holosom",
+      "names": [
+        "Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба OVA"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/14152"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/plttyr4"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8978"
+      ]
+    }
+  ]
+}

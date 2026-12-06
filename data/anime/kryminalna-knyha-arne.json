@@ -1,0 +1,73 @@
+{
+  "id": "kryminalna-knyha-arne",
+  "title": "Кримінальна книга Арне",
+  "names": [],
+  "tags": [
+    "Кримінальна книга Арне",
+    "The Casebook of Arne"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3697"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/4l8at0n"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3654"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7947"
+      ]
+    }
+  ]
+}

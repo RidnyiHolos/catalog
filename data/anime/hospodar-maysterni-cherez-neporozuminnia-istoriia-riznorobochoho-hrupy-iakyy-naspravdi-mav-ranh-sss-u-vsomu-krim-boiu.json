@@ -1,0 +1,70 @@
+{
+  "id": "hospodar-maysterni-cherez-neporozuminnia-istoriia-riznorobochoho-hrupy-iakyy-naspravdi-mav-ranh-sss-u-vsomu-krim-boiu",
+  "title": "Господар майстерні, через непорозуміння: Історія різноробочого групи, який насправді мав ранг SSS у всьому, крім бою",
+  "names": [],
+  "tags": [
+    "Хлопчик в шортиках",
+    "The Unavare Atelier Meister"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7598"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rnrsl1c"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7570"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4300",
+        "https://t.me/ridnyiholos/3480"
+      ]
+    }
+  ]
+}

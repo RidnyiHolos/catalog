@@ -1,0 +1,40 @@
+{
+  "id": "blakytnyy-miburo",
+  "title": "Блакитний Мібуро",
+  "names": [],
+  "tags": [
+    "Блакитний Мібуро 2 сезон",
+    "Ao no Miburo Serizawa Ansatsu hen",
+    "Блакитний Мібуро 2 сезон SUBє"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Блакитний Мібуро. 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5305"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8077"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "palaiuchi-ochi-shany",
+  "title": "Палаючі очі Шани",
+  "names": [],
+  "tags": [
+    "Shakugan no Shana",
+    "Палаючі очі Шани"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2049/2122"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ta6dl58"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2049/2088"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1691",
+        "https://t.me/ridnyiholos/1669"
+      ]
+    }
+  ],
+  "description": "людський світ перетворився на поля для жнив Пожирачів, загадкових істот з паралельного всесвіту, які живляться існуванням людей. Ці безжальні вбивці залишають по собі лише мізерні рештки душ, які називаються \"Смолоскипами\", і які з часом будуть знищені разом із самим фактом існування жертв у свідомості живих. В амбітному прагненні покласти край цій невидимій, голодній різанині, воїни на ім'я Полум'яні Серпанки невпинно борються з цими монстрами."
+}

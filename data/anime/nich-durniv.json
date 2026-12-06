@@ -1,0 +1,108 @@
+{
+  "id": "nich-durniv",
+  "title": "Ніч Дурнів",
+  "names": [
+    "Fool Night"
+  ],
+  "tags": [
+    "Ніч Дурнів",
+    "Драма",
+    "Наукова фантастика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Fool Night"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11891"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/lvo3o2f"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11892"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12092"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12092",
+      "poster": "assets/posters/tg-12092.webp"
+    }
+  ]
+}

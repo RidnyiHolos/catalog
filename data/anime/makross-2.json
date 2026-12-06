@@ -1,0 +1,45 @@
+{
+  "id": "makross-2",
+  "title": "Макросс 2",
+  "names": [],
+  "tags": [
+    "Macross 2",
+    "Макросс 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yny8lml"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1988"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1755"
+      ]
+    }
+  ]
+}

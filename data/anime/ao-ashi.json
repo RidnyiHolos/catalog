@@ -1,0 +1,101 @@
+{
+  "id": "ao-ashi",
+  "title": "Ао Аші",
+  "names": [
+    "Ao Ashi"
+  ],
+  "tags": [
+    "Ао Аші 2",
+    "Ao Ashi 2"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Ao Ashi (2 сезон)",
+        "Ао Аші (2 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/14355"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12051"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12165",
+        "https://t.me/ridnyiholos/12154"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12165",
+      "poster": "assets/posters/tg-12165.webp"
+    }
+  ]
+}

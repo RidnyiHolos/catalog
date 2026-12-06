@@ -1,0 +1,74 @@
+{
+  "id": "zakhysnyk-vidmy",
+  "title": "Захисник Відьми",
+  "names": [],
+  "tags": [
+    "Захисник Відьми",
+    "Witch Watch"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7680"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cr1k7ol"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7626"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "artlisa",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6630",
+        "https://t.me/ridnyiholos/4922"
+      ]
+    }
+  ]
+}

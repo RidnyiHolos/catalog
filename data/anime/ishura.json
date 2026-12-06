@@ -1,0 +1,61 @@
+{
+  "id": "ishura",
+  "title": "Ішура",
+  "names": [],
+  "tags": [
+    "Ішура",
+    "Ishura"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/16291"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "legat",
+          "role": "translation"
+        },
+        {
+          "personId": "astrolev",
+          "role": "voice"
+        },
+        {
+          "personId": "kiru",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "nixie",
+          "role": "voice"
+        },
+        {
+          "personId": "snowart-dub",
+          "role": "voice"
+        },
+        {
+          "personId": "kitsune",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7550"
+      ]
+    }
+  ]
+}

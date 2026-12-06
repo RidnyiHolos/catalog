@@ -1,0 +1,216 @@
+{
+  "id": "visimdesiat-shist",
+  "title": "Вісімдесят шість",
+  "names": [
+    "86"
+  ],
+  "tags": [
+    "Вісімдесят шість",
+    "Eighty Six"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "86",
+        "86 (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8897"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/exf6rxo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8899"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11357",
+        "https://t.me/ridnyiholos/10719"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11357",
+      "poster": "assets/posters/tg-11357.webp"
+    },
+    {
+      "id": "season-1-part-1",
+      "title": "Сезон 1, частина 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "86 (Частина 1)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8899"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8897"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11230"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11230",
+      "poster": "assets/posters/tg-11230.webp"
+    },
+    {
+      "id": "season-1-part-2",
+      "title": "Сезон 1, частина 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Вісімдесят шість (частина 2)",
+        "86",
+        "86 (Частина 2)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8899"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8897"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/exf6rxo"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12201",
+        "https://t.me/ridnyiholos/12078"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12201",
+      "poster": "assets/posters/tg-12201.webp"
+    }
+  ]
+}

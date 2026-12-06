@@ -1,0 +1,67 @@
+{
+  "id": "vy-pani-sluzhnytsia",
+  "title": "Ви — пані Служниця",
+  "names": [],
+  "tags": [
+    "Пані Служниця",
+    "Kimi wa Meido sama",
+    "Пані Служницяі",
+    "комедія",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2689"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lz5bzbv"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2682"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2470",
+        "https://t.me/ridnyiholos/2463",
+        "https://t.me/ridnyiholos/1938"
+      ]
+    }
+  ],
+  "description": "\"Пані Служниця\" — це історія про Юкі, професійну вбивцю, яка несподівано вирішує стати служницею у звичайного школяра Хітойоші.  Її незграбність у домашніх справах та незвичайне минуле створюють безліч кумедних ситуацій.  Поступово,  життя з Хітойоші відкриває Юкі нові емоції та почуття,  допомагаючи їй знайти справжню сім'ю та пізнати тепло людських стосунків."
+}

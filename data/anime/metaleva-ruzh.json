@@ -1,0 +1,68 @@
+{
+  "id": "metaleva-ruzh",
+  "title": "Металева Руж",
+  "names": [],
+  "tags": [
+    "Металева Руж",
+    "Metallic Rouge"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/815/1344"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mxvfvyl"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/815/1344(субтитри"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "keten",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "maya-myauritsia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1391",
+        "https://t.me/ridnyiholos/1390",
+        "https://t.me/ridnyiholos/1254"
+      ]
+    }
+  ],
+  "description": "У світі, де співіснують люди та андроїди, Руж - дівчина-андроїд, яка виконує місію на Марсі разом зі своєю напарницею Наомі. Місія полягає у вбивстві дев'яти штучних людей, які вороже налаштовані до уряду."
+}

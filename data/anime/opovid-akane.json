@@ -1,0 +1,37 @@
+{
+  "id": "opovid-akane",
+  "title": "Оповідь Акане",
+  "names": [],
+  "tags": [
+    "Оповідь Акане",
+    "Akane banashi"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1088"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "richka",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9314"
+      ]
+    }
+  ]
+}

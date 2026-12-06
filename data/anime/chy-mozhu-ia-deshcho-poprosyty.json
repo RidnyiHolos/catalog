@@ -1,0 +1,79 @@
+{
+  "id": "chy-mozhu-ia-deshcho-poprosyty",
+  "title": "Чи можу я дещо попросити?",
+  "names": [],
+  "tags": [
+    "Закривавлена дівчина",
+    "Чи можу я дещо попросити",
+    "May I Ask for One Final Thing",
+    "Bukiyou Na Senpai"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6331"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/el7ttva"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6316"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6693"
+      ]
+    }
+  ]
+}

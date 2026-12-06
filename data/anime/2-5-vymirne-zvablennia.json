@@ -1,0 +1,75 @@
+{
+  "id": "2-5-vymirne-zvablennia",
+  "title": "2.5 Вимірне Зваблення",
+  "names": [],
+  "tags": [
+    "2 5 Вимірне Зваблення",
+    "2 5 jigen no Ririsa"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2081"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/pzze7cv"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2081"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "gubr",
+          "role": "translation"
+        },
+        {
+          "personId": "liubystok",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "poster"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2509",
+        "https://t.me/ridnyiholos/2410",
+        "https://t.me/ridnyiholos/1683"
+      ]
+    }
+  ]
+}

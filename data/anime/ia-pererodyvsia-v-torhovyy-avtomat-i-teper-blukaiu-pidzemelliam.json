@@ -1,0 +1,178 @@
+{
+  "id": "ia-pererodyvsia-v-torhovyy-avtomat-i-teper-blukaiu-pidzemelliam",
+  "title": "Я переродився в торговий автомат і тепер блукаю підземеллям",
+  "names": [
+    "Я переродився в торговий автомат і тепер блукаю підземеллям 3",
+    "Я переродився в торговий автомат і тепер блукаю підземеллям 2"
+  ],
+  "tags": [
+    "Торговий автомат",
+    "Jidou Hanbaiki"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lsdp9oe"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/rhvender"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/915"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Я переродився в торговий автомат і тепер блукаю підземеллям 2"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3005"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xdeytca"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2999"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5410"
+      ]
+    },
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Я переродився в торговий автомат і тепер блукаю підземеллям 3"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3103"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/adlxzpy"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3084"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "ninjanya",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9530",
+        "https://t.me/ridnyiholos/9083",
+        "https://t.me/ridnyiholos/8173"
+      ]
+    }
+  ]
+}

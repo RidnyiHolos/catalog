@@ -1,0 +1,76 @@
+{
+  "id": "malenki-klopoty-mahichnoyi-pryntsesy",
+  "title": "Маленькі клопоти магічної принцеси",
+  "names": [],
+  "tags": [
+    "Одного разу я стала принцесою",
+    "The Fated Magical Princess Who Made Me a Princess",
+    "Mofa Gongzhu de Xiao Fannao",
+    "Маленькі клопоти магічної принцеси",
+    "Принцеска та батя ексгібіціоніст"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4755"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/f1db7v3"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4667"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7024"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "bortovyy-zhurnal-van-pis-ostriv-ryboliudey",
+  "title": "Бортовий журнал Ван Піс: Острів Риболюдей",
+  "names": [],
+  "tags": [
+    "Ван Піс",
+    "One Piece",
+    "One Piece Log Fish Man Island Saga Edit"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/3036"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/3036"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/r50yrbv"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchey",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3863",
+        "https://t.me/ridnyiholos/3834"
+      ]
+    }
+  ]
+}

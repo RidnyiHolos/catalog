@@ -1,0 +1,77 @@
+{
+  "id": "os-tak-makino",
+  "title": "Ось так! Макіно!",
+  "names": [],
+  "tags": [
+    "Ось так Макіно",
+    "Kakushite Makina san"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7505"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/m9rnm3d"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7491"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11029",
+        "https://t.me/ridnyiholos/4561",
+        "https://t.me/ridnyiholos/3928"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11029",
+      "poster": "assets/posters/tg-11029.webp"
+    }
+  ]
+}

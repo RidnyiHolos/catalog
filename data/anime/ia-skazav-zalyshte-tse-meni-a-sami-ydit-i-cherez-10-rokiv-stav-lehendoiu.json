@@ -1,0 +1,84 @@
+{
+  "id": "ia-skazav-zalyshte-tse-meni-a-sami-ydit-i-cherez-10-rokiv-stav-lehendoiu",
+  "title": "Я сказав: “Залиште це мені, а самі йдіть” — і через 10 років став легендою",
+  "names": [],
+  "tags": [
+    "Я сказав Залиште це мені а самі йдіть і через 10 років став легендою",
+    "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10nen ga Tattara Densetsu ni Natteita"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/arbks3p"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/448"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalatte",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "morigan",
+          "role": "voice"
+        },
+        {
+          "personId": "razy",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10972",
+        "https://t.me/ridnyiholos/10807"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10972",
+      "poster": "assets/posters/tg-10972.webp"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "rh-i-lv-bohynia-prahne-ihor",
+  "title": "РГ і ЛВ] Богиня прагне ігор",
+  "names": [],
+  "tags": [
+    "Богиня прагне ігор",
+    "Kami wa Game n Ueteiru",
+    "Еччі",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1441/1627"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bnelkfx"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lisovyy-viter",
+          "role": "translation"
+        },
+        {
+          "personId": "palochka",
+          "role": "voice"
+        },
+        {
+          "personId": "ramahasla",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1504"
+      ]
+    }
+  ],
+  "description": "Найвищі Боги, які мали надто багато вільного часу, створили ідеальні інтелектуальні ігри \"Гра Богів\". Колишня богиня прокинулася від довгого сну і оголосила світові: \"Приведіть людину, яка є найкращою в іграх цієї епохи!\"..."
+}

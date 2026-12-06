@@ -1,0 +1,87 @@
+{
+  "id": "my-z-toboiu-povni-protylezhnosti",
+  "title": "Ми з тобою повні протилежності",
+  "names": [],
+  "tags": [
+    "Ми з тобою повні протилежності",
+    "Seihantai na Kimi to Boku"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Ми з тобою повні протилежності. 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/112"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/9832"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ex3ldnf"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11192",
+        "https://t.me/ridnyiholos/11164",
+        "https://t.me/ridnyiholos/10371"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11192",
+      "poster": "assets/posters/tg-11192.webp"
+    }
+  ]
+}

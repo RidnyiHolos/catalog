@@ -1,0 +1,75 @@
+{
+  "id": "tougen-anki-lehenda-pro-prokliatu-krov",
+  "title": "Тоуґен Анкі: Легенда про прокляту кров",
+  "names": [],
+  "tags": [
+    "Хлопчик з кривавим стволом",
+    "Тоуґен Анкі",
+    "Tougen Anki",
+    "Хлопчик із закривавленим стволом"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6252"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xcrn49o"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6202"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6801"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "skladne-zhyttia-druhoriadnoho-personazha-v-otome-hri",
+  "title": "Складне життя другорядного персонажа в отоме-грі",
+  "names": [],
+  "tags": [
+    "мілфхантер",
+    "Складне життя другорядного персонажа в отоме грі 2",
+    "Otome Game Sekai wa Mob ni Kibishii Sekai desu 2",
+    "фентезі",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Складне життя другорядного персонажа в отоме-грі 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/3aaopk0"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1086"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1218"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax-lea",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11009",
+        "https://t.me/ridnyiholos/10436"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11009",
+      "poster": "assets/posters/tg-11009.webp"
+    }
+  ],
+  "description": "Леон знову намагається жити спокійно у світі отоме-гри, але нові інтриги, вороги та проблеми постійно втягують його в небезпечні події. Використовуючи знання зі свого минулого життя, він намагається змінити долю королівства та захистити друзів."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "hertsoh-smerti-i-yoho-temna-pokoyivka",
+  "title": "Герцог Смерті і його темна покоївка",
+  "names": [],
+  "tags": [
+    "Герцог Смерті",
+    "Shinigami",
+    "Bocchan to Kuro Maid"
+  ],
+  "releases": [
+    {
+      "id": "season-1-part-2",
+      "title": "Сезон 1, частина 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Герцог Смерті і його темна покоївка (частина 2)"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/advnvbo"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/115/682"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "behappy",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "video"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1050"
+      ]
+    },
+    {
+      "id": "season-1-part-3",
+      "title": "Сезон 1, частина 3",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Герцог Смерті і його темна покоївка (частина 3)"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ebfal0s"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1396"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "keten",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1661"
+      ]
+    }
+  ]
+}

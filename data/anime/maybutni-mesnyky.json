@@ -1,0 +1,87 @@
+{
+  "id": "maybutni-mesnyky",
+  "title": "Майбутні месники",
+  "names": [
+    "Marvel Future Avengers"
+  ],
+  "tags": [
+    "Майбутні Месники",
+    "Marvel Future Avengers"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Marvel Future Avengers"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2850"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ayxzk5a"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2907"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vidma-project",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11958"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11958",
+      "poster": "assets/posters/tg-11958.webp"
+    }
+  ]
+}

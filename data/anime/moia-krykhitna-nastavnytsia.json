@@ -1,0 +1,37 @@
+{
+  "id": "moia-krykhitna-nastavnytsia",
+  "title": "Моя Крихітна Наставниця",
+  "names": [],
+  "tags": [
+    "Моя Крихітна Наставниця"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/Nastavnicya"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/3tmbenp"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "versailles",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/933",
+        "https://t.me/ridnyiholos/831"
+      ]
+    }
+  ]
+}

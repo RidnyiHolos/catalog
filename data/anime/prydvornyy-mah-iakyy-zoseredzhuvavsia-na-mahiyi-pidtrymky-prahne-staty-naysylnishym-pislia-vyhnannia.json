@@ -1,0 +1,84 @@
+{
+  "id": "prydvornyy-mah-iakyy-zoseredzhuvavsia-na-mahiyi-pidtrymky-prahne-staty-naysylnishym-pislia-vyhnannia",
+  "title": "Придворний маг, який зосереджувався на магії підтримки, прагне стати найсильнішим після вигнання",
+  "names": [],
+  "tags": [
+    "Придворний маг",
+    "Mikata ga Yowasugite Hojo Mahou",
+    "The Banished Court Magician Aims to Become the Strongest"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6067"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tpb1taa"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6039"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "trickster",
+          "role": "translation"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "ninja-nya",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-aritiy",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6923",
+        "https://t.me/ridnyiholos/6717",
+        "https://t.me/ridnyiholos/5759"
+      ]
+    }
+  ]
+}

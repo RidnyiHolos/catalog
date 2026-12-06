@@ -1,0 +1,77 @@
+{
+  "id": "pani-blahoslovenna-bohom-horyly-uliublenytsia-lytsarskoho-ordenu",
+  "title": "Пані, благословенна богом горили, улюблениця лицарського ордену",
+  "names": [],
+  "tags": [
+    "Пані благословенна богом горил",
+    "Gorilla no Kami Kara Kago Sareta Reijo wa Oritsu Kishdan de Kawaigareru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7526"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/znc6edc"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7512"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "ari",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4399"
+      ]
+    }
+  ]
+}

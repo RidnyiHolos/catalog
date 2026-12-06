@@ -1,0 +1,102 @@
+{
+  "id": "klas-chornoho-kota-ta-vidmy",
+  "title": "Клас чорного кота та відьми",
+  "names": [],
+  "tags": [
+    "Клас чорного кота та відьми",
+    "Kuroneko to Majo no Kyoushitsu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1mvfzzz"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11955"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/51"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11118",
+        "https://t.me/ridnyiholos/10949",
+        "https://t.me/ridnyiholos/10318",
+        "https://t.me/ridnyiholos/9136"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11118",
+      "poster": "assets/posters/tg-11118.webp"
+    }
+  ]
+}

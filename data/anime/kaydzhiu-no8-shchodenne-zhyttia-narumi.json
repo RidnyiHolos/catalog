@@ -1,0 +1,79 @@
+{
+  "id": "kaydzhiu-no8-shchodenne-zhyttia-narumi",
+  "title": "Кайджю №8: Щоденне життя Нарумі",
+  "names": [],
+  "tags": [
+    "Kaijuu RH",
+    "Кайджю РГ"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fscrrzb"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/10510"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/10508"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11064"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11064",
+      "poster": "assets/posters/tg-11064.webp"
+    }
+  ]
+}

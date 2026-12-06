@@ -1,0 +1,41 @@
+{
+  "id": "rh-vovchytsia-ta-prianoshchi-kupets-zustrichaie-mudru-vovchytsiu",
+  "title": "РГ] Вовчиця та Прянощі Купець Зустрічає Мудру Вовчицю",
+  "names": [],
+  "tags": [
+    "Вовчиця та Прянощі",
+    "Spice and Wolf"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1329/1377"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "lisovyy-viter",
+          "role": "translation"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1399"
+      ]
+    }
+  ]
+}

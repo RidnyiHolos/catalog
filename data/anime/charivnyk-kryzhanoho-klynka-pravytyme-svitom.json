@@ -1,0 +1,87 @@
+{
+  "id": "charivnyk-kryzhanoho-klynka-pravytyme-svitom",
+  "title": "Чарівник крижаного клинка правитиме світом",
+  "names": [
+    "Hyouken no Majutsushi ga Sekai wo Suberu"
+  ],
+  "tags": [
+    "Чарівник крижаного клинка правитиме світом 2"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Hyouken no Majutsushi ga Sekai wo Suberu (2 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11889"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/vosazez"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/11"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11890"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12254",
+        "https://t.me/ridnyiholos/12229"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12254",
+      "poster": "assets/posters/ice-blade-s2.webp"
+    }
+  ]
+}

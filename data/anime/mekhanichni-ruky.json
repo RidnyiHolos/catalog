@@ -1,0 +1,87 @@
+{
+  "id": "mekhanichni-ruky",
+  "title": "Механічні руки",
+  "names": [
+    "Mecha-ude"
+  ],
+  "tags": [
+    "Механічні руки",
+    "Mecha ude"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Mecha-ude"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2672"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2629"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/5spfyll"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "kotyavr",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchey",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "hornist",
+          "role": "poster"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3291",
+        "https://t.me/ridnyiholos/2462"
+      ]
+    }
+  ],
+  "description": "Хікару, звичайний школяр, знаходить дивну механічну руку на ім'я Альма, яка вміє зливатися з людьми. Разом вони опиняються втягнутими у вир подій, пов'язаних з могутньою корпорацією Кагамі та загадковою організацією ARMS. Хікару та Альма мусять навчитися співпрацювати, щоб протистояти небезпечним ворогам та розгадати таємницю походження Альми. Їх чекають захопливі пригоди, битви з використанням Механічних рук та зустрічі з незвичайними персонажами."
+}

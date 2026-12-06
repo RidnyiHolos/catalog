@@ -1,0 +1,75 @@
+{
+  "id": "solo-kempinh-na-dvokh",
+  "title": "Соло кемпінг на двох",
+  "names": [],
+  "tags": [
+    "Соло кемпінг на двох",
+    "Futari Solo Camp"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6463"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/adxk7md"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6436"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6675",
+        "https://t.me/ridnyiholos/4698",
+        "https://t.me/ridnyiholos/4619"
+      ]
+    }
+  ]
+}

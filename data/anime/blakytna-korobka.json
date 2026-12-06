@@ -1,0 +1,77 @@
+{
+  "id": "blakytna-korobka",
+  "title": "Блакитна коробка",
+  "names": [],
+  "tags": [
+    "Блакитна коробка 2",
+    "Ao no Hako 2"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Блакитна коробка, 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/rnxpktl"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11915"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11916"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11160"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11160",
+      "poster": "assets/posters/tg-11160.webp"
+    }
+  ]
+}

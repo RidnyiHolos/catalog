@@ -1,0 +1,58 @@
+{
+  "id": "medovyy-lymonad",
+  "title": "Медовий Лимонад",
+  "names": [],
+  "tags": [
+    "Медовий Лимонад",
+    "Honey Lemon Soda",
+    "романтика",
+    "школа",
+    "шьоджьо"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4159"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ylnnfry"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4147"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3405",
+        "https://t.me/ridnyiholos/3399"
+      ]
+    }
+  ],
+  "description": "Ука Ішіморі — сором'язлива дівчина, яка мріє змінитися та знайти своє місце у старшій школі. Її увагу привертає Кай Міура, хлопець з яскравим волоссям кольору лимонаду. Несподівана зустріч та допомога від Кая стають початком змін у житті Уки, спонукаючи її вийти із зони комфорту та протистояти труднощам."
+}

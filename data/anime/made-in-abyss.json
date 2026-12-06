@@ -1,0 +1,158 @@
+{
+  "id": "made-in-abyss",
+  "title": "Made in Abyss",
+  "names": [
+    "Made in Abyss: Блукаючі сутінки",
+    "Made in Abyss: Світанок мандрівки",
+    "Мейд ін Абісс",
+    "Створений у Безодні"
+  ],
+  "tags": [
+    "Made in Abyss Блукаючі сутінки",
+    "пригоди",
+    "драма",
+    "фентезі",
+    "наукова фантастика",
+    "містика",
+    "Made in Abyss Світанок мандрівки",
+    "Made in Abyss Tabidachi no Yoak"
+  ],
+  "releases": [
+    {
+      "id": "movie-1",
+      "title": "Фільм 1. Світанок мандрівки",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Made in Abyss: Світанок мандрівки"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/0ca8mdr"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10146"
+      ],
+      "description": "Фільм є компіляцією перших 8 епізодів телевізійного серіалу 2017 року з доданими новими сценами на початку. Сюжет охоплює подорож Ріко, яка разом зі своїм роботом-компаньйоном Реґом спускається в Безодню та досягає другого шару. Там вони зустрічають Білий Свисток Озен, яка розповідає Ріко важливу інформацію про її матір."
+    },
+    {
+      "id": "movie-2",
+      "title": "Фільм 2. Блукаючі сутінки",
+      "kind": "movie",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Made in Abyss: Блукаючі сутінки"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/14502"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/14500"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/z4kkfyd"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12113"
+      ],
+      "description": "Фільм є збіркою епізодів 9–13 телесеріалу 2017 року. Ріко та Реґ спускаються на третій рівень, де Ріко вперше стикається з Прокляттям. Вони спускаються на четвертий рівень, де «Орбед-Пірсер» поранив Ріко в руку, а Реґ намагається її врятувати. Наначі приходить їм на допомогу і рятує отруєну руку Ріко. Натомість Наначі просить Реґа вбити її безсмертну супутницю Мітті. Потім Наначі приєднується до Ріко та Реґа в їхній подорожі до дна Безодні.",
+      "posterSource": "https://t.me/ridnyiholos/12113",
+      "poster": "assets/posters/tg-12113.webp"
+    }
+  ]
+}

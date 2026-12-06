@@ -1,0 +1,62 @@
+{
+  "id": "zhar-ptytsia-edem-17",
+  "title": "Жар-птиця Едем 17",
+  "names": [],
+  "tags": [
+    "Едем 17",
+    "Hi no Tori Eden no Sora",
+    "Жар птиця"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/6kaoszk"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/zharptaha"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "behappy",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/907"
+      ]
+    }
+  ]
+}

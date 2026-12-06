@@ -1,0 +1,139 @@
+{
+  "id": "idealna-zalezhnist",
+  "title": "Ідеальна залежність",
+  "names": [],
+  "tags": [
+    "Ідеальна залежність",
+    "Компіляція",
+    "Perfect Addiction",
+    "шьонен-ай"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1098"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ofxya3t"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1137"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10999",
+        "https://t.me/ridnyiholos/9574"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10999",
+      "poster": "assets/posters/tg-10999.webp",
+      "description": "Акіхіто — студент коледжу, одержимий зовнішністю та плотськими насолодами, але він не може терпіти вродливого, та водночас відстороненого Сае. Ситуація досягає апогею, коли на вечірці для одиноких Акіхіто отримує відмову від дівчини, яка поклала око на Сае."
+    },
+    {
+      "id": "other",
+      "title": "Ідеальна залежність",
+      "kind": "other",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/12726"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12727"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/ofxya3t"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11298"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11298",
+      "poster": "assets/posters/perfect-addiction.webp"
+    }
+  ]
+}

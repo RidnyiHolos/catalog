@@ -1,0 +1,145 @@
+{
+  "id": "pannochku-dviynytsiu-vriatuvala-liubov-kholodnoho-ta-neshchadnoho-kryzhanoho-pryntsa",
+  "title": "Панночку-двійницю врятувала любов холодного та нещадного Крижаного принца",
+  "names": [],
+  "tags": [
+    "Панночку двійницю врятувала любов",
+    "Компіляція",
+    "Панночку двійницю врятувала любов холодного та нещадного Крижаного принца",
+    "Migawari Reijou wo Sukutta",
+    "фентезі",
+    "романтика",
+    "Migawari Reijou wo "
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/knkc9to"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/258"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/256"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10998"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10998",
+      "poster": "assets/posters/tg-10998.webp",
+      "description": "Катріна, позашлюбна донька графа та служниці, з дитинства живе в злиднях і страждає від жорстокого ставлення мачухи та зведеної сестри."
+    },
+    {
+      "id": "other",
+      "title": "Панночку-двійницю врятувала любов холодного та нещадного Крижаного принца",
+      "kind": "other",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/12724"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12725"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/knkc9to"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11297"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11297",
+      "poster": "assets/posters/tg-11297.webp"
+    }
+  ]
+}

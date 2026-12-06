@@ -1,0 +1,86 @@
+{
+  "id": "visnyky-pir-roku-tanets-vesny",
+  "title": "Вісники пір року: Танець весни",
+  "names": [],
+  "tags": [
+    "Вісники пір року Танець весни",
+    "Shunkashuutou Daikousha",
+    "Драма",
+    "Фентезі",
+    "Романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1135"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/b0ytc7r"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1127"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9416",
+        "https://t.me/ridnyiholos/8598"
+      ]
+    }
+  ],
+  "description": "Колись у світі існувала лише Зима, але самотність породила Весну. Згодом з’явилися Літо й Осінь, а ті, хто підтримують цей вічний цикл, стали відомі як Представники пір року."
+}

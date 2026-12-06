@@ -1,0 +1,85 @@
+{
+  "id": "ia-administratorka-hildiyi-iaka-ne-khoche-peretrudytysia-tomu-sama-peremahatymu-bosa",
+  "title": "Я адміністраторка гільдії, яка не хоче перетрудитися, тому сама перемагатиму боса",
+  "names": [],
+  "tags": [
+    "Адміністраторка",
+    "Girumasu",
+    "Uketsuke",
+    "бойовик",
+    "фентезі",
+    "комедія",
+    "пригоди"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4220"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/de93fvb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4208"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3425",
+        "https://t.me/ridnyiholos/3422",
+        "https://t.me/ridnyiholos/2678"
+      ]
+    }
+  ],
+  "description": "Аліна Клевер — адміністраторка гільдії авантюристів, яка мріє про спокійну роботу та своєчасний кінець робочого дня.  Але через непереможеного боса підземелля їй доводиться постійно працювати понаднормово. Щоб повернути собі мирне життя, Аліна таємно сама вирушає в підземелля та перемагає боса. Тепер їй доведеться приховувати свою справжню особистість, щоб не втратити роботу та уникнути неприємностей."
+}

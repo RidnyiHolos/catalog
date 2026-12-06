@@ -1,0 +1,13 @@
+{
+  "name": "ridnyi-holos-catalog",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.mjs && node --check search.mjs && npm run build"
+  },
+  "devDependencies": {
+    "simple-icons": "16.36.0"
+  }
+}

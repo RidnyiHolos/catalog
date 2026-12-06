@@ -1,0 +1,41 @@
+{
+  "id": "shchodennyk-chuzhozemia",
+  "title": "Щоденник чужозем'я",
+  "names": [],
+  "tags": [
+    "Щоденник чужоземя",
+    "Journal with Witch",
+    "Ikoku Nikki",
+    "драма",
+    "щодення"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4246"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "tenebris",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8073"
+      ]
+    }
+  ],
+  "description": "35-річна письменниця Макіо Кодай не була близька зі своєю сестрою, тому новина про її загибель не вразила її. Та, приїхавши впізнати тіла, Макіо зустрічає свою 15-річну племінницю Асу, яка важко переживає втрату."
+}

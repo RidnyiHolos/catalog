@@ -1,0 +1,78 @@
+{
+  "id": "try-sestry-mikadono-na-dyvo-prosti",
+  "title": "Три сестри Мікадоно на диво прості",
+  "names": [],
+  "tags": [
+    "Три сестри Мікадоно на диво прості",
+    "Dealing with Mikadono Sisters Is a Breeze"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6853"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vv1b5tb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6850"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "trickster",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "artlisa",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "hrishnytsia",
+          "role": "poster"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5478",
+        "https://t.me/ridnyiholos/5412"
+      ]
+    }
+  ]
+}

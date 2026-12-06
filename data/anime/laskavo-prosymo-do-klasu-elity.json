@@ -1,0 +1,103 @@
+{
+  "id": "laskavo-prosymo-do-klasu-elity",
+  "title": "Ласкаво просимо до класу еліти",
+  "names": [],
+  "tags": [
+    "Ласкаво просимо до класу еліти",
+    "Classroom of the Elite",
+    "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu"
+  ],
+  "releases": [
+    {
+      "id": "season-4",
+      "title": "Сезон 4",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Ласкаво просимо до класу еліти, 4 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3271"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dzd6est"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3249"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9370",
+        "https://t.me/ridnyiholos/9369",
+        "https://t.me/ridnyiholos/8265"
+      ]
+    }
+  ],
+  "description": "Коли Аянокоджі та його однокласники розпочинають другий рік у Старшій школі виховання лідерів, на них чекає нова хвиля складних іспитів і незвичайні першокурсники."
+}

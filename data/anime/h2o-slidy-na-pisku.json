@@ -1,0 +1,48 @@
+{
+  "id": "h2o-slidy-na-pisku",
+  "title": "H2O Сліди на піску",
+  "names": [
+    "Footprints in the sand"
+  ],
+  "tags": [
+    "H2O Сліди на піску"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Footprints in the sand"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/p3fsp7p"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "elfes",
+          "role": "translation"
+        },
+        {
+          "personId": "bgagia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/261"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "detektyvka-vzhe-mertva",
+  "title": "Детективка вже мертва",
+  "names": [
+    "Tantei wa Mou, Shindeiru"
+  ],
+  "tags": [
+    "Детективка вже мертва 2",
+    "Tantei wa Mou Shindeiru Season 2",
+    "романтика",
+    "комедія",
+    "детектив"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tantei wa Mou, Shindeiru. (2 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11871"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/y1s5zma"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11872"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12228",
+        "https://t.me/ridnyiholos/12206"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12228",
+      "poster": "assets/posters/tg-12228.webp"
+    }
+  ]
+}

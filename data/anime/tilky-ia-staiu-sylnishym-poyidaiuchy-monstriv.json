@@ -1,0 +1,88 @@
+{
+  "id": "tilky-ia-staiu-sylnishym-poyidaiuchy-monstriv",
+  "title": "Тільки я стаю сильнішим, поїдаючи монстрів",
+  "names": [],
+  "tags": [
+    "Тільки я стаю сильнішим поїдаючи монстрів",
+    "Mamonogurai no Boukensha  Ore dake Mamono wo Kuratte Tsuyoku Naru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2107"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2090"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "sind-aritiy",
+          "role": "translation"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "translation"
+        },
+        {
+          "personId": "zmiona",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "golderen",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "raico",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr-razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9802",
+        "https://t.me/ridnyiholos/9285",
+        "https://t.me/ridnyiholos/8836",
+        "https://t.me/ridnyiholos/8769"
+      ]
+    }
+  ]
+}

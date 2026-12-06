@@ -1,0 +1,81 @@
+{
+  "id": "vitrolom-2",
+  "title": "Вітролом 2",
+  "names": [],
+  "tags": [
+    "Вітролом 2",
+    "Wind Breaker 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8140"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vkctead"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8138"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4336"
+      ]
+    }
+  ]
+}

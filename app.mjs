@@ -1,0 +1,374 @@
+import { matchFields, normalize } from './search.mjs';
+
+const main = document.querySelector('main');
+const roleNames = {
+  translation: 'Переклад', voice: 'Озвучення', sound: 'Робота зі звуком',
+  editing: 'Редактура', poster: 'Постер', video: 'Робота з відео',
+  subtitles: 'Субтитри', timing: 'Таймінг', adaptation: 'Адаптація',
+};
+const statusNames = { member: 'Учасник команди', former: 'Колишній учасник', guest: 'Гість' };
+const kindNames = { season: 'Сезон', movie: 'Фільм', ova: 'OVA', other: 'Реліз' };
+const brandNames = { 'ridnyi-holos': 'Рідний Голос', 'robota-holosom': 'Робота Голосом' };
+const collator = new Intl.Collator('uk', { numeric: true });
+const plural = new Intl.PluralRules('uk');
+const pageSize = 24;
+const browse = { query: '', kind: '', count: pageSize, teamQuery: '', status: '' };
+
+let data;
+let byAnime;
+let byPerson;
+let workByPerson;
+let searchFields;
+
+function escape(value) {
+  return String(value ?? '').replace(/[&<>"']/gu, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  })[char]);
+}
+
+function quantity(value, one, few, many) {
+  return `${value} ${{ one, few, many }[plural.select(value)] ?? many}`;
+}
+
+function publicUrl(value) {
+  try {
+    const url = new URL(value);
+    if (['http:', 'https:'].includes(url.protocol) && !url.username && !url.password) return url.href;
+  } catch {
+    return '';
+  }
+  return '';
+}
+
+function outbound(url, label, extra = '') {
+  const href = publicUrl(url);
+  return href ? `<a href="${escape(href)}" target="_blank" rel="noopener noreferrer" ${extra}>${label}</a>` : '';
+}
+
+function icon(name) {
+  const icons = {
+    search: '<circle cx="10.8" cy="10.8" r="5.8"/><path d="m15 15 4.5 4.5"/>',
+    link: '<path d="M13.5 7.5 15 6a3.5 3.5 0 0 1 5 5l-3 3a3.5 3.5 0 0 1-5 0m-1.5 2.5L9 18a3.5 3.5 0 0 1-5-5l3-3a3.5 3.5 0 0 1 5 0"/>',
+    play: '<path d="m9 6 10 6-10 6z"/>',
+  };
+  return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[name]}</svg>`;
+}
+
+function animeHref(anime, release) {
+  return `#/anime/${anime.id}${release ? `/${release.id}` : ''}`;
+}
+
+function personHref(person) {
+  return `#/person/${person.id}`;
+}
+
+function groupBy(items, keyFor) {
+  const groups = new Map();
+  for (const item of items) {
+    const key = keyFor(item);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
+  }
+  return groups;
+}
+
+function poster(ref, title, brand, loading = 'lazy') {
+  const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
+  const image = ref ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async">` : '';
+  const mark = ref && brand === 'robota-holosom' && data.teamMark ?
+    `<img class="legacy-mark" src="./${escape(data.teamMark)}" alt="Рідний Голос" loading="${loading}">` : '';
+  return `<div class="poster poster-tone-${theme}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}${mark}</div>`;
+}
+
+function cover(anime) {
+  return anime.releases.find(release => anime.poster && release.poster === anime.poster) ??
+    (anime.poster ? { poster: anime.poster } : anime.releases.find(release => release.poster)) ?? {};
+}
+
+function animeCard(anime, release) {
+  const relevant = release ?? anime.releases[0];
+  const featured = release?.poster ? release : cover(anime);
+  return `<article class="anime-card"><a href="${animeHref(anime, release)}">
+    ${poster(featured.poster, anime.title, featured.brand)}
+    <div class="card-body">
+      <p class="card-meta">${escape(release ? kindNames[release.kind] : brandNames[relevant.brand])}</p>
+      <h3>${escape(anime.title)}</h3>
+      <p class="card-subtitle">${escape(release?.title ?? anime.names.find(name => normalize(name) !== normalize(anime.title)) ?? (anime.releases.length > 1 ? quantity(anime.releases.length, 'реліз', 'релізи', 'релізів') : kindNames[relevant.kind]))}</p>
+    </div></a></article>`;
+}
+
+function fieldsFor(anime) {
+  const entry = (value, weight, release) => ({ value, weight, anime, release });
+  return [entry(anime.title, 4), ...anime.names.map(name => entry(name, 3)),
+    ...(anime.tags ?? []).map(tag => entry(tag, 1)),
+    ...anime.releases.flatMap(release => {
+      const fields = [entry(`${anime.title} ${release.title}`, 5, release),
+        ...(release.names ?? []).map(name => entry(name, 5, release))];
+      if (!(release.title === anime.title || /^(сезон\s+\d+|\d+\s+сезон|сезон|реліз|фільм|ova)$/iu.test(release.title))) {
+        fields.push(entry(release.title, 5, release));
+      }
+      return fields;
+    })];
+}
+
+function searchInput(id, value, label, placeholder) {
+  return `<label class="search-box" for="${id}">${icon('search')}<span class="sr-only">${label}</span>
+    <input id="${id}" type="search" autocomplete="off" maxlength="140" value="${escape(value)}" placeholder="${placeholder}"></label>`;
+}
+
+function filterButtons(group, value, choices) {
+  return `<div class="filters" role="group" aria-label="${group}">${choices.map(([key, label]) =>
+    `<button type="button" data-filter="${key}" aria-pressed="${value === key}">${label}</button>`).join('')}</div>`;
+}
+
+function setFilter(active) {
+  for (const button of main.querySelectorAll('[data-filter]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.filter === active));
+  }
+}
+
+function distinctAnime(matches) {
+  const seen = new Set();
+  return matches.filter(({ anime }) => {
+    if (seen.has(anime.id)) return false;
+    seen.add(anime.id);
+    return true;
+  });
+}
+
+function renderCatalogResults() {
+  const selected = ({ anime, release }) => !browse.kind || (release ? release.kind === browse.kind : anime.releases.some(item => item.kind === browse.kind));
+  const matches = normalize(browse.query) ? matchFields(searchFields.filter(selected), browse.query) : null;
+  const direct = matches ? distinctAnime(matches.exact) : data.anime.map(anime => ({ anime })).filter(selected);
+  const similar = matches && direct.length === 0 ? distinctAnime(matches.similar).slice(0, 8) : [];
+  const found = direct.length ? direct : similar;
+  const heading = similar.length ? 'Схожі назви' : browse.query.trim() ? 'Результати пошуку' : 'Усі тайтли';
+  main.querySelector('#results-heading').textContent = heading;
+  main.querySelector('#catalog-count').textContent = quantity(found.length, 'тайтл', 'тайтли', 'тайтлів');
+  const results = main.querySelector('#catalog-results');
+  results.innerHTML = found.length ? `<div class="card-grid">${found.slice(0, browse.count).map(({ anime, release }) => animeCard(anime, release)).join('')}</div>
+    ${found.length > browse.count ? '<div class="more-row"><button class="more-button" id="show-more" type="button">Показати ще</button></div>' : ''}` :
+    '<div class="empty-state"><h3>Нічого не знайдено</h3><p>Спробуй іншу назву або зміни фільтр.</p></div>';
+  results.querySelector('#show-more')?.addEventListener('click', () => {
+    const previousCount = browse.count;
+    browse.count += pageSize;
+    renderCatalogResults();
+    results.querySelectorAll('.anime-card a')[previousCount]?.focus();
+  });
+}
+
+function renderCatalog() {
+  main.innerHTML = `<section class="hero"><div class="shell hero-inner">
+    <div class="hero-copy"><h1>Аніме <em>українською</em></h1>
+    <p class="hero-description">Озвучення, субтитри й люди, які над ними працювали.</p></div>
+    <div class="hero-art" aria-hidden="true">${data.teamMark ? `<img src="./${escape(data.teamMark)}" alt="">` : '<svg viewBox="0 0 240 160" fill="none"><path d="M20 80h20m18-25v50m25-74v98m25-116v134m25-111v84m25-64v43m25-32v21m20-10h17" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>'}</div>
+    </div></section>
+    <section class="catalog"><div class="shell">
+    <div class="catalog-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва аніме або тег')}
+    ${filterButtons('Тип релізу', browse.kind, [['', 'Усі'], ['season', 'Серіали'], ['movie', 'Фільми'], ['ova', 'OVA']])}</div>
+    <div class="section-heading"><h2 id="results-heading">Усі тайтли</h2><span id="catalog-count" role="status"></span></div>
+    <div id="catalog-results"></div></div></section>`;
+  main.querySelector('#catalog-search').addEventListener('input', event => {
+    browse.query = event.target.value;
+    browse.count = pageSize;
+    renderCatalogResults();
+  });
+  main.querySelector('.filters').addEventListener('click', event => {
+    const button = event.target.closest('[data-filter]');
+    if (!button) return;
+    browse.kind = button.dataset.filter;
+    browse.count = pageSize;
+    setFilter(browse.kind);
+    renderCatalogResults();
+  });
+  renderCatalogResults();
+}
+
+function statusBadge(person) {
+  return person.status ? `<span class="status" data-status="${escape(person.status)}">${escape(statusNames[person.status])}</span>` : '';
+}
+
+function initials(name) {
+  return [...name.trim()].slice(0, 2).join('').toLocaleUpperCase('uk');
+}
+
+function renderTeamResults() {
+  const query = normalize(browse.teamQuery);
+  const people = data.people.filter(person => (!browse.status || person.status === browse.status) &&
+    (!query || [person.name, ...person.aliases].some(name => normalize(name).includes(query))));
+  main.querySelector('#team-count').textContent = quantity(people.length, 'профіль', 'профілі', 'профілів');
+  main.querySelector('#team-results').innerHTML = people.length ? `<div class="person-grid">${people.map(person => {
+    const count = workByPerson.get(person.id)?.length ?? 0;
+    return `<article class="person-card"><a href="${personHref(person)}"><div class="avatar" aria-hidden="true">${escape(initials(person.name))}</div>
+      <div><h3>${escape(person.name)}</h3><p>${quantity(count, 'робота', 'роботи', 'робіт')}</p>${statusBadge(person)}</div></a></article>`;
+  }).join('')}</div>` : '<div class="empty-state"><h3>Профілів не знайдено</h3><p>Спробуй інший нік або зміни фільтр.</p></div>';
+}
+
+function renderTeam() {
+  main.innerHTML = `<section class="catalog team-catalog"><div class="shell">
+    <div class="section-heading"><h1>Команда</h1><span id="team-count" role="status"></span></div>
+    <div class="catalog-toolbar">${searchInput('team-search', browse.teamQuery, 'Пошук профілів', 'Нік учасника')}
+    ${filterButtons('Статус учасника', browse.status, [['', 'Усі'], ...Object.entries(statusNames)])}</div>
+    <div id="team-results"></div></div></section>`;
+  main.querySelector('#team-search').addEventListener('input', event => {
+    browse.teamQuery = event.target.value;
+    renderTeamResults();
+  });
+  main.querySelector('.filters').addEventListener('click', event => {
+    const button = event.target.closest('[data-filter]');
+    if (!button) return;
+    browse.status = button.dataset.filter;
+    setFilter(browse.status);
+    renderTeamResults();
+  });
+  renderTeamResults();
+}
+
+function creditGroups(credits) {
+  const grouped = groupBy(credits, credit => credit.role);
+  return [...grouped].map(([role, items]) => `<div><dt>${escape(roleNames[role] ?? role)}</dt><dd>${items.map(({ personId }) => {
+    const person = byPerson.get(personId);
+    return `<a href="${personHref(person)}">${escape(person.name)}</a>`;
+  }).join(', ')}</dd></div>`).join('');
+}
+
+function crumbs(section, label) {
+  const href = section === 'Команда' ? '#/team' : '#/';
+  return `<nav class="breadcrumb" aria-label="Шлях"><a href="${href}">${section}</a><span aria-hidden="true">/</span><span>${escape(label)}</span></nav>`;
+}
+
+function renderRelease(anime, release, active) {
+  const sourceLinks = [...new Set(release.sources ?? [])];
+  return `<article class="release" id="release-${release.id}" tabindex="-1"${active ? ' data-active="true"' : ''}>
+    <div class="release-head"><div><p class="card-meta">${escape(kindNames[release.kind])} · ${escape(brandNames[release.brand])}</p>
+    <h3>${escape(release.title)}</h3></div><a class="release-permalink" href="${animeHref(anime, release)}" aria-label="Посилання на ${escape(release.title)}">${icon('link')}</a></div>
+    ${release.poster && release.poster !== cover(anime).poster ? `<div class="release-cover">${poster(release.poster, release.title, release.brand)}</div>` : ''}
+    ${release.description ? `<p>${escape(release.description)}</p>` : ''}
+    ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}
+    ${release.credits.length ? `<dl class="credit-list">${creditGroups(release.credits)}</dl>` : ''}
+    ${sourceLinks.length ? `<details class="sources"><summary>Джерела кредитів і посилань</summary><ul>${sourceLinks.map((url, i) => `<li>${outbound(url, `Допис ${i + 1}`)}</li>`).join('')}</ul></details>` : ''}
+  </article>`;
+}
+
+function renderAnime(anime, active) {
+  const featured = cover(anime);
+  main.innerHTML = `<section class="detail"><div class="shell">
+    ${crumbs('Каталог', anime.title)}
+    <div class="detail-intro"><div class="detail-cover">${poster(featured.poster, anime.title, featured.brand, 'eager')}</div>
+    <div class="detail-copy"><h1>${escape(anime.title)}</h1>
+    ${anime.names.length ? `<p class="alternate-names">${anime.names.map(escape).join(' · ')}</p>` : ''}
+    ${anime.description ? `<p class="description">${escape(anime.description)}</p>` : ''}
+    ${anime.tags?.length ? `<div class="chips">${anime.tags.map(tag => `<button type="button" class="chip" data-tag="${escape(tag)}">${escape(tag)}</button>`).join('')}</div>` : ''}</div></div>
+    <div class="section-heading"><h2>Сезони та релізи</h2></div>
+    <div class="release-list">${anime.releases.map(release => renderRelease(anime, release, release.id === active)).join('')}</div>
+    </div></section>`;
+  main.querySelector('.chips')?.addEventListener('click', event => {
+    const tag = event.target.closest('[data-tag]');
+    if (!tag) return;
+    Object.assign(browse, { query: tag.dataset.tag, kind: '', count: pageSize });
+    location.hash = '#/';
+  });
+}
+
+function socialIcon(social) {
+  if (social.icon) return `<img alt="" src="./${escape(social.icon)}" width="22" height="22">`;
+  if (social.iconId) return `<svg aria-hidden="true" viewBox="0 0 24 24"><use href="./assets/brands.svg#${escape(social.iconId)}"></use></svg>`;
+  return icon('link');
+}
+
+function renderPerson(person) {
+  const works = workByPerson.get(person.id) ?? [];
+  main.innerHTML = `<section class="detail person-detail"><div class="shell">
+    ${crumbs('Команда', person.name)}
+    <div class="person-intro"><div class="avatar" aria-hidden="true">${escape(initials(person.name))}</div><div>
+    <h1>${escape(person.name)}</h1>${statusBadge(person)}
+    ${person.aliases.length ? `<p class="alternate-names">${person.aliases.map(escape).join(' · ')}</p>` : ''}
+    ${person.socials.length ? `<div class="social-list" aria-label="Соцмережі">${person.socials.map(social => {
+      const label = social.label ?? social.platform;
+      return outbound(social.url, `${socialIcon(social)}<span class="sr-only">${escape(label)}</span>`, `class="social-link" title="${escape(label)}"`);
+    }).join('')}</div>` : ''}</div></div>
+    <div class="section-heading"><h2>Роботи</h2><span>${quantity(works.length, 'реліз', 'релізи', 'релізів')}</span></div>
+    ${works.length ? `<div class="release-list">${works.map(({ anime, release, roles }) => `<article class="release"><p class="card-meta">${escape(release.title)}</p>
+      <h3><a href="${animeHref(anime, release)}">${escape(anime.title)}</a></h3>
+      <p>${roles.map(role => escape(roleNames[role] ?? role)).join(' · ')}</p></article>`).join('')}</div>` : '<div class="empty-state"><p>У каталозі ще немає робіт учасника.</p></div>'}
+    </div></section>`;
+}
+
+function route(focus = false) {
+  if (location.hash === '#main') return;
+  const [page, id, active] = location.hash.replace(/^#\/?/u, '').split('/');
+  let label = 'Каталог аніме';
+  const anime = page === 'anime' && byAnime.get(id);
+  const person = page === 'person' && byPerson.get(id);
+  if (anime && (!active || anime.releases.some(release => release.id === active))) {
+    label = anime.title;
+    renderAnime(anime, active);
+  } else if (person) {
+    label = person.name;
+    renderPerson(person);
+  } else if (page === 'team') {
+    label = 'Команда';
+    renderTeam();
+  } else if (!page) {
+    renderCatalog();
+  } else {
+    label = 'Сторінку не знайдено';
+    main.innerHTML = '<section class="shell empty-state"><h1>Сторінку не знайдено</h1><a href="#/">До каталогу</a></section>';
+  }
+  document.title = `${label} · Рідний Голос`;
+  const currentNav = ['team', 'person'].includes(page) ? 'team' : 'catalog';
+  document.querySelectorAll('[data-nav]').forEach(link => {
+    if (link.dataset.nav === currentNav) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+
+  const target = anime && active ? main.querySelector(`[id="release-${CSS.escape(active)}"]`) : null;
+  if (target) {
+    if (focus) target.focus({ preventScroll: true });
+    requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
+  } else if (focus) {
+    main.focus({ preventScroll: true });
+    window.scrollTo(0, 0);
+  }
+}
+
+async function start() {
+  try {
+    const response = await fetch('./data/catalog.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    data = await response.json();
+    if (data.teamMark) {
+      document.querySelector('.brand-icon').innerHTML = `<img class="header-logo" src="./${escape(data.teamMark)}" alt="">`;
+    }
+    data.people.sort((a, b) => collator.compare(a.name, b.name));
+    byAnime = new Map(data.anime.map(anime => [anime.id, anime]));
+    byPerson = new Map(data.people.map(person => [person.id, person]));
+    workByPerson = new Map();
+    for (const anime of data.anime) {
+      for (const release of anime.releases) {
+        for (const [personId, credits] of groupBy(release.credits, credit => credit.personId)) {
+          if (!workByPerson.has(personId)) workByPerson.set(personId, []);
+          workByPerson.get(personId).push({ anime, release, roles: credits.map(credit => credit.role) });
+        }
+      }
+    }
+    searchFields = data.anime.flatMap(fieldsFor);
+    route();
+    window.addEventListener('hashchange', () => route(true));
+  } catch (error) {
+    console.error(error);
+    main.innerHTML = '<section class="shell empty-state"><h1>Каталог не завантажився</h1><p>Онови сторінку, щоб спробувати знову.</p><button type="button" id="retry">Оновити</button></section>';
+    main.querySelector('#retry').addEventListener('click', () => location.reload());
+  }
+}
+
+document.querySelector('.skip-link').addEventListener('click', event => {
+  event.preventDefault();
+  main.focus();
+});
+
+main.addEventListener('error', event => {
+  if (event.target.matches('.poster img')) event.target.hidden = true;
+}, true);
+
+start();

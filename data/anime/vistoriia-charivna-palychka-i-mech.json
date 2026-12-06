@@ -1,0 +1,81 @@
+{
+  "id": "vistoriia-charivna-palychka-i-mech",
+  "title": "Вісторія: Чарівна паличка і Меч",
+  "names": [],
+  "tags": [
+    "Вісторія Чарівна паличка і Меч",
+    "Tsue to Tsurugi no Wistoria"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Вісторія: Чарівна паличка і Меч, 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/17620"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vbpxze3"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/MorysAnySub/365"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax-chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9426",
+        "https://t.me/ridnyiholos/9425",
+        "https://t.me/ridnyiholos/9202"
+      ]
+    }
+  ]
+}

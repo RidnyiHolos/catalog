@@ -1,0 +1,89 @@
+{
+  "id": "pidkorennia-inshoho-svitu-razom-iz-bohyneiu-iaka-ne-maie-zhodnoho-poslidovnyka",
+  "title": "Підкорення іншого світу разом із богинею, яка не має жодного послідовника",
+  "names": [
+    "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
+  ],
+  "tags": [
+    "Підкорення іншого світу разом із богинею яка не має жодного послідовника",
+    "фентезі",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+        "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/12311"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/cvoxbzp"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/55"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12053"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12288"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12288",
+      "poster": "assets/posters/isekai-conquest.webp"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "halaktychnyy-ekspres-chumatske-metro",
+  "title": "Галактичний експрес «Чумацьке☆метро",
+  "names": [],
+  "tags": [
+    "Ginga Tokkyuu Milky Subway",
+    "Галактичний експрес"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/10282"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "deeman",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5497"
+      ]
+    }
+  ]
+}

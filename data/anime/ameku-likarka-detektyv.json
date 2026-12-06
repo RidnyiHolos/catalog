@@ -1,0 +1,57 @@
+{
+  "id": "ameku-likarka-detektyv",
+  "title": "Амеку Лікарка-детектив",
+  "names": [
+    "Ameku M.D. Doctor Detective"
+  ],
+  "tags": [
+    "Амеку Лікарка Детектив",
+    "Ameku M D Doctor Detective"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Ameku M.D. Doctor Detective"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6670"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zfx89to"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6668"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3477"
+      ]
+    }
+  ]
+}

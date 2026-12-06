@@ -1,0 +1,77 @@
+{
+  "id": "povernennia-v-chasi-velykoho-mudretsia-ridla",
+  "title": "Повернення в часі великого мудреця Рідла",
+  "names": [],
+  "tags": [
+    "Повернення в часі великого мудреця Рідла",
+    "Daikenja Riddle no Jikan Gyakkou"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3215"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3199"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "morigan",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "raico",
+          "role": "voice"
+        },
+        {
+          "personId": "razy",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9464"
+      ]
+    }
+  ]
+}

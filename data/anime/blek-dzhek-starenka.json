@@ -1,0 +1,45 @@
+{
+  "id": "blek-dzhek-starenka",
+  "title": "Блек Джек: Старенька",
+  "names": [],
+  "tags": [
+    "Блек Джек Старенька",
+    "Black Jack Obaa chan"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/5695"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yo2kzmd"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "anavrin",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3433"
+      ]
+    }
+  ]
+}

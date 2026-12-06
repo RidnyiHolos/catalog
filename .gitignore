@@ -1,0 +1,8 @@
+/dist/
+/node_modules/
+/.preview/
+/.playwright-mcp/
+*.session
+*.session-*
+.env
+.env.*

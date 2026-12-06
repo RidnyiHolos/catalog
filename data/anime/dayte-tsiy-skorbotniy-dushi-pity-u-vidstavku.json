@@ -1,0 +1,84 @@
+{
+  "id": "dayte-tsiy-skorbotniy-dushi-pity-u-vidstavku",
+  "title": "Дайте цій скорботній душі піти у відставку",
+  "names": [],
+  "tags": [
+    "Андрій не плач",
+    "Дайте цій скорботній душі піти у відставку",
+    "Nageki no Bourei wa Intai shitai",
+    "Let This Grieving Soul Retire",
+    "Бойовик",
+    "пригоди",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6166"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nlz4tnb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6105"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "bgagia",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6590",
+        "https://t.me/ridnyiholos/2465"
+      ]
+    }
+  ],
+  "description": "Настав золотий вік для мисливців за скарбами, які грабують скарбниці по всьому світу в пошуках слави, незважаючи на небезпеки. Незліченні багатства, слава та могутність чекають на тих, хто переможе."
+}

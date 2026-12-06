@@ -1,0 +1,52 @@
+{
+  "id": "shkilna-liubov",
+  "title": "Шкільна любов",
+  "names": [
+    "Tsuredure Children / 徒然チルドレン"
+  ],
+  "tags": [
+    "Tsuredure Children",
+    "Шкільна любов"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Tsuredure Children / 徒然チルドレン"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "sensetivity",
+          "role": "translation"
+        },
+        {
+          "personId": "sensetivity",
+          "role": "voice"
+        },
+        {
+          "personId": "uta",
+          "role": "voice"
+        },
+        {
+          "personId": "sensetivity",
+          "role": "sound"
+        },
+        {
+          "personId": "demo",
+          "role": "poster"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/110"
+      ]
+    }
+  ]
+}

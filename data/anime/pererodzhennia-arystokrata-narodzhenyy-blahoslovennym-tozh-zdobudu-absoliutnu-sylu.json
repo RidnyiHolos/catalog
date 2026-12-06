@@ -1,0 +1,82 @@
+{
+  "id": "pererodzhennia-arystokrata-narodzhenyy-blahoslovennym-tozh-zdobudu-absoliutnu-sylu",
+  "title": "Переродження аристократа: Народжений благословенним, тож здобуду абсолютну силу",
+  "names": [],
+  "tags": [
+    "Переродження аристократа",
+    "Хлопчик з гетерохромією",
+    "Kizoku Tensei Megumareta Umare kara Saikyou no Chikara wo Eru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4108"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/otmrnmv"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3895"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8526"
+      ]
+    }
+  ]
+}

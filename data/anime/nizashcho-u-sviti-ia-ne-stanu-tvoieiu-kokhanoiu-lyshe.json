@@ -1,0 +1,69 @@
+{
+  "id": "nizashcho-u-sviti-ia-ne-stanu-tvoieiu-kokhanoiu-lyshe",
+  "title": "Нізащо у світі я не стану твоєю коханою! Лише",
+  "names": [],
+  "tags": [
+    "Нізащо у світі я не стану твоєю коханою Лише",
+    "Watashi ga Koibito ni Nareru Wake Nai jan Muri Muri"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6604"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/paelmm9"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6602"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7067"
+      ]
+    }
+  ]
+}

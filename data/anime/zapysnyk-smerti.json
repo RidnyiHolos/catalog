@@ -1,0 +1,41 @@
+{
+  "id": "zapysnyk-smerti",
+  "title": "Записник смерті",
+  "names": [
+    "Death Note"
+  ],
+  "tags": [
+    "Записник смерті",
+    "Death Note"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Death Note"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/etpr8ll"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/DeathNote_RH_SUB"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/738"
+      ]
+    }
+  ]
+}

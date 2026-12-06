@@ -1,0 +1,75 @@
+{
+  "id": "sutinky-za-kintsem-svitu",
+  "title": "Сутінки за кінцем світу",
+  "names": [],
+  "tags": [
+    "Сутінки за кінцем світу",
+    "Towa no Yuugure",
+    "Dusk Beyond the End of the World"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6434"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/o344oyf"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6416"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6678",
+        "https://t.me/ridnyiholos/6674"
+      ]
+    }
+  ]
+}

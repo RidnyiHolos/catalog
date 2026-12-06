@@ -1,0 +1,65 @@
+{
+  "id": "sviatu-chyyi-zaruchyny-rozirvaly-cherez-yiyi-doskonalist-prodaiut-u-susidniu-krayinu",
+  "title": "Святу, чиї заручини розірвали через її досконалість, продають у сусідню країну",
+  "names": [],
+  "tags": [
+    "Свята чиї заручини розірвали",
+    "Kanpeki Sugite Kawaige ga Nai to Konyaku Haki Sareta Seijo wa Ringoku ni Urareru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8025"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cefzbdb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8023"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4335"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "zlodiyka-kamikadze-zhanna",
+  "title": "Злодійка-камікадзе Жанна",
+  "names": [
+    "Kamikaze Kaitou Jeanne"
+  ],
+  "tags": [
+    "Злодійка камікадзе Жанна",
+    "Kamikaze Kaitou Jeanne"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Kamikaze Kaitou Jeanne"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "bills-spirit",
+          "role": "translation"
+        },
+        {
+          "personId": "kateryna-solopko",
+          "role": "voice"
+        },
+        {
+          "personId": "maksym-konovalenko",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/106"
+      ]
+    }
+  ]
+}

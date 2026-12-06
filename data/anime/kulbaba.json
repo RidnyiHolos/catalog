@@ -1,0 +1,32 @@
+{
+  "id": "kulbaba",
+  "title": "Кульбаба",
+  "names": [],
+  "tags": [
+    "Кульбаба",
+    "Dandelion"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [],
+      "credits": [
+        {
+          "personId": "tenebris",
+          "role": "translation"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9220"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "budni-kata-frilansera",
+  "title": "Будні ката-фрілансера",
+  "names": [],
+  "tags": [
+    "Будні ката фрилансера",
+    "Goumon Baito kun no Nichijou"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4180"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vn1e3ey"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4161"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8748"
+      ]
+    }
+  ]
+}

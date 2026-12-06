@@ -1,0 +1,164 @@
+{
+  "id": "rezhym-peklo-khardkornyy-heymer-dominuie-v-inshomu-sviti-zi-smittievym-balansom",
+  "title": "Режим Пекло: Хардкорний геймер домінує в іншому світі зі сміттєвим балансом",
+  "names": [
+    "Режим Пекло: Хардкорний геймер домінує в іншому світі зі сміттєвим балансом 2"
+  ],
+  "tags": [
+    "Режим Пекло Хардкорний геймер домінує в іншому світі зі сміттєвим балансом",
+    "Hell Mode Yarikomi Suki no Gamer wa Hai Settei no Isekai de Musou",
+    "Режим Пекло Хардкорний геймер домінує в іншому світі зі сміттєвим балансом 2",
+    "Hell Mode Yarikomi Suki no Gamer wa Hai Settei no Isekai de Musou 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4945"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/m39rzdd"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4916"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "davoust",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8578",
+        "https://t.me/ridnyiholos/7985"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Режим Пекло: Хардкорний геймер домінує в іншому світі зі сміттєвим балансом 2"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4983"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xtr2eov"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4994"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11089"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11089",
+      "poster": "assets/posters/tg-11089.webp"
+    }
+  ]
+}

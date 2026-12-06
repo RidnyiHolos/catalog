@@ -1,0 +1,70 @@
+{
+  "id": "khost-shchodnia",
+  "title": "Хост Щодня",
+  "names": [],
+  "tags": [
+    "Хост Щодня",
+    "Everyday Host"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8250"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8252"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/axes5ef"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "davoust",
+          "role": "translation"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8438",
+        "https://t.me/ridnyiholos/5392"
+      ]
+    }
+  ]
+}

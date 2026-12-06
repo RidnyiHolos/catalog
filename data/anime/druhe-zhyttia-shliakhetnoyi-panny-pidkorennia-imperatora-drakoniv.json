@@ -1,0 +1,55 @@
+{
+  "id": "druhe-zhyttia-shliakhetnoyi-panny-pidkorennia-imperatora-drakoniv",
+  "title": "Друге життя шляхетної панни: підкорення Імператора Драконів",
+  "names": [],
+  "tags": [
+    "Yarinaoshi Reijou",
+    "Yarinaoshi Reijou wa Ryuutei Heika wo Kouryaku chuu",
+    "комедія",
+    "романтика",
+    "фентезі",
+    "шьоджьо"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2919"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/c9ta4sm"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2750"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2510",
+        "https://t.me/ridnyiholos/2492"
+      ]
+    }
+  ],
+  "description": "Джил, шляхетна панна та доблесна воїтелька, опиняється зрадженою власним нареченим, принцом Джеральдом. Він звинувачує її у злочинах, яких вона не скоювала, і засуджує до страти. В останні миті життя Джил бажає лише одного —  отримати ще один шанс все змінити."
+}

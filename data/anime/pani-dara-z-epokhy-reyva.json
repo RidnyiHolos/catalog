@@ -1,0 +1,86 @@
+{
+  "id": "pani-dara-z-epokhy-reyva",
+  "title": "Пані Дара з епохи Рейва",
+  "names": [],
+  "tags": [
+    "змієжінка",
+    "Пані Дара з епохи Рейва",
+    "комедія",
+    "надприродне"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/xnn5b6r"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/419"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11190"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11190",
+      "poster": "assets/posters/tg-11190.webp"
+    }
+  ],
+  "description": "Чорні хмари затягують небо, а стіни дощу перетворюють гірський ліс на підступний лабіринт... Зсув руйнує огорожу з колючого дроту й ховає під землею знак «ВХІД ЗАБОРОНЕНО»... Юні брат і сестра забрідають у темний світ, куди їм не слід було потрапляти, а назустріч їм здіймається моторошна довга тінь..."
+}

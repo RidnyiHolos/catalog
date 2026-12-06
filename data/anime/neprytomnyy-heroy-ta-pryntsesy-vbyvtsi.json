@@ -1,0 +1,38 @@
+{
+  "id": "neprytomnyy-heroy-ta-pryntsesy-vbyvtsi",
+  "title": "Непритомний герой та принцеси вбивці",
+  "names": [],
+  "tags": [
+    "Непритомний герой та принцеси вбивці",
+    "The shy hero and the assassin princesses",
+    "Сором язливий герой та принцеси вбивці"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4998"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5452"
+      ]
+    }
+  ]
+}

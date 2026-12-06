@@ -1,0 +1,87 @@
+{
+  "id": "karamelizatsiia-divchyny-monstra",
+  "title": "Карамелізація дівчини-монстра",
+  "names": [],
+  "tags": [
+    "Карамелізація дівчини монстра",
+    "Otome Kaijuu Caraméliser",
+    "романтика",
+    "надприродне."
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/805"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/826"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ey0ymoc"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10994",
+        "https://t.me/ridnyiholos/10382"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10994",
+      "poster": "assets/posters/tg-10994.webp"
+    }
+  ],
+  "description": "Курое Акаіші — тиха й замкнена старшокласниця, чиє життя змінюється після знайомства з популярним хлопцем Аратою Мінамі. Та в неї є секрет: коли її емоції та збентеження стають надто сильними, вона перетворюється на гігантського кайджю."
+}

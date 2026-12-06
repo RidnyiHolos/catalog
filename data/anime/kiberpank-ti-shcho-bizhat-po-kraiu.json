@@ -1,0 +1,99 @@
+{
+  "id": "kiberpank-ti-shcho-bizhat-po-kraiu",
+  "title": "Кіберпанк: Ті, що біжать по краю",
+  "names": [
+    "Cyberpunk: Edgerunners"
+  ],
+  "tags": [
+    "Кіберпанк Ті що біжать по краю 2"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Cyberpunk: Edgerunners (2 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_Cyberpunk_2"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/23xfvyk"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_Cyberpunk_2"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11453",
+        "https://t.me/ridnyiholos/11421"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11453",
+      "poster": "assets/posters/tg-11453.webp"
+    }
+  ]
+}

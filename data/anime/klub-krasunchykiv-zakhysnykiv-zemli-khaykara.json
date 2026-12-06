@@ -1,0 +1,80 @@
+{
+  "id": "klub-krasunchykiv-zakhysnykiv-zemli-khaykara",
+  "title": "Клуб красунчиків захисників Землі Хайкара",
+  "names": [],
+  "tags": [
+    "Хлопчики Чарівниці",
+    "Клуб красунчиків захисників Землі Хайкара",
+    "Binan Kouko Chikyuu Bouei bu Haikara",
+    "Хлопчики чарівниці"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6576"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yvrk9do"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6574"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "natural-drifter",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "jercy",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7012",
+        "https://t.me/ridnyiholos/5067"
+      ]
+    }
+  ]
+}

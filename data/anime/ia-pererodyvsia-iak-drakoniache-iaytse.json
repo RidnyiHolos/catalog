@@ -1,0 +1,77 @@
+{
+  "id": "ia-pererodyvsia-iak-drakoniache-iaytse",
+  "title": "Я переродився як драконяче яйце",
+  "names": [],
+  "tags": [
+    "Я переродився як драконяче яйце",
+    "Tensei shitara Dragon no Tamago datta"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5384"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/93zexbd"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5342"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8080"
+      ]
+    }
+  ]
+}

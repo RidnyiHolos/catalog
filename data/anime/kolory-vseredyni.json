@@ -1,0 +1,95 @@
+{
+  "id": "kolory-vseredyni",
+  "title": "Кольори всередині",
+  "names": [
+    "The Colors Within",
+    "Kimi no Iro"
+  ],
+  "tags": [
+    "Кольори всередині",
+    "Colors Within",
+    "музика",
+    "драма"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Кольори всередині",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RHColorsWithin/3"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zzpzenf"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nixie",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5039"
+      ]
+    }
+  ],
+  "description": "Старшокласниця Тоцуко бачить емоції людей як кольори. Разом із Кімі та тихим меломаном Руї вона створює гурт. Репетиції у старій церкві на острові допомагають трьом підліткам зблизитися й зрозуміти себе."
+}

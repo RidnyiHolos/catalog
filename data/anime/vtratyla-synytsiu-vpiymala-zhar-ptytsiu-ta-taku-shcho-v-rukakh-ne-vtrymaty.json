@@ -1,0 +1,37 @@
+{
+  "id": "vtratyla-synytsiu-vpiymala-zhar-ptytsiu-ta-taku-shcho-v-rukakh-ne-vtrymaty",
+  "title": "Втратила синицю — впіймала жар-птицю, та таку, що в руках не втримати",
+  "names": [],
+  "tags": [
+    "Втратила синицю впіймала жар птицю та таку що в руках не втримати",
+    "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2457"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9246"
+      ]
+    }
+  ]
+}

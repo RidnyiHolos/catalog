@@ -1,0 +1,77 @@
+{
+  "id": "ianhol-po-susidstvu-mene-rozbeshchuie-2",
+  "title": "Янгол по сусідству мене розбещує 2",
+  "names": [],
+  "tags": [
+    "Янгол по сусідству мене розбещує",
+    "Otonari no Tenshi"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/eepm20z"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1892"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1888"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9272"
+      ]
+    }
+  ]
+}

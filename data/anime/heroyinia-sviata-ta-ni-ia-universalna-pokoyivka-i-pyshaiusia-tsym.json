@@ -1,0 +1,85 @@
+{
+  "id": "heroyinia-sviata-ta-ni-ia-universalna-pokoyivka-i-pyshaiusia-tsym",
+  "title": "Героїня? Свята? Та ні, я — універсальна покоївка (і пишаюся цим)!",
+  "names": [],
+  "tags": [
+    "Універсальна покоївка",
+    "ісекайнутапокоївка",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zt4sbek"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/345"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/324"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10716"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10716",
+      "poster": "assets/posters/tg-10716.webp"
+    }
+  ],
+  "description": "«Я стану найкращою покоївкою у світі!» — вигукує дівчина на ім’я Мелоді, розмахуючи чорно-білою спідницею. Колись вона була японкою, а тепер після переродження живе в королівстві Теолас і працює покоївкою в бідній графській родині."
+}

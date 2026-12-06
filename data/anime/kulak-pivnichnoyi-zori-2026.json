@@ -1,0 +1,39 @@
+{
+  "id": "kulak-pivnichnoyi-zori-2026",
+  "title": "Кулак Північної Зорі(2026)",
+  "names": [],
+  "tags": [
+    "Кулак Північної Зорі",
+    "Hokuto no Ken",
+    "Fist of the North Star",
+    "Omae wa mou Shindeiru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/18902"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9048"
+      ]
+    }
+  ]
+}

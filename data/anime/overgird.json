@@ -1,0 +1,101 @@
+{
+  "id": "overgird",
+  "title": "Оверґірд",
+  "names": [
+    "Tempal: Item no Chikara"
+  ],
+  "tags": [
+    "Оверґірд",
+    "Tempal Item no Chikara",
+    "екшн",
+    "фентезі",
+    "Розраби Скотиняки"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tempal: Item no Chikara",
+        "Tempal: Item no Chikara (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11784"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11783"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/cyvocyk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12282",
+        "https://t.me/ridnyiholos/12215"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12282",
+      "poster": "assets/posters/overgeared.webp"
+    }
+  ],
+  "description": "Шін Йонву, відомий у грі як Ґрід, — невдаха в житті та гравець низького рівня у популярній VR-грі «Satisfy». Та одного дня він знаходить могутній предмет і отримує рідкісний легендарний клас — «Спадкоємець Пагми»."
+}

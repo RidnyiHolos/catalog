@@ -1,0 +1,80 @@
+{
+  "id": "chitose-u-pliashtsi-ramune-chitose-kun-wa-ramune-bin-no-naka",
+  "title": "Чітосе у пляшці рамуне/Chitose-kun wa Ramune Bin no Naka",
+  "names": [],
+  "tags": [
+    "Чітосе у пляшці рамуне"
+  ],
+  "releases": [
+    {
+      "id": "season-1-part-2",
+      "title": "Сезон 1, частина 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Чітосе у пляшці рамуне/Chitose-kun wa Ramune Bin no Naka Частина 2"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11867"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11868"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11223"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11223",
+      "poster": "assets/posters/tg-11223.webp"
+    }
+  ]
+}

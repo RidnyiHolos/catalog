@@ -1,0 +1,65 @@
+{
+  "id": "hotel-apokalipsys",
+  "title": "Готель Апокаліпсис",
+  "names": [],
+  "tags": [
+    "Готель Апокаліпсис",
+    "Apocalypce Hotel"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5686"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/s4oyonk"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5671"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4380"
+      ]
+    }
+  ]
+}

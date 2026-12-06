@@ -1,0 +1,125 @@
+{
+  "id": "zhyttia-z-otaku-kunoyichi",
+  "title": "Життя з отаку куноїчі-дармоїдкою",
+  "names": [
+    "Життя з отаку куноічі-дармоїдкою",
+    "Життя з отаку куноїчі-дармоїдкою OVA"
+  ],
+  "tags": [
+    "Життя з отаку куноічі дармоїдкою",
+    "NEET Kunoichi to Nazeka Dousei Hajimemashita",
+    "Життя з отаку куноічі дармоїдкою OVA",
+    "NEET Kunoichi to Nazeka Dousei Hajimemashita OVA",
+    "комедія",
+    "еччі",
+    "романтика",
+    "надзвичайне"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Життя з отаку куноічі-дармоїдкою"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/odoceyv"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2834"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2848"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "ton-ton",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10936",
+        "https://t.me/ridnyiholos/4209",
+        "https://t.me/ridnyiholos/2627"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10936",
+      "poster": "assets/posters/tg-10936.webp",
+      "description": "Цукаса Ацумі — звичайний офісний працівник, життя якого перевертається з ніг на голову, коли його рятує від нещасного випадку загадкова дівчина у костюмі нінджя. Виявляється, її звати Шідзурі, і вона справжня куноічі, яка захищає Цукасу від йома — демонів з іншого світу. Шідзурі пропонує Цукасі угоду: вона буде його охороняти, а він... забезпечуватиме її дармоїдний спосіб життя, тобто годуватиме та дозволить грати у відеоігри цілими днями. Так починається їхнє спільне життя, сповнене кумедних пригод, битв з йома та несподіваних поворотів."
+    },
+    {
+      "id": "ova",
+      "title": "OVA",
+      "kind": "ova",
+      "brand": "robota-holosom",
+      "names": [
+        "Життя з отаку куноїчі-дармоїдкою OVA"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/5716"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3445"
+      ]
+    }
+  ]
+}

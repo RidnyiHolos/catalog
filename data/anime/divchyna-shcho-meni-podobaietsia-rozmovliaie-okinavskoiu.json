@@ -1,0 +1,61 @@
+{
+  "id": "divchyna-shcho-meni-podobaietsia-rozmovliaie-okinavskoiu",
+  "title": "Дівчина, що мені подобається розмовляє окінавською",
+  "names": [
+    "Okitsura"
+  ],
+  "tags": [
+    "Дівчина що мені подобається розмовляє окінавською",
+    "Okitsura",
+    "комедія",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Okitsura"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4061"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/okbdpoo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4056"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3411",
+        "https://t.me/ridnyiholos/3395"
+      ]
+    }
+  ],
+  "description": "Теруакі Накамура переїжджає з Токіо на Окінаву і закохується в місцеву дівчину Кян. Проте, він не розуміє окінавської (учінаґучі), яким вона розмовляє. Теруакі намагається вивчити учінаґучі, потрапляючи в кумедні ситуації через непорозуміння та особливості місцевої культури."
+}

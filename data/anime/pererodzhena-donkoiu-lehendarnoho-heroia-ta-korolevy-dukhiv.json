@@ -1,0 +1,69 @@
+{
+  "id": "pererodzhena-donkoiu-lehendarnoho-heroia-ta-korolevy-dukhiv",
+  "title": "Перероджена донькою легендарного героя та королеви духів",
+  "names": [],
+  "tags": [
+    "Перероджена донькою легендарного героя та королеви духів",
+    "Dad is a Hero Mom is a Spirit Im a Reincarnator"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5061"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/spnvsa0"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4992"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6786"
+      ]
+    }
+  ]
+}

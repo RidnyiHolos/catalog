@@ -1,0 +1,37 @@
+{
+  "id": "literatory-ta-alkhimik-shesterni-sudu",
+  "title": "Літератори та Алхімік Шестерні Суду",
+  "names": [],
+  "tags": [
+    "Літератори та Алхімік Шестерні Суду",
+    "Bungou to Alchemist Shinpan no Haguruma"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "tenebris",
+          "role": "translation"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9879",
+        "https://t.me/ridnyiholos/8247"
+      ]
+    }
+  ]
+}

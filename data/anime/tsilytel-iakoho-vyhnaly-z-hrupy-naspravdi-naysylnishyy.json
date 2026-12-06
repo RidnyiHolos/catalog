@@ -1,0 +1,83 @@
+{
+  "id": "tsilytel-iakoho-vyhnaly-z-hrupy-naspravdi-naysylnishyy",
+  "title": "Цілитель, якого вигнали з групи, насправді найсильніший",
+  "names": [],
+  "tags": [
+    "Цілитель якого вигнали з групи",
+    "Party kara Tsuihou sareta Sono Chiyushi Jitsu wa Saikyou ni Tsuki",
+    "бойовик",
+    "пригоди",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8082"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xnftno0"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8080"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "makasin",
+          "role": "voice"
+        },
+        {
+          "personId": "morigan",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4499",
+        "https://t.me/ridnyiholos/3981",
+        "https://t.me/ridnyiholos/2979"
+      ]
+    }
+  ],
+  "description": "Лауст, цілитель, якого вигнали з групи авантюристів \"Леза Блискавки\" за нібито \"нездатність\", зустрічає енергійну дівчину-майстра бойових мистецтв Нарсену, яка наполягає на створенні з ним групи. Незважаючи на попередження про його \"нікчемність\", Нарсена залишається непохитною у своєму рішенні."
+}

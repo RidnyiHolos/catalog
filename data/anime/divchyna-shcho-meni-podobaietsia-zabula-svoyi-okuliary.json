@@ -1,0 +1,41 @@
+{
+  "id": "divchyna-shcho-meni-podobaietsia-zabula-svoyi-okuliary",
+  "title": "Дівчина, що мені подобається, забула свої окуляри",
+  "names": [],
+  "tags": [
+    "Дівчина що мені подобається забула свої окуляри",
+    "Suki na Ko ga Megane o Wasureta"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/plboflz"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_zabula"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "ico",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "video"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/923"
+      ]
+    }
+  ]
+}

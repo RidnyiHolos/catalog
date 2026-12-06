@@ -1,0 +1,44 @@
+{
+  "id": "mylyy-u-franksi",
+  "title": "Милий у Франксі",
+  "names": [
+    "Darling in the FranXX"
+  ],
+  "tags": [
+    "Милий у Франксі",
+    "Darling in the FranXX"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Darling in the FranXX"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "areyssword",
+          "role": "translation"
+        },
+        {
+          "personId": "aiase",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/131"
+      ]
+    }
+  ]
+}

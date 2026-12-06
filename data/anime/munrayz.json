@@ -1,0 +1,41 @@
+{
+  "id": "munrayz",
+  "title": "Мунрайз",
+  "names": [
+    "Moonrise"
+  ],
+  "tags": [
+    "Мунрайз",
+    "Moonrise"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Moonrise"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/rhmoonrise/3"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "bgagia",
+          "role": "translation"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3635"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "bleyd",
+  "title": "Блейд",
+  "names": [
+    "Blade"
+  ],
+  "tags": [
+    "Blade",
+    "Blade Anime"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Blade"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2499/2513"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2501/2515"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/7xt8cbx"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9596"
+      ]
+    }
+  ],
+  "description": "Ерік Брукс є \"денним ходоком\", який полює на вампірів. Він володіє їхньою силою, але є стійким до сонячного світла та срібла. Він прагне помститися чотирьох-ікластому перетвореному вампіру на ім'я Дікон Фрост, який перетворив його матір і зробив його тим, ким він є. Серед вампірів він відомий як Блейд, і вони дуже його бояться."
+}

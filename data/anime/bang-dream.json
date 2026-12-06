@@ -1,0 +1,182 @@
+{
+  "id": "bang-dream",
+  "title": "BanG Dream!",
+  "names": [
+    "BanG Dream! OVA",
+    "BanG Dream! 2",
+    "BanG Dream! [OVA"
+  ],
+  "tags": [
+    "BanG Dream"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3166"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nlxclld"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3197"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "gubr",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "artlisa-1849",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "opium",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "ton-ton",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "eydzh",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9894",
+        "https://t.me/ridnyiholos/1849"
+      ],
+      "description": "Коли Касумі Тояма була зовсім дитиною, вона відчувала зворушливе почуття кожного разу, як дивилась на зірки. Відтоді вона безплідно шукала щось, що викликало б це почуття знов. Одного разу в ломбарді вона натрапляє на гітару у формі зірки і вперше за багато часу відчуває тремтіння в серці, що так довго шукала. Касумі вирішує зібрати дівочий гурт і це прагнення приводить її до споріднених душ: Сааї, Аріси, Рімі та Тае. Чи є у їхнього гурта все необхідне, щоб втілити їх зоряні мрії?"
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "BanG Dream! 2"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3217"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "gubr",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4571"
+      ]
+    },
+    {
+      "id": "ova",
+      "title": "OVA",
+      "kind": "ova",
+      "brand": "ridnyi-holos",
+      "names": [
+        "BanG Dream! OVA",
+        "BanG Dream! [OVA"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3166"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/6vxc4ay"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2208"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "gubr",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "eydzh",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12071",
+        "https://t.me/ridnyiholos/2092"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12071",
+      "poster": "assets/posters/tg-12071.webp"
+    }
+  ]
+}

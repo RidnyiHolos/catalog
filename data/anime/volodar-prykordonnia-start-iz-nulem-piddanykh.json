@@ -1,0 +1,81 @@
+{
+  "id": "volodar-prykordonnia-start-iz-nulem-piddanykh",
+  "title": "Володар прикордоння: старт із нулем підданих",
+  "names": [],
+  "tags": [
+    "Володар прикордоння старт із нулем підданих",
+    "Ryoumi 0 nin Start no Henkyou Ryoushu sama",
+    "фентезі."
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/335"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1rod8sk"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/429"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10903"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10903",
+      "poster": "assets/posters/tg-10903.webp"
+    }
+  ],
+  "description": "Після десятків років війни Діас нарешті повертається додому. Його вітають як героя та дарують власні землі… які виявляються лише безкраїми порожніми рівнинами. Населення: нуль."
+}

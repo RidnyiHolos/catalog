@@ -1,0 +1,63 @@
+{
+  "id": "tvorets-mahiyi-iak-stvoryty-mahiiu-v-inshomu-sviti",
+  "title": "Творець Магії: Як Створити Магію в Іншому Світі",
+  "names": [],
+  "tags": [
+    "Творець Магії",
+    "Magic Maker Isekai Mahou no Tsukurikata",
+    "фентезі",
+    "ісекай",
+    "магія",
+    "пригоди"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4188"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lbvx51c"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4143"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3637",
+        "https://t.me/ridnyiholos/3401"
+      ]
+    }
+  ],
+  "description": "Марі та Шіон — брат і сестра, які живуть у світі без магії. Марі — енергійна дівчинка, яка любить тренуватися і захищати свого молодшого брата. Шіон — допитливий хлопчик, який захоплений ідеєю магії."
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ofisnyy-plankton-ozzi",
+  "title": "Офісний Планктон Оззі",
+  "names": [
+    "Kachou Ouji"
+  ],
+  "tags": [
+    "Офісний планктон Оззі",
+    "Legend of Black Heaven"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Kachou Ouji"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "evgas",
+          "role": "translation"
+        },
+        {
+          "personId": "mennsh",
+          "role": "voice"
+        },
+        {
+          "personId": "uta",
+          "role": "voice"
+        },
+        {
+          "personId": "mennsh",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/98"
+      ]
+    }
+  ]
+}

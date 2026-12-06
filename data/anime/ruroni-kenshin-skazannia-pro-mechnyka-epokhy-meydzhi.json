@@ -1,0 +1,62 @@
+{
+  "id": "ruroni-kenshin-skazannia-pro-mechnyka-epokhy-meydzhi",
+  "title": "Руроні Кеншін - сказання про мечника епохи мейджі",
+  "names": [],
+  "tags": [
+    "Кеншін",
+    "Kenshin"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ofs9mde"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/ruroniken/9"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/ruroniken"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "ico",
+          "role": "translation"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "mabel-label",
+          "role": "voice"
+        },
+        {
+          "personId": "vicolarni",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/851",
+        "https://t.me/ridnyiholos/813"
+      ]
+    }
+  ]
+}

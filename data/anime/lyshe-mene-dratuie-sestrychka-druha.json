@@ -1,0 +1,37 @@
+{
+  "id": "lyshe-mene-dratuie-sestrychka-druha",
+  "title": "Лише мене дратує сестричка друга",
+  "names": [],
+  "tags": [
+    "Лише мене дратує сестричка друга",
+    "My Friends Little Sister Has It In for Me"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6181"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "zmiona",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6770"
+      ]
+    }
+  ]
+}

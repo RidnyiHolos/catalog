@@ -1,0 +1,59 @@
+{
+  "id": "taiemnycha-tserera",
+  "title": "Таємнича Церера",
+  "names": [],
+  "tags": [
+    "Таємнича Церера",
+    "Ayashi no Ceres",
+    "Пригоди",
+    "Драма",
+    "Жахи",
+    "Романтика",
+    "Надприродне"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2222"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kytfo57"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3252"
+      ]
+    }
+  ],
+  "description": "Ая та Акі двійнята. На шістнадцятий день народження їх викликають до родинного дому, щоб вручити їм особливий подарунок. Однак те, що вони вважали вечіркою з нагоди дня народження, насправді було випробуванням..."
+}

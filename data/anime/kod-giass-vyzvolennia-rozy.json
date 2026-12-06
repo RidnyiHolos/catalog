@@ -1,0 +1,88 @@
+{
+  "id": "kod-giass-vyzvolennia-rozy",
+  "title": "Код Ґіасс Визволення Рози",
+  "names": [],
+  "tags": [
+    "Code Geass Dakkan no Roze",
+    "Код Ґіасс Визволення Рози"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1949"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/pmmpmek"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1949/2427"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nixie",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "raykan",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "vaitov",
+          "role": "voice"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "poster"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1840",
+        "https://t.me/ridnyiholos/1839",
+        "https://t.me/ridnyiholos/1685",
+        "https://t.me/ridnyiholos/1629"
+      ]
+    }
+  ]
+}

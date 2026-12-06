@@ -1,0 +1,61 @@
+{
+  "id": "kuroyiva-medaka-ne-piddaietsia-moyim-charam",
+  "title": "Куроїва Медака не піддається моїм чарам",
+  "names": [],
+  "tags": [
+    "Куроїва Медака не піддається моїм чарам",
+    "Medakawa My Charms Are Wasted",
+    "комедія",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4275"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/8llkcay"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4086"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "bgagia",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3380",
+        "https://t.me/ridnyiholos/3376"
+      ]
+    }
+  ],
+  "description": "Сказати, що Мона Каваї мила — значить нічого не сказати; вона захоплює дух у всіх сенсах, і вона це знає. У школі нею захоплюються як хлопці, так і дівчата, і вона милостиво приймає це як природну реакцію на її непереборну чарівність. Так триває доти, доки вона не зустрічає Медаку Куроїву, хлопця, який, здається, несприйнятливий до її неймовірної харизми. Вона всіляко намагається поговорити з ним і навіть посилює свою чарівність, але що б вона не робила, Мона не може стерти з обличчя Куроїви похмурий вираз."
+}

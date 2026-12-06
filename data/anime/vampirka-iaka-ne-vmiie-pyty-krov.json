@@ -1,0 +1,39 @@
+{
+  "id": "vampirka-iaka-ne-vmiie-pyty-krov",
+  "title": "Вампірка, яка не вміє пити кров",
+  "names": [],
+  "tags": [
+    "Вампірка яка не вміє пити кров",
+    "Chanto Suenai Kyuuketsuki chan",
+    "Дівчина кровосіся"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4596"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "zmiona",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6815"
+      ]
+    }
+  ],
+  "description": "Луна Ішікава — незвичайна переведена учениця та вампірка, чия холодна стриманість привертає увагу класу. Для пересічного Тацути Ооторі шанс заговорити з нею був би майже нереальним, але все змінюється, коли їх ставлять у пару для чергування."
+}

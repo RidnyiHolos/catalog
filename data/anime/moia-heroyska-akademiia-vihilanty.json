@@ -1,0 +1,94 @@
+{
+  "id": "moia-heroyska-akademiia-vihilanty",
+  "title": "Моя геройська академія Вігіланти",
+  "names": [],
+  "tags": [
+    "Моя геройська академія Вігіланти 2 сезон",
+    "Vijirante Boku no Hîrô Akademia Irîgarusu"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Моя геройська академія Вігіланти. 2 сезон",
+        "Моя геройська академія: Вігіланти. 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2943"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/4fzspnt"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2909"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8038",
+        "https://t.me/ridnyiholos/8031",
+        "https://t.me/ridnyiholos/6838"
+      ]
+    }
+  ]
+}

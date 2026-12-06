@@ -1,0 +1,54 @@
+{
+  "id": "rubaky-next",
+  "title": "Рубаки Next",
+  "names": [
+    "Slayers Next"
+  ],
+  "tags": [
+    "Рубаки Next",
+    "Slayers"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Slayers Next"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/c14vys4"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "crivke",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        },
+        {
+          "personId": "eydzh",
+          "role": "video"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/537",
+        "https://t.me/ridnyiholos/458"
+      ]
+    }
+  ]
+}

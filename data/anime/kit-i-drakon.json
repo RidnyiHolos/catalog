@@ -1,0 +1,94 @@
+{
+  "id": "kit-i-drakon",
+  "title": "Кіт і Дракон",
+  "names": [],
+  "tags": [
+    "Кіт і Дракон",
+    "Neko to Ryuu",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/73"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fcmmpze"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/227"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10803",
+        "https://t.me/ridnyiholos/10764"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10803",
+      "poster": "assets/posters/tg-10803.webp"
+    }
+  ],
+  "description": "Глибоко в лісі, де мешкають небезпечні звірі та магічні істоти, кішка знаходить осиротіле дитинча дракона й вирішує виховати його як власну дитину. Разом вони навчаються жити в суворому світі, поступово стаючи справжньою родиною."
+}

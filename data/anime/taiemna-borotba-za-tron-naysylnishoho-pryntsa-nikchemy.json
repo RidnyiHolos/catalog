@@ -1,0 +1,90 @@
+{
+  "id": "taiemna-borotba-za-tron-naysylnishoho-pryntsa-nikchemy",
+  "title": "Таємна боротьба за трон найсильнішого принца-нікчеми",
+  "names": [],
+  "tags": [
+    "Таємна боротьба за трон найсильнішого принца нікчеми",
+    "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
+    "бойовик",
+    "пригоди",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1416"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zy4yrxa"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1481"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10990"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10990",
+      "poster": "assets/posters/tg-10990.webp"
+    }
+  ]
+}

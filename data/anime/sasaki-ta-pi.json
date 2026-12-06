@@ -1,0 +1,166 @@
+{
+  "id": "sasaki-ta-pi",
+  "title": "Сасакі та Пі",
+  "names": [
+    "Sasaki to Pii-chan"
+  ],
+  "tags": [
+    "Сасакі та Пі 2",
+    "Сасакі та Пі",
+    "Sasaki"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11215"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ldkc6dk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "davoust",
+          "role": "translation"
+        },
+        {
+          "personId": "davust",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "mabel-label",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10855",
+        "https://t.me/ridnyiholos/1481"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10855",
+      "poster": "assets/posters/tg-10855.webp"
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Sasaki to Pii-chan (2 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11849"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/fod5snz"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11850"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12234",
+        "https://t.me/ridnyiholos/12204"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12234",
+      "poster": "assets/posters/tg-12234.webp"
+    }
+  ]
+}

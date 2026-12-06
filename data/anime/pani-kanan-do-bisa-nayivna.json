@@ -1,0 +1,89 @@
+{
+  "id": "pani-kanan-do-bisa-nayivna",
+  "title": "Пані Канан до біса наївна",
+  "names": [],
+  "tags": [
+    "Пані Канан до біса наївна",
+    "Kanan sama wa Akumade Choroi",
+    "Mistress Kanan is Devilishly Easy"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1043"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zcp1tko"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1041"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10702",
+        "https://t.me/ridnyiholos/9839"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10702",
+      "poster": "assets/posters/tg-10702.webp"
+    }
+  ]
+}

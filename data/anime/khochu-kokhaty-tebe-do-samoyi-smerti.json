@@ -1,0 +1,79 @@
+{
+  "id": "khochu-kokhaty-tebe-do-samoyi-smerti",
+  "title": "Хочу кохати тебе до самої смерті",
+  "names": [],
+  "tags": [
+    "Хочу кохати тебе до самої смерті",
+    "Kimi ga Shinu made Koi wo Shitaii",
+    "Хочу кохати тебе до самої смертіi",
+    "фентезі",
+    "дівоче кохання"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1241"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xcczb3a"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1294"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11095"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11095",
+      "poster": "assets/posters/tg-11095.webp"
+    }
+  ],
+  "description": "У світі, де дітей із сиротинця виховують як солдатів і щодня відправляють на війну, Шіна Тоцукі не може змиритися з жорстокою реальністю навколо. Після смерті своєї сусідки вона знайомиться з загадковою Мімі Каґарі — дівчиною, яку називають безсмертною секретною зброєю сиротинця. Попри похмурий світ і війну, між ними поступово зароджується незвичайна дружба."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "mary",
+  "name": "Mary",
+  "aliases": [],
+  "socials": [
+    {
+      "platform": "telegram",
+      "url": "https://t.me/mary_voice_ua"
+    }
+  ]
+}

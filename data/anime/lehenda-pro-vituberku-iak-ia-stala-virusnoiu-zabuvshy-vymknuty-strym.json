@@ -1,0 +1,78 @@
+{
+  "id": "lehenda-pro-vituberku-iak-ia-stala-virusnoiu-zabuvshy-vymknuty-strym",
+  "title": "Легенда про ВіТуберку. Як я стала вірусною, забувши вимкнути стрим",
+  "names": [
+    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta"
+  ],
+  "tags": [
+    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/14300"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/14298"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mky31za"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11992"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11992",
+      "poster": "assets/posters/tg-11992.webp"
+    }
+  ]
+}

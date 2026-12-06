@@ -1,0 +1,48 @@
+{
+  "id": "castlevania-zamok-transilvaniyi",
+  "title": "Castlevania (Замок Трансільванії)",
+  "names": [],
+  "tags": [
+    "Castlevania",
+    "Замок Трансільваннії"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [],
+      "credits": [
+        {
+          "personId": "povitrianyy-zmiy",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "iuta",
+          "role": "voice"
+        },
+        {
+          "personId": "kotiavr",
+          "role": "voice"
+        },
+        {
+          "personId": "mensh",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/133"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "hurtozhytok-vampiriv",
+  "title": "Гуртожиток Вампірів",
+  "names": [
+    "Vampire Dormitory"
+  ],
+  "tags": [
+    "Гуртожиток Вампірів",
+    "Vampire Dormitory",
+    "романтика",
+    "надприродне"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Vampire Dormitory"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/10711"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yxsppyb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1399/1973"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "age",
+          "role": "translation"
+        },
+        {
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvyn-a",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vaitov",
+          "role": "voice"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10677",
+        "https://t.me/ridnyiholos/1905",
+        "https://t.me/ridnyiholos/1635",
+        "https://t.me/ridnyiholos/1501",
+        "https://t.me/ridnyiholos/1407"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10677",
+      "poster": "assets/posters/tg-10677.webp"
+    }
+  ],
+  "description": "Міто Ямамото - вродливий хлопець, настільки, що до ресторану, в якому він працює, щодня приходять жінки. Коли власник ресторану вирішує, що з нього досить, він звільняє Міто, залишаючи його без роботи і без місця, куди можна було б повернутися додому."
+}

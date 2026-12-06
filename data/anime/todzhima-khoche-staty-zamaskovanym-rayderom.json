@@ -1,0 +1,73 @@
+{
+  "id": "todzhima-khoche-staty-zamaskovanym-rayderom",
+  "title": "Тоджіма хоче стати Замаскованим Райдером",
+  "names": [],
+  "tags": [
+    "Тоджіма хоче стати Замаскованим Райдером",
+    "Tojima Wants to Be a Kamen Rider",
+    "Toujima Tanzaburou wa Kamen Rider ni Naritai",
+    "Сорокарічний хлопчик",
+    "краще ніж слабенька битва і унилий рай"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4315"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4232"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9442",
+        "https://t.me/ridnyiholos/7370"
+      ]
+    }
+  ]
+}

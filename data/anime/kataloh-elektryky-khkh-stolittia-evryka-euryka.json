@@ -1,0 +1,86 @@
+{
+  "id": "kataloh-elektryky-khkh-stolittia-evryka-euryka",
+  "title": "Каталог електрики ХХ століття: Еврика, еурика",
+  "names": [],
+  "tags": [
+    "Каталог електрики ХХ століття Еврика еурика",
+    "Nijusseiki Denki Mokuroku Eureka Evrika",
+    "Sparks of Tomorrow",
+    "драма"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/eurika_euryka_mvo"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/am22pae"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/Eureka_Evrika"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11077",
+        "https://t.me/ridnyiholos/10502"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11077",
+      "poster": "assets/posters/tg-11077.webp"
+    }
+  ]
+}

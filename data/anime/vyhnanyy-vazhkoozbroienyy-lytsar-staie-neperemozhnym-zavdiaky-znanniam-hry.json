@@ -1,0 +1,98 @@
+{
+  "id": "vyhnanyy-vazhkoozbroienyy-lytsar-staie-neperemozhnym-zavdiaky-znanniam-hry",
+  "title": "Вигнаний важкоозброєний лицар стає непереможним завдяки знанням гри",
+  "names": [
+    "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru"
+  ],
+  "tags": [
+    "Вигнаний важкоозброєний лицар стає непереможним завдяки знанням гри",
+    "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+    "бойовик",
+    "пригоди",
+    "фентезі."
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/364"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/555"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/pocypad"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "reymonn",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12231",
+        "https://t.me/ridnyiholos/11137",
+        "https://t.me/ridnyiholos/10607",
+        "https://t.me/ridnyiholos/10340"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12231",
+      "poster": "assets/posters/tg-12231.webp"
+    }
+  ],
+  "description": "«Ти нікчемний син! Ти мав отримати клас майстра меча, але я й уявити не міг, що все буде настільки погано!»"
+}

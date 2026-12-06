@@ -1,0 +1,80 @@
+{
+  "id": "makross-frontir",
+  "title": "Макросс Фронтір",
+  "names": [],
+  "tags": [
+    "Макросс Фронтір",
+    "Macross Frontier",
+    "Бойовик",
+    "пригоди",
+    "комедія",
+    "драма",
+    "романтика",
+    "фантастика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/517"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nvpptbo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/524"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10333"
+      ]
+    }
+  ],
+  "description": "Спокійне життя колонії вибухає яскравими барвами, коли з гастролями прибуває недосяжна суперзірка — «Галактична Фея» Шерил Ном. Але грандіозне шоу обертається справжнім жахом: на флот зненацька здійснює напад невідома та безжальна інопланетна раса — Ваджра."
+}

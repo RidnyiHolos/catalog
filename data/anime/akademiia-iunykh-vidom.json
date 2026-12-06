@@ -1,0 +1,68 @@
+{
+  "id": "akademiia-iunykh-vidom",
+  "title": "Академія юних відьом",
+  "names": [
+    "Little Witch Academia"
+  ],
+  "tags": [
+    "Академія Юних Відьом",
+    "little witch academia",
+    "академия юных ведьм"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Little Witch Academia"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xdzrs4n"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "gedet",
+          "role": "translation"
+        },
+        {
+          "personId": "ora79",
+          "role": "translation"
+        },
+        {
+          "personId": "artymko",
+          "role": "voice"
+        },
+        {
+          "personId": "kate-lem",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/405",
+        "https://t.me/ridnyiholos/389",
+        "https://t.me/ridnyiholos/291"
+      ]
+    }
+  ]
+}

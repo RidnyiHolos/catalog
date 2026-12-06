@@ -1,0 +1,77 @@
+{
+  "id": "udar-monstra-perezavantazhennia-deadverse",
+  "title": "Удар монстра Перезавантаження Deadverse",
+  "names": [],
+  "tags": [
+    "Удар монстра Перезавантаження Deadverse",
+    "Monste Strike Deadverse Reloaded"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5400"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/v8lkkdy"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5382"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7440"
+      ]
+    }
+  ]
+}

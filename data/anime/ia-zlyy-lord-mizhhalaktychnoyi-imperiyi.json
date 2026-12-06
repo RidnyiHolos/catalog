@@ -1,0 +1,66 @@
+{
+  "id": "ia-zlyy-lord-mizhhalaktychnoyi-imperiyi",
+  "title": "Я злий лорд міжгалактичної імперії!",
+  "names": [],
+  "tags": [
+    "Я злий лорд міжгалактичної імперії",
+    "Ore wa Seikan Kokka no Akutoku Ryoushu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8349"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/acdyrlf"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8347"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4383"
+      ]
+    }
+  ],
+  "description": "У своєму минулому житті, Ліам жив моральною, відповідальною особою… але помер у глибокому боргу та зраджений власною дружиною. Переродившись в правлячій родині міжгалактичної імперії, Ліам знає що життя поділене між пригніченими та тими хто править над ними, тож цього разу він збирається взяти що він хоче та жити для себе. Але якимось чином, життя не так працює. Попри його рішення для становлення тираном, рішення Ліама ведуть до нічого іншого як миру та процвітання його імперії під його керівництвом і він стає все більше і більше популярним!"
+}

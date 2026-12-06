@@ -1,0 +1,71 @@
+{
+  "id": "spiral",
+  "title": "Спіраль",
+  "names": [
+    "Uzumaki"
+  ],
+  "tags": [
+    "Спіраль",
+    "Uzumaki",
+    "драма",
+    "жахи",
+    "надприродне",
+    "детектив"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Uzumaki"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2557"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/enk2oec"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2555"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2043",
+        "https://t.me/ridnyiholos/2042"
+      ]
+    }
+  ],
+  "description": "Куродзу маленьке занурене в туман містечко на узбережжі Японії. За словами Шюйчі Сайто, замкнутого хлопця підлітка Кіріє Ґошіми, їхнє місто переслідує не людина чи істота, а візерунок: удзумакі, спіраль, гіпнотична таємна форма світу. Вона проявляється в малих формах: мушлі, папороть, вири у воді, вихори в повітрі. І у великих: спіралеподібні сліди на тілах людей. По мірі того, як божевілля поширюється, мешканців Куродзу затягує все глибше, немов у вир, з якого немає вороття..."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ledi-bag-i-super-kit",
+  "title": "Леді Баґ і Супер-кіт",
+  "names": [],
+  "tags": [
+    "Леді Баґ і Супер кіт",
+    "Miraculous World"
+  ],
+  "releases": [
+    {
+      "id": "season-6",
+      "title": "Сезон 6",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Леді Баґ і Супер-кіт (6-й сезон)"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/msepbtv"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/rhladybug/3"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lbcn-ua",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchey",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvina",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3542"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "khybnyy-sposib-vykorystannia-mahiyi-ztsilennia",
+  "title": "Хибний спосіб використання магії зцілення",
+  "names": [
+    "Chiyu Mahou no Machigatta Tsukaikata"
+  ],
+  "tags": [
+    "Хибний спосіб використання магії зцілення"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Chiyu Mahou no Machigatta Tsukaikata"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/13391"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/a5ndkys"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/13392"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11789"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11789",
+      "poster": "assets/posters/tg-11789.webp"
+    }
+  ]
+}

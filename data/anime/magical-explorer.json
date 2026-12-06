@@ -1,0 +1,105 @@
+{
+  "id": "magical-explorer",
+  "title": "Magical★Explorer: Переродився другом головного героя в ероґе, але житиму вільно завдяки знанню гри",
+  "names": [
+    "Magical★Explorer: Переродився другом головного героя в ероге, але житиму вільно завдяки знанню гри",
+    "Magical★Explorer",
+    "Magical★Explorer Переродився другом головного героя в ероге, але житиму вільно завдяки знанню гри"
+  ],
+  "tags": [
+    "MagicalExplorer Переродився другом головного героя в ероге але житиму вільно завдяки знанню гри",
+    "MagicalExplorer Переродився другом головного героя в ероґе але житиму вільно завдяки знанню гри",
+    "MagicalExplorer",
+    "пригоди",
+    "комедія",
+    "еччі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Magical★Explorer: Переродився другом головного героя в ероге, але житиму вільно завдяки знанню гри",
+        "Magical★Explorer",
+        "Magical★Explorer (1 сезон)",
+        "Magical★Explorer Переродився другом головного героя в ероге, але житиму вільно завдяки знанню гри"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11907"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/fykyc1k"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/45"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11908"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12279",
+        "https://t.me/ridnyiholos/12266"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12279",
+      "poster": "assets/posters/magical-explorer.webp"
+    }
+  ]
+}

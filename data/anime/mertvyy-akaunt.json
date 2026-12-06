@@ -1,0 +1,74 @@
+{
+  "id": "mertvyy-akaunt",
+  "title": "Мертвий Акаунт",
+  "names": [],
+  "tags": [
+    "Мертвий Аккаунт",
+    "Dead Account"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/14187"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/m7vtlyb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/14185"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "zmiona",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8204",
+        "https://t.me/ridnyiholos/7908"
+      ]
+    }
+  ]
+}

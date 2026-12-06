@@ -1,0 +1,34 @@
+{
+  "id": "chy-z-androyidom-rakhuietsia",
+  "title": "Чи з Андроїдом рахується?",
+  "names": [],
+  "tags": [
+    "Чи з Андроїдом рахується",
+    "Dekichau made Kon",
+    "Android wa Keiken Ninzuu ni Hairimasu ka",
+    "Does It Count If You Lose Your Innocence to an Android"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [],
+      "credits": [
+        {
+          "personId": "tsytsimnist",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8070"
+      ]
+    }
+  ]
+}

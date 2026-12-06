@@ -1,0 +1,80 @@
+{
+  "id": "z-druziamy-dytynstva-romantychna-komediia-ne-vykhodyt",
+  "title": "З друзями дитинства романтична комедія не виходить",
+  "names": [],
+  "tags": [
+    "З друзями дитинства романтична комедія не виходить",
+    "Osananajimi to wa LoveCom ni Naranai",
+    "ромком",
+    "З друзями дитинства ромком не виходить"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/e5b1yxc"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3164"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3126"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7956",
+        "https://t.me/ridnyiholos/6919"
+      ]
+    }
+  ]
+}

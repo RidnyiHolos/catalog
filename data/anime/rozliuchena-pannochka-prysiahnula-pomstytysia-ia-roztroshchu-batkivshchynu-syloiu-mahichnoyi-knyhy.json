@@ -1,0 +1,92 @@
+{
+  "id": "rozliuchena-pannochka-prysiahnula-pomstytysia-ia-roztroshchu-batkivshchynu-syloiu-mahichnoyi-knyhy",
+  "title": "Розлючена панночка присягнула помститися Я розтрощу батьківщину силою магічної книги",
+  "names": [],
+  "tags": [
+    "Розлючена панночка",
+    "Buchigire Reijou wa Houfuku wo Chikaimashita Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
+    "розлючена панночка",
+    "драма",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8414"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/n4dr9r2"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/9464"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalatte",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11088",
+        "https://t.me/ridnyiholos/10913"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11088",
+      "poster": "assets/posters/tg-11088.webp"
+    }
+  ],
+  "description": "Елізабет Лейстон, донька могутнього прем’єр-міністра Галдорії, здається ідеальною шляхетною леді та майбутньою королевою. Але коли її наречений публічно принижує її, розриває заручини й починає поширювати про неї чутки, терпінню Елізабет настає кінець."
+}

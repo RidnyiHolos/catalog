@@ -1,0 +1,73 @@
+{
+  "id": "oskilky-v-hrupi-heroia-bula-myla-divchyna-ia-sprobuvav-yiy-ziznatysia",
+  "title": "Оскільки в групі Героя була мила дівчина, я спробував їй зізнатися",
+  "names": [],
+  "tags": [
+    "Оскільки в групі була мила дівчина",
+    "Yuusha Party ni Kawaii Ko ga Ita node Kokuhaku shitemita"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3626"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xvzeb8y"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3576"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8044"
+      ]
+    }
+  ]
+}

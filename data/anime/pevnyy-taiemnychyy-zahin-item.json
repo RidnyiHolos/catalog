@@ -1,0 +1,94 @@
+{
+  "id": "pevnyy-taiemnychyy-zahin-item",
+  "title": "Певний таємничий загін ITEM",
+  "names": [
+    "Toaru Anbu no Item"
+  ],
+  "tags": [
+    "Певний таємничий загін ITEM",
+    "екшн",
+    "фентезі",
+    "наукова фантастика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Toaru Anbu no Item",
+        "Toaru Anbu no Item (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11899"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/y0xlvde"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/35"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11900"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12272"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12272",
+      "poster": "assets/posters/item.webp"
+    }
+  ]
+}

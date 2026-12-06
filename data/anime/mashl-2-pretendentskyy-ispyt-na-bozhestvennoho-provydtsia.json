@@ -1,0 +1,67 @@
+{
+  "id": "mashl-2-pretendentskyy-ispyt-na-bozhestvennoho-provydtsia",
+  "title": "Машл 2 Претендентський Іспит на Божественного Провидця",
+  "names": [],
+  "tags": [
+    "MASHLE 2",
+    "МАШЛ 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/l3nklxs"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/784/1311"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/784/1055"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "raykan",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1375",
+        "https://t.me/ridnyiholos/1374",
+        "https://t.me/ridnyiholos/1235"
+      ]
+    }
+  ]
+}

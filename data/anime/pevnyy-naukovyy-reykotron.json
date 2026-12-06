@@ -1,0 +1,95 @@
+{
+  "id": "pevnyy-naukovyy-reykotron",
+  "title": "Певний науковий Рейкотрон",
+  "names": [
+    "Toaru Kagaku no Railgun T"
+  ],
+  "tags": [
+    "Певний науковий Рейкотрон 3"
+  ],
+  "releases": [
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Певний науковий Рейкотрон, 3 сезон",
+        "Toaru Kagaku no Railgun T"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/14673"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/atmetvx"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/14674"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12262"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12262",
+      "poster": "assets/posters/railgun-t-s3.webp"
+    }
+  ]
+}

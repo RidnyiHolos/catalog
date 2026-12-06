@@ -1,0 +1,88 @@
+{
+  "id": "psayren",
+  "title": "Псайрен",
+  "names": [
+    "Psyren"
+  ],
+  "tags": [
+    "Псайрен",
+    "Psyren",
+    "екшн",
+    "романтика",
+    "наукова фантастика",
+    "надприродне",
+    "трилер"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Psyren"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11855"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/xracorb"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11856"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11910"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11910",
+      "poster": "assets/posters/tg-11910.webp"
+    }
+  ]
+}

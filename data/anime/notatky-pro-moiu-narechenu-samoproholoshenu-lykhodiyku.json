@@ -1,0 +1,91 @@
+{
+  "id": "notatky-pro-moiu-narechenu-samoproholoshenu-lykhodiyku",
+  "title": "Нотатки про мою наречену, самопроголошену лиходійку",
+  "names": [],
+  "tags": [
+    "Нотатки про мою наречену самопроголошену лиходійку",
+    "Jishou Akuyaku Reijou na Konyakusha no Kansatsu Kiroku"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3959"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/7mafmeo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3953"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "ainari",
+          "role": "voice"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9799",
+        "https://t.me/ridnyiholos/9375",
+        "https://t.me/ridnyiholos/8530"
+      ]
+    }
+  ]
+}

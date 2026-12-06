@@ -1,0 +1,89 @@
+{
+  "id": "naysylnishyy-u-sviti-arierhard-novachok-doslidnyk-u-krayini-labiryntiv",
+  "title": "Найсильніший у світі ар’єргард: Новачок-дослідник у Країні Лабіринтів",
+  "names": [],
+  "tags": [
+    "Найсильніший у світі арєргард",
+    "Sekai Saikyou no Kouei",
+    "бойовик",
+    "пригоди",
+    "фентезі",
+    "ісекай"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8405"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rv3rzp1"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10971",
+        "https://t.me/ridnyiholos/10798"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10971",
+      "poster": "assets/posters/tg-10971.webp"
+    }
+  ],
+  "description": "Смерть офісного працівника Аріхіто Атобе унаслідок дивної автобусної аварії  стає початком його нового життя у фентезійному світі. Переродившись, він отримує рідкісний клас «ар’єргард» — шукача пригод, який підтримує свою команду в бою, посилюючи атаку, захист і лікування союзників."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "miy-domashniy-heroy",
+  "title": "Мій Домашній Герой",
+  "names": [
+    "My Home Hero"
+  ],
+  "tags": [
+    "Мій Домашній Герой",
+    "My Home Hero"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "My Home Hero"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/391/2533"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vosx5yc"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "age",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "apilinor",
+          "role": "voice"
+        },
+        {
+          "personId": "astrolev",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "volodymyr-vovk",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1877",
+        "https://t.me/ridnyiholos/645"
+      ]
+    }
+  ]
+}

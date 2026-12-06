@@ -1,0 +1,55 @@
+{
+  "id": "laskavo-prosymo-do-iaponiyi-pani-elfiyko",
+  "title": "Ласкаво просимо до Японії, пані Ельфійко!",
+  "names": [],
+  "tags": [
+    "Ласкаво просимо до Японії пані Ельфійко",
+    "Nihon e Youkoso Elf san",
+    "фентезі",
+    "комедія",
+    "романтика",
+    "щодення"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4218"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vceov2z"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4199"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3423",
+        "https://t.me/ridnyiholos/3420"
+      ]
+    }
+  ],
+  "description": "Кадзухіро Кітасе — звичайний офісний працівник, чиїм єдиним захопленням є сон. Але насправді, його сни — це портал у фантастичний світ, де він стає Кадзухіхо, відважним шукачем пригод."
+}

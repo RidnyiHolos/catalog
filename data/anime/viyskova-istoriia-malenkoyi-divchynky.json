@@ -1,0 +1,91 @@
+{
+  "id": "viyskova-istoriia-malenkoyi-divchynky",
+  "title": "Військова історія маленької дівчинки",
+  "names": [],
+  "tags": [
+    "Військова історія маленької дівчинки",
+    "Yojo Senki Saga of Tanya the Evil"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Військова історія маленької дівчинки. 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3590"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3628"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/v0md7sk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11016",
+        "https://t.me/ridnyiholos/10993",
+        "https://t.me/ridnyiholos/10440"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11016",
+      "poster": "assets/posters/tg-11016.webp"
+    }
+  ]
+}

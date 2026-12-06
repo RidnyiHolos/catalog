@@ -1,0 +1,66 @@
+{
+  "id": "nestrymna-podorozh",
+  "title": "Нестримна подорож",
+  "names": [
+    "Acro Trip"
+  ],
+  "tags": [
+    "Acro Trip",
+    "Нестримна подорож",
+    "комедія",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Acro Trip"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/3101"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yskcase"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2604"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "translation"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2916",
+        "https://t.me/ridnyiholos/2398",
+        "https://t.me/ridnyiholos/1904"
+      ]
+    }
+  ],
+  "description": "Чідзуко — дівчина-отаку, фанатка дівчини-чарівниці Беррі Блоссом, яка захищає місто від злодія Хрома.  Проблема в тому, що Хром — надто слабкий суперник, і битви стали нудними. Чідзуко прагне побачити справжні епічні битви, і це бажання приводить її до несподіваного рішення: допомогти самому Хрому стати сильнішим!  Чи вдасться їй досягти своєї мети, і чи не заведе її  шлях зла надто далеко?"
+}

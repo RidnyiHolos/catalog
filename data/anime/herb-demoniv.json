@@ -1,0 +1,90 @@
+{
+  "id": "herb-demoniv",
+  "title": "Герб демонів",
+  "names": [
+    "Demons' Crest"
+  ],
+  "tags": [
+    "Герб демонів",
+    "Екшн",
+    "пригоди",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Demons' Crest"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11901"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/amn56sv"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/49"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11902"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "morigan",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12286"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12286",
+      "poster": "assets/posters/demons-crest.webp"
+    }
+  ],
+  "description": "Учень шостого класу Юма Ашіхара та його сестра-близнючка Сава грають у нову VRMMORPG Actual Magic, коли вона раптово починає зливатися з реальним світом. У хаосі з'ясовується, що смерть чатує на кожному кроці. Навіть наймиліша однокласниця Юми, Суміка, жахливо мутувала в ігрового монстра."
+}

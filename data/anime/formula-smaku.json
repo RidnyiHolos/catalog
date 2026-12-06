@@ -1,0 +1,73 @@
+{
+  "id": "formula-smaku",
+  "title": "Формула смаку",
+  "names": [],
+  "tags": [
+    "Хлопчик у фартушку",
+    "Формула смаку",
+    "Кухня Ферма",
+    "Fermat no ryouri",
+    "Хлопчик в кітелі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7319"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7317"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "zmiona",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5835",
+        "https://t.me/ridnyiholos/4748"
+      ]
+    }
+  ]
+}

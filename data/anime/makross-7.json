@@ -1,0 +1,53 @@
+{
+  "id": "makross-7",
+  "title": "Макросс 7",
+  "names": [
+    "Macross 7"
+  ],
+  "tags": [
+    "Macross 7",
+    "Макросс 7"
+  ],
+  "releases": [
+    {
+      "id": "other",
+      "title": "Макросс 7",
+      "kind": "other",
+      "brand": "robota-holosom",
+      "names": [
+        "Macross 7"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bsffrmm"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2496"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5436"
+      ]
+    }
+  ]
+}

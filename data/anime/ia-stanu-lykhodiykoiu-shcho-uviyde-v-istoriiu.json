@@ -1,0 +1,83 @@
+{
+  "id": "ia-stanu-lykhodiykoiu-shcho-uviyde-v-istoriiu",
+  "title": "Я стану лиходійкою, що увійде в історію",
+  "names": [],
+  "tags": [
+    "Я стану лиходійкою що увійде в історію",
+    "Rekishi",
+    "Rekish",
+    "комедія",
+    "фентезі",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2595"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1vaxadd"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2588"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2525",
+        "https://t.me/ridnyiholos/2488"
+      ]
+    }
+  ],
+  "description": "Я, та сама дівчина, яка ненавидить всіх цих правильних і бездоганних героїнь, переродилася лиходійкою у світі моєї улюбленої фентезійної гри! Це моя мрія, яка здійснилася, тому я збираюся залишити свій слід в історії, ставши найвеличнішою лиходійкою світу! Але для цього мені потрібно стати набагато сильнішою та розумнішою. Є лише одна проблема: чим більше я намагаюся бути злою, тим сильніше принц закохується в мене! Чи зможу я колись заслужити своє місце в історії за таких умов!?"
+}

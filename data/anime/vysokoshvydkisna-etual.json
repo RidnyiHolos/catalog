@@ -1,0 +1,56 @@
+{
+  "id": "vysokoshvydkisna-etual",
+  "title": "Високошвидкісна Етуаль",
+  "names": [],
+  "tags": [
+    "Високошвидкісна Етуаль",
+    "Highspeed Etoile"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kzfk7fl"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1478"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1478/1560"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1727",
+        "https://t.me/ridnyiholos/1705",
+        "https://t.me/ridnyiholos/1496"
+      ]
+    }
+  ],
+  "description": "Найближчим часом анонсується гоночна подія нового покоління під назвою NEX Race, яка змінить світ перегонів. Нова технологія зробила перегони на швидкості понад 500 км/год безпечними, повністю змінивши перегони на світовій арені. Рін Ріндоу, яка колись мріяла стати балериною, через травму відмовилася від своєї мрії, стала NEET і живе з бабусею. Проте одного дня вона несподівано потрапляє у світ перегонів нового покоління."
+}

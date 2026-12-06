@@ -1,0 +1,55 @@
+{
+  "id": "samotniy-zamok-u-dzerkali",
+  "title": "Самотній замок у дзеркалі",
+  "names": [
+    "Kagami no Kojou",
+    "Lonely Castle in the Mirror"
+  ],
+  "tags": [
+    "Самотній замок у дзеркалі",
+    "Kagami no Kojou",
+    "драма",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Самотній замок у дзеркалі",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Kagami no Kojou"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xyx64kb"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_Anime_film"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/728"
+      ],
+      "poster": "assets/posters/official-lonely-castle.webp",
+      "posterSource": "https://movies.shochiku.co.jp/kagaminokojo/news/221014info/"
+    }
+  ],
+  "description": "Кокоро знаходить у дзеркалі прохід до замку, де зустрічає шістьох інших школярів. Дівчина у вовчій масці пропонує їм гру, і підліткам доводиться з’ясувати, що їх пов’язує."
+}

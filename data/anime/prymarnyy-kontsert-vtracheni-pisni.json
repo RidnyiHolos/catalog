@@ -1,0 +1,37 @@
+{
+  "id": "prymarnyy-kontsert-vtracheni-pisni",
+  "title": "Примарний концерт: Втрачені пісні",
+  "names": [],
+  "tags": [
+    "Примарний концерт втрачені пісні",
+    "Ghost Concert Missing Songs"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/661"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9323"
+      ]
+    }
+  ]
+}

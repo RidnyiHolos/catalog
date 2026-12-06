@@ -1,0 +1,39 @@
+{
+  "id": "korolivstvo-6",
+  "title": "Королівство 6",
+  "names": [],
+  "tags": [
+    "Королівство 6",
+    "Kingdom 6th",
+    "Kingdom Season 6",
+    "Китайський хлопчик 6"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5938"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6787"
+      ]
+    }
+  ]
+}

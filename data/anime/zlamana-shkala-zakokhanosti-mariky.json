@@ -1,0 +1,65 @@
+{
+  "id": "zlamana-shkala-zakokhanosti-mariky",
+  "title": "Зламана шкала закоханості Маріки",
+  "names": [],
+  "tags": [
+    "Зламана шкала закоханості Маріки",
+    "Marika chan no Koukando wa Bukkowareteiru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/629"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/620"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax-vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9671"
+      ]
+    }
+  ]
+}

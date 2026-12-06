@@ -1,0 +1,32 @@
+{
+  "id": "mahichna-divchyna-mahichni-ruynatory",
+  "title": "Магічна дівчина Магічні руйнатори",
+  "names": [
+    "Mahou Shoujo Magical Destroyers"
+  ],
+  "tags": [
+    "Магічна дівчина Магічні руйнатори",
+    "Mahou Shoujo Magical Destroyers"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Mahou Shoujo Magical Destroyers"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/878"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "pikluvannia-pro-talanovytu-divchynu-u-elitniy-shkoli-povniy-nedosiazhnykh-krasun-meni-vypalo-taiemno-dohliadaty-za-pershoiu-paniankoiu-z-nulovymy-pobutovymy-navychkamy",
+  "title": "Піклування про талановиту дівчину: У елітній школі,  повній недосяжних красунь, мені випало таємно доглядати за першою панянкою (з нульовими побутовими навичками)",
+  "names": [],
+  "tags": [
+    "Піклування про талановиту дівчину",
+    "Saijo no Osewa",
+    "комедія",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cs0pxdc"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1737"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/154"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10989",
+        "https://t.me/ridnyiholos/10932"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10989",
+      "poster": "assets/posters/tg-10989.webp"
+    }
+  ],
+  "description": "Учень старшої школи Іцукі Томонарі випадково стає учасником справи про викрадення і починає опікуватися Хінако Коноханою — дівчиною з впливової родини."
+}

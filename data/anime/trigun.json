@@ -1,0 +1,37 @@
+{
+  "id": "trigun",
+  "title": "Trigun",
+  "names": [],
+  "tags": [
+    "Тріґан",
+    "Trigun"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/trigunAIremUkr"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nefy7zk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "kuy-tb",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/565"
+      ]
+    }
+  ]
+}

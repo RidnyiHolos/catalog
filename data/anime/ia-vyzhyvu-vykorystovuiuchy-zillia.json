@@ -1,0 +1,37 @@
+{
+  "id": "ia-vyzhyvu-vykorystovuiuchy-zillia",
+  "title": "Я виживу використовуючи зілля",
+  "names": [],
+  "tags": [
+    "Я виживу використовуючи зілля",
+    "Potion Danomi De Ikinobimasu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/11180"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "razyrx",
+          "role": "translation"
+        },
+        {
+          "personId": "razyrx",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5739"
+      ]
+    }
+  ]
+}

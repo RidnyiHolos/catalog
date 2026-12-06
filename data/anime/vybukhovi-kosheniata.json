@@ -1,0 +1,62 @@
+{
+  "id": "vybukhovi-kosheniata",
+  "title": "Вибухові Кошенята",
+  "names": [],
+  "tags": [
+    "Вибухові кошенята",
+    "НЕАніме",
+    "Exploding kittens"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/rhexplodingkittens"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/34rvlkn"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9540"
+      ]
+    }
+  ]
+}

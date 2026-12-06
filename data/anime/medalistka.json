@@ -1,0 +1,121 @@
+{
+  "id": "medalistka",
+  "title": "Медалістка",
+  "names": [
+    "Медалістка 2",
+    "Medalist"
+  ],
+  "tags": [
+    "Медалістка",
+    "Medalist",
+    "драма",
+    "спорт"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Medalist"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4049"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/5a1terv"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3436"
+      ],
+      "description": "Інорі Юіцка, 11-річна дівчинка, мріє про фігурне катання, але її мати, пам'ятаючи про невдалий досвід старшої доньки, проти. Інорі таємно тренується на ковзанці, поки не зустрічає Цукасу Муто, колишнього фігуриста, який працює помічником тренера. Цукаса, вражений талантом Інорі, вирішує допомогти їй здійснити мрію."
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Медалістка 2"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5190"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lo60klx"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5178"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8088"
+      ]
+    }
+  ]
+}

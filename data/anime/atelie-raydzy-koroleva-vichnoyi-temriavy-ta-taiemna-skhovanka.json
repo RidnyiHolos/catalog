@@ -1,0 +1,59 @@
+{
+  "id": "atelie-raydzy-koroleva-vichnoyi-temriavy-ta-taiemna-skhovanka",
+  "title": "Ательє Райдзи Королева вічної темряви та таємна схованка",
+  "names": [],
+  "tags": [
+    "Ательє Райдзи",
+    "Ryza"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/f3ekcz9"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/atelierRyzaRH"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/atelierRyzaRH/17"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "smile2you",
+          "role": "voice"
+        },
+        {
+          "personId": "ackiybolt",
+          "role": "poster"
+        },
+        {
+          "personId": "ackybolt",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/973",
+        "https://t.me/ridnyiholos/834",
+        "https://t.me/ridnyiholos/781"
+      ]
+    }
+  ]
+}

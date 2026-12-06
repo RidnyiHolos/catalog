@@ -1,0 +1,48 @@
+{
+  "id": "inukami",
+  "title": "Інукамі!",
+  "names": [
+    "Inukami!"
+  ],
+  "tags": [
+    "Інукамі",
+    "Inukami"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Inukami!"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "lihand",
+          "role": "translation"
+        },
+        {
+          "personId": "aiase",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "pan-oleksandr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/104"
+      ]
+    }
+  ]
+}

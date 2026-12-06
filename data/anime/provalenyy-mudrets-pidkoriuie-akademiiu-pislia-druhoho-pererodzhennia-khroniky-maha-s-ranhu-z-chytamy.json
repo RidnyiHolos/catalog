@@ -1,0 +1,88 @@
+{
+  "id": "provalenyy-mudrets-pidkoriuie-akademiiu-pislia-druhoho-pererodzhennia-khroniky-maha-s-ranhu-z-chytamy",
+  "title": "Провалений мудрець підкорює академію після другого переродження: хроніки мага S-рангу з читами",
+  "names": [],
+  "tags": [
+    "Провалений мудрець підкорює академію",
+    "Rakudai Kenja no Gakuin Musou",
+    "фентезі",
+    "пригоди",
+    "екшин"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/8394"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/10343"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zklvrz3"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10736",
+        "https://t.me/ridnyiholos/10730",
+        "https://t.me/ridnyiholos/10329"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10736",
+      "poster": "assets/posters/tg-10736.webp"
+    }
+  ]
+}

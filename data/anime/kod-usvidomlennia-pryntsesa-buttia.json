@@ -1,0 +1,50 @@
+{
+  "id": "kod-usvidomlennia-pryntsesa-buttia",
+  "title": "Код Усвідомлення Принцеса Буття",
+  "names": [],
+  "tags": [
+    "Код Усвідомлення Принцеса Буття",
+    "Code Realize",
+    "Nekomoe kissaten Code Realize Sousei no Himegimi",
+    "Війна",
+    "Романтика",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bmmrzvn"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akomanua",
+          "role": "translation"
+        },
+        {
+          "personId": "artlisa",
+          "role": "voice"
+        },
+        {
+          "personId": "un1qum",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1715"
+      ]
+    }
+  ],
+  "description": "Дія відбувається в альтернативному стімпанковому Лондоні. Події обертаються навколо Карді, яка до початку серіалу жила в покинутому помісті, але раптово її життя різко змінюється і вона опиняється у центрі протистояння між таємничими організаціями та усвідомлює, що є ключовою ланкою до плану терористів, який може змінити увесь світ."
+}

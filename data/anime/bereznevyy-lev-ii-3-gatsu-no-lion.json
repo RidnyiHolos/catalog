@@ -1,0 +1,48 @@
+{
+  "id": "bereznevyy-lev-ii-3-gatsu-no-lion",
+  "title": "Березневий лев II (3-gatsu no Lion )",
+  "names": [],
+  "tags": [
+    "Березневий лев II",
+    "3 gatsu no Lion",
+    "Sangatsu no Lion",
+    "3 gatsu no Lion 2nd Season"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Березневий лев II (3-gatsu no Lion 2nd Season)"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "aspid-135",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "iuta",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/135"
+      ]
+    }
+  ]
+}

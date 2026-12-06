@@ -1,0 +1,70 @@
+{
+  "id": "vershyny-mahiyi-ostannia-nadiia-arystokrata",
+  "title": "Вершини магії — остання надія аристократа",
+  "names": [],
+  "tags": [
+    "Вершини магії остання надія аристократа",
+    "Botsuraku Yotei no Kizoku dakedo",
+    "фентезі",
+    "ісекай",
+    "магія"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4169"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zrlant8"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4093"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "davoust",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "niaboo-chan",
+          "role": "voice"
+        },
+        {
+          "personId": "pavukynia",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5818",
+        "https://t.me/ridnyiholos/3642"
+      ]
+    }
+  ],
+  "description": "Що робити чоловікові, коли його життя раптово змінюється, поки він невинно насолоджується прохолодним напоєм після роботи? І я маю на увазі справжні зміни. Цей чоловік середніх років раптом опиняється в тілі Ліама Гамільтона, юного сина знатного роду, що перебуває на межі краху. Між його шалено відчайдушним батьком і абсолютно байдужими братами єдиною світлою стороною його нової ситуації є те, що Ліам нарешті може спробувати вивчити магію, як він завжди мріяв. Хто ж знав, що його улюблене хобі може знову перевернути його життя з ніг на голову! Чи зможе Ліам опанувати мистецтво магії? І чи буде цього достатньо, щоб врятувати його від тіні, що нависла над його родиною...?"
+}

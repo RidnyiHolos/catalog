@@ -1,0 +1,51 @@
+{
+  "id": "nashe",
+  "title": "Наше",
+  "names": [
+    "Bokura no",
+    "Bokurano"
+  ],
+  "tags": [
+    "Наше",
+    "Bokurano"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Bokura no",
+        "Bokurano"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/14008"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akane",
+          "role": "translation"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12225",
+        "https://t.me/ridnyiholos/2239"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12225",
+      "poster": "assets/posters/tg-12225.webp"
+    }
+  ],
+  "description": "\"Bokurano\" - це похмуре аніме про групу з 15 підлітків, які підписують контракт на управління гігантським роботом на ім'я Зерт. Вони повинні битися з роботами з паралельних всесвітів, щоб захистити свою Землю від знищення."
+}

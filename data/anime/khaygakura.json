@@ -1,0 +1,94 @@
+{
+  "id": "khaygakura",
+  "title": "Хайґакура",
+  "names": [
+    "Haigakura"
+  ],
+  "tags": [
+    "Хайґакура",
+    "Haigakura",
+    "бойовик",
+    "пригоди",
+    "фентезі",
+    "джьосей"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Haigakura"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/10456"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nrrdtz6"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2743"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "maks",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10611",
+        "https://t.me/ridnyiholos/8621",
+        "https://t.me/ridnyiholos/2439"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10611",
+      "poster": "assets/posters/tg-10611.webp"
+    }
+  ],
+  "description": "У світі, що знаходиться майже поряд із нашим, втекли майже усі боги і разом із ними чотири бога, на яких як на стовпах стояв цей світ. І так з’явилися Кашікани – люди які за допомогою ритуалу танцю та співу можуть зловити богів і повернути в свій світ. Серед них займається цією справою хлопець Ічійо, який з власних причин зацікавлений відловити чотирьох богів лиха. Попри бездоганне виконання танцю, вважають, що він не має слуху і є безнадійним, але хто вони такі, щоб оцінити мелодійність вокалу достойну Джорджа Фішера, і здатну відправити в нокаут будь-яке божество…"
+}

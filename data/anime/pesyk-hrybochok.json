@@ -1,0 +1,47 @@
+{
+  "id": "pesyk-hrybochok",
+  "title": "Песик-Грибочок",
+  "names": [
+    "Kinoko Inu"
+  ],
+  "tags": [
+    "Kinoko Inu",
+    "Песик Грибочок",
+    "комедія",
+    "фентезі",
+    "драма",
+    "щоденність"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Kinoko Inu"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2617"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2448",
+        "https://t.me/ridnyiholos/1909"
+      ]
+    }
+  ],
+  "description": "\"Песик-Грибочок\" (Kinoko Inu) — це зворушлива історія про Хотару Юямі, письменника, який переживає втрату своєї улюбленої собаки Ханако. У своєму саду він знаходить незвичайний рожевий гриб, який виявляється милим створінням, схожим на собаку."
+}

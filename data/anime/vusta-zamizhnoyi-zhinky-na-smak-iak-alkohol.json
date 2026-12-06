@@ -1,0 +1,44 @@
+{
+  "id": "vusta-zamizhnoyi-zhinky-na-smak-iak-alkohol",
+  "title": "Вуста заміжньої жінки на смак як алкоголь",
+  "names": [],
+  "tags": [
+    "Вуста заміжньої жінки на смак як алкоголь",
+    "Hitozuma no Kuchibiru wa Kan Chuhai no Aji ga Shite"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [],
+      "credits": [
+        {
+          "personId": "davoust",
+          "role": "translation"
+        },
+        {
+          "personId": "fibi",
+          "role": "voice"
+        },
+        {
+          "personId": "niki",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7389"
+      ]
+    }
+  ]
+}

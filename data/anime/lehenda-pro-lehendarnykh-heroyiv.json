@@ -1,0 +1,83 @@
+{
+  "id": "lehenda-pro-lehendarnykh-heroyiv",
+  "title": "Легенда про легендарних героїв",
+  "names": [],
+  "tags": [
+    "Легенда про легендарних героїв",
+    "Densetsu no Yuusha no Densetsu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/733"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ptpyk4c"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/771"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11667"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11667",
+      "poster": "assets/posters/legendary-heroes.webp"
+    }
+  ]
+}

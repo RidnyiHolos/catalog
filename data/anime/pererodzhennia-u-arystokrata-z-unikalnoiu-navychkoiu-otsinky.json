@@ -1,0 +1,184 @@
+{
+  "id": "pererodzhennia-u-arystokrata-z-unikalnoiu-navychkoiu-otsinky",
+  "title": "Переродження у аристократа з унікальною навичкою оцінки",
+  "names": [
+    "Tensei Kizoku, Kantei Skill de Nariagaru"
+  ],
+  "tags": [
+    "Переродження у аристократа з унікальною навичкою оцінки 3",
+    "Tensei Kizoku Kantei Skill de Nariagaru 3"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tensei Kizoku, Kantei Skill de Nariagaru"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/MorysAnySub/419"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/bdlbbrz"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11736"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12164",
+        "https://t.me/ridnyiholos/11183"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12164",
+      "poster": "assets/posters/tg-12164.webp"
+    },
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tensei Kizoku, Kantei Skill de Nariagaru (3 сезон)",
+        "Переродження у аристократа з унікальною навичкою оцінки 3 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11736"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/bdlbbrz"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/MorysAnySub/403"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12172",
+        "https://t.me/ridnyiholos/11070"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12172",
+      "poster": "assets/posters/tg-12172.webp"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "narechena-oni",
+  "title": "Наречена оні",
+  "names": [],
+  "tags": [
+    "Наречена оні",
+    "Oni no Hanayome",
+    "фентезі",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/83"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mxettl4"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/9707"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10938"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10938",
+      "poster": "assets/posters/tg-10938.webp"
+    }
+  ],
+  "description": "У світі, де аякаші й люди живуть разом, могутні духи інколи обирають собі людських наречених. Юдзу все життя живе в тіні своєї сестри й зазнає зневаги з боку родини, поки одного дня загадковий і надзвичайно вродливий аякаші не називає її своєю дружиною."
+}

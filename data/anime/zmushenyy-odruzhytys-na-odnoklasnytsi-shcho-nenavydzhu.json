@@ -1,0 +1,61 @@
+{
+  "id": "zmushenyy-odruzhytys-na-odnoklasnytsi-shcho-nenavydzhu",
+  "title": "Змушений одружитись на однокласниці, що ненавиджу",
+  "names": [],
+  "tags": [
+    "Змушений одружитись на однокласниці що ненавиджу",
+    "Class no Daikirai na Joshi toKekkon suru Koto ni Natta",
+    "комедія",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4101"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/5bansy0"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4037"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "bgagia",
+          "role": "translation"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3359",
+        "https://t.me/ridnyiholos/3352"
+      ]
+    }
+  ],
+  "description": "Акане та Сайто — однокласники, які терпіти не можуть одне одного. Їхні дідусь з бабусею, які колись були закохані, вирішують одружити онуків, щоб ті здійснили їхню мрію. Акане та Сайто змушені погодитися на цей шлюб, інакше дідусь Сайто віддасть свою компанію собаці. Їхнє спільне життя починається з кумедних непорозумінь та сварок, але поступово вони починають розуміти одне одного."
+}

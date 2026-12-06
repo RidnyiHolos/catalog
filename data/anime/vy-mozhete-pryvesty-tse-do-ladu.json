@@ -1,0 +1,37 @@
+{
+  "id": "vy-mozhete-pryvesty-tse-do-ladu",
+  "title": "Ви можете привести це до ладу?",
+  "names": [],
+  "tags": [
+    "Ви можете привести це до ладу",
+    "Kirei ni Shitemoraemasu ka"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2884"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "trickster",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7971"
+      ]
+    }
+  ]
+}

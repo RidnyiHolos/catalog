@@ -1,0 +1,88 @@
+{
+  "id": "nevlovymyy-samuray",
+  "title": "Невловимий самурай",
+  "names": [],
+  "tags": [
+    "Невловимий самурай 2",
+    "Nige Jouzu no Wakagimi 2",
+    "комедія",
+    "пригоди"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Невловимий самурай, 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/347"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mleyd4o"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/383"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11136"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11136",
+      "poster": "assets/posters/tg-11136.webp"
+    }
+  ],
+  "description": "Продовження історичної пригодницької історії про юного Токіюкі Ходжьо, спадкоємця шьоґунату, який після зради та падіння свого клану змушений тікати від ворогів. Разом із союзниками він продовжує боротьбу за повернення своєї країни, використовуючи не силу, а свій унікальний талант до втечі та виживання."
+}

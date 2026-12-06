@@ -1,0 +1,42 @@
+{
+  "id": "neuvazhna-sviata-ne-mozhe-strymaty-sylu",
+  "title": "Неуважна свята не може стримати силу",
+  "names": [],
+  "tags": [
+    "неуважна свята",
+    "від ненависті до кохання",
+    "фентезі",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/293"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "richka",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10847"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10847",
+      "poster": "assets/posters/tg-10847.webp"
+    }
+  ],
+  "description": "Леді Кароліна, непомітна донька могутнього герцога, завжди вважала себе «білою вороною» серед своєї видатної родини. Її батько — шанований прем'єр-міністр, а старша сестра — геніальна магиня, якій судилося стати наступною Святою їхньої держави."
+}

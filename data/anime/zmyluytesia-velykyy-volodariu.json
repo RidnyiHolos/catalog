@@ -1,0 +1,42 @@
+{
+  "id": "zmyluytesia-velykyy-volodariu",
+  "title": "Змилуйтеся, великий володарю!",
+  "names": [
+    "Da Wang Rao Ming"
+  ],
+  "tags": [
+    "Змилуйтеся великий володарю 3"
+  ],
+  "releases": [
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Da Wang Rao Ming (3 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12383"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11850"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11850",
+      "poster": "assets/posters/tg-11850.webp"
+    }
+  ]
+}

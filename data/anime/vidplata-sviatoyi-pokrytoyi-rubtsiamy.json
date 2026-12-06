@@ -1,0 +1,152 @@
+{
+  "id": "vidplata-sviatoyi-pokrytoyi-rubtsiamy",
+  "title": "Відплата святої, покритої рубцями",
+  "names": [
+    "Kizu darake Seijo yori Houfuku wo Komete"
+  ],
+  "tags": [
+    "Відплата святої покритої рубцями 2",
+    "Kizu darake Seijo yori Houfuku wo Komete 2",
+    "Відплата святої покритої рубцями",
+    "With Vengeance Sincerely Your Broken Saintess"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11888"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6882"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/detzx4f"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11127",
+        "https://t.me/ridnyiholos/5673",
+        "https://t.me/ridnyiholos/5593"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11127",
+      "poster": "assets/posters/tg-11127.webp"
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Kizu darake Seijo yori Houfuku wo Komete (2 сезон)",
+        "Відплата святої, покритої рубцями 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11887"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/ootoxfr"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/37"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6880"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12274"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12274",
+      "poster": "assets/posters/saint-revenge-s2.webp"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "as-diamanta-akt-ii",
+  "title": "Ас Діаманта. Акт II",
+  "names": [
+    "Ас Діаманта. Акт",
+    "Diamond no Ace: Act II"
+  ],
+  "tags": [
+    "Ас Діаманта Акт II 2 частина 2",
+    "Ас Діаманта Акт II",
+    "Ace of Diamond Act II"
+  ],
+  "releases": [
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Ас Діаманта. Акт",
+        "Diamond no Ace: Act II (2 сезон)",
+        "Ас Діаманта. Акт II. 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/557"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12181",
+        "https://t.me/ridnyiholos/9448"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12181",
+      "poster": "assets/posters/tg-12181.webp"
+    },
+    {
+      "id": "season-2-part-2",
+      "title": "Сезон 2, частина 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Diamond no Ace: Act II (2 сезон, Частина 2)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/557"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11283"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11283",
+      "poster": "assets/posters/tg-11283.webp"
+    }
+  ]
+}

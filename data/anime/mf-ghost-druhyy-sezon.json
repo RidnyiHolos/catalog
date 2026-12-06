@@ -1,0 +1,67 @@
+{
+  "id": "mf-ghost-druhyy-sezon",
+  "title": "MF Ghost другий сезон",
+  "names": [],
+  "tags": [
+    "MF Ghost",
+    "MF Ghost 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/3393"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dvdcx2k"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2715"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "diadko-grey",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "hrozova-khmara",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3009",
+        "https://t.me/ridnyiholos/2840",
+        "https://t.me/ridnyiholos/2414"
+      ]
+    }
+  ]
+}

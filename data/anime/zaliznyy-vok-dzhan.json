@@ -1,0 +1,38 @@
+{
+  "id": "zaliznyy-vok-dzhan",
+  "title": "Залізний Вок Джан",
+  "names": [],
+  "tags": [
+    "Залізний Вок Джан",
+    "Iron Wok Jan",
+    "Tetsunabe no Jan",
+    "Мастершеф дітиська",
+    "Майстершеф дітиська"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1645"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10945"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10945",
+      "poster": "assets/posters/tg-10945.webp"
+    }
+  ]
+}

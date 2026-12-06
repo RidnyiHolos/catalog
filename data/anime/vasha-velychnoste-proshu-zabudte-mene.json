@@ -1,0 +1,38 @@
+{
+  "id": "vasha-velychnoste-proshu-zabudte-mene",
+  "title": "Ваша величносте, прошу, забудьте мене",
+  "names": [],
+  "tags": [
+    "Ваша величносте прошу забудьте мене",
+    "Forget That Night Your Majesty",
+    "Heika Watashi wo Wasurete Kudasai"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5473"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "yasumi",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6776"
+      ]
+    }
+  ]
+}

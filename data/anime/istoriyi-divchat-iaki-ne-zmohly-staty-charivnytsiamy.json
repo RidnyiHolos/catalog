@@ -1,0 +1,61 @@
+{
+  "id": "istoriyi-divchat-iaki-ne-zmohly-staty-charivnytsiamy",
+  "title": "Історії дівчат, які не змогли стати чарівницями",
+  "names": [],
+  "tags": [
+    "Mahoutsukai ni Narenakatta Onnanoko no Hanashi",
+    "The Stories of Girls Who Couldn t Be Magicians"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/3762"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/pl2bmz6"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "davoust",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvyn-a",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3054"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "zlovy-mene-na-beysbolnomu-stadioni",
+  "title": "Злови мене на бейсбольному стадіоні!",
+  "names": [],
+  "tags": [
+    "Бейсбол",
+    "Ballpark de Tsukamaete"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7949"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dcptkpr"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7947"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6985",
+        "https://t.me/ridnyiholos/6662",
+        "https://t.me/ridnyiholos/3920"
+      ]
+    }
+  ]
+}

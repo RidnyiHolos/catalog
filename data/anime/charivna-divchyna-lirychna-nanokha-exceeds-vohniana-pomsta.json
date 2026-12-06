@@ -1,0 +1,41 @@
+{
+  "id": "charivna-divchyna-lirychna-nanokha-exceeds-vohniana-pomsta",
+  "title": "Чарівна дівчина Лірична Наноха EXCEEDS: Вогняна помста",
+  "names": [],
+  "tags": [
+    "Чарівна дівчина Лірична Наноха EXCEEDS",
+    "Mahou Shoujo Lyrical Nanoha EXCEEDS",
+    "бойовик"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/488"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10925"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10925",
+      "poster": "assets/posters/tg-10925.webp"
+    }
+  ],
+  "description": "Тридцять років тому раптова поява невідомих інвазивних інопланетних форм життя ледь не призвела до кінця світу."
+}

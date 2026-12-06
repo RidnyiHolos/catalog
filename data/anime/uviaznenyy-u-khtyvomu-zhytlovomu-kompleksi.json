@@ -1,0 +1,78 @@
+{
+  "id": "uviaznenyy-u-khtyvomu-zhytlovomu-kompleksi",
+  "title": "Ув'язнений у хтивому житловому комплексі",
+  "names": [],
+  "tags": [
+    "Увязнезний у хтивому житловому комплексі",
+    "Ingoku Danchi"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/592"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xpaavvs"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/582"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "banshee",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9328",
+        "https://t.me/ridnyiholos/9112"
+      ]
+    }
+  ]
+}

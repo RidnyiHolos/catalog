@@ -1,0 +1,101 @@
+{
+  "id": "ultramen",
+  "title": "Ультрамен",
+  "names": [
+    "Ультрамен 2",
+    "Ultraman 2",
+    "Ultraman"
+  ],
+  "tags": [
+    "Ультрамен",
+    "Ultraman"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Ultraman"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/3c5okel"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/224/606"
+        },
+        {
+          "label": "ТГ · архів",
+          "url": "https://t.me/rhultraman"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "liubystok",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1028",
+        "https://t.me/ridnyiholos/811"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Ультрамен 2",
+        "Ultraman 2"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nnxnld7"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/854/1099"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "liubystok",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1255"
+      ]
+    }
+  ]
+}

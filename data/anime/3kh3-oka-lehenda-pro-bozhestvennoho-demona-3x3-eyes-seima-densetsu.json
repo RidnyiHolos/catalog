@@ -1,0 +1,45 @@
+{
+  "id": "3kh3-oka-lehenda-pro-bozhestvennoho-demona-3x3-eyes-seima-densetsu",
+  "title": "3х3 Ока Легенда про Божественного Демона (3x3 Eyes Seima Densetsu)",
+  "names": [],
+  "tags": [
+    "3х3 Ока",
+    "3х3 Seima Densetsu"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vznfplk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "malnormalulo",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/941"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "diakuiu-za-hru-pannochky-v-faytynhy-ne-hraiut",
+  "title": "Дякую за гру: Панночки в файтинги не грають",
+  "names": [],
+  "tags": [
+    "Дякую за гру Панночки в файтинги не грають",
+    "Tai Ari deshita Ojousama wa Kakutou Game nante Shinai",
+    "комедія",
+    "дівоче кохання"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/972"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vzncxrx"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/998"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11187",
+        "https://t.me/ridnyiholos/9558"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11187",
+      "poster": "assets/posters/tg-11187.webp"
+    }
+  ]
+}

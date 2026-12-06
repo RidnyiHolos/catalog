@@ -1,0 +1,93 @@
+{
+  "id": "otruynyy-shliub",
+  "title": "Отруйний шлюб",
+  "names": [],
+  "tags": [
+    "Отруйний шлюб",
+    "Marriagetoxin"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3652"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xyv1enk"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3643"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10612",
+        "https://t.me/ridnyiholos/9429"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10612",
+      "poster": "assets/posters/tg-10612.webp"
+    }
+  ],
+  "description": "Родина Ґеро — один із наймогутніших кланів Майстрів отрути. Їхній спадкоємець Хікару живе у світі вбивць і не думає про кохання, але заради збереження роду мусить знайти дружину."
+}

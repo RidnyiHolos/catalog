@@ -1,0 +1,42 @@
+{
+  "id": "hertsoh-iakyy-skazav-ia-ne-zbyraiusia-tebe-kokhaty-chomus-teper-mene-obozhniuie",
+  "title": "Герцог, який сказав: “Я не збираюся тебе кохати”, чомусь тепер мене обожнює",
+  "names": [],
+  "tags": [
+    "Герцог який сказав Я не збираюся тебе кохати чомусь тепер мене обожнює",
+    "Kimi wo Aisuru Ki wa Nai to Itta Jiki Koushaku sama ga Nazeka Dekiai shitekimasu",
+    "фентезі",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/122"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "sind-arytiy",
+          "role": "translation"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10982"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10982",
+      "poster": "assets/posters/tg-10982.webp"
+    }
+  ],
+  "description": "Ельза, донька занепалої аристократичної родини, отримує пропозицію шлюбу від Юліуса — впливового шляхтича. «Чому така шляхетна людина хоче одружитися зі мною?» — дивується Ельза."
+}

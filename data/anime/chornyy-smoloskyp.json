@@ -1,0 +1,82 @@
+{
+  "id": "chornyy-smoloskyp",
+  "title": "Чорний смолоскип",
+  "names": [],
+  "tags": [
+    "Чорний смолоскип",
+    "Black Tourch",
+    "Black Torch",
+    "бойовик",
+    "надприродне"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bmda5la"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/460"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/458"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10935"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10935",
+      "poster": "assets/posters/tg-10935.webp"
+    }
+  ]
+}

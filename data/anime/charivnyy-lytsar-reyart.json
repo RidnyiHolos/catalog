@@ -1,0 +1,91 @@
+{
+  "id": "charivnyy-lytsar-reyart",
+  "title": "Чарівний лицар Рейарт",
+  "names": [
+    "Magic Knight Rayearth (2026)"
+  ],
+  "tags": [
+    "Чарівний лицар Рейарт"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Magic Knight Rayearth (2026)",
+        "Magic Knight Rayearth (2026) (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11877"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/fx5pyxc"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11878"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12211"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12211",
+      "poster": "assets/posters/tg-12211.webp"
+    }
+  ]
+}

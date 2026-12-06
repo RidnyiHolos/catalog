@@ -1,0 +1,131 @@
+{
+  "id": "paradox-live",
+  "title": "Paradox Live",
+  "names": [],
+  "tags": [],
+  "releases": [
+    {
+      "id": "other",
+      "title": "Paradox Live",
+      "kind": "other",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/onima_media/8/243"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dmdsaxp"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "almostb",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "nazariy-tsiupka",
+          "role": "translation"
+        },
+        {
+          "personId": "slobozhanec",
+          "role": "translation"
+        },
+        {
+          "personId": "turin-turambar",
+          "role": "translation"
+        },
+        {
+          "personId": "yeskind",
+          "role": "translation"
+        },
+        {
+          "personId": "monmarte",
+          "role": "editing"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hrozova-khmara",
+          "role": "voice"
+        },
+        {
+          "personId": "jules",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "liberty",
+          "role": "voice"
+        },
+        {
+          "personId": "nana-walker",
+          "role": "voice"
+        },
+        {
+          "personId": "nyawka",
+          "role": "voice"
+        },
+        {
+          "personId": "pavloloki",
+          "role": "voice"
+        },
+        {
+          "personId": "shiman",
+          "role": "voice"
+        },
+        {
+          "personId": "slobozhanec",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "valentyn-hlushko",
+          "role": "voice"
+        },
+        {
+          "personId": "veila",
+          "role": "voice"
+        },
+        {
+          "personId": "vicky",
+          "role": "voice"
+        },
+        {
+          "personId": "yeskind",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "veila",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7712",
+        "https://t.me/ridnyiholos/1157",
+        "https://t.me/ridnyiholos/1044",
+        "https://t.me/ridnyiholos/1014",
+        "https://t.me/ridnyiholos/978",
+        "https://t.me/ridnyiholos/966"
+      ]
+    }
+  ]
+}

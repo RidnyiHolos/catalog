@@ -1,0 +1,44 @@
+{
+  "id": "iks-x",
+  "title": "Ікс (X)",
+  "names": [],
+  "tags": [
+    "CLAMP"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yvexso8"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "demo",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "smile2you",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/450"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "pani-kubo-ne-daie-meni-buty-nevydymym",
+  "title": "Пані Кубо не дає мені бути невидимим",
+  "names": [],
+  "tags": [
+    "Пані Кубо не дає мені бути невидимим"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nvyzbrs"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "versailles",
+          "role": "translation"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/695",
+        "https://t.me/ridnyiholos/625",
+        "https://t.me/ridnyiholos/554",
+        "https://t.me/ridnyiholos/381"
+      ]
+    }
+  ]
+}

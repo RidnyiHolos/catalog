@@ -1,0 +1,107 @@
+{
+  "id": "moia-susidka-vampirka",
+  "title": "Моя сусідка — вампірка",
+  "names": [],
+  "tags": [
+    "Моя сусідка вампірка",
+    "Tonari No Kyuuketsuki San",
+    "Моя сусідка",
+    "Tonari no Kyuuketsuki san"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/13706"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sylnkx0"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/13666"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lisovyy-viter",
+          "role": "translation"
+        },
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekrv",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "katen",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvyn-a",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vidma-project",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vaal",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8065",
+        "https://t.me/ridnyiholos/6802",
+        "https://t.me/ridnyiholos/6800",
+        "https://t.me/ridnyiholos/1012"
+      ]
+    }
+  ],
+  "description": "Акарі Амано шукала в лісі маєток вампіра, бо люди кажуть, що там живе молода дівчина, яка не старіє, але вона заблукала. Її рятує молода дівчина Софі, яка виявляється тим самим вампіром, якого вона шукала!"
+}

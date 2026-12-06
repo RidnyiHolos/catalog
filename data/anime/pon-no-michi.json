@@ -1,0 +1,51 @@
+{
+  "id": "pon-no-michi",
+  "title": "Пон Но Мічі",
+  "names": [],
+  "tags": [
+    "Пон но мічі",
+    "Pon No Michi"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/6035"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "trickster",
+          "role": "translation"
+        },
+        {
+          "personId": "fettire",
+          "role": "editing"
+        },
+        {
+          "personId": "fettire",
+          "role": "poster"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4786",
+        "https://t.me/ridnyiholos/4783",
+        "https://t.me/ridnyiholos/4138"
+      ]
+    }
+  ]
+}

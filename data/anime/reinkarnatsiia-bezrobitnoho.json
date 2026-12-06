@@ -1,0 +1,91 @@
+{
+  "id": "reinkarnatsiia-bezrobitnoho",
+  "title": "Реінкарнація безробітного",
+  "names": [],
+  "tags": [
+    "Реінкарнація безробітнього",
+    "Mushoku Tensei III",
+    "реінкарнація безробітнього"
+  ],
+  "releases": [
+    {
+      "id": "season-3",
+      "title": "Сезон 3",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Реінкарнація безробітного 3 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/23"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zalbnxo"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11067",
+        "https://t.me/ridnyiholos/10380"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11067",
+      "poster": "assets/posters/tg-11067.webp"
+    }
+  ]
+}

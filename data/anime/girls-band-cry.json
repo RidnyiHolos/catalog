@@ -1,0 +1,85 @@
+{
+  "id": "girls-band-cry",
+  "title": "Girls Band Cry",
+  "names": [],
+  "tags": [
+    "Girls Band Cry",
+    "музика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1pbbzyd"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1391/1559"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1391/2116"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "age",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "gubr",
+          "role": "translation"
+        },
+        {
+          "personId": "bgagia",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nixie",
+          "role": "voice"
+        },
+        {
+          "personId": "tonton",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "eydzh",
+          "role": "poster"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4828",
+        "https://t.me/ridnyiholos/1847",
+        "https://t.me/ridnyiholos/1688",
+        "https://t.me/ridnyiholos/1404"
+      ]
+    }
+  ],
+  "description": "Головна героїня кидає школу на другому році навчання і прагне вступити до університету, працюючи на самоті в Токіо. Одну дівчину зрадили друзі, і вона не знає, що їй робити. Інша дівчина покинута батьками і намагається вижити в місті, перебиваючись підробітками. Цей світ постійно нас підводить. Ніщо не йде за планом. Але ми хочемо чогось такого, що могло б нам продовжувати подобатися. Ми віримо, що є місце, де ми належимо. Ось чому ми співаємо"
+}

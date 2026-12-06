@@ -1,0 +1,91 @@
+{
+  "id": "sviata-iaka-prykhovuie-svoiu-sutnist",
+  "title": "Свята, яка приховує свою сутність",
+  "names": [
+    "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu"
+  ],
+  "tags": [
+    "Свята яка приховує свою сутність",
+    "Tensei shita Daiseijo wa Seijo de Aru Koto wo Hitakakusu",
+    "екшн",
+    "фентезі",
+    "пригоди"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+        "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11903"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/l4sxynv"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/57"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11904"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12290"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12290",
+      "poster": "assets/posters/seijo-hides-her-identity.webp"
+    }
+  ]
+}

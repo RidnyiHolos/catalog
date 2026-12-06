@@ -1,0 +1,83 @@
+{
+  "id": "dorokhedoro-2",
+  "title": "Дорохедоро 2",
+  "names": [],
+  "tags": [
+    "Дорохедоро",
+    "Dorohedoro"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/2665"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1bzpp4e"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2638"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterd",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8859",
+        "https://t.me/ridnyiholos/8164"
+      ]
+    }
+  ],
+  "description": "Діра все ще потопає в хаосі, а таємниця особистості Каймана стає дедалі заплутанішою. Поки головний герой разом із вірною Нікайдо продовжує полювання на магів, щоб повернути своє справжнє обличчя, конфлікт із родиною Ена переходить на новий рівень."
+}

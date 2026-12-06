@@ -1,0 +1,50 @@
+{
+  "id": "robota-holosom-sohodni-aska-pokazuie-kyou-no-asuka-show",
+  "title": "Робота_Голосом #Сьогодні_Аска_показує #Kyou_no_Asuka_Show",
+  "names": [],
+  "tags": [
+    "Сьогодні Аска показує",
+    "Kyou no Asuka Show",
+    "Комедія",
+    "повсякденність",
+    "еччі",
+    "шьонен",
+    "короткі епізоди."
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ad4dnrc"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akoman-ua",
+          "role": "translation"
+        },
+        {
+          "personId": "artymko",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/198"
+      ]
+    }
+  ]
+}

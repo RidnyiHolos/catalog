@@ -1,0 +1,101 @@
+{
+  "id": "blich-tysiacholitnia-kryvava-viyna-lykho",
+  "title": "Бліч: Тисячолітня кривава війна — Лихо",
+  "names": [],
+  "tags": [
+    "Бліч тисячолітня кривава війна Лихо",
+    "Bleach Sennen Kessen hen Kashin tan",
+    "бойовик",
+    "пригоди",
+    "наприродне"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/193"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/202"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/8ttbzel"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11542",
+        "https://t.me/ridnyiholos/10768",
+        "https://t.me/ridnyiholos/10471"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11542",
+      "poster": "assets/posters/tg-11542.webp"
+    }
+  ],
+  "description": "Фінальна частина арки «Тисячолітня кривава війна», де Ічіґо та його союзники вступають у вирішальну битву проти Яхве, аби врятувати Суспільство душ та весь світ від знищення. На героїв чекають найважчі випробування, розкриття та битви, що визначать долю всього всесвіту «Bleach»."
+}

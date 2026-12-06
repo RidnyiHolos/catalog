@@ -1,0 +1,84 @@
+{
+  "id": "kotiache-zhyttia-miaomiao",
+  "title": "Котяче життя Мяомяо",
+  "names": [],
+  "tags": [
+    "Котяче життя Мяомяо",
+    "Reborn as a cat"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3086"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mleyd4o"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3001"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "sind-arytiy",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "davu",
+          "role": "voice"
+        },
+        {
+          "personId": "khrimova",
+          "role": "voice"
+        },
+        {
+          "personId": "ninja-nya",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-arytiy",
+          "role": "voice"
+        },
+        {
+          "personId": "vidma-project",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11074",
+        "https://t.me/ridnyiholos/6336"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11074",
+      "poster": "assets/posters/tg-11074.webp"
+    }
+  ]
+}

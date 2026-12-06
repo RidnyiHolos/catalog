@@ -1,0 +1,70 @@
+{
+  "id": "mah-kunon-nevydiushchyy-shcho-bachyt",
+  "title": "Маг Кунон: Невидющий що бачить",
+  "names": [],
+  "tags": [
+    "Маг кунон",
+    "Сліпий хлопчик",
+    "Majutsushi Kunon wa Mieteiru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4482"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bm7olke"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4468"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8086"
+      ]
+    }
+  ]
+}

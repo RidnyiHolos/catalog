@@ -1,0 +1,75 @@
+{
+  "id": "masyvni-liubovni-trudnoshchi",
+  "title": "Масивні любовні труднощі",
+  "names": [],
+  "tags": [
+    "Масивні любовні труднощі",
+    "Plus sized Misadventures in Love",
+    "Debu to Love to Ayamach to"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4517"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nzdlxes"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4486"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "kairu",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "sound"
+        },
+        {
+          "personId": "vaal",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6893",
+        "https://t.me/ridnyiholos/5834"
+      ]
+    }
+  ]
+}

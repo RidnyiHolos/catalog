@@ -1,0 +1,76 @@
+{
+  "id": "zavtrashniy-dzho-2",
+  "title": "ЗАВТРАШНІЙ ДЖО 2",
+  "names": [],
+  "tags": [
+    "Ashita no Joe 2",
+    "Tomorrows Joe 2",
+    "Завтрашній Джо 2"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/hajime_reliz/243"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/hajime_reliz/241"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "hajime",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12141"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12141",
+      "poster": "assets/posters/tg-12141.webp"
+    }
+  ]
+}

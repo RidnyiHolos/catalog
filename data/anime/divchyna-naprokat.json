@@ -1,0 +1,161 @@
+{
+  "id": "divchyna-naprokat",
+  "title": "Дівчина напрокат",
+  "names": [
+    "Дівчина напрокат 5",
+    "Дівчина напрокат 4"
+  ],
+  "tags": [
+    "Дівчина напрокат 5",
+    "Rent a Girlfriend",
+    "Крінжа5",
+    "Дівчина напрокат",
+    "Kanojo Okarishimasu",
+    "Дівчина напрокат 4",
+    "Крінжа4",
+    "Дівчина на прокат 4"
+  ],
+  "releases": [
+    {
+      "id": "season-4",
+      "title": "Сезон 4",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Дівчина напрокат 4"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1585"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dpz2d8z"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1569"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5393",
+        "https://t.me/ridnyiholos/4489"
+      ]
+    },
+    {
+      "id": "season-5",
+      "title": "Сезон 5",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Дівчина напрокат 5",
+        "Дівчина напрокат 5 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1636"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/p7oxtvt"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1634"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9446",
+        "https://t.me/ridnyiholos/9373",
+        "https://t.me/ridnyiholos/8767",
+        "https://t.me/ridnyiholos/8375"
+      ]
+    }
+  ]
+}

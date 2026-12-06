@@ -1,0 +1,37 @@
+{
+  "id": "huverner-donky-hertsoha",
+  "title": "Гувернер доньки герцога",
+  "names": [],
+  "tags": [
+    "Гувернер доньки герцога",
+    "Private Tutor to the Dukes Daughter"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/7895"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5484"
+      ]
+    }
+  ]
+}

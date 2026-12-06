@@ -1,0 +1,94 @@
+{
+  "id": "ia-pererodyvsia-hoblinom-pytannia-ie",
+  "title": "Я переродився гобліном, питання є?",
+  "names": [
+    "Tensei Goblin dakedo Shitsumon Aru?"
+  ],
+  "tags": [
+    "Я переродився гобліном питання є",
+    "фентезі",
+    "Tensei Goblin dakedo Shitsumon Aru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Tensei Goblin dakedo Shitsumon Aru?",
+        "Tensei Goblin dakedo Shitsumon Aru? (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/12309"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/tckn4vo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12046"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "yol",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12198",
+        "https://t.me/ridnyiholos/11244"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12198",
+      "poster": "assets/posters/tg-12198.webp"
+    }
+  ]
+}

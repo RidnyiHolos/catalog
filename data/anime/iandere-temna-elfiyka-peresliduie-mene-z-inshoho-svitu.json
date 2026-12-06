@@ -1,0 +1,66 @@
+{
+  "id": "iandere-temna-elfiyka-peresliduie-mene-z-inshoho-svitu",
+  "title": "Яндере темна ельфійка переслідує мене з іншого світу!",
+  "names": [],
+  "tags": [
+    "Яндере темна ельфійка переслідує мене з іншого світу",
+    "Chotto Dake Ai ga Omoi Dark Elf ga Isekai Kara Oikakete Kita"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6023"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bfynab3"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5994"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4363",
+        "https://t.me/ridnyiholos/4362"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": "misiia-simyi-yodzakura",
+  "title": "Місія сім’ї Йодзакура",
+  "names": [
+    "Yozakura-san Chi no Daisakusen  Part",
+    "Yozakura-san Chi no Daisakusen",
+    "Mission Yozakura Family"
+  ],
+  "tags": [
+    "Місія сімї Йодзакура 2 частина 2",
+    "Місія Сімї Йодзакура",
+    "Mission Yozakura Family",
+    "комедія",
+    "бойовик"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Mission Yozakura Family"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1388"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xoaae8v"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1388/2700"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "age",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "poster"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1962",
+        "https://t.me/ridnyiholos/1941",
+        "https://t.me/ridnyiholos/1403"
+      ],
+      "description": "Старшокласник Тайю Асано залишився без спілкування відтоді, як його сім'я загинула в автокатастрофі. Єдина людина, з якою він може нормально спілкуватися, - це його подруга дитинства, Муцумі Йодзакура. (а далі побачите в серії бо спойлери)"
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Місія сім’ї Йодзакура, 2 сезон"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/719"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bn6nrxz"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/717"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "ninjanya",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9546"
+      ]
+    },
+    {
+      "id": "season-2-part-2",
+      "title": "Сезон 2, частина 2",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Місія сім’ї Йодзакура (частина 2)",
+        "Yozakura-san Chi no Daisakusen 2nd Season Part (2 сезон)",
+        "Yozakura-san Chi no Daisakusen (2 сезон, 2 частина)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11918"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11917"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/rs9f4nn"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12276",
+        "https://t.me/ridnyiholos/12171"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12276",
+      "poster": "assets/posters/yozakura-family-s2.webp"
+    }
+  ]
+}

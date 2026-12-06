@@ -1,0 +1,43 @@
+{
+  "id": "narenare-vbolivaiemo-za-tebe",
+  "title": "Наренаре Вболіваємо за тебе!",
+  "names": [],
+  "tags": [
+    "Narenare",
+    "Спорт",
+    "Щоденність"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2118"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "dzhek-riden",
+          "role": "translation"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "editing"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1881"
+      ]
+    }
+  ],
+  "description": "Шестеро старшокласниць з різними захопленнями, здібностями та характерами. Кожна зі своїми турботами, вони бігають, кричать, мріють... Коли їх об'єднує чисте бажання підтримати, їхні вигуки знаходять відгук у серцях усіх причетних. Підтримка цих шести старшокласниць з Ґунми може просто трохи змінити світ?"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "diadko-oderzhymyy-mylymy-rechamy",
+  "title": "Дядько одержимий милими речами",
+  "names": [
+    "Ojisan wa Kawaii Mono ga Osuki"
+  ],
+  "tags": [
+    "Дядько одержимий милими речами",
+    "Ojisan wa Kawaii Mono ga Osuki",
+    "комедія"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Ojisan wa Kawaii Mono ga Osuki."
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12054"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "richka",
+          "role": "translation"
+        },
+        {
+          "personId": "toraackerman",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12284",
+        "https://t.me/ridnyiholos/12149",
+        "https://t.me/ridnyiholos/11644",
+        "https://t.me/ridnyiholos/11178"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12284",
+      "poster": "assets/posters/tg-12284.webp"
+    }
+  ]
+}

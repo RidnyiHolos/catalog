@@ -1,0 +1,79 @@
+{
+  "id": "heroy-bez-klasu-komu-vzahali-potribni-vminnia",
+  "title": "Герой без класу: кому взагалі потрібні вміння?!",
+  "names": [],
+  "tags": [
+    "Герой без сексу як проігнорити всіх дівчат щоб стати найсильнішим",
+    "Хлопчик у штанях",
+    "Герой без класу",
+    "Mushoku no Eiyuu Betsu ni Skill nanka Ira Nakattan Daga"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5733"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/z0sdmsa"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5714"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akhrimova-11074",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6640"
+      ]
+    }
+  ]
+}

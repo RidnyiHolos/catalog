@@ -1,0 +1,80 @@
+{
+  "id": "kamuyi-stoyit-pozadu",
+  "title": "Камуї, стоїть позаду",
+  "names": [],
+  "tags": [
+    "Ейдж стоїть позаду",
+    "Камуї стоїть позаду",
+    "Ushiro no Shoumen Kamui san",
+    "комедія",
+    "надприродне",
+    "еротика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/395"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/p2crbdr"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/391"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11139"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11139",
+      "poster": "assets/posters/tg-11139.webp"
+    }
+  ],
+  "description": "Шідзука — звичайна старшокласниця, яка має здатність бачити привидів. Через свою особливість, через яку до неї постійно тягнуться духи, вона працює асистенткою у відомого екстрасенса Камуї."
+}

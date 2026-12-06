@@ -1,0 +1,83 @@
+{
+  "id": "nindzhia-ta-vbyvtsia-zhyvut-razom",
+  "title": "Нінджя та вбивця живуть разом",
+  "names": [],
+  "tags": [
+    "Нінджя та вбивця",
+    "Ninja to Koroshiya no Futarigurashi"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/e9nvrt4"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5105"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5069"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "fettire",
+          "role": "translation"
+        },
+        {
+          "personId": "andrekriv",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "makasin",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "overlordd",
+          "role": "sound"
+        },
+        {
+          "personId": "twilight-overlordd",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5637",
+        "https://t.me/ridnyiholos/4324",
+        "https://t.me/ridnyiholos/4038"
+      ]
+    }
+  ]
+}

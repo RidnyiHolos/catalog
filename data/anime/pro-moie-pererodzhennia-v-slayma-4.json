@@ -1,0 +1,112 @@
+{
+  "id": "pro-moie-pererodzhennia-v-slayma-4",
+  "title": "Про моє переродження в слайма 4",
+  "names": [],
+  "tags": [
+    "Про моє переродження в слайма",
+    "Tensei Shitara Suraimu Datta Ken"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/1803"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/1793"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mleyd4o"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "madmax",
+          "role": "translation"
+        },
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11071",
+        "https://t.me/ridnyiholos/10606",
+        "https://t.me/ridnyiholos/10465",
+        "https://t.me/ridnyiholos/10350",
+        "https://t.me/ridnyiholos/9525",
+        "https://t.me/ridnyiholos/9450"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11071",
+      "poster": "assets/posters/tg-11071.webp"
+    }
+  ]
+}

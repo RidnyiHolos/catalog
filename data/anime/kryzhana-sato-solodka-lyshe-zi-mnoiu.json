@@ -1,0 +1,90 @@
+{
+  "id": "kryzhana-sato-solodka-lyshe-zi-mnoiu",
+  "title": "Крижана Сато солодка лише зі мною",
+  "names": [
+    "Shiotaiou no Satou-san ga Ore ni dake Amai"
+  ],
+  "tags": [
+    "Крижана Сато тепла лише зі мною",
+    "комедія",
+    "романтика",
+    "Shiotaiou no Satousan ga Ore ni dake Amai"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Shiotaiou no Satou-san ga Ore ni dake Amai"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/12310"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/vbzaavd"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/9"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12047"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12253",
+        "https://t.me/ridnyiholos/12190"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12253",
+      "poster": "assets/posters/icy-sato.webp"
+    }
+  ]
+}

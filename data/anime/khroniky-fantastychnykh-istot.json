@@ -1,0 +1,76 @@
+{
+  "id": "khroniky-fantastychnykh-istot",
+  "title": "Хроніки фантастичних істот",
+  "names": [],
+  "tags": [
+    "Хроніки фантастичних істот",
+    "Sword of the Demon Hunter",
+    "Kijin Gentosho"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7771"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sbmfdvd"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7769"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia-tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5776",
+        "https://t.me/ridnyiholos/3612"
+      ]
+    }
+  ],
+  "description": "В епоху Едо в гірському селі Кадоно жила дівчина-священнослужителька на ім'я Іцукіхіме. Джінта, юнак, який є опікуном дівчини, незважаючи на те, що він чужинець, зустрічає в лісі, куди він пішов, щоб перемогти його, таємничого демона, який говорить про далеке майбутнє. Від Едо до епохи Хейсей, ця величезна японська фентезійна серія розповідає про людину-демона, яка подорожує в часі, постійно ставлячи під сумнів сенс володіння мечем."
+}

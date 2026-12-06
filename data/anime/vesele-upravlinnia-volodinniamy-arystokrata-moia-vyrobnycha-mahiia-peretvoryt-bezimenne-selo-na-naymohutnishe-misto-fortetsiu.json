@@ -1,0 +1,86 @@
+{
+  "id": "vesele-upravlinnia-volodinniamy-arystokrata-moia-vyrobnycha-mahiia-peretvoryt-bezimenne-selo-na-naymohutnishe-misto-fortetsiu",
+  "title": "Веселе управління володіннями аристократа: моя виробнича магія перетворить безіменне село на наймогутніше місто-фортецю",
+  "names": [],
+  "tags": [
+    "Веселе управління володіннями",
+    "Okiraku Ryoushu no Tanoshii Ryouchi Bouei Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/3802"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/9np6dar"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/13949"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "patelnia",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "nia-boo",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "sind-aritiy",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "vidma-project",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8188",
+        "https://t.me/ridnyiholos/8004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "soratnyky-namahalysia-mene-vbyty-ale-zavdiaky-darunku-neobmezhenoyi-gachi-ia-otrymav-druziv-rivnia-9999-i-prahnu-vsim-pomstytysia",
+  "title": "Соратники намагалися мене вбити, але завдяки дарунку необмеженої ґачі я отримав друзів рівня 9999 і прагну всім помститися!",
+  "names": [],
+  "tags": [
+    "Хлопчик лудоман",
+    "Необмежена ґача",
+    "Mugen Gacha"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/10669"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/n4mftkl"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/10642"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzel",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6699",
+        "https://t.me/ridnyiholos/6691",
+        "https://t.me/ridnyiholos/5879",
+        "https://t.me/ridnyiholos/5615"
+      ]
+    }
+  ]
+}

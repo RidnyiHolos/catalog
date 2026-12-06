@@ -1,0 +1,50 @@
+{
+  "id": "video-divchynka-ay",
+  "title": "Відео Дівчинка Ай",
+  "names": [],
+  "tags": [
+    "Відео Дівчинка Ай",
+    "Video Girl Ai"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/1384"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/5fmpo4n"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "dzhek-riden",
+          "role": "translation"
+        },
+        {
+          "personId": "ton-ton",
+          "role": "voice"
+        },
+        {
+          "personId": "vaitov",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1995"
+      ]
+    }
+  ],
+  "description": "Після нищівної відмови Юта Мотеучі з розбитим серцем повертається додому. Дорогою йому на очі потрапляє тьмяно освітлений відеомагазин, і він купує касету з \"відео-дівчиною\", що має полегшити серце самотнього чоловіка. Однак, коли він намагається ввімкнути касету на своєму зламаному відеомагнітофоні, красива дівчина вистрибує з телевізора і приземляється на його ліжко"
+}

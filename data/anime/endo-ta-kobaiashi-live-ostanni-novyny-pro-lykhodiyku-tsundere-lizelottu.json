@@ -1,0 +1,90 @@
+{
+  "id": "endo-ta-kobaiashi-live-ostanni-novyny-pro-lykhodiyku-tsundere-lizelottu",
+  "title": "Ендо та Кобаяші Live! Останні новини про лиходійку Цундере Лізелотту",
+  "names": [
+    "Tsunlise"
+  ],
+  "tags": [
+    "Ендо та Кобаяші Live",
+    "Лізелотта",
+    "Цундере",
+    "Tsunlise",
+    "Endo and Kobayashi Live",
+    "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou kun to Kaisetsu no Kobayashi san"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Tsunlise"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tvvvenc"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/100/698"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "age",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "astrolev",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "redhotmama",
+          "role": "voice"
+        },
+        {
+          "personId": "smile2you",
+          "role": "voice"
+        },
+        {
+          "personId": "subrik",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1064",
+        "https://t.me/ridnyiholos/497"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "vbyvaiuchy-slaymiv-300-rokiv-ia-dosiahla-maksymalnoho-rivnia-2",
+  "title": "Вбиваючи слаймів 300 років, я досягла максимального рівня 2",
+  "names": [],
+  "tags": [
+    "Вбиваючи слаймів 300 років 2",
+    "Slime Taoshite 300 nen Shiranai Uchi ni Level MAX ni Nattemashita"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5230"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cd4ptye"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5192"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "optimist",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/4378"
+      ]
+    }
+  ]
+}

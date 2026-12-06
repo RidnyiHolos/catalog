@@ -1,0 +1,102 @@
+{
+  "id": "kolektor-pozychena-mahiia-stiahuietsia-z-vidsotkamy",
+  "title": "Колектор: позичена магія стягується з відсотками",
+  "names": [
+    "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
+  ],
+  "tags": [
+    "Колектор позичена магія стягується з відсотками",
+    "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
+    "екшн",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+        "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11913"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/csnxdto"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/62"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11914"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12295"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12295",
+      "poster": "assets/posters/tg-12295.webp"
+    }
+  ]
+}

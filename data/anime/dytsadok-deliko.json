@@ -1,0 +1,73 @@
+{
+  "id": "dytsadok-deliko",
+  "title": "Дитсадок Деліко",
+  "names": [
+    "Delicos Nursery"
+  ],
+  "tags": [
+    "Дитсадок Деліко",
+    "Delicos Nursery",
+    "Delicos Nursery MVI"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Delicos Nursery"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/2869"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/t0l5nen"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2549/3594"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "translation"
+        },
+        {
+          "personId": "tenebris",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2424",
+        "https://t.me/ridnyiholos/2286",
+        "https://t.me/ridnyiholos/1888"
+      ]
+    }
+  ],
+  "description": "Далі Деліко – аристократ із престижної родини Деліко та елітний член Ради Кривавого Пакту, який має багатообіцяюче майбутнє."
+}

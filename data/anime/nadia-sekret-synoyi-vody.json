@@ -1,0 +1,82 @@
+{
+  "id": "nadia-sekret-synoyi-vody",
+  "title": "Надя: Секрет Синьої Води",
+  "names": [],
+  "tags": [
+    "Nadia The Secret of Blue Water",
+    "Fushigi no Umi no Nadia",
+    "Комедія",
+    "Пригоди",
+    "Романтика",
+    "Фантастика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zsfmdyo"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7039"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7037"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "shtrudelok",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "diadko-grey",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmariale",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/3049"
+      ]
+    }
+  ],
+  "description": "У 1889 році, під час Всесвітньої виставки в Парижі, юний винахідник Жан зустрічає Надю, загадкову дівчину з цирку, яка володіє дивовижним блакитним каменем. Разом вони опиняються втягнутими у вир неймовірних пригод, тікаючи від таємничої організації, яка полює за каменем Наді."
+}

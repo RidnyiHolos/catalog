@@ -1,0 +1,98 @@
+{
+  "id": "sy-vis-zvuk-heroyiv",
+  "title": "Си-Віс: Звук героїв",
+  "names": [
+    "SI-VIS: The Sound of Heroes"
+  ],
+  "tags": [
+    "СиВіс Звук героїв",
+    "SI VIS The Sound of Heroes",
+    "Мухичні підлітки",
+    "Музичні підлітки"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "SI-VIS: The Sound of Heroes"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6333"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/a9kxnpf"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6198"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "vaal",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "golderen",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "serafima",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "sound"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12224",
+        "https://t.me/ridnyiholos/8244"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12224",
+      "poster": "assets/posters/tg-12224.webp"
+    }
+  ]
+}

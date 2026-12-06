@@ -1,0 +1,45 @@
+{
+  "id": "nadliudyna-starshyy-inspektor-chodzho",
+  "title": "Надлюдина! Старший інспектор Чоджьо",
+  "names": [
+    "Choujun! Choujou-senpai"
+  ],
+  "tags": [
+    "Надлюдина Старший інспектор Чоджьо",
+    "Choujun Choujousenpai",
+    "комедія"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Choujun! Choujou-senpai"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12048"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12192",
+        "https://t.me/ridnyiholos/11554"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12192",
+      "poster": "assets/posters/tg-12192.webp"
+    }
+  ]
+}

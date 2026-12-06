@@ -1,0 +1,93 @@
+{
+  "id": "z-inshoho-boku",
+  "title": "З іншого боку",
+  "names": [
+    "Kanata kara"
+  ],
+  "tags": [
+    "З іншого боку",
+    "Kanata kara",
+    "фентезі",
+    "пригоди",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Kanata kara",
+        "Kanata kara (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11924"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11923"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/a9kffka"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "mary",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "yan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12291",
+        "https://t.me/ridnyiholos/12167"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12291",
+      "poster": "assets/posters/kanata-kara.webp"
+    }
+  ],
+  "description": "Норіко Татікі давно мріє про прекрасний фантастичний світ, який друзі вважають лише плодом її уяви. Одного дня вона опиняється в загадковому лісі, де зустрічає мечника Ізарка Кіа Тарджа, який рятує її від чудовиська."
+}

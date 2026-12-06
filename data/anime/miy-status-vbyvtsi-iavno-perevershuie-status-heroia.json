@@ -1,0 +1,83 @@
+{
+  "id": "miy-status-vbyvtsi-iavno-perevershuie-status-heroia",
+  "title": "Мій статус вбивці явно перевершує статус героя",
+  "names": [],
+  "tags": [
+    "Мій статус вбивці явно перевершує статус героя",
+    "Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no da ga",
+    "Мій статус вбивці явно перевершує статус вбивці"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4876"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kp93cve"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4859"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6745"
+      ]
+    }
+  ],
+  "description": "Ода Акіра — такий хлопець, про присутність якого люди часто забувають. Та його непомітність виявляється у пригоді, коли весь клас переноситься до фентезійного світу, і він без зайвих зусиль приймає нову роль — мовчазного асасина. Підозріло високі стартові характеристики та надто багато невідповідностей змушують Акіру відчувати: щось тут не так. Але копирсатися в королівських таємницях — справа небезпечна, і, розкривши зловісну змову, він наживає собі могутнього ворога — самого короля, який переніс його сюди! Чи зможе Акіра за допомогою ельфійської медіумки Амелії віднайти силу, щоб усе виправити та здійснити свою помсту?"
+}

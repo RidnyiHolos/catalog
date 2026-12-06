@@ -1,0 +1,60 @@
+{
+  "id": "kod-gias-buntivnyy-lelush",
+  "title": "Код Ґіас - Бунтівний Лелуш",
+  "names": [
+    "Code Geass - Hangyaku no Lelouch"
+  ],
+  "tags": [
+    "Код Ґіас",
+    "Code Giass"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Code Geass - Hangyaku no Lelouch"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "rosava-107",
+          "role": "translation"
+        },
+        {
+          "personId": "aiase",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "iuta",
+          "role": "voice"
+        },
+        {
+          "personId": "kotiavr",
+          "role": "voice"
+        },
+        {
+          "personId": "mylusia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "pan-oleksandr",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/107"
+      ]
+    }
+  ]
+}

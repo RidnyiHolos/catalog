@@ -1,0 +1,83 @@
+{
+  "id": "klevates-korol-mahichnykh-zviriv-dytia-ta-heroy-trup",
+  "title": "Клеватес: король магічних звірів, дитя та герой-труп",
+  "names": [],
+  "tags": [
+    "Клеватес",
+    "Clevatess",
+    "Клеватесс"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6754"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ofv2drp"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6752"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/5415"
+      ]
+    }
+  ],
+  "description": "Алісія, яка з дитинства мріяла стати героїнею, обрана королем однією з тринадцяти героїв. Озброєні легендарним мечем, герої вирушають, аби здолати Володаря Демонів Клеватесса. Однак їхня необачність спричиняє жахливу кризу, що може знищити все людство на континенті Едзея. Тепер єдина надія світу – це дитина, довірена Володарю Демонів."
+}

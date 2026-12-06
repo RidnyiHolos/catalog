@@ -1,0 +1,80 @@
+{
+  "id": "ia-zustrichaiusia-z-temnoiu-zaklynachkoiu",
+  "title": "Я зустрічаюся з темною заклиначкою",
+  "names": [
+    "Dark Summoner to Dekiteiru"
+  ],
+  "tags": [
+    "Я зустрічаюся з темною заклиначкою",
+    "Dark Summoner to Dekiteiru"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Dark Summoner to Dekiteiru",
+        "Dark Summoner to Dekiteiru (1 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11927"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/sczkbrl"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/60"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11928"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12293"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12293",
+      "poster": "assets/posters/dark-summoner.webp"
+    }
+  ]
+}

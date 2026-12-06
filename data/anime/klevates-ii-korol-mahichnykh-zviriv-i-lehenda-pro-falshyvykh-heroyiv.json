@@ -1,0 +1,86 @@
+{
+  "id": "klevates-ii-korol-mahichnykh-zviriv-i-lehenda-pro-falshyvykh-heroyiv",
+  "title": "Клеватес ІІ: Король магічних звірів і легенда про фальшивих героїв",
+  "names": [],
+  "tags": [
+    "Клеватес 2",
+    "Clevatess 2",
+    "фентезі"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/790"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/o4xacko"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/735"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "morys",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalattte",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11112",
+        "https://t.me/ridnyiholos/11104"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11112",
+      "poster": "assets/posters/tg-11112.webp"
+    }
+  ],
+  "description": "Продовження темного фентезі про Короля магічних звірів Клеватесса, який разом із Алісією та дитиною Луном намагається врятувати світ, що стоїть на межі знищення. У другому сезоні героям доведеться зіткнутися з новими ворогами, таємницями й «фальшивими героями», чиї дії можуть стати ще небезпечнішими за самих чудовиськ."
+}

@@ -1,0 +1,84 @@
+{
+  "id": "farmahiia",
+  "title": "Фармагія",
+  "names": [
+    "Farmagia"
+  ],
+  "tags": [
+    "Фармагія",
+    "Робота ГолосомMVO",
+    "Farmagia",
+    "фентезі",
+    "бойовик"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Farmagia"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/4260"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/oytblmv"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4203"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        },
+        {
+          "personId": "patelnia",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6138",
+        "https://t.me/ridnyiholos/4232",
+        "https://t.me/ridnyiholos/3421",
+        "https://t.me/ridnyiholos/3313"
+      ]
+    }
+  ],
+  "description": "У світі, де магія та монстри — реальність, юний Тен мріє стати найкращим Фармагом — тим, хто вирощує монстрів та керує ними. Він прагне долучитися до елітного загону Орасьйон Сейс та захищати рідний континент Авріон. Але шлях до мрії тернистий: Тен має навчитися співпрацювати з іншими, опанувати свою магічну силу та подолати безліч небезпек, включаючи вторгнення ворожого легіону та загадкову загрозу з боку могутнього мага."
+}

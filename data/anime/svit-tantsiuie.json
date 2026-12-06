@@ -1,0 +1,80 @@
+{
+  "id": "svit-tantsiuie",
+  "title": "Світ танцює",
+  "names": [],
+  "tags": [
+    "Світ танцює",
+    "World Is Dancing",
+    "драма"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zrpvpsk"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/167"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/164"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "bananalatte",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10984"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/10984",
+      "poster": "assets/posters/tg-10984.webp"
+    }
+  ]
+}

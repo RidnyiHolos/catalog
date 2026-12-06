@@ -1,0 +1,40 @@
+{
+  "id": "khoch-ia-y-boiazka-panianka-ale-prystala-na-pari-khytroho-narechenoho",
+  "title": "Хоч я й боязка панянка, але пристала на парі хитрого нареченого",
+  "names": [
+    "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
+  ],
+  "tags": [
+    "Хоч я й боязка панянка але пристала на парі хитрого нареченого",
+    "Yowaki Max Reijou nanoni Ratsuwan Konyakushasama no Kake ni Notte Shimatta",
+    "романтика"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
+      ],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/12052"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "sind-arytiy",
+          "role": "translation"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12189"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/12189",
+      "poster": "assets/posters/tg-12189.webp"
+    }
+  ]
+}

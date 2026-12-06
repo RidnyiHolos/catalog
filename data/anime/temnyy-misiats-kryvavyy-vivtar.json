@@ -1,0 +1,41 @@
+{
+  "id": "temnyy-misiats-kryvavyy-vivtar",
+  "title": "Темний Місяць: Кривавий вівтар",
+  "names": [],
+  "tags": [
+    "Темний Місяць Кривавий вівтар",
+    "Dark Moon The Blood Altar",
+    "фентезі",
+    "вампірське",
+    "зворотній гарем"
+  ],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4861"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "tenebris",
+          "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7992"
+      ]
+    }
+  ],
+  "description": "З дитинства Суха ховає свої надлюдські здібності, щоб її не прийняли за вампіра. Після звинувачень у смерті друга вона вступає до нічної академії Децеліс, де нібито не можуть навчатися надприродні істоти."
+}
