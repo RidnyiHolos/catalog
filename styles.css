@@ -545,6 +545,10 @@ select:focus-visible {
   transition: transform .5s cubic-bezier(.2, .75, .25, 1);
 }
 
+.poster-with-wordmark .poster-image {
+  object-position: center bottom;
+}
+
 .anime-card > a:hover .poster-image {
   transform: scale(1.045);
 }

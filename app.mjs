@@ -74,17 +74,17 @@ function groupBy(items, keyFor) {
   return groups;
 }
 
-function poster(ref, title, brand, loading = 'lazy') {
+function poster({ poster: ref, brand, posterHasWordmark }, title, loading = 'lazy') {
   const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
   const image = ref ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async">` : '';
-  const mark = ref && brand === 'robota-holosom' && data.teamMark ?
+  const mark = ref && brand === 'robota-holosom' && !posterHasWordmark && data.teamMark ?
     `<img class="legacy-mark" src="./${escape(data.teamMark)}" alt="Рідний Голос" loading="${loading}">` : '';
-  return `<div class="poster poster-tone-${theme}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}${mark}</div>`;
+  return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}${mark}</div>`;
 }
 
 function cover(anime) {
   return anime.releases.find(release => anime.poster && release.poster === anime.poster) ??
-    (anime.poster ? { poster: anime.poster } : anime.releases.find(release => release.poster)) ?? {};
+    (anime.poster ? anime : anime.releases.find(release => release.poster)) ?? {};
 }
 
 function releaseHeading(release) {
@@ -105,7 +105,7 @@ function animeCard(anime, release, work = false) {
   const info = work ? releaseHeading(release) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
-    ${poster(featured.poster, anime.title, featured.brand)}
+    ${poster(featured, anime.title)}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
@@ -259,7 +259,7 @@ function renderRelease(anime, release, active) {
   return `<article class="release release-tile" id="release-${release.id}" tabindex="-1"${active ? ' data-active="true"' : ''}>
     <div class="release-head"><div><h3>${escape(label)}</h3>
     ${name ? `<p class="release-name">${escape(name)}</p>` : ''}</div><a class="release-permalink" href="${animeHref(anime, release)}" aria-label="Посилання на ${escape([label, name].filter(Boolean).join(' · '))}">${icon('link')}</a></div>
-    ${release.poster && release.poster !== cover(anime).poster ? `<div class="release-cover">${poster(release.poster, release.title, release.brand)}</div>` : ''}
+    ${release.poster && release.poster !== cover(anime).poster ? `<div class="release-cover">${poster(release, release.title)}</div>` : ''}
     ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}
     ${release.credits.length ? `<dl class="credit-list">${creditGroups(release.credits)}</dl>` : ''}
   </article>`;
@@ -285,7 +285,7 @@ function renderAnime(anime, active) {
   const featured = cover(anime);
   main.innerHTML = `<section class="detail"><div class="shell">
     ${crumbs('Каталог', anime.title)}
-    <div class="detail-intro"><div class="detail-cover">${poster(featured.poster, anime.title, featured.brand, 'eager')}</div>
+    <div class="detail-intro"><div class="detail-cover">${poster(featured, anime.title, 'eager')}</div>
     <div class="detail-copy"><h1>${escape(anime.title)}</h1>
     ${anime.originalTitle ? `<p class="alternate-names" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
     ${descriptions(anime)}

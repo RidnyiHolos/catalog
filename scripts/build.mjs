@@ -156,6 +156,8 @@ for (const item of anime) {
     animeRedirects.add(redirect);
   }
   await asset(item.poster, 'posters', item.id);
+  assert(item.posterHasWordmark === undefined || (item.poster && typeof item.posterHasWordmark === 'boolean'),
+    `${item.id}: posterHasWordmark requires a poster`);
   assert(Array.isArray(item.releases) && item.releases.length, `${item.id}: requires a release`);
   const releaseIds = new Set();
   for (const release of item.releases) {
@@ -166,6 +168,8 @@ for (const item of anime) {
     assert(['season', 'movie', 'ova', 'special', 'other'].includes(release.kind), `${owner}: invalid kind`);
     assert(['ridnyi-holos', 'robota-holosom'].includes(release.brand), `${owner}: invalid brand`);
     await asset(release.poster, 'posters', owner);
+    assert(release.posterHasWordmark === undefined || (release.poster && typeof release.posterHasWordmark === 'boolean'),
+      `${owner}: posterHasWordmark requires a poster`);
     assert(Array.isArray(release.credits), `${owner}: expected a list of credits`);
     const credits = new Set();
     for (const { personId, role } of release.credits) {
