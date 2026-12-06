@@ -24,6 +24,9 @@
       "title": "Фільм 1. Світанок мандрівки",
       "kind": "movie",
       "brand": "robota-holosom",
+      "poster": "assets/posters/archive-tg-10146.webp",
+      "posterSource": "https://t.me/ridnyiholos/10146",
+      "posterHasWordmark": true,
       "names": [
         "Made in Abyss: Світанок мандрівки"
       ],

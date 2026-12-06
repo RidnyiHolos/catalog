@@ -167,6 +167,7 @@ for (const item of anime) {
     `${item.id}: posterHasWordmark requires a poster`);
   assert(Array.isArray(item.releases) && item.releases.length, `${item.id}: requires a release`);
   const releaseIds = new Set();
+  const moviePosters = new Set();
   for (const release of item.releases) {
     const owner = `${item.id}/${release.id}`;
     assert(idPattern.test(release.id) && !releaseIds.has(release.id), `${owner}: invalid or duplicate release id`);
@@ -175,6 +176,10 @@ for (const item of anime) {
     assert(['season', 'movie', 'ova', 'special', 'other'].includes(release.kind), `${owner}: invalid kind`);
     assert(['ridnyi-holos', 'robota-holosom'].includes(release.brand), `${owner}: invalid brand`);
     await asset(release.poster, 'posters', owner);
+    if (release.kind === 'movie' && release.poster) {
+      assert(!moviePosters.has(release.poster), `${owner}: poster is already used for another film in this title`);
+      moviePosters.add(release.poster);
+    }
     assert(release.posterHasWordmark === undefined || (release.poster && typeof release.posterHasWordmark === 'boolean'),
       `${owner}: posterHasWordmark requires a poster`);
     assert(Array.isArray(release.credits), `${owner}: expected a list of credits`);

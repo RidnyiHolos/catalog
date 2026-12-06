@@ -12,6 +12,9 @@
       "title": "Космічна принцеса Каґуя!",
       "kind": "movie",
       "brand": "robota-holosom",
+      "poster": "assets/posters/archive-tg-7130.webp",
+      "posterSource": "https://t.me/ridnyiholos/7130",
+      "posterHasWordmark": true,
       "names": [],
       "links": [
         {

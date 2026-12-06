@@ -107,11 +107,12 @@ function releaseHeading(release) {
 }
 
 function animeCard(anime, release, work = false) {
-  const featured = work && release?.poster ? release : cover(anime);
+  const isMovie = release?.kind === 'movie';
+  const featured = isMovie || (work && release?.poster) ? release : cover(anime);
   const info = work ? releaseHeading(release) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
-    ${poster(featured, anime.title)}
+    ${poster(featured, isMovie ? release.title : anime.title)}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
@@ -265,7 +266,7 @@ function renderRelease(anime, release, active) {
   return `<article class="release release-tile" id="release-${release.id}" tabindex="-1"${active ? ' data-active="true"' : ''}>
     <div class="release-head"><div><h3>${escape(label)}</h3>
     ${name ? `<p class="release-name">${escape(name)}</p>` : ''}</div><a class="release-permalink" href="${animeHref(anime, release)}" aria-label="Посилання на ${escape([label, name].filter(Boolean).join(' · '))}">${icon('link')}</a></div>
-    ${release.poster && release.poster !== cover(anime).poster ? `<div class="release-cover">${poster(release, release.title)}</div>` : ''}
+    ${release.kind === 'movie' || (release.poster && release.poster !== cover(anime).poster) ? `<div class="release-cover${release.kind === 'movie' ? ' film-cover' : ''}">${poster(release, release.title)}</div>` : ''}
     ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}
     ${release.credits.length ? `<dl class="credit-list">${creditGroups(release.credits)}</dl>` : ''}
   </article>`;
@@ -288,10 +289,11 @@ function descriptions(anime) {
 }
 
 function renderAnime(anime, active) {
-  const featured = cover(anime);
+  const movie = anime.releases.find(release => release.kind === 'movie' && release.id === active);
+  const featured = movie ?? cover(anime);
   main.innerHTML = `<section class="detail"><div class="shell">
     ${crumbs('Каталог', anime.title)}
-    <div class="detail-intro"><div class="detail-cover">${poster(featured, anime.title, 'eager')}</div>
+    <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, 'eager')}</div>
     <div class="detail-copy"><h1>${escape(anime.title)}</h1>
     ${anime.originalTitle ? `<p class="alternate-names" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
     ${descriptions(anime)}

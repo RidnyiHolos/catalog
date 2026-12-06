@@ -997,6 +997,10 @@ select:focus-visible {
   box-shadow: none;
 }
 
+.film-cover {
+  width: min(100%, 176px);
+}
+
 .work-role + .work-role {
   margin-top: 2.5rem;
 }

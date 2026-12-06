@@ -85,10 +85,13 @@
     },
     {
       "id": "movie",
-      "title": "Доля/Дивна підробка",
+      "title": "Доля/Дивна підробка: Світанковий шепіт",
       "kind": "movie",
       "brand": "robota-holosom",
-      "names": [],
+      "poster": "assets/posters/archive-fate-whispers-of-dawn.webp",
+      "posterSource": "https://www.aniplex.co.jp/lineup/strangefake_wod/",
+      "posterHasWordmark": true,
+      "names": ["Fate/strange Fake -Whispers of Dawn-"],
       "links": [
         {
           "label": "ТГ · озвучення",
