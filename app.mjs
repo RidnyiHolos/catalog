@@ -83,8 +83,14 @@ function poster({ poster: ref, brand, posterHasWordmark }, title, loading = 'laz
 }
 
 function cover(anime) {
-  return anime.releases.find(release => anime.poster && release.poster === anime.poster) ??
-    (anime.poster ? anime : anime.releases.find(release => release.poster)) ?? {};
+  const published = anime.releases.filter(release => release.poster);
+  const seasons = published.flatMap(release => {
+    const match = /^season-(\d+)(?:-part-(\d+))?$/u.exec(release.id);
+    return release.kind === 'season' && match ? [{ release, season: Number(match[1]), part: Number(match[2] ?? 0) }] : [];
+  });
+  seasons.sort((a, b) => b.season - a.season || b.part - a.part);
+  return seasons[0]?.release ?? published.find(release => release.poster === anime.poster) ??
+    (anime.poster ? anime : published[published.length - 1]) ?? {};
 }
 
 function releaseHeading(release) {
@@ -101,7 +107,7 @@ function releaseHeading(release) {
 }
 
 function animeCard(anime, release, work = false) {
-  const featured = release?.poster ? release : cover(anime);
+  const featured = work && release?.poster ? release : cover(anime);
   const info = work ? releaseHeading(release) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
