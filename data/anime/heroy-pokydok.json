@@ -89,7 +89,10 @@
         "https://t.me/ridnyiholos/9463",
         "https://t.me/ridnyiholos/9421",
         "https://t.me/ridnyiholos/7438"
-      ]
+      ],
+      "poster": "assets/posters/archive-tg-9463.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/9463"
     }
   ]
 }
