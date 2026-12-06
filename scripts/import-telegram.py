@@ -325,6 +325,8 @@ def run(args):
                 'id': allocate_id(anime_key, preferred, anime_ids, post['id']), 'title': primary,
                 'names': [], 'tags': [], 'releases': {},
             }
+            if custom and override.get('originalTitle'):
+                anime['originalTitle'] = override['originalTitle']
         release = anime['releases'].get(release_id)
         if release is None:
             release = anime['releases'][release_id] = {
@@ -421,7 +423,7 @@ def run(args):
         anime['names'] = unique(anime['names'])[:22]
         anime['tags'] = unique(anime['tags'])[:20]
         anime['releases'] = sorted(anime['releases'].values(), key=lambda release: (
-            {'season': 0, 'movie': 1, 'ova': 2, 'other': 3}[release['kind']],
+            {'season': 0, 'movie': 1, 'ova': 2, 'special': 3, 'other': 4}[release['kind']],
             tuple(int(value) for value in re.findall(r'\d+', release['id'])), release['id']))
         for release in anime['releases']:
             release['names'] = unique(release['names'])[:22]

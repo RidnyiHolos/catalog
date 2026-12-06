@@ -1,7 +1,9 @@
 {
   "id": "udar-monstra-perezavantazhennia-deadverse",
-  "title": "Удар монстра Перезавантаження Deadverse",
-  "names": [],
+  "title": "Удар монстра: Перезавантаження світу мертвих",
+  "names": [
+    "Удар монстра Перезавантаження Deadverse"
+  ],
   "tags": [
     "Удар монстра Перезавантаження Deadverse",
     "Monste Strike Deadverse Reloaded"
@@ -73,5 +75,6 @@
         "https://t.me/ridnyiholos/7440"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Monster Strike: Deadverse Reloaded"
 }

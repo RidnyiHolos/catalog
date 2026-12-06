@@ -4,7 +4,8 @@
   "names": [],
   "tags": [
     "Повтор Цілителя",
-    "Kaifuku Jutsushi no Yarinaoshi"
+    "Kaifuku Jutsushi no Yarinaoshi",
+    "Правильний спосіб використання магії зцілення"
   ],
   "releases": [
     {
@@ -25,6 +26,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/6zyk6cd"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/2mptmp0"
         }
       ],
       "credits": [
@@ -75,14 +80,28 @@
         {
           "personId": "vortex",
           "role": "poster"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/11113",
-        "https://t.me/ridnyiholos/9358"
+        "https://t.me/ridnyiholos/9358",
+        "https://t.me/ridnyiholos/11971"
       ],
       "posterSource": "https://t.me/ridnyiholos/11113",
-      "poster": "assets/posters/tg-11113.webp"
+      "poster": "assets/posters/tg-11113.webp",
+      "posterAlternates": [
+        {
+          "poster": "assets/posters/tg-11971.webp",
+          "posterSource": "https://t.me/ridnyiholos/11971"
+        }
+      ]
     }
+  ],
+  "redirects": [
+    "povtor-tsilytelia-redo-of-healer"
   ]
 }

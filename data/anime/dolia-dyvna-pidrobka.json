@@ -4,7 +4,11 @@
   "names": [],
   "tags": [
     "Доля Дивна підробка",
-    "Fate strange Fake"
+    "Fate strange Fake",
+    "Rekishi",
+    "Rekish",
+    "бойовик",
+    "фентезі"
   ],
   "releases": [
     {
@@ -25,6 +29,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/RH_MediaLib/14157"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/3729"
         }
       ],
       "credits": [
@@ -67,11 +75,16 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/8021",
-        "https://t.me/ridnyiholos/8003"
+        "https://t.me/ridnyiholos/8003",
+        "https://t.me/ridnyiholos/2363"
       ]
     },
     {
@@ -132,5 +145,9 @@
         "https://t.me/ridnyiholos/6921"
       ]
     }
+  ],
+  "originalTitle": "Fate/strange Fake",
+  "redirects": [
+    "rh-mvo-dolia-dyvna-falshyvka-fate-strange-fake"
   ]
 }

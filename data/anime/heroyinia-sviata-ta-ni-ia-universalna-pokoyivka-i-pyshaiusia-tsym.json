@@ -1,7 +1,9 @@
 {
   "id": "heroyinia-sviata-ta-ni-ia-universalna-pokoyivka-i-pyshaiusia-tsym",
   "title": "Героїня? Свята? Та ні, я — універсальна покоївка (і пишаюся цим)!",
-  "names": [],
+  "names": [
+    "Універсальна покоївка"
+  ],
   "tags": [
     "Універсальна покоївка",
     "ісекайнутапокоївка",
@@ -26,6 +28,14 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/324"
+        },
+        {
+          "label": "ТГ · озвучення · архів",
+          "url": "https://t.me/RH_MediaLib/20450"
+        },
+        {
+          "label": "FEX · архів",
+          "url": "https://fex.net/uk/s/xff1vyc"
         }
       ],
       "credits": [
@@ -75,11 +85,16 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/10716"
+        "https://t.me/ridnyiholos/10716",
+        "https://t.me/ridnyiholos/9703"
       ],
       "posterSource": "https://t.me/ridnyiholos/10716",
       "poster": "assets/posters/tg-10716.webp"
     }
   ],
-  "description": "«Я стану найкращою покоївкою у світі!» — вигукує дівчина на ім’я Мелоді, розмахуючи чорно-білою спідницею. Колись вона була японкою, а тепер після переродження живе в королівстві Теолас і працює покоївкою в бідній графській родині."
+  "description": "«Я стану найкращою покоївкою у світі!» — вигукує дівчина на ім’я Мелоді, розмахуючи чорно-білою спідницею. Колись вона була японкою, а тепер після переродження живе в королівстві Теолас і працює покоївкою в бідній графській родині.",
+  "originalTitle": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+  "redirects": [
+    "universalna-pokoyivka"
+  ]
 }

@@ -1,7 +1,9 @@
 {
   "id": "robota-holosom-sohodni-aska-pokazuie-kyou-no-asuka-show",
-  "title": "Робота_Голосом #Сьогодні_Аска_показує #Kyou_no_Asuka_Show",
-  "names": [],
+  "title": "Сьогодні Аска показує",
+  "names": [
+    "Робота_Голосом #Сьогодні_Аска_показує #Kyou_no_Asuka_Show"
+  ],
   "tags": [
     "Сьогодні Аска показує",
     "Kyou no Asuka Show",
@@ -46,5 +48,6 @@
         "https://t.me/ridnyiholos/198"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Kyou no Asuka Show"
 }

@@ -1,7 +1,8 @@
 {
   "id": "pevnyy-taiemnychyy-zahin-item",
-  "title": "Певний таємничий загін ITEM",
+  "title": "Певний таємничий загін «Айтем»",
   "names": [
+    "Певний таємничий загін ITEM",
     "Toaru Anbu no Item"
   ],
   "tags": [
@@ -90,5 +91,6 @@
       "posterSource": "https://t.me/ridnyiholos/12272",
       "poster": "assets/posters/item.webp"
     }
-  ]
+  ],
+  "originalTitle": "Toaru Anbu no Item"
 }

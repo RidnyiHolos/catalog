@@ -1,7 +1,9 @@
 {
   "id": "paradox-live",
-  "title": "Paradox Live",
-  "names": [],
+  "title": "Парадокс Лайв",
+  "names": [
+    "Paradox Live"
+  ],
   "tags": [],
   "releases": [
     {
@@ -127,5 +129,6 @@
         "https://t.me/ridnyiholos/966"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Paradox Live"
 }

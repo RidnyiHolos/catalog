@@ -1,7 +1,9 @@
 {
   "id": "bullet-bullet",
-  "title": "Bullet/Bullet",
-  "names": [],
+  "title": "Буллет/Буллет",
+  "names": [
+    "Bullet/Bullet"
+  ],
   "tags": [
     "Хлопчик за кермом",
     "Bullet Bullet"
@@ -94,5 +96,6 @@
         "https://t.me/ridnyiholos/4597"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Bullet/Bullet"
 }

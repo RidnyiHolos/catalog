@@ -25,6 +25,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/51"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/k9ydxsm"
         }
       ],
       "credits": [
@@ -93,10 +97,21 @@
         "https://t.me/ridnyiholos/11118",
         "https://t.me/ridnyiholos/10949",
         "https://t.me/ridnyiholos/10318",
-        "https://t.me/ridnyiholos/9136"
+        "https://t.me/ridnyiholos/9136",
+        "https://t.me/ridnyiholos/11948"
       ],
       "posterSource": "https://t.me/ridnyiholos/11118",
-      "poster": "assets/posters/tg-11118.webp"
+      "poster": "assets/posters/tg-11118.webp",
+      "posterAlternates": [
+        {
+          "poster": "assets/posters/tg-11948.webp",
+          "posterSource": "https://t.me/ridnyiholos/11948"
+        }
+      ]
     }
+  ],
+  "originalTitle": "Kuroneko to Majo no Kyoushitsu",
+  "redirects": [
+    "klas-chornoho-kota-ta-vidmy-kuroneko-to-majo-no-kyoushitsu"
   ]
 }

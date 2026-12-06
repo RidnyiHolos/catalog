@@ -56,6 +56,73 @@
       "sources": [
         "https://t.me/ridnyiholos/4780"
       ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/7152"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yeeme3t"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "dream",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "marrythenight",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10389"
+      ]
     }
-  ]
+  ],
+  "originalTitle": "Kyoukai Senki",
+  "redirects": [
+    "liniia-zitknennia-2"
+  ],
+  "releaseRedirects": {
+    "liniia-zitknennia-2": {
+      "season-1": "season-2"
+    }
+  }
 }

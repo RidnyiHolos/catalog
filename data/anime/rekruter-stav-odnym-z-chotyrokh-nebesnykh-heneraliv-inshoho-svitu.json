@@ -4,7 +4,12 @@
   "names": [],
   "tags": [
     "Рекрутер став одним з чотирьох",
-    "Salaryman ga Isekai ni Ittara Shitenno ni Natta Hanashi"
+    "Salaryman ga Isekai ni Ittara Shitenno ni Natta Hanashi",
+    "Sarariman ga Isekai ni Ittara Shitenno ni Natta Hanashi",
+    "фентезі",
+    "пригоди",
+    "комедія",
+    "ісекай"
   ],
   "releases": [
     {
@@ -21,6 +26,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/l3koez3"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4001"
         }
       ],
       "credits": [
@@ -39,11 +48,20 @@
         {
           "personId": "patelnia",
           "role": "voice"
+        },
+        {
+          "personId": "optimist",
+          "role": "poster"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/3308"
+        "https://t.me/ridnyiholos/3308",
+        "https://t.me/ridnyiholos/3303"
       ]
     }
-  ]
+  ],
+  "redirects": [
+    "rh-sub-rekruter-stav-odnym-z-chotyrokh-nebesnykh-heneraliv-inshoho-svitu"
+  ],
+  "description": "Денносуке Учімура, звичайний офісний працівник, раптово опиняється в іншому світі, де Король Демонів пропонує йому стати одним з чотирьох найкращих генералів своєї армії."
 }

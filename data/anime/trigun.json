@@ -1,7 +1,9 @@
 {
   "id": "trigun",
-  "title": "Trigun",
-  "names": [],
+  "title": "Тріґан",
+  "names": [
+    "Trigun"
+  ],
   "tags": [
     "Тріґан",
     "Trigun"
@@ -33,5 +35,6 @@
         "https://t.me/ridnyiholos/565"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Trigun"
 }

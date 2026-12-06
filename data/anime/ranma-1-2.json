@@ -73,6 +73,73 @@
       "description": "Ранма Саотоме та Акане Тендо з доджьо Тендо заручені одне з одним своїми батьками. Але Ранма стикається з унікальною проблемою..."
     },
     {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/rhranma"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dxof71v"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/rhranma"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/6705",
+        "https://t.me/ridnyiholos/6704"
+      ]
+    },
+    {
       "id": "season-3",
       "title": "Сезон 3",
       "kind": "season",
@@ -148,5 +215,14 @@
       "posterSource": "https://t.me/ridnyiholos/12271",
       "poster": "assets/posters/tg-12271.webp"
     }
-  ]
+  ],
+  "originalTitle": "Ranma ½",
+  "redirects": [
+    "ranma-1-2-ranma-1-2-2"
+  ],
+  "releaseRedirects": {
+    "ranma-1-2-ranma-1-2-2": {
+      "season-1": "season-2"
+    }
+  }
 }

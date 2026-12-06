@@ -25,6 +25,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/RH_MediaLib/1329/2469"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/1329/1377"
         }
       ],
       "credits": [
@@ -74,8 +78,12 @@
         "https://t.me/ridnyiholos/1865",
         "https://t.me/ridnyiholos/1855",
         "https://t.me/ridnyiholos/1578",
-        "https://t.me/ridnyiholos/1518"
+        "https://t.me/ridnyiholos/1518",
+        "https://t.me/ridnyiholos/1399"
       ]
     }
+  ],
+  "redirects": [
+    "rh-vovchytsia-ta-prianoshchi-kupets-zustrichaie-mudru-vovchytsiu"
   ]
 }

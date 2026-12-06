@@ -29,6 +29,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6668"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/4005"
         }
       ],
       "credits": [
@@ -50,8 +54,12 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/3477"
+        "https://t.me/ridnyiholos/3477",
+        "https://t.me/ridnyiholos/3473"
       ]
     }
+  ],
+  "redirects": [
+    "rh-sub-ameku-likarka-detektyv"
   ]
 }

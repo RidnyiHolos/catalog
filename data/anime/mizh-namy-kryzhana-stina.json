@@ -75,11 +75,20 @@
       "kind": "season",
       "brand": "ridnyi-holos",
       "names": [
-        "Між нами крижана стіна, 2 сезон"
+        "Між нами крижана стіна, 2 сезон",
+        "Між нами крижана стіна, 2 сезон/ Koori no Jouheki 2"
       ],
       "links": [
         {
           "label": "ТГ · озвучення",
+          "url": "https://t.me/TheRampartsOfIceRh"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mbpz9bo"
+        },
+        {
+          "label": "ТГ · субтитри",
           "url": "https://t.me/TheRampartsOfIceRh"
         }
       ],
@@ -127,13 +136,32 @@
         {
           "personId": "vortex",
           "role": "poster"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/11124"
+        "https://t.me/ridnyiholos/11124",
+        "https://t.me/ridnyiholos/12230"
       ],
       "posterSource": "https://t.me/ridnyiholos/11124",
-      "poster": "assets/posters/tg-11124.webp"
+      "poster": "assets/posters/tg-11124.webp",
+      "posterAlternates": [
+        {
+          "poster": "assets/posters/tg-12230.webp",
+          "posterSource": "https://t.me/ridnyiholos/12230"
+        }
+      ]
     }
-  ]
+  ],
+  "redirects": [
+    "mizh-namy-kryzhana-stina-koori-no-jouheki-2"
+  ],
+  "originalTitle": "Koori no Jouheki"
 }

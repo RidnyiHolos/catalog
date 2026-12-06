@@ -5,7 +5,8 @@
     "Chitose-kun wa Ramune Bin no Naka"
   ],
   "tags": [
-    "Чітосе у пляшці рамуне 2"
+    "Чітосе у пляшці рамуне 2",
+    "Чітосе у пляшці рамуне"
   ],
   "releases": [
     {
@@ -15,7 +16,8 @@
       "brand": "ridnyi-holos",
       "names": [
         "Чітосе у пляшці рамуне. Частина 2",
-        "Chitose-kun wa Ramune Bin no Naka Part 2"
+        "Chitose-kun wa Ramune Bin no Naka Part 2",
+        "Чітосе у пляшці рамуне/Chitose-kun wa Ramune Bin no Naka Частина 2"
       ],
       "links": [
         {
@@ -82,10 +84,21 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12247"
+        "https://t.me/ridnyiholos/12247",
+        "https://t.me/ridnyiholos/11223"
       ],
       "posterSource": "https://t.me/ridnyiholos/12247",
-      "poster": "assets/posters/tg-12247.webp"
+      "poster": "assets/posters/tg-12247.webp",
+      "posterAlternates": [
+        {
+          "poster": "assets/posters/tg-11223.webp",
+          "posterSource": "https://t.me/ridnyiholos/11223"
+        }
+      ]
     }
+  ],
+  "originalTitle": "Chitose-kun wa Ramune Bin no Naka",
+  "redirects": [
+    "chitose-u-pliashtsi-ramune-chitose-kun-wa-ramune-bin-no-naka"
   ]
 }

@@ -5,7 +5,8 @@
   "tags": [
     "Реінкарнація безробітнього",
     "Mushoku Tensei III",
-    "реінкарнація безробітнього"
+    "реінкарнація безробітнього",
+    "Mushoku Tensei"
   ],
   "releases": [
     {
@@ -14,7 +15,8 @@
       "kind": "season",
       "brand": "ridnyi-holos",
       "names": [
-        "Реінкарнація безробітного 3 сезон"
+        "Реінкарнація безробітного 3 сезон",
+        "Реінкарнація безробітнього. 3 сезон"
       ],
       "links": [
         {
@@ -24,6 +26,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/zalbnxo"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/92"
         }
       ],
       "credits": [
@@ -78,14 +84,28 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "vortex",
+          "role": "poster"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/11067",
-        "https://t.me/ridnyiholos/10380"
+        "https://t.me/ridnyiholos/10380",
+        "https://t.me/ridnyiholos/10947"
       ],
       "posterSource": "https://t.me/ridnyiholos/11067",
-      "poster": "assets/posters/tg-11067.webp"
+      "poster": "assets/posters/tg-11067.webp",
+      "posterAlternates": [
+        {
+          "poster": "assets/posters/tg-10947.webp",
+          "posterSource": "https://t.me/ridnyiholos/10947"
+        }
+      ]
     }
+  ],
+  "redirects": [
+    "reinkarnatsiia-bezrobitnoho-10947"
   ]
 }

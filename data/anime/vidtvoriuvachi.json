@@ -5,7 +5,9 @@
     "Re:Creators"
   ],
   "tags": [
-    "Відтворювачі"
+    "Відтворювачі",
+    "re creators",
+    "відтворювачі"
   ],
   "releases": [
     {
@@ -28,6 +30,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/14375"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/alyx1nt"
         }
       ],
       "credits": [
@@ -78,13 +84,66 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "ora79",
+          "role": "translation"
+        },
+        {
+          "personId": "age",
+          "role": "voice"
+        },
+        {
+          "personId": "artymko-385",
+          "role": "voice"
+        },
+        {
+          "personId": "astrolev",
+          "role": "voice"
+        },
+        {
+          "personId": "bgagia",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "smile2you",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "cj-baho",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "poster"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12183"
+        "https://t.me/ridnyiholos/12183",
+        "https://t.me/ridnyiholos/419",
+        "https://t.me/ridnyiholos/385"
       ],
       "posterSource": "https://t.me/ridnyiholos/12183",
       "poster": "assets/posters/tg-12183.webp"
     }
+  ],
+  "redirects": [
+    "vidtvoriuvachi-re-creators"
   ]
 }

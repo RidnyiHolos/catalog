@@ -1,7 +1,8 @@
 {
   "id": "made-in-abyss",
-  "title": "Made in Abyss",
+  "title": "Створений у Безодні",
   "names": [
+    "Made in Abyss",
     "Made in Abyss: Блукаючі сутінки",
     "Made in Abyss: Світанок мандрівки",
     "Мейд ін Абісс",
@@ -154,5 +155,6 @@
       "posterSource": "https://t.me/ridnyiholos/12113",
       "poster": "assets/posters/tg-12113.webp"
     }
-  ]
+  ],
+  "originalTitle": "Made in Abyss"
 }

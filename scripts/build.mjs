@@ -17,6 +17,8 @@ const labels = { telegram: 'Telegram', youtube: 'YouTube', tiktok: 'TikTok', twi
   patreon: 'Patreon', kofi: 'Ko-fi', boosty: 'Boosty', linkedin: 'LinkedIn', reddit: 'Reddit' };
 const usedIcons = new Map();
 const usedAssets = new Set();
+const cyrillic = /\p{Script=Cyrillic}/u;
+const originalScript = /[\p{Script=Latin}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}\p{Script=Hangul}]/u;
 
 async function records(folder) {
   const directory = join(root, 'data', folder);
@@ -44,6 +46,44 @@ function nonempty(value) {
 
 function strings(value) {
   return Array.isArray(value) && value.every(nonempty);
+}
+
+function originalName(value) {
+  return originalScript.test(value) && !cyrillic.test(value);
+}
+
+function originalTagKey(tag) {
+  return tag.toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+
+function originalFromTags(item, tagCounts) {
+  const tag = item.tags.find(value => {
+    const key = originalTagKey(value);
+    return originalName(value) && key.length >= 3 && tagCounts.get(key) === 1 &&
+      !/^(?:anime|anitube|fex|hajime|mvo|dvo|dub|sub|tba|trailer|pv|ai ?remaster|web ?rip|bd ?rip|web ?dl|\d+p)$/iu.test(key);
+  });
+  return tag?.replace(/\s+/gu, ' ').trim();
+}
+
+function fillDisplayTitles(anime) {
+  const sourceTitle = anime.title;
+  anime.title = sourceTitle.replace(/^(?:\[)?(?:РГ|RH)\s+(?:MVO|DVO|SUB|DUB)\s*\]\s*/iu, '');
+  const candidates = [
+    /^(.*?)\s*\(([^()]+)\)$/u.exec(anime.title)?.slice(1),
+    /^(.+?)\s*\/\s*([^/]+)$/u.exec(anime.title)?.slice(1),
+  ].filter(Boolean);
+  for (const divided of candidates) {
+    const ukrainian = divided.find(title => cyrillic.test(title) && (!originalScript.test(title) || /\b[IVX]+$/u.test(title)));
+    const alternate = divided.find(originalName);
+    if (!ukrainian || !alternate) continue;
+    anime.title = ukrainian.replace(/[\s,–—-]+$/u, '');
+    anime.names = [...new Set([...divided.map(title => title.trim()), sourceTitle, ...anime.names])]
+      .filter(title => title !== anime.title);
+    anime.originalTitle ??= alternate.trim();
+    break;
+  }
+  anime.originalTitle ??= [...anime.names, ...anime.releases.flatMap(release => release.names ?? [])]
+    .find(title => originalName(title) && title.toLowerCase() !== anime.title.toLowerCase());
 }
 
 function isPublicUrl(value) {
@@ -86,6 +126,9 @@ function displayOrder(anime) {
 
 const [anime, people] = await Promise.all([records('anime'), records('people')]);
 const peopleIds = new Set(people.map(person => person.id));
+const animeIds = new Set(anime.map(item => item.id));
+const animeRedirects = new Set();
+const tagCounts = new Map();
 
 for (const person of people) {
   const owner = `profile ${person.id}`;
@@ -106,6 +149,12 @@ for (const item of anime) {
   item.names ??= [];
   item.tags ??= [];
   assert(nonempty(item.title) && strings(item.names) && strings(item.tags), `${item.id}: invalid title, names or tags`);
+  assert(item.originalTitle === undefined || nonempty(item.originalTitle), `${item.id}: invalid original title`);
+  assert(strings(item.redirects ?? []), `${item.id}: invalid redirects`);
+  for (const redirect of item.redirects ?? []) {
+    assert(idPattern.test(redirect) && !animeIds.has(redirect) && !animeRedirects.has(redirect), `${item.id}: conflicting redirect ${redirect}`);
+    animeRedirects.add(redirect);
+  }
   await asset(item.poster, 'posters', item.id);
   assert(Array.isArray(item.releases) && item.releases.length, `${item.id}: requires a release`);
   const releaseIds = new Set();
@@ -114,7 +163,7 @@ for (const item of anime) {
     assert(idPattern.test(release.id) && !releaseIds.has(release.id), `${owner}: invalid or duplicate release id`);
     releaseIds.add(release.id);
     assert(nonempty(release.title) && strings(release.names ?? []), `${owner}: invalid release title or names`);
-    assert(['season', 'movie', 'ova', 'other'].includes(release.kind), `${owner}: invalid kind`);
+    assert(['season', 'movie', 'ova', 'special', 'other'].includes(release.kind), `${owner}: invalid kind`);
     assert(['ridnyi-holos', 'robota-holosom'].includes(release.brand), `${owner}: invalid brand`);
     await asset(release.poster, 'posters', owner);
     assert(Array.isArray(release.credits), `${owner}: expected a list of credits`);
@@ -129,7 +178,18 @@ for (const item of anime) {
     assert((release.sources ?? []).every(isPublicUrl), `${owner}: invalid source URL`);
     if (release.posterSource) assert(isPublicUrl(release.posterSource), `${owner}: invalid poster source`);
   }
+  for (const [alias, redirects] of Object.entries(item.releaseRedirects ?? {})) {
+    assert(item.redirects?.includes(alias), `${item.id}: release redirect references unknown alias ${alias}`);
+    for (const [from, to] of Object.entries(redirects)) {
+      assert(idPattern.test(from) && releaseIds.has(to), `${item.id}: invalid release redirect ${from} to ${to}`);
+    }
+  }
+  fillDisplayTitles(item);
+  for (const key of new Set(item.tags.map(originalTagKey))) {
+    tagCounts.set(key, (tagCounts.get(key) ?? 0) + 1);
+  }
 }
+for (const item of anime) item.originalTitle ??= originalFromTags(item, tagCounts);
 
 const teamMarkPath = 'assets/posters/team-mark.webp';
 const teamMark = await lstat(join(root, teamMarkPath)).catch(error => {
@@ -140,7 +200,7 @@ if (teamMark) await asset(teamMarkPath, 'posters', 'team mark');
 
 const collator = new Intl.Collator('uk', { numeric: true });
 anime.sort((a, b) => displayOrder(b) - displayOrder(a) || collator.compare(a.title, b.title));
-const catalog = { anime, people, ...(teamMark ? { teamMark: teamMarkPath } : {}) };
+const catalog = { anime, people, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
 
 assert(dirname(output) === root && basename(output) === 'dist', 'unexpected build directory');
 const existing = await lstat(output).catch(error => {
@@ -163,11 +223,9 @@ await Promise.all([...usedAssets].map(async name => {
   await mkdir(dirname(target), { recursive: true });
   await cp(join(root, name), target);
 }));
-const sprite = [...usedIcons].sort().map(([id, path]) => `<symbol id="${id}" viewBox="0 0 24 24"><path fill="currentColor" d="${path}"/></symbol>`).join('');
 await Promise.all([
   ...[versionedHtml, css, versionedApp, search].map((content, index) => writeFile(join(output, frontEnd[index]), content)),
   writeFile(join(output, 'data', 'catalog.json'), JSON.stringify(catalog)),
-  writeFile(join(output, 'assets', 'brands.svg'), `<svg xmlns="http://www.w3.org/2000/svg">${sprite}</svg>\n`),
   writeFile(join(output, '.nojekyll'), ''),
 ]);
 console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів і ${people.length} профілів.`);

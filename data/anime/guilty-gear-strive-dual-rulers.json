@@ -1,7 +1,9 @@
 {
   "id": "guilty-gear-strive-dual-rulers",
-  "title": "Guilty Gear: Strive - Dual Rulers",
-  "names": [],
+  "title": "Ґілті Ґір: Страйв — Дуал Рулерс",
+  "names": [
+    "Guilty Gear: Strive - Dual Rulers"
+  ],
   "tags": [
     "Ґілті Ґір",
     "Guilty Gear Strive Dual Rulers"
@@ -61,5 +63,6 @@
         "https://t.me/ridnyiholos/4077"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Guilty Gear: Strive - Dual Rulers"
 }

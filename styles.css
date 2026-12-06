@@ -326,8 +326,9 @@ select:focus-visible {
   color: #fff;
   font-size: clamp(2.75rem, 6.2vw, 6.25rem);
   font-weight: 880;
-  letter-spacing: -.075em;
-  line-height: .91;
+  letter-spacing: -.035em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
 }
 
 .hero-description {
@@ -482,8 +483,8 @@ select:focus-visible {
   color: var(--plum);
   font-size: clamp(1.7rem, 3vw, 2.5rem);
   font-weight: 850;
-  letter-spacing: -.06em;
-  line-height: 1;
+  letter-spacing: -.025em;
+  line-height: 1.14;
 }
 
 .section-heading p {
@@ -570,14 +571,15 @@ select:focus-visible {
   width: 100%;
   height: 100%;
   place-items: end start;
-  padding: 1.25rem;
+  padding: clamp(.8rem, 3vw, 1.25rem);
   background: radial-gradient(circle at 75% 18%, rgba(246, 207, 112, .9) 0 8%, transparent 8.5%), linear-gradient(135deg, #c5b9ef 0%, #6746ae 48%, #291451 100%);
   color: white;
-  font-size: 2.6rem;
-  font-weight: 900;
-  letter-spacing: -.12em;
-  line-height: .8;
+  font-size: clamp(1.2rem, 3.4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: .015em;
+  line-height: 1.08;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
 }
 
 .poster-placeholder::after {
@@ -634,13 +636,14 @@ select:focus-visible {
   content: "·";
 }
 
-.card-body h3 {
+.card-title {
   margin: 0;
   color: var(--plum);
   font-size: 1.06rem;
   font-weight: 800;
-  letter-spacing: -.025em;
-  line-height: 1.2;
+  letter-spacing: .005em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
 .card-subtitle {
@@ -648,6 +651,15 @@ select:focus-visible {
   color: var(--ink-soft);
   font-size: .86rem;
   line-height: 1.35;
+}
+
+.card-release {
+  margin: .38rem 0 0;
+  color: #244ab1;
+  font-size: .83rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 /* People / team */
@@ -782,8 +794,9 @@ select:focus-visible {
   color: var(--plum);
   font-size: clamp(2.6rem, 6vw, 5.7rem);
   font-weight: 880;
-  letter-spacing: -.075em;
-  line-height: .94;
+  letter-spacing: -.025em;
+  line-height: 1.14;
+  overflow-wrap: anywhere;
 }
 
 .detail-copy > p {
@@ -803,6 +816,30 @@ select:focus-visible {
 
 .detail-copy .description {
   margin-top: 1.55rem;
+}
+
+.release-descriptions {
+  margin-top: 1rem;
+  color: var(--ink-soft);
+}
+
+.release-descriptions summary {
+  cursor: pointer;
+  color: var(--violet-dark);
+  font-weight: 650;
+}
+
+.release-descriptions dl {
+  margin-bottom: 0;
+}
+
+.release-descriptions dt {
+  margin-top: .8rem;
+  font-weight: 650;
+}
+
+.release-descriptions dd {
+  margin: .25rem 0 0;
 }
 
 .person-intro {
@@ -826,8 +863,9 @@ select:focus-visible {
   color: var(--plum);
   font-size: clamp(2.5rem, 6vw, 5.5rem);
   font-weight: 880;
-  letter-spacing: -.075em;
-  line-height: .94;
+  letter-spacing: -.015em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
 }
 
 .chips {
@@ -853,16 +891,28 @@ select:focus-visible {
   margin-top: 1.3rem;
 }
 
-.release {
-  display: grid;
-  grid-template-columns: minmax(130px, .45fr) minmax(0, 1.55fr);
-  gap: 1.25rem;
-  padding: 1.2rem 0;
-  border-top: 1px solid var(--line);
+.release-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  align-items: stretch;
+  gap: 1rem;
+  margin-top: 1.35rem;
 }
 
-.release:last-child {
-  border-bottom: 1px solid var(--line);
+.release-tile {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1rem;
+  padding: 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: rgba(255, 253, 249, .82);
+  box-shadow: 0 8px 24px rgba(43, 28, 70, .055);
+}
+
+.release-tile[data-active="true"] {
+  border-color: var(--violet);
 }
 
 .release-head {
@@ -878,12 +928,36 @@ select:focus-visible {
   margin: .35rem 0 0;
   color: var(--plum);
   font-size: 1.15rem;
-  letter-spacing: -.03em;
-  line-height: 1.2;
+  letter-spacing: .005em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
 }
 
-.release-head .card-meta {
+.release-name {
+  margin: .35rem 0 0;
+  color: #244ab1;
+  font-size: .88rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.release-tile .release-head {
+  align-items: flex-start;
+  grid-column: 1;
+  gap: .7rem;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 750;
+  letter-spacing: .005em;
+  line-height: 1.4;
+  text-transform: none;
+}
+
+.release-tile .release-head h3 {
   margin: 0;
+  font-size: 1.06rem;
+  font-weight: 800;
 }
 
 .release-permalink {
@@ -909,25 +983,9 @@ select:focus-visible {
   height: 15px;
 }
 
-.release > p,
-.release > .release-links,
-.release > .credit-list,
-.release > .sources {
-  grid-column: 2;
-}
-
-.release > p {
-  margin: 0;
-  color: var(--ink-soft);
-  font-size: .9rem;
-  line-height: 1.62;
-}
-
 .release-cover {
-  grid-column: 1;
-  grid-row: 2 / span 4;
   align-self: start;
-  width: min(100%, 150px);
+  width: min(42%, 132px);
 }
 
 .release-cover .poster {
@@ -935,52 +993,65 @@ select:focus-visible {
   box-shadow: none;
 }
 
-.sources {
-  color: var(--ink-muted);
-  font-size: .78rem;
+.work-role + .work-role {
+  margin-top: 2.5rem;
 }
 
-.sources summary {
-  cursor: pointer;
-  font-weight: 700;
-}
-
-.sources ul {
-  margin: .55rem 0 0;
-  padding-left: 1.1rem;
-}
-
-.sources a {
-  color: var(--violet-dark);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.person-detail .release {
-  grid-template-columns: 1fr;
-  gap: .55rem;
-}
-
-.person-detail .release > * {
-  grid-column: 1;
-}
-
-.person-detail .release .card-meta {
-  margin: 0;
-}
-
-.person-detail .release h3 {
-  margin: 0;
+.work-role-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--line);
   color: var(--plum);
-  font-size: 1.18rem;
+  font-size: clamp(1.3rem, 2.6vw, 1.85rem);
+  font-weight: 800;
+  letter-spacing: .005em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
 }
 
-.person-detail .release h3 a:hover {
-  color: var(--violet);
+.work-card > a {
+  overflow: hidden;
 }
 
-.person-detail .release > p {
-  margin: 0;
+.work-card .poster {
+  aspect-ratio: 3 / 4.14;
+}
+
+.work-card .poster-image {
+  display: block;
+}
+
+.social-link {
+  display: inline-grid;
+  width: 46px;
+  min-width: 46px;
+  height: 46px;
+  min-height: 46px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: rgba(255, 253, 249, .72);
+  color: var(--violet-dark);
+}
+
+.social-link > svg,
+.social-link > img {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.social-link > svg {
+  fill: currentColor;
+}
+
+.social-link > svg[stroke] {
+  fill: none;
 }
 
 .more-row {
@@ -1013,8 +1084,7 @@ select:focus-visible {
   gap: .55rem;
 }
 
-.release-links a,
-.social-link {
+.release-links a {
   display: inline-flex;
   align-items: center;
   min-height: 35px;
@@ -1174,7 +1244,7 @@ select:focus-visible {
 
   .hero h1 {
     max-width: 520px;
-    font-size: clamp(3rem, 14vw, 5rem);
+    font-size: clamp(2.4rem, 10vw, 4rem);
   }
 
   .hero-description {
@@ -1229,7 +1299,7 @@ select:focus-visible {
     padding-top: .7rem;
   }
 
-  .card-body h3 {
+  .card-title {
     font-size: .96rem;
   }
 
@@ -1255,21 +1325,17 @@ select:focus-visible {
   }
 
   .detail-copy h1 {
-    font-size: clamp(2.8rem, 14vw, 4.5rem);
+    font-size: clamp(2.3rem, 9vw, 3.7rem);
   }
 
-  .release {
-    grid-template-columns: 1fr;
-    gap: .7rem;
+  .release-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .8rem;
   }
 
-  .release > p,
-  .release > .release-links,
-  .release > .credit-list,
-  .release > .sources,
-  .release-cover {
-    grid-column: 1;
-    grid-row: auto;
+  .release-tile {
+    gap: .85rem;
+    padding: 1rem;
   }
 
   .release-cover {
@@ -1292,7 +1358,12 @@ select:focus-visible {
   }
 
   .person-intro h1 {
-    font-size: clamp(2.45rem, 13vw, 4.2rem);
+    font-size: clamp(2rem, 9vw, 3.4rem);
+  }
+
+  .work-card .card-subtitle,
+  .work-card .card-release {
+    font-size: .78rem;
   }
 
   .site-footer .shell {

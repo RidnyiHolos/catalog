@@ -4,7 +4,8 @@
   "names": [],
   "tags": [
     "Mahoutsukai ni Narenakatta Onnanoko no Hanashi",
-    "The Stories of Girls Who Couldn t Be Magicians"
+    "The Stories of Girls Who Couldn t Be Magicians",
+    "фентезі"
   ],
   "releases": [
     {
@@ -21,6 +22,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/pl2bmz6"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2663"
         }
       ],
       "credits": [
@@ -51,11 +56,20 @@
         {
           "personId": "platvra",
           "role": "sound"
+        },
+        {
+          "personId": "liubystok",
+          "role": "translation"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/3054"
+        "https://t.me/ridnyiholos/3054",
+        "https://t.me/ridnyiholos/2458",
+        "https://t.me/ridnyiholos/2387"
       ]
     }
+  ],
+  "redirects": [
+    "rh-sub-istoriyi-divchat-iaki-ne-zmohly-staty-charivnytsiamy"
   ]
 }

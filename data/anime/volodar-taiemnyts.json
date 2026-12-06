@@ -1,7 +1,9 @@
 {
   "id": "volodar-taiemnyts",
   "title": "Володар Таємниць",
-  "names": [],
+  "names": [
+    "Володар Таємниць: Здобич"
+  ],
   "tags": [
     "Володар Таємниць",
     "Lord of the Mysteries"
@@ -72,6 +74,85 @@
       "sources": [
         "https://t.me/ridnyiholos/5054"
       ]
+    },
+    {
+      "id": "special-prey",
+      "title": "Здобич",
+      "kind": "special",
+      "brand": "robota-holosom",
+      "names": [
+        "Володар Таємниць: Здобич",
+        "Guimi Zhi Zhu Tebie Pian: Liewu"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/20168"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/n7yer8l"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/20162"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/9424",
+        "https://t.me/ridnyiholos/9423"
+      ]
     }
-  ]
+  ],
+  "originalTitle": "Guimi Zhi Zhu",
+  "redirects": [
+    "volodar-taiemnyts-zdobych"
+  ],
+  "releaseRedirects": {
+    "volodar-taiemnyts-zdobych": {
+      "season-1": "special-prey"
+    }
+  }
 }

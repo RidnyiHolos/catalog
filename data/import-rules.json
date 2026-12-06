@@ -1,5 +1,13 @@
 {
-  "exclude": ["Хороший лікар", "Хороший лікар (The.Good.Doctor)", "Джон К'ю", "Екскалібур", "Блуї лікарня", "Блуї магічний.кслофон", "Блуї Втримай кульку"],
+  "exclude": [
+    "Хороший лікар",
+    "Хороший лікар (The.Good.Doctor)",
+    "Джон К'ю",
+    "Екскалібур",
+    "Блуї лікарня",
+    "Блуї магічний.кслофон",
+    "Блуї Втримай кульку"
+  ],
   "numberedSeasons": [
     "Дівчина напрокат",
     "Я переродився в торговий автомат і тепер блукаю підземеллям",
@@ -15,8 +23,12 @@
     "Так чи інакше, закохаюся",
     "Ультрамен"
   ],
-  "people": {"atomic": "ȺŧØmɨȻ"},
-  "titleAliases": {"Ас Діаманта. Акт": "Ас Діаманта. Акт II"},
+  "people": {
+    "atomic": "ȺŧØmɨȻ"
+  },
+  "titleAliases": {
+    "Ас Діаманта. Акт": "Ас Діаманта. Акт II"
+  },
   "postTitles": {
     "10146": "Made in Abyss: Світанок мандрівки",
     "12113": "Made in Abyss: Блукаючі сутінки",
@@ -25,80 +37,796 @@
   "anime": [
     {
       "id": "made-in-abyss",
-      "title": "Made in Abyss",
-      "names": ["Мейд ін Абісс", "Створений у Безодні"],
+      "title": "Створений у Безодні",
+      "names": [
+        "Мейд ін Абісс",
+        "Створений у Безодні"
+      ],
       "entries": [
-        {"id":"movie-1","title":"Фільм 1. Світанок мандрівки","kind":"movie","matches":["Made in Abyss: Світанок мандрівки"]},
-        {"id":"movie-2","title":"Фільм 2. Блукаючі сутінки","kind":"movie","matches":["Made in Abyss: Блукаючі сутінки"]}
-      ]
+        {
+          "id": "movie-1",
+          "title": "Фільм 1. Світанок мандрівки",
+          "kind": "movie",
+          "matches": [
+            "Made in Abyss: Світанок мандрівки"
+          ]
+        },
+        {
+          "id": "movie-2",
+          "title": "Фільм 2. Блукаючі сутінки",
+          "kind": "movie",
+          "matches": [
+            "Made in Abyss: Блукаючі сутінки"
+          ]
+        }
+      ],
+      "originalTitle": "Made in Abyss"
     },
     {
       "id": "bang-dream",
-      "title": "BanG Dream!",
+      "title": "Банґ Дрім!",
       "entries": [
-        {"id":"season-1","title":"Сезон 1","matches":["BanG Dream!"]},
-        {"id":"season-2","title":"Сезон 2","matches":["BanG Dream! 2"]},
-        {"id":"ova","title":"OVA","kind":"ova","matches":["BanG Dream! OVA"]}
-      ]
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "BanG Dream!",
+            "Банґ Дрім!"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "BanG Dream! 2"
+          ]
+        },
+        {
+          "id": "ova",
+          "title": "OVA",
+          "kind": "ova",
+          "matches": [
+            "BanG Dream! OVA",
+            "BanG Dream! [OVA"
+          ]
+        }
+      ],
+      "originalTitle": "BanG Dream!"
     },
     {
       "id": "temna-istoriia-pererodzhenoyi-lykhodiyky",
       "title": "Темна історія переродженої лиходійки",
       "entries": [
-        {"id":"season-1","title":"Сезон 1","matches":["Темна історія переродженої лиходійки"]},
-        {"id":"ova","title":"OVA","kind":"ova","matches":["Темна історія переродженої лиходійки OVA"]}
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Темна історія переродженої лиходійки"
+          ]
+        },
+        {
+          "id": "ova",
+          "title": "OVA",
+          "kind": "ova",
+          "matches": [
+            "Темна історія переродженої лиходійки OVA"
+          ]
+        }
       ]
     },
     {
       "id": "ofisnyk-v-isekayi",
       "title": "Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба",
       "entries": [
-        {"id":"season-1","title":"Сезон 1","matches":["Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба"]},
-        {"id":"ova","title":"OVA","kind":"ova","matches":["Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба OVA"]}
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба"
+          ]
+        },
+        {
+          "id": "ova",
+          "title": "OVA",
+          "kind": "ova",
+          "matches": [
+            "Офісник в ісекаї: Справи Іншого Світу залежать від Корпоративного Раба OVA"
+          ]
+        }
       ]
     },
     {
       "id": "zhyttia-z-otaku-kunoyichi",
       "title": "Життя з отаку куноїчі-дармоїдкою",
       "entries": [
-        {"id":"season-1","title":"Сезон 1","matches":["Життя з отаку куноїчі-дармоїдкою", "Життя з отаку куноічі-дармоїдкою"]},
-        {"id":"ova","title":"OVA","kind":"ova","matches":["Життя з отаку куноїчі-дармоїдкою OVA"]}
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Життя з отаку куноїчі-дармоїдкою",
+            "Життя з отаку куноічі-дармоїдкою"
+          ]
+        },
+        {
+          "id": "ova",
+          "title": "OVA",
+          "kind": "ova",
+          "matches": [
+            "Життя з отаку куноїчі-дармоїдкою OVA"
+          ]
+        }
       ]
     },
     {
       "id": "klannad",
       "title": "Кланнад",
-      "names": ["CLANNAD"],
+      "names": [
+        "CLANNAD"
+      ],
       "entries": [
-        {"id":"movie","title":"Кланнад — фільм","kind":"movie","matches":["Кланнад — фільм"]}
+        {
+          "id": "movie",
+          "title": "Кланнад — фільм",
+          "kind": "movie",
+          "matches": [
+            "Кланнад — фільм"
+          ]
+        }
       ]
     },
     {
       "id": "magical-explorer",
       "title": "Magical★Explorer: Переродився другом головного героя в ероґе, але житиму вільно завдяки знанню гри",
-      "names": ["Magical★Explorer"],
+      "names": [
+        "Magical★Explorer"
+      ],
       "entries": [
-        {"id":"season-1","title":"Сезон 1","matches":["Magical★Explorer: Переродився другом головного героя в ероґе, але житиму вільно завдяки знанню гри","Magical★Explorer: Переродився другом головного героя в ероге, але житиму вільно завдяки знанню гри"]}
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Magical★Explorer: Переродився другом головного героя в ероґе, але житиму вільно завдяки знанню гри",
+            "Magical★Explorer: Переродився другом головного героя в ероге, але житиму вільно завдяки знанню гри"
+          ]
+        }
       ]
     },
     {
       "id": "kolory-vseredyni",
       "title": "Кольори всередині",
-      "names": ["The Colors Within", "Kimi no Iro"],
-      "tags": ["музика", "драма"],
+      "names": [
+        "The Colors Within",
+        "Kimi no Iro"
+      ],
+      "tags": [
+        "музика",
+        "драма"
+      ],
       "description": "Старшокласниця Тоцуко бачить емоції людей як кольори. Разом із Кімі та тихим меломаном Руї вона створює гурт. Репетиції у старій церкві на острові допомагають трьом підліткам зблизитися й зрозуміти себе.",
       "entries": [
-        {"id":"movie","title":"Кольори всередині","kind":"movie","matches":["Кольори всередині"]}
+        {
+          "id": "movie",
+          "title": "Кольори всередині",
+          "kind": "movie",
+          "matches": [
+            "Кольори всередині"
+          ]
+        }
       ]
     },
     {
       "id": "samotniy-zamok-u-dzerkali",
       "title": "Самотній замок у дзеркалі",
-      "names": ["Lonely Castle in the Mirror", "Kagami no Kojou"],
-      "tags": ["драма", "фентезі"],
+      "names": [
+        "Lonely Castle in the Mirror",
+        "Kagami no Kojou"
+      ],
+      "tags": [
+        "драма",
+        "фентезі"
+      ],
       "description": "Кокоро знаходить у дзеркалі прохід до замку, де зустрічає шістьох інших школярів. Дівчина у вовчій масці пропонує їм гру, і підліткам доводиться з’ясувати, що їх пов’язує.",
       "entries": [
-        {"id":"movie","title":"Самотній замок у дзеркалі","kind":"movie","matches":["Самотній замок у дзеркалі"],"poster":"assets/posters/official-lonely-castle.webp","posterSource":"https://movies.shochiku.co.jp/kagaminokojo/news/221014info/"}
+        {
+          "id": "movie",
+          "title": "Самотній замок у дзеркалі",
+          "kind": "movie",
+          "matches": [
+            "Самотній замок у дзеркалі"
+          ],
+          "poster": "assets/posters/official-lonely-castle.webp",
+          "posterSource": "https://movies.shochiku.co.jp/kagaminokojo/news/221014info/"
+        }
+      ]
+    },
+    {
+      "id": "mizh-namy-kryzhana-stina",
+      "title": "Між нами крижана стіна",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Між нами крижана стіна"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Між нами крижана стіна, 2 сезон",
+            "Між нами крижана стіна, 2 сезон/ Koori no Jouheki 2",
+            "Між нами крижана стіна, / Koori no Jouheki 2"
+          ]
+        }
+      ],
+      "originalTitle": "Koori no Jouheki"
+    },
+    {
+      "id": "simeyka-minami",
+      "title": "Сімейка Мінамі",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Сімейка Мінамі",
+            "Сімейка Мінамі (Minami-ke)",
+            "Minami-ke"
+          ]
+        }
+      ],
+      "originalTitle": "Minami-ke"
+    },
+    {
+      "id": "povtor-tsilytelia",
+      "title": "Повтор цілителя",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Повтор цілителя",
+            "Повтор цілителя/Redo of Healer"
+          ]
+        }
+      ],
+      "originalTitle": "Redo of Healer"
+    },
+    {
+      "id": "vidtvoriuvachi",
+      "title": "Відтворювачі",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Відтворювачі",
+            "Відтворювачі (Re-Creators)",
+            "Re:Creators"
+          ]
+        }
+      ],
+      "originalTitle": "Re:Creators"
+    },
+    {
+      "id": "zhyttia-drakona-proshchavay-pryvit-liudske-zhyttia",
+      "title": "Життя дракона прощавай, привіт людське життя",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Життя дракона прощавай, привіт людське життя",
+            "РГ SUB] Життя дракона прощавай, привіт людське життя"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rekruter-stav-odnym-z-chotyrokh-nebesnykh-heneraliv-inshoho-svitu",
+      "title": "Рекрутер став одним з чотирьох небесних генералів іншого світу",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Рекрутер став одним з чотирьох небесних генералів іншого світу",
+            "РГ SUB] Рекрутер став одним з чотирьох небесних генералів іншого світу"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "povelytel-temriavy-2099",
+      "title": "Повелитель темряви 2099",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Повелитель темряви 2099",
+            "РГ & DIDKO] Повелитель темряви 2099"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mahichna-divchyna-mahichni-ruynatory",
+      "title": "Магічна дівчина: Магічні руйнатори",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Магічна дівчина Магічні руйнатори",
+            "Магічна дівчина: Магічні руйнатори",
+            "РГ&ClanKaizoku] Магічна дівчина: Магічні руйнатори"
+          ]
+        }
+      ],
+      "originalTitle": "Mahou Shoujo: Magical Destroyers"
+    },
+    {
+      "id": "vovchytsia-ta-prianoshchi-kupets-zustrichaie-mudru-vovchytsiu",
+      "title": "Вовчиця та Прянощі Купець Зустрічає Мудру Вовчицю",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Вовчиця та Прянощі Купець Зустрічає Мудру Вовчицю",
+            "РГ] Вовчиця та Прянощі Купець Зустрічає Мудру Вовчицю"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kolyshniy-heroy-vyhnanets-zhyve-iak-khoche",
+      "title": "Колишній герой вигнанець живе як хоче",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Колишній герой вигнанець живе як хоче",
+            "Колишній герой вигнанець живе як хоче(The_Banished_Former_Hero_Lives_as_He_Pleases)"
+          ]
+        }
+      ],
+      "originalTitle": "The Banished Former Hero Lives as He Pleases"
+    },
+    {
+      "id": "mf-ghost",
+      "title": "Ем-Еф Ґост",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "MF Ghost"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "MF Ghost 2",
+            "MF Ghost другий сезон"
+          ]
+        },
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "MF Ghost 3",
+            "MF Ghost сезон третій"
+          ]
+        }
+      ],
+      "originalTitle": "MF Ghost"
+    },
+    {
+      "id": "kartolovka-sakura-chysti-karty",
+      "title": "Картоловка Сакура: Чисті Карти",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Картоловка Сакура: Чисті Карти",
+            "Картоловка Сакура Прозорі Карти"
+          ]
+        }
+      ],
+      "originalTitle": "Cardcaptor Sakura Clear Card"
+    },
+    {
+      "id": "ameku-likarka-detektyv",
+      "title": "Амеку: Лікарка-детектив",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Амеку Лікарка-детектив",
+            "Амеку: Лікарка-детектив"
+          ]
+        }
+      ],
+      "originalTitle": "Ameku M.D. Doctor Detective"
+    },
+    {
+      "id": "bullet-bullet",
+      "title": "Буллет/Буллет",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Bullet/Bullet",
+            "Буллет/Буллет"
+          ]
+        }
+      ],
+      "originalTitle": "Bullet/Bullet"
+    },
+    {
+      "id": "girls-band-cry",
+      "title": "Ґерлз Бенд Край",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Girls Band Cry",
+            "Ґерлз Бенд Край"
+          ]
+        }
+      ],
+      "originalTitle": "Girls Band Cry"
+    },
+    {
+      "id": "guilty-gear-strive-dual-rulers",
+      "title": "Ґілті Ґір: Страйв — Дуал Рулерс",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Guilty Gear: Strive - Dual Rulers",
+            "Ґілті Ґір: Страйв — Дуал Рулерс"
+          ]
+        }
+      ],
+      "originalTitle": "Guilty Gear: Strive - Dual Rulers"
+    },
+    {
+      "id": "paradox-live",
+      "title": "Парадокс Лайв",
+      "originalTitle": "Paradox Live",
+      "entries": [
+        {
+          "id": "other",
+          "title": "Paradox Live",
+          "kind": "other",
+          "matches": [
+            "Paradox Live",
+            "Парадокс Лайв"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trigun",
+      "title": "Тріґан",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Trigun",
+            "Тріґан"
+          ]
+        }
+      ],
+      "originalTitle": "Trigun"
+    },
+    {
+      "id": "trillion-game",
+      "title": "Трильйон Ґейм",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Trillion Game",
+            "Трильйон Ґейм"
+          ]
+        }
+      ],
+      "originalTitle": "Trillion Game"
+    },
+    {
+      "id": "blakytna-korobka",
+      "title": "Блакитна коробка",
+      "originalTitle": "Ao no Hako",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Блакитна коробка",
+            "Блакитна коробка/Ao no Hako"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gintama",
+      "title": "Ґінтама",
+      "originalTitle": "Gintama",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Ґінтама",
+            "Ґінтама/Gintama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "klas-chornoho-kota-ta-vidmy",
+      "title": "Клас чорного кота та відьми",
+      "originalTitle": "Kuroneko to Majo no Kyoushitsu",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Клас чорного кота та відьми",
+            "Клас чорного кота та відьми/Kuroneko to Majo no Kyoushitsu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bleyd",
+      "title": "Блейд",
+      "originalTitle": "Blade",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Блейд",
+            "Блейд/Blade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chitose-u-pliashtsi-ramune",
+      "title": "Чітосе у пляшці рамуне",
+      "originalTitle": "Chitose-kun wa Ramune Bin no Naka",
+      "entries": [
+        {
+          "id": "season-1-part-2",
+          "title": "Сезон 1, частина 2",
+          "matches": [
+            "Чітосе у пляшці рамуне",
+            "Чітосе у пляшці рамуне/Chitose-kun wa Ramune Bin no Naka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "istoriyi-divchat-iaki-ne-zmohly-staty-charivnytsiamy",
+      "title": "Історії дівчат, які не змогли стати чарівницями",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Історії дівчат, які не змогли стати чарівницями",
+            "РГ SUB] Історії дівчат, які не змогли стати чарівницями"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sviatyy-hraal-eris",
+      "title": "Святий Грааль Еріс",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Святий Грааль Еріс",
+            "Cвятий Грааль Еріс"
+          ]
+        }
+      ],
+      "originalTitle": "Eris no Seihai"
+    },
+    {
+      "id": "klevates-ii-korol-mahichnykh-zviriv-i-lehenda-pro-falshyvykh-heroyiv",
+      "title": "Клеватес ІІ: Король магічних звірів і легенда про фальшивих героїв",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Клеватес ІІ: Король магічних звірів і легенда про фальшивих героїв",
+            "Клеватес ІІ: Король магічний звірів і легенда про фальшивих героїв"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "divchyna-naprokat",
+      "title": "Дівчина напрокат",
+      "entries": [
+        {
+          "id": "season-4",
+          "title": "Сезон 4",
+          "matches": [
+            "Дівчина на прокат 4",
+            "Дівчина напрокат 4"
+          ]
+        },
+        {
+          "id": "season-5",
+          "title": "Сезон 5",
+          "matches": [
+            "Дівчина напрокат 5",
+            "Дівчина напрокат 5 сезон"
+          ]
+        }
+      ],
+      "originalTitle": "Rent a Girlfriend"
+    },
+    {
+      "id": "reinkarnatsiia-bezrobitnoho",
+      "title": "Реінкарнація безробітного",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Реінкарнація безробітного 3",
+            "Реінкарнація безробітного, 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dolia-dyvna-pidrobka",
+      "title": "Доля/Дивна підробка",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "РГ MVO] Доля/дивна Фальшивка (Fate/strange.Fake)",
+            "Доля/дивна Фальшивка"
+          ]
+        },
+        {
+          "id": "movie",
+          "title": "Доля/Дивна підробка",
+          "kind": "movie",
+          "matches": [
+            "Доля/Дивна підробка"
+          ]
+        }
+      ],
+      "originalTitle": "Fate/strange Fake"
+    },
+    {
+      "id": "liniia-zitknennia",
+      "title": "Лінія Зіткнення",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Лінія Зіткнення"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Лінія Зіткнення 2"
+          ]
+        }
+      ],
+      "originalTitle": "Kyoukai Senki"
+    },
+    {
+      "id": "ranma-1-2",
+      "title": "Ранма ½",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Ранма ½"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Ранма 1-2 (Ranma 1-2) 2",
+            "Ранма ½ 2"
+          ]
+        }
+      ],
+      "originalTitle": "Ranma ½"
+    },
+    {
+      "id": "aktsionerne-tovarystvo-mahiliumier",
+      "title": "Акціонерне товариство Магілюм'єр",
+      "originalTitle": "Kabushikigaisha Magi-Lumière",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Акціонерне товариство Магілюм'єр",
+            "Акціонерне товариство Магілюм'єр, 1 сезон"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Акціонерне товариство Магілюм'єр 2 сезон",
+            "Акціонерне товариство Магілюм'єр, 2 сезон",
+            "Kabushikigaisha Magi-Lumière (2 сезон)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heroyinia-sviata-ta-ni-ia-universalna-pokoyivka-i-pyshaiusia-tsym",
+      "title": "Героїня? Свята? Та ні, я — універсальна покоївка (і пишаюся цим)!",
+      "originalTitle": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Героїня? Свята? Та ні, я — універсальна покоївка (і пишаюся цим)!",
+            "Універсальна покоївка"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volodar-taiemnyts",
+      "title": "Володар Таємниць",
+      "originalTitle": "Guimi Zhi Zhu",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Володар Таємниць"
+          ]
+        },
+        {
+          "id": "special-prey",
+          "title": "Здобич",
+          "kind": "special",
+          "matches": [
+            "Володар Таємниць: Здобич"
+          ]
+        }
       ]
     }
   ]

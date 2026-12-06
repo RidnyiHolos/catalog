@@ -30,10 +30,21 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/10522"
+        "https://t.me/ridnyiholos/10522",
+        "https://t.me/ridnyiholos/12135"
       ],
       "posterSource": "https://t.me/ridnyiholos/10522",
-      "poster": "assets/posters/tg-10522.webp"
+      "poster": "assets/posters/tg-10522.webp",
+      "posterAlternates": [
+        {
+          "poster": "assets/posters/tg-12135.webp",
+          "posterSource": "https://t.me/ridnyiholos/12135"
+        }
+      ]
     }
+  ],
+  "originalTitle": "Gintama",
+  "redirects": [
+    "gintama-gintama"
   ]
 }

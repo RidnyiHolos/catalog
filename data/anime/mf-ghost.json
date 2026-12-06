@@ -1,8 +1,8 @@
 {
   "id": "mf-ghost",
-  "title": "MF Ghost",
+  "title": "Ем-Еф Ґост",
   "names": [
-    "MF Ghost 3"
+    "MF Ghost"
   ],
   "tags": [
     "MF Ghost 3",
@@ -21,8 +21,59 @@
           "url": "https://t.me/mediareser/4299"
         },
         {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4403"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4386"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2180",
+        "https://t.me/ridnyiholos/9697"
+      ]
+    },
+    {
+      "id": "season-2",
+      "title": "Сезон 2",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/3393"
+        },
+        {
           "label": "FEX",
           "url": "https://fex.net/uk/s/dvdcx2k"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2715"
         }
       ],
       "credits": [
@@ -45,10 +96,20 @@
         {
           "personId": "lea",
           "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "sound"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/2180"
+        "https://t.me/ridnyiholos/3009",
+        "https://t.me/ridnyiholos/2840",
+        "https://t.me/ridnyiholos/2414"
       ]
     },
     {
@@ -63,6 +124,18 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/RH_MediaLib/13793"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/4403"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dvdcx2k"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/4386"
         }
       ],
       "credits": [
@@ -73,11 +146,49 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "diadko-grey",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "hrozova-khmara",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/8279"
+        "https://t.me/ridnyiholos/8279",
+        "https://t.me/ridnyiholos/9697"
       ]
     }
-  ]
+  ],
+  "redirects": [
+    "mf-ghost-druhyy-sezon",
+    "mf-ghost-sezon-tretiy"
+  ],
+  "originalTitle": "MF Ghost"
 }

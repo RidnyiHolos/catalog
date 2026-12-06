@@ -25,6 +25,14 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4230"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/14004"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_MediaLib/14342"
         }
       ],
       "credits": [
@@ -70,8 +78,14 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/8130"
+        "https://t.me/ridnyiholos/8130",
+        "https://t.me/ridnyiholos/7060",
+        "https://t.me/ridnyiholos/6925"
       ]
     }
+  ],
+  "originalTitle": "Eris no Seihai",
+  "redirects": [
+    "cviatyy-hraal-eris"
   ]
 }

@@ -1,7 +1,8 @@
 {
   "id": "bang-dream",
-  "title": "BanG Dream!",
+  "title": "Банґ Дрім!",
   "names": [
+    "BanG Dream!",
     "BanG Dream! OVA",
     "BanG Dream! 2",
     "BanG Dream! [OVA"
@@ -178,5 +179,6 @@
       "posterSource": "https://t.me/ridnyiholos/12071",
       "poster": "assets/posters/tg-12071.webp"
     }
-  ]
+  ],
+  "originalTitle": "BanG Dream!"
 }

@@ -4,7 +4,10 @@
   "names": [],
   "tags": [
     "Життя дракона",
-    "Sayonara Ryuusei Konnichiwa Jinsei"
+    "Sayonara Ryuusei Konnichiwa Jinsei",
+    "бойовик",
+    "пригоди",
+    "фентазі"
   ],
   "releases": [
     {
@@ -21,6 +24,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/f57klzv"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_MediaLib/2638"
         }
       ],
       "credits": [
@@ -42,8 +49,13 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/6143"
+        "https://t.me/ridnyiholos/6143",
+        "https://t.me/ridnyiholos/4920"
       ]
     }
-  ]
+  ],
+  "redirects": [
+    "rh-sub-zhyttia-drakona-proshchavay-pryvit-liudske-zhyttia"
+  ],
+  "description": "Долан —  давній божественний дракон, який несподівано для себе перероджується людиною у світі, який колись знав його як могутню істоту. Тепер, у тілі звичайного сільського хлопця, він живе у невеличкому селі Верун, де займається фермерством та намагається адаптуватися до людського життя."
 }

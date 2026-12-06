@@ -1,7 +1,8 @@
 {
   "id": "rubaky-next",
-  "title": "Рубаки Next",
+  "title": "Рубаки: Продовження",
   "names": [
+    "Рубаки Next",
     "Slayers Next"
   ],
   "tags": [
@@ -50,5 +51,6 @@
         "https://t.me/ridnyiholos/458"
       ]
     }
-  ]
+  ],
+  "originalTitle": "Slayers Next"
 }
