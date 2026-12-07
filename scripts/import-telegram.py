@@ -59,8 +59,6 @@ def role_for(label):
         return 'editing'
     if label == 'таймінг':
         return 'timing'
-    if 'відео' in label:
-        return 'video'
     return 'poster'
 
 
@@ -151,6 +149,8 @@ def credit_rows(text):
         if not match:
             continue
         label, value = match.groups()
+        if label.lower().endswith('відео'):
+            continue
         if not value.strip() and index + 1 < len(lines):
             value = lines[index + 1]
             if ROLE_PATTERN.match(value):

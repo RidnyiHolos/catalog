@@ -3,18 +3,21 @@ import { matchFields, normalize } from './search.mjs';
 const main = document.querySelector('main');
 const roleNames = {
   translation: 'Переклад', voice: 'Озвучення', sound: 'Робота зі звуком',
-  editing: 'Редактура', poster: 'Постер', video: 'Робота з відео',
+  editing: 'Редактура', poster: 'Постер',
   subtitles: 'Субтитри', timing: 'Таймінг', adaptation: 'Адаптація',
 };
-const profileRoleNames = { voice: 'Дабер', sound: 'Звукар', translation: 'Перекладач', editing: 'Редактор' };
+const profileRoleNames = { translation: 'Перекладач', editing: 'Редактор' };
 const primaryProfileRoles = ['voice', 'sound', 'translation'];
 const statusNames = { member: 'Учасник команди', invited: 'Запрошені' };
+const teamSortNames = {
+  'works-desc': 'Найбільше робіт', 'works-asc': 'Найменше робіт', name: 'За ніком (А–Я)', 'name-desc': 'За ніком (Я–А)',
+};
 const kindNames = { season: 'Сезон', movie: 'Фільм', ova: 'OVA', special: 'Спецвипуск', other: 'Реліз' };
 const premiereSeasonNames = { winter: 'Зима', spring: 'Весна', summer: 'Літо', fall: 'Осінь' };
 const collator = new Intl.Collator('uk', { numeric: true });
 const plural = new Intl.PluralRules('uk');
 const pageSize = 24;
-const browse = { query: '', kind: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: '' };
+const browse = { query: '', kind: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: 'member', teamSort: 'works-desc', teamRole: '' };
 
 let data;
 let byAnime;
@@ -297,24 +300,41 @@ function profileRoleName(role) {
 
 function renderTeamResults() {
   const query = normalize(browse.teamQuery);
-  const people = data.people.filter(person => (!browse.status || teamStatus(person) === browse.status) &&
-    (!query || [person.name, ...person.aliases].some(name => normalize(name).includes(query))));
+  const people = data.people.filter(person => teamStatus(person) === browse.status &&
+    (!query || [person.name, ...person.aliases].some(name => normalize(name).includes(query))))
+    .map(person => {
+      const works = workByPerson.get(person.id) ?? [];
+      return { person, count: works.length, roles: orderedRoles(works.flatMap(work => work.roles)) };
+    }).filter(({ roles }) => !browse.teamRole || roles.includes(browse.teamRole));
+  const countDifference = (a, b) => a.count - b.count;
+  const sort = {
+    'works-desc': (a, b) => countDifference(b, a), 'works-asc': countDifference,
+    name: (a, b) => collator.compare(a.person.name, b.person.name),
+    'name-desc': (a, b) => collator.compare(b.person.name, a.person.name),
+  };
+  people.sort(sort[browse.teamSort]);
   main.querySelector('#team-count').textContent = quantity(people.length, 'профіль', 'профілі', 'профілів');
-  main.querySelector('#team-results').innerHTML = people.length ? `<div class="person-grid">${people.map(person => {
-    const works = workByPerson.get(person.id) ?? [];
-    const roles = orderedRoles(works.flatMap(work => work.roles));
+  main.querySelector('#team-results').innerHTML = people.length ? `<div class="person-grid">${people.map(({ person, count, roles }) => {
     const tags = roles.map(role => `<li>${escape(profileRoleName(role))}</li>`).join('');
     return `<article class="person-card"><a href="${personHref(person)}"><div class="avatar" aria-hidden="true">${escape(initials(person.name))}</div>
-      <div><h3>${escape(person.name)}</h3><p>${quantity(works.length, 'робота', 'роботи', 'робіт')}</p>
+      <div><h3>${escape(person.name)}</h3><p>${quantity(count, 'робота', 'роботи', 'робіт')}</p>
       ${tags ? `<ul class="person-role-tags" aria-label="Ролі">${tags}</ul>` : ''}${statusBadge(person)}</div></a></article>`;
   }).join('')}</div>` : '<div class="empty-state"><h3>Профілів не знайдено</h3><p>Спробуй інший нік або зміни фільтр.</p></div>';
 }
 
 function renderTeam() {
+  const roles = new Set([...workByPerson.values()].flatMap(works => works.flatMap(work => work.roles)));
+  const roleOptions = [...roles].map(role => [role, profileRoleName(role)]).sort((a, b) => collator.compare(a[1], b[1]));
+  const selects = [
+    ['teamSort', 'Сортування', Object.entries(teamSortNames)],
+    ['teamRole', 'Роль', [['', 'Усі ролі'], ...roleOptions]],
+  ];
   main.innerHTML = `<section class="catalog team-catalog"><div class="shell">
     <div class="section-heading"><h1>Команда</h1><span id="team-count" role="status"></span></div>
     <div class="catalog-toolbar">${searchInput('team-search', browse.teamQuery, 'Пошук профілів', 'Нік учасника')}
-    ${filterButtons('Статус учасника', browse.status, [['', 'Усі'], ...Object.entries(statusNames)])}</div>
+    <div class="catalog-facets">${filterButtons('Статус учасника', browse.status, [['member', 'Учасники команди'], ['invited', statusNames.invited]])}
+    ${selects.map(([key, label, options]) => `<label class="facet-select"><span>${label}</span><select id="${key}" aria-label="${label}">${options.map(([value, name]) =>
+      `<option value="${escape(value)}"${value === browse[key] ? ' selected' : ''}>${escape(name)}</option>`).join('')}</select></label>`).join('')}</div></div>
     <div id="team-results"></div></div></section>`;
   main.querySelector('#team-search').addEventListener('input', event => {
     browse.teamQuery = event.target.value;
@@ -327,6 +347,12 @@ function renderTeam() {
     setFilter(browse.status);
     renderTeamResults();
   });
+  for (const [key] of selects) {
+    main.querySelector(`#${key}`).addEventListener('change', event => {
+      browse[key] = event.target.value;
+      renderTeamResults();
+    });
+  }
   renderTeamResults();
 }
 
@@ -516,6 +542,7 @@ async function start() {
     workByPerson = new Map();
     for (const anime of data.anime) {
       for (const release of anime.releases) {
+        release.credits = release.credits.filter(credit => credit.role !== 'video');
         for (const [personId, credits] of groupBy(release.credits, credit => credit.personId)) {
           if (!workByPerson.has(personId)) workByPerson.set(personId, []);
           workByPerson.get(personId).push({ anime, release, roles: credits.map(credit => credit.role) });
