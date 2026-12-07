@@ -430,12 +430,16 @@ function socialIcon(social) {
 function personWorks(works) {
   if (!works.length) return '<div class="empty-state"><p>У каталозі ще немає робіт учасника.</p></div>';
   const groups = groupBy(works.flatMap(work => work.roles.map(role => ({ ...work, role }))), work => work.role);
-  return orderedRoles(groups.keys()).map((role, index) => `<section class="work-role">
-    <h3 class="work-role-heading" id="work-role-${index}">${escape(profileRoleName(role))}</h3>
-    <div class="card-grid work-grid" id="work-grid-${index}">${groups.get(role).map(({ anime, release }) => animeCard(anime, release, true)).join('')}</div>
+  return orderedRoles(groups.keys()).map((role, index) => {
+    const roleWorks = groups.get(role);
+    return `<section class="work-role">
+    <h3 class="work-role-heading"><span id="work-role-${index}">${escape(profileRoleName(role))}</span>
+      <small>${quantity(roleWorks.length, 'робота', 'роботи', 'робіт')}</small></h3>
+    <div class="card-grid work-grid" id="work-grid-${index}">${roleWorks.map(({ anime, release }) => animeCard(anime, release, true)).join('')}</div>
     <div class="work-more-row" hidden><button type="button" class="more-button" id="work-more-${index}"
       aria-controls="work-grid-${index}" aria-labelledby="work-more-${index} work-role-${index}" aria-expanded="false">Показати ще</button></div>
-    </section>`).join('');
+    </section>`;
+  }).join('');
 }
 
 function updateWorkRows() {
