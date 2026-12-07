@@ -162,7 +162,6 @@ def credit_rows(text):
             continue
         if song_credits and role not in ('translation', 'editing'):
             continue
-        prefix = 'song-' if song_credits else ''
         if not value.strip() and index + 1 < len(lines):
             value = lines[index + 1]
             if ROLE_PATTERN.match(value):
@@ -172,9 +171,9 @@ def credit_rows(text):
             name = re.sub(r'^\s*(?:(?:\d{1,2}(?:[-–]\d{1,2}|\+|:|\.)\s*)|[-–—@*]+\s*)', '', name).strip(' .:!\u200b\ufeff')
             if (1 < len(name) <= 45 and len(name.split()) <= 5 and re.search(r'\w', name)
                     and not URL.search(name) and normalize(name) not in ('команда', 'робота голосом', 'рг', 'рідний голос', 'невідомо', 'відсутній', 'поки недоступне')):
-                yield name, prefix + role
+                yield name, role
                 if label.lower() == 'переклад і редактура':
-                    yield name, prefix + 'editing'
+                    yield name, 'editing'
 
 
 def release_links(post, mode):

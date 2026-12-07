@@ -5,7 +5,6 @@ const roleNames = {
   translation: 'Переклад', voice: 'Озвучення', sound: 'Робота зі звуком',
   editing: 'Редактура', poster: 'Постер',
   subtitles: 'Субтитри', timing: 'Таймінг', adaptation: 'Адаптація',
-  'song-translation': 'Переклад пісні', 'song-editing': 'Редактура переспіву',
 };
 const profileRoleNames = { translation: 'Перекладач', editing: 'Редактор' };
 const primaryProfileRoles = ['voice', 'sound', 'translation'];

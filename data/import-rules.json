@@ -156,6 +156,23 @@
   },
   "anime": [
     {
+      "id": "tougen-anki-lehenda-pro-prokliatu-krov",
+      "title": "Тоуґен Анкі",
+      "originalTitle": "Tougen Anki",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Легенда про прокляту кров",
+          "matches": ["Тоуґен Анкі: Легенда про прокляту кров", "Тоуґен Анкі"]
+        },
+        {
+          "id": "season-2",
+          "title": "арка Водоспаду Кеґон",
+          "matches": ["Тоуґен Анкі: арка Водоспаду Кеґон", "Тоуґен Анкі: арка Водоспаду Кеґон (2 сезон)"]
+        }
+      ]
+    },
+    {
       "id": "visimdesiat-shist",
       "title": "Вісімдесят шість",
       "originalTitle": "Eighty Six",
