@@ -5,8 +5,17 @@
     "Moonrise"
   ],
   "tags": [
-    "Мунрайз",
-    "Moonrise"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Космос",
+    "Кіберпанк",
+    "Любовний трикутник",
+    "Наукова фантастика",
+    "Пригоди",
+    "Таємниця",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -17,12 +26,7 @@
       "names": [
         "Moonrise"
       ],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/rhmoonrise/3"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "bgagia",
@@ -35,7 +39,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/3635"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/38903"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Moonrise"
 }

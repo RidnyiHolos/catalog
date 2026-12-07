@@ -1,11 +1,15 @@
 {
   "id": "vasha-velychnoste-proshu-zabudte-mene",
   "title": "Ваша величносте, прошу, забудьте мене",
-  "names": [],
-  "tags": [
-    "Ваша величносте прошу забудьте мене",
-    "Forget That Night Your Majesty",
+  "names": [
     "Heika Watashi wo Wasurete Kudasai"
+  ],
+  "tags": [
+    "Драма",
+    "Королівський двір",
+    "Магія",
+    "Романтика",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -32,7 +36,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6776"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62428"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Forget That Night Your Majesty"
 }

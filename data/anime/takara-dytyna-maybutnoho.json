@@ -5,7 +5,10 @@
     "Future Kid Takara"
   ],
   "tags": [
-    "Такара дитина майбутнього"
+    "Драма",
+    "Наукова фантастика",
+    "Подорожі в часі",
+    "Пригоди"
   ],
   "releases": [
     {
@@ -28,10 +31,6 @@
         {
           "label": "ТГ · смартфони",
           "url": "https://t.me/mediareser_smartphone/47"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/14665"
         }
       ],
       "credits": [
@@ -76,7 +75,12 @@
         "https://t.me/ridnyiholos/12287"
       ],
       "posterSource": "https://t.me/ridnyiholos/12287",
-      "poster": "assets/posters/future-kid-takara.webp"
+      "poster": "assets/posters/future-kid-takara.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/54160"
+      }
     }
   ]
 }

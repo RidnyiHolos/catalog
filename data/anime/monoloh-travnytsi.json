@@ -2,11 +2,24 @@
   "id": "monoloh-travnytsi",
   "title": "Монолог травниці",
   "names": [
-    "Kusuriya no Hitorigoto"
-  ],
-  "tags": [
+    "Kusuriya no Hitorigoto",
     "Монолог травниці 3",
     "Kusuriya no Hitorigoto 3"
+  ],
+  "tags": [
+    "Аристократія",
+    "Виживання",
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Медицина",
+    "Покоївки",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -95,7 +108,12 @@
         "https://t.me/ridnyiholos/12238"
       ],
       "posterSource": "https://t.me/ridnyiholos/12241",
-      "poster": "assets/posters/tg-12241.webp"
+      "poster": "assets/posters/tg-12241.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61987"
+      }
     }
   ]
 }

@@ -1,11 +1,16 @@
 {
   "id": "blakytnyy-orkestr-2",
   "title": "Блакитний оркестр 2",
-  "names": [],
+  "names": [
+    "Скрипучий Хлопчик"
+  ],
   "tags": [
-    "Скрипучий Хлопчик",
-    "Ao no Orchestra",
-    "Блакитний оркестр 2"
+    "Драма",
+    "Любовний трикутник",
+    "Музика",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -87,7 +92,14 @@
         "https://t.me/ridnyiholos/7638"
       ],
       "posterSource": "https://t.me/ridnyiholos/10556",
-      "poster": "assets/posters/tg-10556.webp"
+      "poster": "assets/posters/tg-10556.webp",
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/56877"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ao no Orchestra"
 }

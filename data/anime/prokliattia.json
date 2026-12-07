@@ -2,12 +2,14 @@
   "id": "prokliattia",
   "title": "Прокляття",
   "names": [
-    "Goddamn"
-  ],
-  "tags": [
-    "Прокляття",
     "Goddamn",
     "Goddanm"
+  ],
+  "tags": [
+    "Бойовик",
+    "Комедія",
+    "Сейнен",
+    "Спорт"
   ],
   "releases": [
     {
@@ -20,12 +22,8 @@
       ],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/5134"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/m2y6mem"
+          "url": "https://fex.net/uk/s/xsmlces"
         }
       ],
       "credits": [
@@ -48,7 +46,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/3183"
-      ]
+      ],
+      "premiere": {
+        "year": 1990,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/9646"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Goddamn"
 }

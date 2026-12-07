@@ -3,12 +3,23 @@
   "title": "Магічна дівчина Магічні руйнатори",
   "names": [
     "Mahou Shoujo Magical Destroyers",
-    "Mahou Shoujo: Magical Destroyers"
+    "Mahou Shoujo: Magical Destroyers",
+    "ClanKaizoku"
   ],
   "tags": [
-    "Магічна дівчина Магічні руйнатори",
-    "Mahou Shoujo Magical Destroyers",
-    "ClanKaizoku"
+    "Айдоли",
+    "Бойовик",
+    "Виживання",
+    "Відеоігри",
+    "Війна",
+    "Військові",
+    "Еччі",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Пародія",
+    "Психологія",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -23,11 +34,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/4r3da7v"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/244/1304"
+          "url": "https://fex.net/uk/s/vkaybob"
         }
       ],
       "credits": [
@@ -91,10 +98,16 @@
       "sources": [
         "https://t.me/ridnyiholos/878",
         "https://t.me/ridnyiholos/1370"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/48981"
+      }
     }
   ],
   "redirects": [
     "rh-clankaizoku-mahichna-divchyna-mahichni-ruynatory"
-  ]
+  ],
+  "originalTitle": "Mahou Shoujo Magical Destroyers"
 }

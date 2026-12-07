@@ -2,13 +2,18 @@
   "id": "neosiazhna-blakyt",
   "title": "Неосяжна блакить",
   "names": [
-    "Неосяжна Блакить 2"
+    "Неосяжна Блакить 2",
+    "Неосяжна Блакить 3",
+    "Grand Blue Season 2"
   ],
   "tags": [
-    "Grand Blue Season 3",
-    "Неосяжна Блакить 3",
-    "Grand Blue Season 2",
-    "Неосяжна Блакить 2"
+    "Еччі",
+    "Комедія",
+    "Романтика",
+    "Сейнен",
+    "Спорт",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -25,12 +30,12 @@
           "url": "https://t.me/mediareser/3899"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/0fdbvam"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3957"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tkrbxrs"
         }
       ],
       "credits": [
@@ -90,7 +95,12 @@
       "sources": [
         "https://t.me/ridnyiholos/5313",
         "https://t.me/ridnyiholos/5276"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59986"
+      }
     },
     {
       "id": "season-3",
@@ -168,7 +178,13 @@
         "https://t.me/ridnyiholos/10968"
       ],
       "posterSource": "https://t.me/ridnyiholos/10968",
-      "poster": "assets/posters/tg-10968.webp"
+      "poster": "assets/posters/tg-10968.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62542"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Grand Blue Season 3"
 }

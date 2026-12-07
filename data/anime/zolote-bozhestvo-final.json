@@ -1,11 +1,23 @@
 {
   "id": "zolote-bozhestvo-final",
   "title": "Золоте Божество: Фінал",
-  "names": [],
-  "tags": [
-    "Золоте Божество Фінал",
-    "Golden Kamuy Saishuushou",
+  "names": [
     "Golden Kamuy Season 5"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Комедія",
+    "Помста",
+    "Пригоди",
+    "Психологія",
+    "Сейнен",
+    "Таємниця",
+    "Трилер",
+    "Історичне"
   ],
   "releases": [
     {
@@ -32,7 +44,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8033"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/55772"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Golden Kamuy Saishuushou"
 }

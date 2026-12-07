@@ -3,8 +3,24 @@
   "title": "Засуджений бути героєм",
   "names": [],
   "tags": [
-    "Засуджений бути героєм",
-    "Yuusha kei ni Shosu Choubatsu Yuusha 9004 tai Keimu Kiroku"
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Психологія",
+    "Сейнен",
+    "Суперсили",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +35,12 @@
           "url": "https://t.me/mediareser/5475"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/8bzkxzd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5402"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zkn4nff"
         }
       ],
       "credits": [
@@ -72,7 +88,13 @@
       "sources": [
         "https://t.me/ridnyiholos/7973",
         "https://t.me/ridnyiholos/7247"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/56009"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yuusha kei ni Shosu Choubatsu Yuusha 9004 tai Keimu Kiroku"
 }

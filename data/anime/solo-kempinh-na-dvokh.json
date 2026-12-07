@@ -3,8 +3,13 @@
   "title": "Соло кемпінг на двох",
   "names": [],
   "tags": [
-    "Соло кемпінг на двох",
-    "Futari Solo Camp"
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/6463"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/adxk7md"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6436"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bceetob"
         }
       ],
       "credits": [
@@ -69,7 +74,13 @@
         "https://t.me/ridnyiholos/6675",
         "https://t.me/ridnyiholos/4698",
         "https://t.me/ridnyiholos/4619"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60665"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Futari Solo Camp"
 }

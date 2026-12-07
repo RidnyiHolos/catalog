@@ -5,8 +5,19 @@
     "Okashi na Tensei"
   ],
   "tags": [
-    "Солодке переродження",
-    "Okashi na Tensei"
+    "Аристократія",
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Щодення",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -81,7 +92,13 @@
         "https://t.me/ridnyiholos/11211"
       ],
       "posterSource": "https://t.me/ridnyiholos/11211",
-      "poster": "assets/posters/tg-11211.webp"
+      "poster": "assets/posters/tg-11211.webp",
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/52611"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Okashi na Tensei"
 }

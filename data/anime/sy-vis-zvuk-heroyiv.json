@@ -2,13 +2,22 @@
   "id": "sy-vis-zvuk-heroyiv",
   "title": "Си-Віс: Звук героїв",
   "names": [
-    "SI-VIS: The Sound of Heroes"
-  ],
-  "tags": [
+    "SI-VIS: The Sound of Heroes",
     "СиВіс Звук героїв",
-    "SI VIS The Sound of Heroes",
     "Мухичні підлітки",
     "Музичні підлітки"
+  ],
+  "tags": [
+    "Айдоли",
+    "Бойовик",
+    "Драма",
+    "Любовний трикутник",
+    "Музика",
+    "Наукова фантастика",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -92,7 +101,13 @@
         "https://t.me/ridnyiholos/8244"
       ],
       "posterSource": "https://t.me/ridnyiholos/12224",
-      "poster": "assets/posters/tg-12224.webp"
+      "poster": "assets/posters/tg-12224.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62126"
+      }
     }
-  ]
+  ],
+  "originalTitle": "SI-VIS: The Sound of Heroes"
 }

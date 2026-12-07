@@ -3,8 +3,16 @@
   "title": "Гени штучного інтелекту",
   "names": [],
   "tags": [
-    "Гени штучного інтелекту",
-    "AI no Idenshi"
+    "Драма",
+    "Комедія",
+    "Кіберпанк",
+    "Медицина",
+    "Наукова фантастика",
+    "Психологія",
+    "Романтика",
+    "Таємниця",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -14,10 +22,6 @@
       "brand": "robota-holosom",
       "names": [],
       "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rardsvc"
-        },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/RHAI_NO"
@@ -35,7 +39,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/932"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53787"
+      }
     }
-  ]
+  ],
+  "originalTitle": "AI no Idenshi"
 }

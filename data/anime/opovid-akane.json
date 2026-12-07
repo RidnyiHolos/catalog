@@ -3,8 +3,11 @@
   "title": "Оповідь Акане",
   "names": [],
   "tags": [
-    "Оповідь Акане",
-    "Akane banashi"
+    "Драма",
+    "Помста",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -31,7 +34,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9314"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62164"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Akane banashi"
 }

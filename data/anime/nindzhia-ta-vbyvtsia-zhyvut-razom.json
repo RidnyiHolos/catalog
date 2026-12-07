@@ -1,10 +1,22 @@
 {
   "id": "nindzhia-ta-vbyvtsia-zhyvut-razom",
   "title": "Нінджя та вбивця живуть разом",
-  "names": [],
+  "names": [
+    "Нінджя та вбивця"
+  ],
   "tags": [
-    "Нінджя та вбивця",
-    "Ninja to Koroshiya no Futarigurashi"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Демони",
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Пригоди",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,16 +27,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/e9nvrt4"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/5105"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5069"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/6o9vdxo"
         }
       ],
       "credits": [
@@ -77,7 +89,13 @@
         "https://t.me/ridnyiholos/5637",
         "https://t.me/ridnyiholos/4324",
         "https://t.me/ridnyiholos/4038"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58725"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ninja to Koroshiya no Futarigurashi"
 }

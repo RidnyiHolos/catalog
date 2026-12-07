@@ -1,12 +1,20 @@
 {
   "id": "pikluvannia-pro-talanovytu-divchynu-u-elitniy-shkoli-povniy-nedosiazhnykh-krasun-meni-vypalo-taiemno-dohliadaty-za-pershoiu-paniankoiu-z-nulovymy-pobutovymy-navychkamy",
   "title": "Піклування про талановиту дівчину: У елітній школі,  повній недосяжних красунь, мені випало таємно доглядати за першою панянкою (з нульовими побутовими навичками)",
-  "names": [],
+  "names": [
+    "Піклування про талановиту дівчину"
+  ],
   "tags": [
-    "Піклування про талановиту дівчину",
-    "Saijo no Osewa",
-    "комедія",
-    "романтика"
+    "Гарем",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Покоївки",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -72,8 +80,14 @@
         "https://t.me/ridnyiholos/10932"
       ],
       "posterSource": "https://t.me/ridnyiholos/10989",
-      "poster": "assets/posters/tg-10989.webp"
+      "poster": "assets/posters/tg-10989.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62876"
+      }
     }
   ],
-  "description": "Учень старшої школи Іцукі Томонарі випадково стає учасником справи про викрадення і починає опікуватися Хінако Коноханою — дівчиною з впливової родини."
+  "description": "Учень старшої школи Іцукі Томонарі випадково стає учасником справи про викрадення і починає опікуватися Хінако Коноханою — дівчиною з впливової родини.",
+  "originalTitle": "Saijo no Osewa"
 }

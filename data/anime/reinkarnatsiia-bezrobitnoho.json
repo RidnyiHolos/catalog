@@ -1,12 +1,28 @@
 {
   "id": "reinkarnatsiia-bezrobitnoho",
   "title": "Реінкарнація безробітного",
-  "names": [],
-  "tags": [
+  "names": [
     "Реінкарнація безробітнього",
-    "Mushoku Tensei III",
-    "реінкарнація безробітнього",
     "Mushoku Tensei"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Любовний трикутник",
+    "Магія",
+    "Покоївки",
+    "Помста",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Школа",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -24,12 +40,12 @@
           "url": "https://t.me/mediareser/23"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/zalbnxo"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/92"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ykk6stb"
         }
       ],
       "credits": [
@@ -98,10 +114,16 @@
           "poster": "assets/posters/tg-10947.webp",
           "posterSource": "https://t.me/ridnyiholos/10947"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59193"
+      }
     }
   ],
   "redirects": [
     "reinkarnatsiia-bezrobitnoho-10947"
-  ]
+  ],
+  "originalTitle": "Mushoku Tensei III"
 }

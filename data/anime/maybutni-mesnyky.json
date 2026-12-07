@@ -5,8 +5,10 @@
     "Marvel Future Avengers"
   ],
   "tags": [
-    "Майбутні Месники",
-    "Marvel Future Avengers"
+    "Бойовик",
+    "Наукова фантастика",
+    "Суперсили",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -81,7 +83,13 @@
         "https://t.me/ridnyiholos/11958"
       ],
       "posterSource": "https://t.me/ridnyiholos/11958",
-      "poster": "assets/posters/tg-11958.webp"
+      "poster": "assets/posters/tg-11958.webp",
+      "premiere": {
+        "year": 2017,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/34975"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Marvel Future Avengers"
 }

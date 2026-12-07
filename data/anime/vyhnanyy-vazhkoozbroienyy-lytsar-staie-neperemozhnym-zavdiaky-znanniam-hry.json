@@ -5,11 +5,17 @@
     "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru"
   ],
   "tags": [
-    "Вигнаний важкоозброєний лицар стає непереможним завдяки знанням гри",
-    "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
-    "бойовик",
-    "пригоди",
-    "фентезі."
+    "Бойовик",
+    "Вигнанець",
+    "Виживання",
+    "Відеоігри",
+    "Комедія",
+    "Королівський двір",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -31,7 +37,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/pocypad"
+          "url": "https://fex.net/uk/s/amdmfsx"
         }
       ],
       "credits": [
@@ -83,8 +89,14 @@
         "https://t.me/ridnyiholos/10340"
       ],
       "posterSource": "https://t.me/ridnyiholos/12231",
-      "poster": "assets/posters/tg-12231.webp"
+      "poster": "assets/posters/tg-12231.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59741"
+      }
     }
   ],
-  "description": "«Ти нікчемний син! Ти мав отримати клас майстра меча, але я й уявити не міг, що все буде настільки погано!»"
+  "description": "«Ти нікчемний син! Ти мав отримати клас майстра меча, але я й уявити не міг, що все буде настільки погано!»",
+  "originalTitle": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru"
 }

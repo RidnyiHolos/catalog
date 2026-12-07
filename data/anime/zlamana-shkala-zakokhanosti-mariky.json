@@ -3,8 +3,15 @@
   "title": "Зламана шкала закоханості Маріки",
   "names": [],
   "tags": [
-    "Зламана шкала закоханості Маріки",
-    "Marika chan no Koukando wa Bukkowareteiru"
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Надприродне",
+    "Романтика",
+    "Романтична комедія",
+    "Суперсили",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -66,7 +73,13 @@
       ],
       "poster": "assets/posters/archive-tg-9671.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9671"
+      "posterSource": "https://t.me/ridnyiholos/9671",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62983"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Marika chan no Koukando wa Bukkowareteiru"
 }

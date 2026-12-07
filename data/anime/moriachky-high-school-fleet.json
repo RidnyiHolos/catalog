@@ -1,11 +1,19 @@
 {
   "id": "moriachky-high-school-fleet",
   "title": "Морячки (High_School_Fleet)",
-  "names": [],
-  "tags": [
-    "High School Fleet",
+  "names": [
     "HSFleet",
     "Морячки"
+  ],
+  "tags": [
+    "Бойовик",
+    "Військові",
+    "Дівоче кохання",
+    "Комедія",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -16,12 +24,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/2056/2258"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/efk8lyt"
+          "url": "https://fex.net/uk/s/ropb0tl"
         }
       ],
       "credits": [
@@ -68,7 +72,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1738"
-      ]
+      ],
+      "premiere": {
+        "year": 2016,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/31500"
+      }
     }
-  ]
+  ],
+  "originalTitle": "High_School_Fleet"
 }

@@ -1,11 +1,22 @@
 {
   "id": "neprytomnyy-heroy-ta-pryntsesy-vbyvtsi",
   "title": "Непритомний герой та принцеси вбивці",
-  "names": [],
-  "tags": [
-    "Непритомний герой та принцеси вбивці",
-    "The shy hero and the assassin princesses",
+  "names": [
     "Сором язливий герой та принцеси вбивці"
+  ],
+  "tags": [
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Романтична комедія",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -32,7 +43,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5452"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60951"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The shy hero and the assassin princesses"
 }

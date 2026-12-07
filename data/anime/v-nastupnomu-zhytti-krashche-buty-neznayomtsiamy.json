@@ -1,13 +1,17 @@
 {
   "id": "v-nastupnomu-zhytti-krashche-buty-neznayomtsiamy",
   "title": "В наступному житті краще бути незнайомцями",
-  "names": [],
+  "names": [
+    "Yakuza Fiance"
+  ],
   "tags": [
-    "Raise wa Tanin ga Ii",
-    "Yakuza Fiance",
-    "комедія",
-    "романтика",
-    "драма"
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Помста",
+    "Романтика",
+    "Сейнен",
+    "Школа"
   ],
   "releases": [
     {
@@ -16,12 +20,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2719"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "eydzh",
@@ -30,8 +29,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/2479"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/56964"
+      }
     }
   ],
-  "description": "Йошіно Сомеї, спадкоємиця клану якудза з Осаки. Її дідусь вирішує видати її заміж за Кірішіму Міяму, спадкоємця конкуруючого клану з Токіо, щоб укласти між ними мир."
+  "description": "Йошіно Сомеї, спадкоємиця клану якудза з Осаки. Її дідусь вирішує видати її заміж за Кірішіму Міяму, спадкоємця конкуруючого клану з Токіо, щоб укласти між ними мир.",
+  "originalTitle": "Raise wa Tanin ga Ii"
 }

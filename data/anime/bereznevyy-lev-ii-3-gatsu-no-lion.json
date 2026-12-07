@@ -1,12 +1,21 @@
 {
   "id": "bereznevyy-lev-ii-3-gatsu-no-lion",
   "title": "Березневий лев II (3-gatsu no Lion )",
-  "names": [],
-  "tags": [
+  "names": [
     "Березневий лев II",
-    "3 gatsu no Lion",
     "Sangatsu no Lion",
     "3 gatsu no Lion 2nd Season"
+  ],
+  "tags": [
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Психологія",
+    "Сейнен",
+    "Спорт",
+    "Школа",
+    "Щодення",
+    "Ігри"
   ],
   "releases": [
     {
@@ -17,7 +26,12 @@
       "names": [
         "Березневий лев II (3-gatsu no Lion 2nd Season)"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xpszaof"
+        }
+      ],
       "credits": [
         {
           "personId": "aspid",
@@ -42,7 +56,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/135"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/35180"
+      }
     }
-  ]
+  ],
+  "originalTitle": "3-gatsu no Lion"
 }

@@ -5,9 +5,9 @@
     "Ojisan wa Kawaii Mono ga Osuki"
   ],
   "tags": [
-    "Дядько одержимий милими речами",
-    "Ojisan wa Kawaii Mono ga Osuki",
-    "комедія"
+    "Комедія",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -49,7 +49,13 @@
         "https://t.me/ridnyiholos/11178"
       ],
       "posterSource": "https://t.me/ridnyiholos/12284",
-      "poster": "assets/posters/tg-12284.webp"
+      "poster": "assets/posters/tg-12284.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62907"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ojisan wa Kawaii Mono ga Osuki"
 }

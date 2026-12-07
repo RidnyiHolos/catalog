@@ -3,8 +3,15 @@
   "title": "Ось так! Макіно!",
   "names": [],
   "tags": [
-    "Ось так Макіно",
-    "Kakushite Makina san"
+    "Еччі",
+    "Комедія",
+    "Меха",
+    "Наукова фантастика",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +26,12 @@
           "url": "https://t.me/mediareser/7505"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/m9rnm3d"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7491"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/olbymzz"
         }
       ],
       "credits": [
@@ -71,7 +78,13 @@
         "https://t.me/ridnyiholos/3928"
       ],
       "posterSource": "https://t.me/ridnyiholos/11029",
-      "poster": "assets/posters/tg-11029.webp"
+      "poster": "assets/posters/tg-11029.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58833"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kakushite Makina san"
 }

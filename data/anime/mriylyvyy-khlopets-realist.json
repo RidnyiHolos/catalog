@@ -1,10 +1,20 @@
 {
   "id": "mriylyvyy-khlopets-realist",
   "title": "Мрійливий хлопець - реаліст",
-  "names": [],
+  "names": [
+    "Мрійливий хлопець"
+  ],
   "tags": [
-    "Мрійливий хлопець",
-    "Yumemiru"
+    "Гарем",
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Психологія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,12 +25,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dcmd7cr"
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/rhrealist/26"
         },
         {
-          "label": "ТГ · озвучення",
+          "label": "ТГ · субтитри",
           "url": "https://t.me/rhrealist/25"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tnarysy"
         }
       ],
       "credits": [
@@ -44,7 +58,13 @@
       "sources": [
         "https://t.me/ridnyiholos/914",
         "https://t.me/ridnyiholos/730"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53632"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yumemiru"
 }

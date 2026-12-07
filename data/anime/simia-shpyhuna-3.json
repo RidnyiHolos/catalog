@@ -1,11 +1,25 @@
 {
   "id": "simia-shpyhuna-3",
   "title": "Сім'я шпигуна 3",
-  "names": [],
-  "tags": [
+  "names": [
     "Сім я шпигуна 3",
-    "Spy x Family",
     "Spy x Family Season 3"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Надприродне",
+    "Романтика",
+    "Суперсили",
+    "Школа",
+    "Шьонен",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -20,12 +34,12 @@
           "url": "https://t.me/mediareser/5731"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/zzdpesd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5712"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/amap9tx"
         }
       ],
       "credits": [
@@ -77,7 +91,14 @@
       "sources": [
         "https://t.me/ridnyiholos/6783",
         "https://t.me/ridnyiholos/6781"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/59027"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Spy x Family"
 }

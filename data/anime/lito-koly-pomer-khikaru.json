@@ -3,8 +3,18 @@
   "title": "Літо коли помер Хікару",
   "names": [],
   "tags": [
-    "Літо коли помер Хікару",
-    "The Summer Hikaru Died"
+    "Детектив",
+    "Драма",
+    "Жахи",
+    "Кримінал",
+    "Надприродне",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -19,12 +29,12 @@
           "url": "https://t.me/Rh_hikaru/20"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ecpnkds"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/Rh_hikaru/3"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ksbt0f0"
         }
       ],
       "credits": [
@@ -56,7 +66,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5554",
         "https://t.me/ridnyiholos/5551"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/58913"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The Summer Hikaru Died"
 }

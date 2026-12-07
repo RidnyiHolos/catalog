@@ -3,12 +3,15 @@
   "title": "Ас Діаманта. Акт II",
   "names": [
     "Ас Діаманта. Акт",
-    "Diamond no Ace: Act II"
+    "Diamond no Ace: Act II",
+    "Ас Діаманта Акт II 2 частина 2",
+    "Ace of Diamond Act II"
   ],
   "tags": [
-    "Ас Діаманта Акт II 2 частина 2",
-    "Ас Діаманта Акт II",
-    "Ace of Diamond Act II"
+    "Комедія",
+    "Спорт",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -42,7 +45,12 @@
         "https://t.me/ridnyiholos/9448"
       ],
       "posterSource": "https://t.me/ridnyiholos/12181",
-      "poster": "assets/posters/tg-12181.webp"
+      "poster": "assets/posters/tg-12181.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58877"
+      }
     },
     {
       "id": "season-2-part-2",
@@ -55,7 +63,7 @@
       "links": [
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/557"
+          "url": "https://t.me/mediareser/557/12699"
         }
       ],
       "credits": [
@@ -68,7 +76,12 @@
         "https://t.me/ridnyiholos/11283"
       ],
       "posterSource": "https://t.me/ridnyiholos/11283",
-      "poster": "assets/posters/tg-11283.webp"
+      "poster": "assets/posters/tg-11283.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64505"
+      }
     }
   ]
 }

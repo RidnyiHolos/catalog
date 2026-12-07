@@ -1,11 +1,27 @@
 {
   "id": "pererodzhennia-arystokrata-narodzhenyy-blahoslovennym-tozh-zdobudu-absoliutnu-sylu",
   "title": "Переродження аристократа: Народжений благословенним, тож здобуду абсолютну силу",
-  "names": [],
-  "tags": [
+  "names": [
     "Переродження аристократа",
-    "Хлопчик з гетерохромією",
-    "Kizoku Tensei Megumareta Umare kara Saikyou no Chikara wo Eru"
+    "Хлопчик з гетерохромією"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Кримінал",
+    "Магія",
+    "Покоївки",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -20,12 +36,12 @@
           "url": "https://t.me/mediareser/4108"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/otmrnmv"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3895"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/b4sxctm"
         }
       ],
       "credits": [
@@ -76,7 +92,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8526"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60692"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kizoku Tensei Megumareta Umare kara Saikyou no Chikara wo Eru"
 }

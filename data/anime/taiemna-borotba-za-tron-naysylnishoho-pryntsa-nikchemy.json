@@ -3,11 +3,15 @@
   "title": "Таємна боротьба за трон найсильнішого принца-нікчеми",
   "names": [],
   "tags": [
-    "Таємна боротьба за трон найсильнішого принца нікчеми",
-    "Saikyou Degarashi Ouji no Anyaku Teii Arasoi",
-    "бойовик",
-    "пригоди",
-    "фентезі"
+    "Аристократія",
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -84,7 +88,13 @@
         "https://t.me/ridnyiholos/10990"
       ],
       "posterSource": "https://t.me/ridnyiholos/10990",
-      "poster": "assets/posters/tg-10990.webp"
+      "poster": "assets/posters/tg-10990.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/56736"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Saikyou Degarashi Ouji no Anyaku Teii Arasoi"
 }

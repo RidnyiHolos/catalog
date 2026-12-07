@@ -3,12 +3,15 @@
   "title": "Принцеса-лицарка — наречена вождя варварів",
   "names": [],
   "tags": [
-    "Принцеса лицарка наречена вождя варварів",
-    "Himekishi wa Barbaroi no Yome",
+    "Війна",
+    "Еччі",
     "Комедія",
+    "Магія",
     "Романтика",
+    "Романтична комедія",
     "Фентезі",
-    "Еччі"
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -23,12 +26,12 @@
           "url": "https://t.me/mediareser/2319"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/o1nvlmb"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2309"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bbentvy"
         }
       ],
       "credits": [
@@ -78,8 +81,14 @@
       ],
       "poster": "assets/posters/archive-tg-9388.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9388"
+      "posterSource": "https://t.me/ridnyiholos/9388",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60028"
+      }
     }
   ],
-  "description": "Просто вбий мене!» — це слова Серафіни де Лавіянт, найсильнішої лицарки Заходу. Після поразки у війні зі Сходом вона потрапляє в полон до варварів."
+  "description": "Просто вбий мене!» — це слова Серафіни де Лавіянт, найсильнішої лицарки Заходу. Після поразки у війні зі Сходом вона потрапляє в полон до варварів.",
+  "originalTitle": "Himekishi wa Barbaroi no Yome"
 }

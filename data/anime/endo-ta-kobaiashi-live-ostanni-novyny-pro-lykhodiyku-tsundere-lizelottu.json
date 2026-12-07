@@ -3,15 +3,28 @@
   "title": "Ендо та Кобаяші наживо! Останні новини про лиходійку Цундере Лізелотту",
   "names": [
     "Ендо та Кобаяші Live! Останні новини про лиходійку Цундере Лізелотту",
-    "Tsunlise"
-  ],
-  "tags": [
+    "Tsunlise",
     "Ендо та Кобаяші Live",
     "Лізелотта",
     "Цундере",
-    "Tsunlise",
     "Endo and Kobayashi Live",
     "Tsundere Akuyaku Reijou Liselotte to Jikkyou no Endou kun to Kaisetsu no Kobayashi san"
+  ],
+  "tags": [
+    "Відеоігри",
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Лиходійка",
+    "Любовний трикутник",
+    "Магія",
+    "Романтика",
+    "Романтична комедія",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -25,11 +38,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/tvvvenc"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/100/698"
+          "url": "https://fex.net/uk/s/lsdvacn"
         }
       ],
       "credits": [
@@ -77,7 +86,13 @@
       "sources": [
         "https://t.me/ridnyiholos/1064",
         "https://t.me/ridnyiholos/497"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/50652"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tsunlise"
 }

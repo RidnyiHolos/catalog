@@ -1,11 +1,21 @@
 {
   "id": "smertelni-ihry-miy-sposib-zarobyty-na-zhyttia",
   "title": "Смертельні ігри, мій спосіб заробити на життя",
-  "names": [],
-  "tags": [
-    "Смертельні ігри мій спосіб заробити на життя",
-    "Shibou Yuugi de Meshi wo Kuu",
+  "names": [
     "Shiboyugi Playing Death Games to Put Food on the Table"
+  ],
+  "tags": [
+    "Бойовик",
+    "Виживання",
+    "Драма",
+    "Дівоче кохання",
+    "Покоївки",
+    "Психологія",
+    "Сейнен",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -20,12 +30,12 @@
           "url": "https://t.me/mediareser/1908"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mpcvxdz"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1848"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/79yzbb9"
         }
       ],
       "credits": [
@@ -80,7 +90,13 @@
       ],
       "poster": "assets/posters/archive-tg-10178.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/10178"
+      "posterSource": "https://t.me/ridnyiholos/10178",
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/59711"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Shibou Yuugi de Meshi wo Kuu"
 }

@@ -2,12 +2,24 @@
   "id": "provodzhalnytsia-friren",
   "title": "Проводжальниця Фрірен",
   "names": [
-    "Проводжальниця Фрірен 2"
+    "Проводжальниця Фрірен 2",
+    "Фрірен"
   ],
   "tags": [
-    "Проводжальниця Фрірен",
-    "Фрірен",
-    "Sousou no Frieren"
+    "Аристократія",
+    "Війна",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -22,12 +34,12 @@
           "url": "https://t.me/mediareser/5167"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/4ffttvm"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5118"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fmsyr9y"
         }
       ],
       "credits": [
@@ -90,7 +102,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6694"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/52991"
+      }
     },
     {
       "id": "season-2",
@@ -108,10 +125,6 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5176"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/4ffttvm"
         }
       ],
       "credits": [
@@ -175,7 +188,13 @@
       "sources": [
         "https://t.me/ridnyiholos/7989",
         "https://t.me/ridnyiholos/7892"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/59978"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Sousou no Frieren"
 }

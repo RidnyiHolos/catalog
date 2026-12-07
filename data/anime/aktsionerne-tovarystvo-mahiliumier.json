@@ -2,17 +2,18 @@
   "id": "aktsionerne-tovarystvo-mahiliumier",
   "title": "Акціонерне товариство Магілюм'єр",
   "names": [
-    "Kabushikigaisha Magi-Lumière"
+    "Kabushikigaisha Magi-Lumière",
+    "Магілюмєр",
+    "Kabushikigaisha Magi Lumiere",
+    "Kabushiki Gaisha Magi Lumiere"
   ],
   "tags": [
-    "Магілюмєр",
-    "Акціонерне товариство Магілюмєр",
-    "Kabushikigaisha Magi Lumiere",
-    "Kabushiki Gaisha Magi Lumiere",
-    "бойовик",
-    "комедія",
-    "фентезі",
-    "махо-шьоджьо"
+    "Бойовик",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -29,12 +30,12 @@
           "url": "https://t.me/mediareser/3350"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/crxnnxx"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3396"
         },
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2659"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/b9kffzl"
         }
       ],
       "credits": [
@@ -88,7 +89,12 @@
         "https://t.me/ridnyiholos/2650",
         "https://t.me/ridnyiholos/2456"
       ],
-      "description": "У світі, де чарівні дівчата — це професія, Хітомі Кошіґая працює в маленькій компанії \"Магілюм'єр\". Під час чергового завдання вона стикається з несподіваною проблемою: гігантський каї, з яким вона не може впоратися самотужки. На допомогу їй приходить Кана Сакураґі, кандидатка на посаду, яка вражає Хітомі своєю ерудицією та знаннями магічних технологій. Разом вони долають монстра, і Кана отримує несподівану пропозицію роботи."
+      "description": "У світі, де чарівні дівчата — це професія, Хітомі Кошіґая працює в маленькій компанії \"Магілюм'єр\". Під час чергового завдання вона стикається з несподіваною проблемою: гігантський каї, з яким вона не може впоратися самотужки. На допомогу їй приходить Кана Сакураґі, кандидатка на посаду, яка вражає Хітомі своєю ерудицією та знаннями магічних технологій. Разом вони долають монстра, і Кана отримує несподівану пропозицію роботи.",
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57360"
+      }
     },
     {
       "id": "season-2",
@@ -161,7 +167,12 @@
         "https://t.me/ridnyiholos/10939"
       ],
       "posterSource": "https://t.me/ridnyiholos/11206",
-      "poster": "assets/posters/tg-11206.webp"
+      "poster": "assets/posters/tg-11206.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60552"
+      }
     }
   ],
   "originalTitle": "Kabushikigaisha Magi-Lumière"

@@ -1,10 +1,15 @@
 {
   "id": "uviaznenyy-u-khtyvomu-zhytlovomu-kompleksi",
   "title": "Ув'язнений у хтивому житловому комплексі",
-  "names": [],
+  "names": [
+    "Увязнезний у хтивому житловому комплексі"
+  ],
   "tags": [
-    "Увязнезний у хтивому житловому комплексі",
-    "Ingoku Danchi"
+    "Гарем",
+    "Еччі",
+    "Комедія",
+    "Надприродне",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/592"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/xpaavvs"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/582"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bcmyxkl"
         }
       ],
       "credits": [
@@ -72,7 +77,13 @@
       "sources": [
         "https://t.me/ridnyiholos/9328",
         "https://t.me/ridnyiholos/9112"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63310"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ingoku Danchi"
 }

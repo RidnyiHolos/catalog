@@ -1,13 +1,23 @@
 {
   "id": "malenki-klopoty-mahichnoyi-pryntsesy",
   "title": "Маленькі клопоти магічної принцеси",
-  "names": [],
-  "tags": [
+  "names": [
     "Одного разу я стала принцесою",
-    "The Fated Magical Princess Who Made Me a Princess",
     "Mofa Gongzhu de Xiao Fannao",
-    "Маленькі клопоти магічної принцеси",
     "Принцеска та батя ексгібіціоніст"
+  ],
+  "tags": [
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Любовний трикутник",
+    "Магія",
+    "Помста",
+    "Романтика",
+    "Фентезі",
+    "Щодення",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -22,12 +32,12 @@
           "url": "https://t.me/mediareser/4755"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/f1db7v3"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4667"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/plefkem"
         }
       ],
       "credits": [
@@ -70,7 +80,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7024"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/57353"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The Fated Magical Princess Who Made Me a Princess"
 }

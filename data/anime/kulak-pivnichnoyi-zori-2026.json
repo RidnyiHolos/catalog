@@ -1,12 +1,20 @@
 {
   "id": "kulak-pivnichnoyi-zori-2026",
   "title": "Кулак Північної Зорі(2026)",
-  "names": [],
-  "tags": [
+  "names": [
     "Кулак Північної Зорі",
-    "Hokuto no Ken",
     "Fist of the North Star",
     "Omae wa mou Shindeiru"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Драма",
+    "Кримінал",
+    "Наукова фантастика",
+    "Помста",
+    "Постапокаліпсис",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -15,12 +23,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/18902"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "hajime",
@@ -36,7 +39,13 @@
       ],
       "poster": "assets/posters/archive-tg-9048.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9048"
+      "posterSource": "https://t.me/ridnyiholos/9048",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/56646"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Hokuto no Ken"
 }

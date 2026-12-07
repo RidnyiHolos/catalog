@@ -1,11 +1,18 @@
 {
   "id": "sutinky-za-kintsem-svitu",
   "title": "Сутінки за кінцем світу",
-  "names": [],
-  "tags": [
-    "Сутінки за кінцем світу",
-    "Towa no Yuugure",
+  "names": [
     "Dusk Beyond the End of the World"
+  ],
+  "tags": [
+    "Бойовик",
+    "Війна",
+    "Драма",
+    "Кіберпанк",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Романтика"
   ],
   "releases": [
     {
@@ -20,12 +27,12 @@
           "url": "https://t.me/mediareser/6434"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/o344oyf"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6416"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bn2fzt7"
         }
       ],
       "credits": [
@@ -65,7 +72,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6678",
         "https://t.me/ridnyiholos/6674"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61917"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Towa no Yuugure"
 }

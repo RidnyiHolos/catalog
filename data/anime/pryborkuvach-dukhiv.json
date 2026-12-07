@@ -2,11 +2,17 @@
   "id": "pryborkuvach-dukhiv",
   "title": "Приборкувач духів",
   "names": [
-    "Yu Ling Shi"
+    "Yu Ling Shi",
+    "B King"
   ],
   "tags": [
-    "Приборкувач духів",
-    "B King"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -86,7 +92,12 @@
         "https://t.me/ridnyiholos/8620"
       ],
       "posterSource": "https://t.me/ridnyiholos/12070",
-      "poster": "assets/posters/tg-12070.webp"
+      "poster": "assets/posters/tg-12070.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60587"
+      }
     }
   ]
 }

@@ -3,8 +3,12 @@
   "title": "Енн Ширлі",
   "names": [],
   "tags": [
-    "Енн Ширлі",
-    "Anne Shirley"
+    "Драма",
+    "Комедія",
+    "Школа",
+    "Шьоджьо",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -19,12 +23,12 @@
           "url": "https://t.me/mediareser/8297"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/svm9txa"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/8295"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mypv3yp"
         }
       ],
       "credits": [
@@ -59,7 +63,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5548"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60334"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Anne Shirley"
 }

@@ -5,9 +5,21 @@
     "Re:Creators"
   ],
   "tags": [
-    "Відтворювачі",
-    "re creators",
-    "відтворювачі"
+    "Бойовик",
+    "Відеоігри",
+    "Драма",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Меха",
+    "Наукова фантастика",
+    "Помста",
+    "Пригоди",
+    "Суперсили",
+    "Трилер",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -30,10 +42,6 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/14375"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/alyx1nt"
         }
       ],
       "credits": [
@@ -136,10 +144,16 @@
         "https://t.me/ridnyiholos/385"
       ],
       "posterSource": "https://t.me/ridnyiholos/12183",
-      "poster": "assets/posters/tg-12183.webp"
+      "poster": "assets/posters/tg-12183.webp",
+      "premiere": {
+        "year": 2017,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/34561"
+      }
     }
   ],
   "redirects": [
     "vidtvoriuvachi-re-creators"
-  ]
+  ],
+  "originalTitle": "Re:Creators"
 }

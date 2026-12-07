@@ -3,9 +3,10 @@
   "title": "Божественний сад у маєтку Кусунокі",
   "names": [],
   "tags": [
-    "Божественний сад у маєтку Кусунокі",
-    "Kami no Niwatsuki Kusunoki tei",
     "Комедія",
+    "Кулінарія",
+    "Надприродне",
+    "Фентезі",
     "Щодення"
   ],
   "releases": [
@@ -36,8 +37,14 @@
       ],
       "poster": "assets/posters/archive-tg-9498.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9498"
+      "posterSource": "https://t.me/ridnyiholos/9498",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62050"
+      }
     }
   ],
-  "description": "У глибинці Мінато Кусунокі доручають доглядати моторошний будинок, переповнений злими духами. Принаймні так було — доки його надзвичайна сила не очистила оселю від нечисті!"
+  "description": "У глибинці Мінато Кусунокі доручають доглядати моторошний будинок, переповнений злими духами. Принаймні так було — доки його надзвичайна сила не очистила оселю від нечисті!",
+  "originalTitle": "Kami no Niwatsuki Kusunoki tei"
 }

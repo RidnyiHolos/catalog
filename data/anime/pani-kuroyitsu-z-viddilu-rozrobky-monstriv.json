@@ -1,10 +1,21 @@
 {
   "id": "pani-kuroyitsu-z-viddilu-rozrobky-monstriv",
   "title": "Пані Куроїцу з відділу розробки монстрів",
-  "names": [],
+  "names": [
+    "Куроїцу з відділу розробки монстрів"
+  ],
   "tags": [
-    "Куроїцу з відділу розробки монстрів",
-    "Kaijin Kaihatsubu No Kuroitsu San"
+    "Бойовик",
+    "Вампіри",
+    "Демони",
+    "Еччі",
+    "Комедія",
+    "Магічні дівчата",
+    "Наукова фантастика",
+    "Сейнен",
+    "Фентезі",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -13,12 +24,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/9219"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "vaal",
@@ -31,7 +37,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5216"
-      ]
+      ],
+      "premiere": {
+        "year": 2022,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/49385"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kaijin Kaihatsubu No Kuroitsu San"
 }

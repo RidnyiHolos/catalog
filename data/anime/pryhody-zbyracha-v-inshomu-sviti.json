@@ -1,13 +1,23 @@
 {
   "id": "pryhody-zbyracha-v-inshomu-sviti",
   "title": "Пригоди збирача в іншому світі",
-  "names": [],
-  "tags": [
+  "names": [
     "Не викидай воно пригодиться",
-    "Пригоди збирача в іншому світі",
-    "Sozai Saishuka no Isekai Ryokouki",
     "A Gatherers Adventure in Isekai",
     "Пригоди садівника в іншому світі"
+  ],
+  "tags": [
+    "Бойовик",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -22,12 +32,12 @@
           "url": "https://t.me/mediareser/4600"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ftldym6"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4594"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/eco5rse"
         }
       ],
       "credits": [
@@ -67,7 +77,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6643",
         "https://t.me/ridnyiholos/5760"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61174"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Sozai Saishuka no Isekai Ryokouki"
 }

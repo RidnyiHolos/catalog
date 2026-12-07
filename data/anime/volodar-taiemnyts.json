@@ -2,11 +2,24 @@
   "id": "volodar-taiemnyts",
   "title": "Володар Таємниць",
   "names": [
-    "Володар Таємниць: Здобич"
+    "Володар Таємниць: Здобич",
+    "Lord of the Mysteries"
   ],
   "tags": [
-    "Володар Таємниць",
-    "Lord of the Mysteries"
+    "Бойовик",
+    "Демони",
+    "Детектив",
+    "Драма",
+    "Жахи",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Сейнен",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -21,12 +34,12 @@
           "url": "https://t.me/mediareser/7222"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/n7yer8l"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7208"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sexdxf4"
         }
       ],
       "credits": [
@@ -73,7 +86,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5054"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/49818"
+      }
     },
     {
       "id": "special-prey",
@@ -87,15 +105,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/20168"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/n7yer8l"
+          "url": "https://t.me/mediareser/7255"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/20162"
+          "url": "https://t.me/mediareser/7253"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sexdxf4"
         }
       ],
       "credits": [
@@ -143,7 +161,12 @@
       "sources": [
         "https://t.me/ridnyiholos/9424",
         "https://t.me/ridnyiholos/9423"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62276"
+      }
     }
   ],
   "originalTitle": "Guimi Zhi Zhu",

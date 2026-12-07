@@ -2,12 +2,16 @@
   "id": "treyderka-kurumichka",
   "title": "Трейдерка Курумічка",
   "names": [
-    "FX Senshi Kurumi-chan"
+    "FX Senshi Kurumi-chan",
+    "FX Fighter Kurumi chan"
   ],
   "tags": [
-    "Трейдерка Курумічка",
-    "FX Fighter Kurumi chan",
-    "психологія"
+    "Драма",
+    "Комедія",
+    "Психологія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -79,7 +83,12 @@
         "https://t.me/ridnyiholos/12233"
       ],
       "posterSource": "https://t.me/ridnyiholos/12233",
-      "poster": "assets/posters/tg-12233.webp"
+      "poster": "assets/posters/tg-12233.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63337"
+      }
     }
   ],
   "description": "Після сімейної трагедії, пов’язаної з невдалими операціями на валютному ринку, школярка Фукуґа Курумі вирішує повернути втрачені гроші: «Я легко зароблю стільки ж!»"

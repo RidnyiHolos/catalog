@@ -1,11 +1,19 @@
 {
   "id": "hotuvannia-prosto-neba-z-absurdnymy-zdibnostiamy-2",
   "title": "Готування просто неба з абсурдними здібностями 2",
-  "names": [],
+  "names": [
+    "Хавчик понад усе"
+  ],
   "tags": [
-    "Хавчик понад усе",
-    "Tondemo Skill de Isekai Hourou Meshi 2",
-    "Готування просто неба з абсурдними здібностями 2"
+    "Бойовик",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -20,12 +28,12 @@
           "url": "https://t.me/mediareser/5507"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/fo1eetd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5503"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xmdxtt4"
         }
       ],
       "credits": [
@@ -77,7 +85,14 @@
       "sources": [
         "https://t.me/ridnyiholos/6747",
         "https://t.me/ridnyiholos/5758"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57025"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tondemo Skill de Isekai Hourou Meshi 2"
 }

@@ -1,14 +1,20 @@
 {
   "id": "tvorets-mahiyi-iak-stvoryty-mahiiu-v-inshomu-sviti",
   "title": "Творець Магії: Як Створити Магію в Іншому Світі",
-  "names": [],
+  "names": [
+    "Творець Магії"
+  ],
   "tags": [
-    "Творець Магії",
-    "Magic Maker Isekai Mahou no Tsukurikata",
-    "фентезі",
-    "ісекай",
-    "магія",
-    "пригоди"
+    "Бойовик",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,16 +25,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/4188"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/lbvx51c"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/4143"
+          "url": "https://fex.net/uk/s/nkk1vtl"
         }
       ],
       "credits": [
@@ -56,8 +54,14 @@
       "sources": [
         "https://t.me/ridnyiholos/3637",
         "https://t.me/ridnyiholos/3401"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/59265"
+      }
     }
   ],
-  "description": "Марі та Шіон — брат і сестра, які живуть у світі без магії. Марі — енергійна дівчинка, яка любить тренуватися і захищати свого молодшого брата. Шіон — допитливий хлопчик, який захоплений ідеєю магії."
+  "description": "Марі та Шіон — брат і сестра, які живуть у світі без магії. Марі — енергійна дівчинка, яка любить тренуватися і захищати свого молодшого брата. Шіон — допитливий хлопчик, який захоплений ідеєю магії.",
+  "originalTitle": "Magic Maker Isekai Mahou no Tsukurikata"
 }

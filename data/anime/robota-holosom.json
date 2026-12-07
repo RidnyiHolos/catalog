@@ -3,7 +3,13 @@
   "title": "Робота Голосом",
   "names": [],
   "tags": [
-    "Koe de Oshigoto SUB"
+    "Еччі",
+    "Комедія",
+    "Робота",
+    "Романтика",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -84,7 +90,13 @@
         "https://t.me/ridnyiholos/11175"
       ],
       "posterSource": "https://t.me/ridnyiholos/11175",
-      "poster": "assets/posters/tg-11175.webp"
+      "poster": "assets/posters/tg-11175.webp",
+      "premiere": {
+        "year": 2010,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/8876"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Koe de Oshigoto SUB"
 }

@@ -3,8 +3,20 @@
   "title": "Я захоплююся чарівними дівчатами і",
   "names": [],
   "tags": [
-    "Я захоплююся чарівними дівчатами і",
-    "Mahou Shoujo ni Akogarete"
+    "Бойовик",
+    "Драма",
+    "Дівоче кохання",
+    "Еччі",
+    "Комедія",
+    "Лиходійка",
+    "Магічні дівчата",
+    "Магія",
+    "Пародія",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,16 +27,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/773"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/yfyldop"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/773/1296"
+          "url": "https://fex.net/uk/s/tpcamdt"
         }
       ],
       "credits": [
@@ -60,7 +64,13 @@
       "sources": [
         "https://t.me/ridnyiholos/2748",
         "https://t.me/ridnyiholos/1366"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/54722"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mahou Shoujo ni Akogarete"
 }

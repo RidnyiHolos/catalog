@@ -3,8 +3,16 @@
   "title": "Я виживу використовуючи зілля",
   "names": [],
   "tags": [
-    "Я виживу використовуючи зілля",
-    "Potion Danomi De Ikinobimasu"
+    "Бойовик",
+    "Війна",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -13,12 +21,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/11180"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "razyrx",
@@ -31,7 +34,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5739"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/54616"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Potion Danomi De Ikinobimasu"
 }

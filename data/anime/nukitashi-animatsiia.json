@@ -1,12 +1,22 @@
 {
   "id": "nukitashi-animatsiia",
   "title": "Нукіташі Анімація",
-  "names": [],
-  "tags": [
+  "names": [
     "Незайманий хлопчик на острові розпусти",
     "Нукіташі",
-    "Nukitashi",
     "Вже не незайманий хлопчик на острові розпусти"
+  ],
+  "tags": [
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Кримінал",
+    "Романтика",
+    "Сейнен",
+    "Школа",
+    "Щодення",
+    "Ігри"
   ],
   "releases": [
     {
@@ -18,11 +28,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/8222"
+          "url": "https://t.me/mediareser/7182"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/8205"
+          "url": "https://t.me/mediareser/7168"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/op7oyee"
         }
       ],
       "credits": [
@@ -82,7 +96,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5679",
         "https://t.me/ridnyiholos/5592"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/57969"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Nukitashi"
 }

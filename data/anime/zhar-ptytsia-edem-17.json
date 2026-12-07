@@ -1,11 +1,25 @@
 {
   "id": "zhar-ptytsia-edem-17",
   "title": "Жар-птиця Едем 17",
-  "names": [],
-  "tags": [
+  "names": [
     "Едем 17",
-    "Hi no Tori Eden no Sora",
     "Жар птиця"
+  ],
+  "tags": [
+    "Бойовик",
+    "Драма",
+    "Жахи",
+    "Космос",
+    "Надприродне",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Трилер",
+    "Фентезі",
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -16,12 +30,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/6kaoszk"
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/zharptaha/10"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/zharptaha"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/zharptaha/9"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fdf7vvz"
         }
       ],
       "credits": [
@@ -56,7 +74,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/907"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53720"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Hi no Tori Eden no Sora"
 }

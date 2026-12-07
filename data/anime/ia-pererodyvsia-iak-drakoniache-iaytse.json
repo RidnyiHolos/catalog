@@ -3,8 +3,18 @@
   "title": "Я переродився як драконяче яйце",
   "names": [],
   "tags": [
-    "Я переродився як драконяче яйце",
-    "Tensei shitara Dragon no Tamago datta"
+    "Бойовик",
+    "Виживання",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +29,12 @@
           "url": "https://t.me/mediareser/5384"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/93zexbd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5342"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/8cndclt"
         }
       ],
       "credits": [
@@ -71,7 +81,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8080"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61207"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tensei shitara Dragon no Tamago datta"
 }

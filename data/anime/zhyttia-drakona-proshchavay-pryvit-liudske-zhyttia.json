@@ -1,13 +1,22 @@
 {
   "id": "zhyttia-drakona-proshchavay-pryvit-liudske-zhyttia",
   "title": "Життя дракона прощавай, привіт людське життя",
-  "names": [],
-  "tags": [
+  "names": [
     "Життя дракона",
-    "Sayonara Ryuusei Konnichiwa Jinsei",
-    "бойовик",
-    "пригоди",
     "фентазі"
+  ],
+  "tags": [
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Комедія",
+    "Любовний трикутник",
+    "Магія",
+    "Переродження",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -18,16 +27,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/2925"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/f57klzv"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2638"
+          "url": "https://fex.net/uk/s/pr6bvft"
         }
       ],
       "credits": [
@@ -51,11 +52,17 @@
       "sources": [
         "https://t.me/ridnyiholos/6143",
         "https://t.me/ridnyiholos/4920"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/58445"
+      }
     }
   ],
   "redirects": [
     "rh-sub-zhyttia-drakona-proshchavay-pryvit-liudske-zhyttia"
   ],
-  "description": "Долан —  давній божественний дракон, який несподівано для себе перероджується людиною у світі, який колись знав його як могутню істоту. Тепер, у тілі звичайного сільського хлопця, він живе у невеличкому селі Верун, де займається фермерством та намагається адаптуватися до людського життя."
+  "description": "Долан —  давній божественний дракон, який несподівано для себе перероджується людиною у світі, який колись знав його як могутню істоту. Тепер, у тілі звичайного сільського хлопця, він живе у невеличкому селі Верун, де займається фермерством та намагається адаптуватися до людського життя.",
+  "originalTitle": "Sayonara Ryuusei Konnichiwa Jinsei"
 }

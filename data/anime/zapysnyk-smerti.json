@@ -5,8 +5,17 @@
     "Death Note"
   ],
   "tags": [
-    "Записник смерті",
-    "Death Note"
+    "Детектив",
+    "Драма",
+    "Жахи",
+    "Кримінал",
+    "Надприродне",
+    "Психологія",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -17,16 +26,7 @@
       "names": [
         "Death Note"
       ],
-      "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/etpr8ll"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/DeathNote_RH_SUB"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "eydzh",
@@ -35,7 +35,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/738"
-      ]
+      ],
+      "premiere": {
+        "year": 2006,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/1535"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Death Note"
 }

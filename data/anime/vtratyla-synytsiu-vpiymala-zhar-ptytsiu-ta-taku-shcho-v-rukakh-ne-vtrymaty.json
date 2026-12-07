@@ -3,8 +3,16 @@
   "title": "Втратила синицю — впіймала жар-птицю, та таку, що в руках не втримати",
   "names": [],
   "tags": [
-    "Втратила синицю впіймала жар птицю та таку що в руках не втримати",
-    "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken"
+    "Бойові мистецтва",
+    "Комедія",
+    "Королівський двір",
+    "Кримінал",
+    "Пародія",
+    "Романтика",
+    "Романтична комедія",
+    "Фентезі",
+    "Шьоджьо",
+    "Історичне"
   ],
   "releases": [
     {
@@ -34,7 +42,13 @@
       ],
       "poster": "assets/posters/archive-tg-9246.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9246"
+      "posterSource": "https://t.me/ridnyiholos/9246",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62893"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken"
 }

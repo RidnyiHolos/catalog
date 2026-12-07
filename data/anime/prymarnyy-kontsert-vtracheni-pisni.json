@@ -3,8 +3,16 @@
   "title": "Примарний концерт: Втрачені пісні",
   "names": [],
   "tags": [
-    "Примарний концерт втрачені пісні",
-    "Ghost Concert Missing Songs"
+    "Айдоли",
+    "Бойовик",
+    "Дівоче кохання",
+    "Магія",
+    "Музика",
+    "Надприродне",
+    "Наукова фантастика",
+    "Суперсили",
+    "Фентезі",
+    "Історичне"
   ],
   "releases": [
     {
@@ -34,7 +42,13 @@
       ],
       "poster": "assets/posters/archive-tg-9323.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9323"
+      "posterSource": "https://t.me/ridnyiholos/9323",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62852"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ghost Concert Missing Songs"
 }

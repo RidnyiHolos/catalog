@@ -1,12 +1,25 @@
 {
   "id": "mayster-na-vsi-ruky-vyhnanyy-z-hrupy-heroyiv",
   "title": "Майстер на всі руки, вигнаний з групи героїв",
-  "names": [],
-  "tags": [
-    "Майстер на всі руки вигнаний з групи героїв",
-    "Yuusya Party wo Oidasareta Kiyou Bimbou",
+  "names": [
     "Майстер на праву руку",
     "чергова імба яку вигнали з юша паті"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Військові",
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -21,12 +34,12 @@
           "url": "https://t.me/mediareser/4092"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ydxf3sf"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4078"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/6opoekt"
         }
       ],
       "credits": [
@@ -73,7 +86,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7983"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61128"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yuusya Party wo Oidasareta Kiyou Bimbou"
 }

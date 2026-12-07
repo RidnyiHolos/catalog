@@ -3,8 +3,16 @@
   "title": "Код Ґіасс Визволення Рози",
   "names": [],
   "tags": [
-    "Code Geass Dakkan no Roze",
-    "Код Ґіасс Визволення Рози"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Королівський двір",
+    "Меха",
+    "Наукова фантастика",
+    "Психологія",
+    "Суперсили",
+    "Трилер"
   ],
   "releases": [
     {
@@ -15,16 +23,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1949"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/pmmpmek"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/1949/2427"
+          "url": "https://fex.net/uk/s/2snxkd9"
         }
       ],
       "credits": [
@@ -82,7 +82,13 @@
         "https://t.me/ridnyiholos/1839",
         "https://t.me/ridnyiholos/1685",
         "https://t.me/ridnyiholos/1629"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/56835"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Code Geass Dakkan no Roze"
 }

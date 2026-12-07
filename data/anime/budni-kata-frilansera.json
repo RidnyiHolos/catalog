@@ -1,10 +1,13 @@
 {
   "id": "budni-kata-frilansera",
   "title": "Будні ката-фрілансера",
-  "names": [],
+  "names": [
+    "Будні ката фрилансера"
+  ],
   "tags": [
-    "Будні ката фрилансера",
-    "Goumon Baito kun no Nichijou"
+    "Комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +22,12 @@
           "url": "https://t.me/mediareser/4180"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vn1e3ey"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4161"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/e4fpkr6"
         }
       ],
       "credits": [
@@ -67,7 +70,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8748"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61886"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Goumon Baito kun no Nichijou"
 }

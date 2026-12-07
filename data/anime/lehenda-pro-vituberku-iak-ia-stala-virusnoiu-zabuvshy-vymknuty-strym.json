@@ -3,14 +3,17 @@
   "title": "Легенда про ВіТуберку. Як я стала вірусною, забувши вимкнути стрим",
   "names": [
     "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
-    "Легенда про віртуальну ютуберку як я стала вірусною, забувши вимкнути стрім"
+    "Легенда про віртуальну ютуберку як я стала вірусною, забувши вимкнути стрім",
+    "Vtube",
+    "VTuber nanda ga Haishin Kiriwasuretara Densetsu ni Nattta"
   ],
   "tags": [
-    "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",
-    "Vtube",
-    "VTuber nanda ga Haishin Kiriwasuretara Densetsu ni Nattta",
-    "комедія",
-    "щоденність"
+    "Айдоли",
+    "Відеоігри",
+    "Дівоче кохання",
+    "Комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -34,10 +37,6 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/mky31za"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2473"
         }
       ],
       "credits": [
@@ -91,7 +90,12 @@
         "https://t.me/ridnyiholos/1871"
       ],
       "posterSource": "https://t.me/ridnyiholos/11992",
-      "poster": "assets/posters/tg-11992.webp"
+      "poster": "assets/posters/tg-11992.webp",
+      "premiere": {
+        "year": 2024,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/54284"
+      }
     }
   ],
   "originalTitle": "VTuber Nandaga Haishin Kiri Wasuretara Densetsu ni Natteta",

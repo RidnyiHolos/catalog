@@ -1,10 +1,22 @@
 {
   "id": "3kh3-oka-lehenda-pro-bozhestvennoho-demona-3x3-eyes-seima-densetsu",
   "title": "3х3 Ока Легенда про Божественного Демона (3x3 Eyes Seima Densetsu)",
-  "names": [],
-  "tags": [
+  "names": [
     "3х3 Ока",
     "3х3 Seima Densetsu"
+  ],
+  "tags": [
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Жахи",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -16,7 +28,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vznfplk"
+          "url": "https://fex.net/uk/s/r5k9cfp"
         }
       ],
       "credits": [
@@ -39,7 +51,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/941"
-      ]
+      ],
+      "premiere": {
+        "year": 1995,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/1225"
+      }
     }
   ]
 }

@@ -5,10 +5,19 @@
     "Romelia Senki"
   ],
   "tags": [
-    "Військові хроніки Ромелії",
-    "Romelia Senki",
-    "екшн",
-    "фентезі"
+    "Аристократія",
+    "Бойовик",
+    "Виживання",
+    "Війна",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Королівський двір",
+    "Лиходійка",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -96,7 +105,13 @@
         "https://t.me/ridnyiholos/12261"
       ],
       "posterSource": "https://t.me/ridnyiholos/12261",
-      "poster": "assets/posters/romelia-senki.webp"
+      "poster": "assets/posters/romelia-senki.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/59787"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Romelia Senki"
 }

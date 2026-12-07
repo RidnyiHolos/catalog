@@ -1,13 +1,25 @@
 {
   "id": "todzhima-khoche-staty-zamaskovanym-rayderom",
   "title": "Тоджіма хоче стати Замаскованим Райдером",
-  "names": [],
-  "tags": [
-    "Тоджіма хоче стати Замаскованим Райдером",
-    "Tojima Wants to Be a Kamen Rider",
+  "names": [
     "Toujima Tanzaburou wa Kamen Rider ni Naritai",
     "Сорокарічний хлопчик",
     "краще ніж слабенька битва і унилий рай"
+  ],
+  "tags": [
+    "Айдоли",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Кримінал",
+    "Наукова фантастика",
+    "Пародія",
+    "Помста",
+    "Психологія",
+    "Сейнен",
+    "Суперсили"
   ],
   "releases": [
     {
@@ -66,7 +78,13 @@
       ],
       "poster": "assets/posters/archive-tg-9442.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9442"
+      "posterSource": "https://t.me/ridnyiholos/9442",
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61159"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tojima Wants to Be a Kamen Rider"
 }

@@ -3,8 +3,16 @@
   "title": "Брехун Брехун",
   "names": [],
   "tags": [
-    "Брехун Брехун",
-    "Liar Liar"
+    "Бойовик",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Магія",
+    "Покоївки",
+    "Психологія",
+    "Романтика",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -13,16 +21,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/lm4rfz3"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_Liar"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "eydzh",
@@ -31,7 +30,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/909"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/48633"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Liar Liar"
 }

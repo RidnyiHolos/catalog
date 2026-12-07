@@ -3,8 +3,13 @@
   "title": "Опівнічна мелодія серця",
   "names": [],
   "tags": [
-    "Опівнічна мелодія серця",
-    "Tune In to the Midnight Heart"
+    "Гарем",
+    "Комедія",
+    "Музика",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/3524"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nocdybv"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3548"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fkam4zs"
         }
       ],
       "credits": [
@@ -71,7 +76,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8123"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61211"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tune In to the Midnight Heart"
 }

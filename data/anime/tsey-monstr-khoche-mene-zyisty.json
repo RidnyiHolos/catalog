@@ -1,11 +1,20 @@
 {
   "id": "tsey-monstr-khoche-mene-zyisty",
   "title": "Цей монстр хоче мене з'їсти",
-  "names": [],
-  "tags": [
+  "names": [
     "Голодна мокра дівчина",
-    "Цей монстр хоче мене з їсти",
-    "Watashi wo Tabetai Hitodenashir"
+    "Цей монстр хоче мене з їсти"
+  ],
+  "tags": [
+    "Драма",
+    "Дівоче кохання",
+    "Жахи",
+    "Надприродне",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -20,12 +29,12 @@
           "url": "https://t.me/mediareser/6400"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/fotntsn"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6514"
         },
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/10580"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yevkkcv"
         }
       ],
       "credits": [
@@ -66,7 +75,13 @@
         "https://t.me/ridnyiholos/6935",
         "https://t.me/ridnyiholos/6755",
         "https://t.me/ridnyiholos/5595"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60168"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Watashi wo Tabetai Hitodenashir"
 }

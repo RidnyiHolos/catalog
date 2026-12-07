@@ -6,8 +6,22 @@
     "Оші но ко 2"
   ],
   "tags": [
-    "Оші но ко",
-    "Oshi no ko"
+    "Айдоли",
+    "Детектив",
+    "Драма",
+    "Кримінал",
+    "Любовний трикутник",
+    "Музика",
+    "Надприродне",
+    "Переродження",
+    "Помста",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Трилер",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -22,12 +36,12 @@
           "url": "https://t.me/mediareser/4121"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/1y0be1v"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4106"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/aaasnx7"
         }
       ],
       "credits": [
@@ -86,7 +100,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6879"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/52034"
+      }
     },
     {
       "id": "season-2",
@@ -102,12 +121,12 @@
           "url": "https://t.me/mediareser/4163"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rxmepyz"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4146"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/e4feypv"
         }
       ],
       "credits": [
@@ -166,7 +185,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7228"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/55791"
+      }
     },
     {
       "id": "season-3",
@@ -179,15 +203,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/4205"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/r0rezel"
+          "url": "https://t.me/mediareser/4178/4217"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/4178"
+          "url": "https://t.me/mediareser/4178/4192"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/eftm9ab"
         }
       ],
       "credits": [
@@ -247,7 +271,13 @@
       "sources": [
         "https://t.me/ridnyiholos/7965",
         "https://t.me/ridnyiholos/7962"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60058"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Oshi no ko"
 }

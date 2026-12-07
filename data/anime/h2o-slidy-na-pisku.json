@@ -5,7 +5,21 @@
     "Footprints in the sand"
   ],
   "tags": [
-    "H2O Сліди на піску"
+    "Гарем",
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Любовний трикутник",
+    "Магічні дівчата",
+    "Магія",
+    "Надприродне",
+    "Помста",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Школа",
+    "Щодення",
+    "Ігри"
   ],
   "releases": [
     {
@@ -19,7 +33,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/p3fsp7p"
+          "url": "https://fex.net/uk/s/od1bt5r"
         }
       ],
       "credits": [
@@ -42,7 +56,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/261"
-      ]
+      ],
+      "premiere": {
+        "year": 2008,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/3299"
+      }
     }
   ]
 }

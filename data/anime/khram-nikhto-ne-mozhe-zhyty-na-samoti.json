@@ -1,10 +1,20 @@
 {
   "id": "khram-nikhto-ne-mozhe-zhyty-na-samoti",
   "title": "Храм Ніхто не може жити на самоті",
-  "names": [],
+  "names": [
+    "Храм"
+  ],
   "tags": [
-    "Храм",
-    "TenPuru"
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,16 +25,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/kskn7xy"
-        },
-        {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/345/1321"
+          "url": "https://t.me/RHHram/18"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/345/828"
+          "url": "https://t.me/RHHram/16"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mmknrok"
         }
       ],
       "credits": [
@@ -80,7 +90,13 @@
       "sources": [
         "https://t.me/ridnyiholos/1377",
         "https://t.me/ridnyiholos/1116"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/54275"
+      }
     }
-  ]
+  ],
+  "originalTitle": "TenPuru"
 }

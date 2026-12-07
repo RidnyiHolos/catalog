@@ -3,12 +3,20 @@
   "title": "Нові Війни Сакури",
   "names": [
     "Sakura Wars The Animation 2020",
-    "Sakura Wars The Animation"
+    "Sakura Wars The Animation",
+    "Війни Сакури"
   ],
   "tags": [
-    "Війни Сакури",
-    "Нові Війни Сакури",
-    "Sakura Wars the Animation"
+    "Бойовик",
+    "Військові",
+    "Демони",
+    "Меха",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пригоди",
+    "Шьонен",
+    "Ігри",
+    "Історичне"
   ],
   "releases": [
     {
@@ -22,16 +30,8 @@
       ],
       "links": [
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/744"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/744/1051"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/or6vcnd"
+          "url": "https://fex.net/uk/s/vnnl8nx"
         }
       ],
       "credits": [
@@ -75,7 +75,12 @@
       "sources": [
         "https://t.me/ridnyiholos/1725",
         "https://t.me/ridnyiholos/1222"
-      ]
+      ],
+      "premiere": {
+        "year": 2020,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/40403"
+      }
     }
   ]
 }

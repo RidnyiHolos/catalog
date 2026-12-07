@@ -1,10 +1,20 @@
 {
   "id": "vovchytsia-ta-prianoshchi-kupets-zustrichaie-mudru-vovchytsiu",
   "title": "Вовчиця та Прянощі Купець Зустрічає Мудру Вовчицю",
-  "names": [],
+  "names": [
+    "Вовчиця та Прянощі"
+  ],
   "tags": [
-    "Вовчиця та Прянощі",
-    "Spice and Wolf"
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Надприродне",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -16,19 +26,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/npbzeto"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1329"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/1329/2469"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/1329/1377"
+          "url": "https://fex.net/uk/s/ocr3y8k"
         }
       ],
       "credits": [
@@ -80,10 +78,16 @@
         "https://t.me/ridnyiholos/1578",
         "https://t.me/ridnyiholos/1518",
         "https://t.me/ridnyiholos/1399"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/51122"
+      }
     }
   ],
   "redirects": [
     "rh-vovchytsia-ta-prianoshchi-kupets-zustrichaie-mudru-vovchytsiu"
-  ]
+  ],
+  "originalTitle": "Spice and Wolf"
 }

@@ -3,8 +3,14 @@
   "title": "Витівки під сакурою",
   "names": [],
   "tags": [
-    "Витівки під сакурою",
-    "Sakura Trick"
+    "Дівоче кохання",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,12 +21,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/13720"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/s/y4pckca"
+          "url": "https://fex.net/uk/s/vmxf8tb"
         }
       ],
       "credits": [
@@ -71,7 +73,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8491"
-      ]
+      ],
+      "premiere": {
+        "year": 2014,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/20047"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Sakura Trick"
 }

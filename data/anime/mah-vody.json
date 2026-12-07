@@ -1,12 +1,22 @@
 {
   "id": "mah-vody",
   "title": "Маг Води",
-  "names": [],
-  "tags": [
-    "Маг води",
-    "Mizuzokusei no Mahoutsukai",
+  "names": [
     "Мокрий маг",
     "Мокрий хлопчик"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Виживання",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Суперсили",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,12 +31,12 @@
           "url": "https://t.me/mediareser/7053"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rt3fxxf"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7051"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/pfclx6v"
         }
       ],
       "credits": [
@@ -82,7 +92,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5743",
         "https://t.me/ridnyiholos/4819"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60732"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mizuzokusei no Mahoutsukai"
 }

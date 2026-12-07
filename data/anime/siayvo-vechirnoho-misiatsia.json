@@ -3,8 +3,13 @@
   "title": "Сяйво вечірнього місяця",
   "names": [],
   "tags": [
-    "Сяйво вечірнього місяця",
-    "Uruwashi no Yoi no Tsuki"
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Школа",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/4829"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/6rdnlvd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4813"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rbekomp"
         }
       ],
       "credits": [
@@ -63,7 +68,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8048"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61663"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Uruwashi no Yoi no Tsuki"
 }

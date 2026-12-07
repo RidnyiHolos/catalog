@@ -5,7 +5,12 @@
     "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai"
   ],
   "tags": [
-    "Непристойно пристойний світ"
+    "Бойовик",
+    "Еччі",
+    "Комедія",
+    "Кримінал",
+    "Пародія",
+    "Школа"
   ],
   "releases": [
     {
@@ -36,7 +41,12 @@
         "https://t.me/ridnyiholos/11247"
       ],
       "posterSource": "https://t.me/ridnyiholos/11247",
-      "poster": "assets/posters/tg-11247.webp"
+      "poster": "assets/posters/tg-11247.webp",
+      "premiere": {
+        "year": 2015,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/29786"
+      }
     }
   ]
 }

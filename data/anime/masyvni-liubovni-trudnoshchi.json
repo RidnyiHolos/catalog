@@ -1,11 +1,21 @@
 {
   "id": "masyvni-liubovni-trudnoshchi",
   "title": "Масивні любовні труднощі",
-  "names": [],
-  "tags": [
-    "Масивні любовні труднощі",
-    "Plus sized Misadventures in Love",
+  "names": [
     "Debu to Love to Ayamach to"
+  ],
+  "tags": [
+    "Детектив",
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Любовний трикутник",
+    "Романтика",
+    "Таємниця",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -20,12 +30,12 @@
           "url": "https://t.me/mediareser/4517"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nzdlxes"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4486"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/c4tpatf"
         }
       ],
       "credits": [
@@ -69,7 +79,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6893",
         "https://t.me/ridnyiholos/5834"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57189"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Plus sized Misadventures in Love"
 }

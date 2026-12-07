@@ -5,8 +5,15 @@
     "Trigun"
   ],
   "tags": [
-    "Тріґан",
-    "Trigun"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Космос",
+    "Кримінал",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -19,10 +26,6 @@
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/trigunAIremUkr"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nefy7zk"
         }
       ],
       "credits": [
@@ -33,7 +36,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/565"
-      ]
+      ],
+      "premiere": {
+        "year": 1998,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/6"
+      }
     }
   ],
   "originalTitle": "Trigun"

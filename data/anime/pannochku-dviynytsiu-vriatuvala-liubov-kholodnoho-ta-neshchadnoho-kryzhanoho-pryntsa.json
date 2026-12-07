@@ -1,15 +1,16 @@
 {
   "id": "pannochku-dviynytsiu-vriatuvala-liubov-kholodnoho-ta-neshchadnoho-kryzhanoho-pryntsa",
   "title": "Панночку-двійницю врятувала любов холодного та нещадного Крижаного принца",
-  "names": [],
-  "tags": [
+  "names": [
     "Панночку двійницю врятувала любов",
-    "Компіляція",
-    "Панночку двійницю врятувала любов холодного та нещадного Крижаного принца",
-    "Migawari Reijou wo Sukutta",
-    "фентезі",
-    "романтика",
     "Migawari Reijou wo "
+  ],
+  "tags": [
+    "Аристократія",
+    "Королівський двір",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -75,7 +76,12 @@
       ],
       "posterSource": "https://t.me/ridnyiholos/10998",
       "poster": "assets/posters/tg-10998.webp",
-      "description": "Катріна, позашлюбна донька графа та служниці, з дитинства живе в злиднях і страждає від жорстокого ставлення мачухи та зведеної сестри."
+      "description": "Катріна, позашлюбна донька графа та служниці, з дитинства живе в злиднях і страждає від жорстокого ставлення мачухи та зведеної сестри.",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63878"
+      }
     },
     {
       "id": "other",
@@ -139,7 +145,13 @@
         "https://t.me/ridnyiholos/11297"
       ],
       "posterSource": "https://t.me/ridnyiholos/11297",
-      "poster": "assets/posters/tg-11297.webp"
+      "poster": "assets/posters/tg-11297.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63878"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Migawari Reijou wo Sukutta"
 }

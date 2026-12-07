@@ -1,12 +1,22 @@
 {
   "id": "vanpanchmen-3",
   "title": "Ванпанчмен 3",
-  "names": [],
-  "tags": [
+  "names": [
     "Лисий хлопчик",
-    "Ванпанчмен",
-    "OnePunchMan",
-    "лисий хлопчик"
+    "Ванпанчмен"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Комедія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пародія",
+    "Помста",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -26,7 +36,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/tc5dffb"
+          "url": "https://fex.net/uk/s/vnetbcd"
         }
       ],
       "credits": [
@@ -86,7 +96,14 @@
       "sources": [
         "https://t.me/ridnyiholos/6798",
         "https://t.me/ridnyiholos/6720"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/52807"
+      }
     }
-  ]
+  ],
+  "originalTitle": "OnePunchMan"
 }

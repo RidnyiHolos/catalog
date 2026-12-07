@@ -6,7 +6,10 @@
     "Battle Spirits [Re]: Zekkai no Kuu"
   ],
   "tags": [
-    "Battle Spirits Re Безодня відчаю"
+    "Бойовик",
+    "Фентезі",
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -20,12 +23,12 @@
       ],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/s/xnn5b6r"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/12049"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/5zdcven"
         }
       ],
       "credits": [
@@ -86,7 +89,12 @@
         "https://t.me/ridnyiholos/12292"
       ],
       "posterSource": "https://t.me/ridnyiholos/12292",
-      "poster": "assets/posters/battle-spirits-re.webp"
+      "poster": "assets/posters/battle-spirits-re.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63818"
+      }
     }
   ]
 }

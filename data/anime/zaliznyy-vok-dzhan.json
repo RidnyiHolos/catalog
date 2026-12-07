@@ -1,13 +1,17 @@
 {
   "id": "zaliznyy-vok-dzhan",
   "title": "Залізний Вок Джан",
-  "names": [],
-  "tags": [
-    "Залізний Вок Джан",
-    "Iron Wok Jan",
+  "names": [
     "Tetsunabe no Jan",
     "Мастершеф дітиська",
     "Майстершеф дітиська"
+  ],
+  "tags": [
+    "Бойовик",
+    "Комедія",
+    "Кулінарія",
+    "Психологія",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -32,7 +36,13 @@
         "https://t.me/ridnyiholos/10945"
       ],
       "posterSource": "https://t.me/ridnyiholos/10945",
-      "poster": "assets/posters/tg-10945.webp"
+      "poster": "assets/posters/tg-10945.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63100"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Iron Wok Jan"
 }

@@ -3,8 +3,13 @@
   "title": "Котяче життя Мяомяо",
   "names": [],
   "tags": [
-    "Котяче життя Мяомяо",
-    "Reborn as a cat"
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Надприродне",
+    "Романтика",
+    "Романтична комедія",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -74,7 +79,13 @@
         "https://t.me/ridnyiholos/6336"
       ],
       "posterSource": "https://t.me/ridnyiholos/11074",
-      "poster": "assets/posters/tg-11074.webp"
+      "poster": "assets/posters/tg-11074.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60591"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Reborn as a cat"
 }

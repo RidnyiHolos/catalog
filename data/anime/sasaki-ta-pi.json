@@ -2,12 +2,33 @@
   "id": "sasaki-ta-pi",
   "title": "Сасакі та Пі",
   "names": [
-    "Sasaki to Pii-chan"
+    "Sasaki to Pii-chan",
+    "Сасакі та Пі 2",
+    "Sasaki"
   ],
   "tags": [
-    "Сасакі та Пі 2",
-    "Сасакі та Пі",
-    "Sasaki"
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Демони",
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Кулінарія",
+    "Магічні дівчата",
+    "Магія",
+    "Надприродне",
+    "Покоївки",
+    "Пригоди",
+    "Романтика",
+    "Суперсили",
+    "Таємниця",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -77,7 +98,12 @@
         "https://t.me/ridnyiholos/1481"
       ],
       "posterSource": "https://t.me/ridnyiholos/10855",
-      "poster": "assets/posters/tg-10855.webp"
+      "poster": "assets/posters/tg-10855.webp",
+      "premiere": {
+        "year": 2024,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/52482"
+      }
     },
     {
       "id": "season-2",
@@ -156,7 +182,12 @@
         "https://t.me/ridnyiholos/12204"
       ],
       "posterSource": "https://t.me/ridnyiholos/12234",
-      "poster": "assets/posters/tg-12234.webp"
+      "poster": "assets/posters/tg-12234.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/58518"
+      }
     }
   ]
 }

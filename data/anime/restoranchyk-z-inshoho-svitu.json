@@ -5,9 +5,15 @@
     "Isekai Shokudou"
   ],
   "tags": [
-    "AniTube",
-    "Ресторанчик з іншого світу",
-    "Isekai Shokudou"
+    "Війна",
+    "Демони",
+    "Комедія",
+    "Кулінарія",
+    "Підземелля",
+    "Таємниця",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -43,7 +49,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/123"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/34012"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Isekai Shokudou"
 }

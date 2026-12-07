@@ -5,8 +5,17 @@
     "Inukami!"
   ],
   "tags": [
-    "Інукамі",
-    "Inukami"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Надприродне",
+    "Романтика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -17,7 +26,12 @@
       "names": [
         "Inukami!"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xded6sc"
+        }
+      ],
       "credits": [
         {
           "personId": "lihand",
@@ -42,7 +56,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/104"
-      ]
+      ],
+      "premiere": {
+        "year": 2006,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/940"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Inukami!"
 }

@@ -3,8 +3,17 @@
   "title": "Відпустка аристократа",
   "names": [],
   "tags": [
-    "Відпустка аристократа",
-    "Odayaka Kizoku no Kyuuka no Susume"
+    "Аристократія",
+    "Детектив",
+    "Джьосей",
+    "Пригоди",
+    "Підземелля",
+    "Таємниця",
+    "Фентезі",
+    "Хлопчаче кохання",
+    "Шьоджьо",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +28,12 @@
           "url": "https://t.me/mediareser/3897"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ddlxml8"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3868"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xnnp0y6"
         }
       ],
       "credits": [
@@ -71,7 +80,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8352"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60071"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Odayaka Kizoku no Kyuuka no Susume"
 }

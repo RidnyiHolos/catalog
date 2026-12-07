@@ -5,8 +5,12 @@
     "Kimi wa Houkago Insomnia"
   ],
   "tags": [
-    "Безсоння після школи",
-    "Kimi wa Houkago Insomnia"
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -20,7 +24,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/bdkd8rf"
+          "url": "https://fex.net/uk/s/nbc40ds"
         }
       ],
       "credits": [
@@ -43,7 +47,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/707"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/50796"
+      }
     },
     {
       "id": "other",
@@ -55,12 +64,8 @@
       ],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/83/3478"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/pndmykx"
+          "url": "https://fex.net/uk/s/nbc40ds"
         }
       ],
       "credits": [
@@ -79,7 +84,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/2233"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "spring",
+        "source": "https://movie.ponycanyon.co.jp/movie/00046/"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kimi wa Houkago Insomnia"
 }

@@ -1,11 +1,19 @@
 {
   "id": "machukha-ta-zvedeni-sestry-iaki-ne-tskuiut-mene",
   "title": "Мачуха та зведені сестри, які не цькують мене",
-  "names": [],
+  "names": [
+    "попелюшка навпаки"
+  ],
   "tags": [
-    "попелюшка навпаки",
-    "Ibitte Konai Gibo to Gishi",
-    "комедія"
+    "Джьосей",
+    "Дівоче кохання",
+    "Комедія",
+    "Лиходійка",
+    "Пародія",
+    "Покоївки",
+    "Школа",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -34,7 +42,13 @@
         "https://t.me/ridnyiholos/11030"
       ],
       "posterSource": "https://t.me/ridnyiholos/11030",
-      "poster": "assets/posters/tg-11030.webp"
+      "poster": "assets/posters/tg-11030.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62102"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ibitte Konai Gibo to Gishi"
 }

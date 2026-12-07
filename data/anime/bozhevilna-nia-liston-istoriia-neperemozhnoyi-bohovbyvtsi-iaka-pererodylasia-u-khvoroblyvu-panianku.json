@@ -5,9 +5,21 @@
     "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku"
   ],
   "tags": [
-    "Божевільна Ніа Лістон історія непереможної боговбивці яка переродилася у хворобливу панянку",
-    "Kyouran Reijou Nia Liston Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
-    "фентезі"
+    "Аристократія",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Надприродне",
+    "Переродження",
+    "Покоївки",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -78,7 +90,13 @@
         "https://t.me/ridnyiholos/12191"
       ],
       "posterSource": "https://t.me/ridnyiholos/12191",
-      "poster": "assets/posters/tg-12191.webp"
+      "poster": "assets/posters/tg-12191.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63382"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku"
 }

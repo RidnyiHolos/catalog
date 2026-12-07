@@ -442,6 +442,99 @@ select:focus-visible {
   gap: .55rem;
 }
 
+.catalog-facets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: .55rem;
+}
+
+.facet-select {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  color: var(--ink-muted);
+  font-size: .72rem;
+  font-weight: 750;
+}
+
+.facet-select select {
+  min-height: 42px;
+  padding: .55rem 2rem .55rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-soft);
+  font: inherit;
+}
+
+.tag-filters {
+  position: relative;
+}
+
+.tag-filters summary {
+  min-height: 42px;
+  padding: .64rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-size: .78rem;
+  font-weight: 750;
+  list-style: none;
+}
+
+.tag-filters summary::-webkit-details-marker {
+  display: none;
+}
+
+.tag-filters summary::after {
+  display: inline-block;
+  margin-left: .45rem;
+  content: '⌄';
+}
+
+.tag-filters[open] summary {
+  border-color: var(--violet);
+  color: var(--violet-dark);
+}
+
+.tag-filter-list {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + .5rem);
+  right: 0;
+  display: grid;
+  width: min(330px, 82vw);
+  max-height: 280px;
+  overflow-y: auto;
+  padding: .65rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  box-shadow: 0 14px 35px rgba(45, 27, 90, .16);
+}
+
+.tag-filter-list label {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .45rem .5rem;
+  border-radius: 8px;
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-size: .82rem;
+}
+
+.tag-filter-list label:hover {
+  background: rgba(87, 51, 204, .08);
+}
+
+.tag-filter-list input {
+  accent-color: var(--violet);
+}
+
 .filters button,
 .filters select {
   min-height: 42px;
@@ -493,8 +586,9 @@ select:focus-visible {
 }
 
 .card-grid {
+  --card-columns: 4;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--card-columns), minmax(0, 1fr));
   gap: clamp(1rem, 2vw, 1.65rem);
 }
 
@@ -717,6 +811,24 @@ select:focus-visible {
   margin: .35rem 0 0;
   color: var(--ink-soft);
   font-size: .83rem;
+}
+
+.person-role-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .4rem;
+  margin: .65rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.person-role-tags > li {
+  padding: .2rem .55rem;
+  border-radius: 999px;
+  background: var(--violet-pale);
+  color: var(--violet-dark);
+  font-size: .72rem;
+  font-weight: 650;
 }
 
 .status {
@@ -1005,6 +1117,12 @@ select:focus-visible {
   margin-top: 2.5rem;
 }
 
+.work-more-row:not([hidden]) {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
 .work-role-heading {
   display: flex;
   align-items: baseline;
@@ -1196,7 +1314,7 @@ select:focus-visible {
 /* Responsive */
 @media (max-width: 980px) {
   .card-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    --card-columns: 3;
   }
 
   .person-grid {
@@ -1285,6 +1403,15 @@ select:focus-visible {
     justify-content: flex-start;
   }
 
+  .catalog-facets {
+    justify-content: flex-start;
+  }
+
+  .tag-filter-list {
+    left: 0;
+    right: auto;
+  }
+
   .filters button,
   .filters select {
     min-height: 38px;
@@ -1299,7 +1426,7 @@ select:focus-visible {
   }
 
   .card-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    --card-columns: 2;
     gap: 1.3rem .8rem;
   }
 
@@ -1439,7 +1566,15 @@ select:focus-visible {
   }
 
   .card-grid {
-    grid-template-columns: repeat(4, 1fr);
+    --card-columns: 4;
+  }
+
+  .work-grid > [hidden] {
+    display: block;
+  }
+
+  .work-more-row:not([hidden]) {
+    display: none;
   }
 
   .site-footer {

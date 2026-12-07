@@ -1,11 +1,20 @@
 {
   "id": "zavtrashniy-dzho-2",
   "title": "ЗАВТРАШНІЙ ДЖО 2",
-  "names": [],
+  "names": [
+    "Tomorrows Joe 2"
+  ],
   "tags": [
-    "Ashita no Joe 2",
-    "Tomorrows Joe 2",
-    "Завтрашній Джо 2"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Любовний трикутник",
+    "Спорт",
+    "Шьонен",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -70,7 +79,14 @@
         "https://t.me/ridnyiholos/12141"
       ],
       "posterSource": "https://t.me/ridnyiholos/12141",
-      "poster": "assets/posters/tg-12141.webp"
+      "poster": "assets/posters/tg-12141.webp",
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 1980,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/2921"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ashita no Joe 2"
 }

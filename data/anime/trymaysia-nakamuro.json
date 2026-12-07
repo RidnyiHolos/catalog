@@ -3,8 +3,15 @@
   "title": "Тримайся, Накамуро!",
   "names": [],
   "tags": [
-    "Тримайся Накамуро",
-    "Gabare Nakamura kun"
+    "Джьосей",
+    "Комедія",
+    "Любовний трикутник",
+    "Пародія",
+    "Романтика",
+    "Романтична комедія",
+    "Хлопчаче кохання",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +26,12 @@
           "url": "https://t.me/mediareser/2380"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/zcnbkvv"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2378"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vyx06fa"
         }
       ],
       "credits": [
@@ -87,7 +94,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9330"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59551"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Gabare Nakamura kun"
 }

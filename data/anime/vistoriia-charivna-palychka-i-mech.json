@@ -3,8 +3,15 @@
   "title": "Вісторія: Чарівна паличка і Меч",
   "names": [],
   "tags": [
-    "Вісторія Чарівна паличка і Меч",
-    "Tsue to Tsurugi no Wistoria"
+    "Бойовик",
+    "Драма",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -17,16 +24,16 @@
       ],
       "links": [
         {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/MorysAnySub/365"
+        },
+        {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/17620"
+          "url": "https://t.me/mediareser/773"
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vbpxze3"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/MorysAnySub/365"
+          "url": "https://fex.net/uk/s/kalyvl7"
         }
       ],
       "credits": [
@@ -79,7 +86,13 @@
         "https://t.me/ridnyiholos/9426",
         "https://t.me/ridnyiholos/9425",
         "https://t.me/ridnyiholos/9202"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59983"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tsue to Tsurugi no Wistoria"
 }

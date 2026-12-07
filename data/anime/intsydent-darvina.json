@@ -1,12 +1,19 @@
 {
   "id": "intsydent-darvina",
   "title": "Інцидент Дарвіна",
-  "names": [],
-  "tags": [
-    "Інцидент Дарвіна",
-    "Darwin Jihen",
+  "names": [
     "The Darwin Incident",
     "Я Рижа Мавпа"
+  ],
+  "tags": [
+    "Бойовик",
+    "Драма",
+    "Кримінал",
+    "Наукова фантастика",
+    "Психологія",
+    "Сейнен",
+    "Трилер",
+    "Школа"
   ],
   "releases": [
     {
@@ -33,7 +40,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8045"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/58886"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Darwin Jihen"
 }

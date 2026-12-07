@@ -5,9 +5,15 @@
     "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
   ],
   "tags": [
-    "Підкорення іншого світу разом із богинею яка не має жодного послідовника",
-    "фентезі",
-    "романтика"
+    "Бойовик",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -83,7 +89,12 @@
         "https://t.me/ridnyiholos/12288"
       ],
       "posterSource": "https://t.me/ridnyiholos/12288",
-      "poster": "assets/posters/isekai-conquest.webp"
+      "poster": "assets/posters/isekai-conquest.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63292"
+      }
     }
   ]
 }

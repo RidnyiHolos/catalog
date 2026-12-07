@@ -2,10 +2,24 @@
   "id": "pevnyy-naukovyy-reykotron",
   "title": "Певний науковий Рейкотрон",
   "names": [
-    "Toaru Kagaku no Railgun T"
+    "Toaru Kagaku no Railgun T",
+    "Певний науковий Рейкотрон 3"
   ],
   "tags": [
-    "Певний науковий Рейкотрон 3"
+    "Бойовик",
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -89,7 +103,12 @@
         "https://t.me/ridnyiholos/12262"
       ],
       "posterSource": "https://t.me/ridnyiholos/12262",
-      "poster": "assets/posters/railgun-t-s3.webp"
+      "poster": "assets/posters/railgun-t-s3.webp",
+      "premiere": {
+        "year": 2020,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/38481"
+      }
     }
   ]
 }

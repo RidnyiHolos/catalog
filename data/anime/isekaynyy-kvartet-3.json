@@ -1,11 +1,17 @@
 {
   "id": "isekaynyy-kvartet-3",
   "title": "Ісекайний квартет 3",
-  "names": [],
-  "tags": [
-    "Ісекайний квартет 3",
-    "Isekai Quartet 3",
+  "names": [
     "Ісекайні хлопчики"
+  ],
+  "tags": [
+    "Відеоігри",
+    "Комедія",
+    "Пародія",
+    "Фентезі",
+    "Школа",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -20,12 +26,12 @@
           "url": "https://t.me/mediareser/4401"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/bro6a2o"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4384"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bcdme38"
         }
       ],
       "credits": [
@@ -108,7 +114,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6981"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61851"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Isekai Quartet 3"
 }

@@ -3,8 +3,14 @@
   "title": "Перероджена донькою легендарного героя та королеви духів",
   "names": [],
   "tags": [
-    "Перероджена донькою легендарного героя та королеви духів",
-    "Dad is a Hero Mom is a Spirit Im a Reincarnator"
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Магія",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/5061"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/spnvsa0"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4992"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zznkd4t"
         }
       ],
       "credits": [
@@ -63,7 +69,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6786"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57888"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Dad is a Hero Mom is a Spirit Im a Reincarnator"
 }

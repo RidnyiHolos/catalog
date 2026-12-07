@@ -1,11 +1,24 @@
 {
   "id": "povtor-tsilytelia",
   "title": "Повтор цілителя",
-  "names": [],
-  "tags": [
-    "Повтор Цілителя",
-    "Kaifuku Jutsushi no Yarinaoshi",
+  "names": [
     "Правильний спосіб використання магії зцілення"
+  ],
+  "tags": [
+    "Бойовик",
+    "Війна",
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Кримінал",
+    "Магія",
+    "Подорожі в часі",
+    "Помста",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -22,10 +35,6 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/11984"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/6zyk6cd"
         },
         {
           "label": "FEX",
@@ -98,10 +107,16 @@
           "poster": "assets/posters/tg-11971.webp",
           "posterSource": "https://t.me/ridnyiholos/11971"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2021,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/40750"
+      }
     }
   ],
   "redirects": [
     "povtor-tsilytelia-redo-of-healer"
-  ]
+  ],
+  "originalTitle": "Kaifuku Jutsushi no Yarinaoshi"
 }

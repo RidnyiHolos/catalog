@@ -3,8 +3,19 @@
   "title": "Ґінтама",
   "names": [],
   "tags": [
-    "Ґінтама",
-    "Gintama"
+    "Бойовик",
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Космос",
+    "Кримінал",
+    "Наукова фантастика",
+    "Пародія",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -40,7 +51,12 @@
           "poster": "assets/posters/tg-12135.webp",
           "posterSource": "https://t.me/ridnyiholos/12135"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2006,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/918"
+      }
     }
   ],
   "originalTitle": "Gintama",

@@ -1,12 +1,21 @@
 {
   "id": "boyovyy-piven",
   "title": "Бойовий Півень",
-  "names": [],
-  "tags": [
-    "Бойовий півень",
-    "Rooster Fighter",
+  "names": [
     "Niwatori Fighter",
     "One Cock Man"
+  ],
+  "tags": [
+    "Бойовик",
+    "Демони",
+    "Комедія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пародія",
+    "Помста",
+    "Пригоди",
+    "Сейнен",
+    "Суперсили"
   ],
   "releases": [
     {
@@ -21,12 +30,12 @@
           "url": "https://t.me/mediareser/824"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rsxpzpo"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/815"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1z4vnme"
         }
       ],
       "credits": [
@@ -90,7 +99,13 @@
       "sources": [
         "https://t.me/ridnyiholos/9969",
         "https://t.me/ridnyiholos/8937"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59393"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Rooster Fighter"
 }

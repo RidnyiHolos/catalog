@@ -2,12 +2,18 @@
   "id": "nadliudyna-starshyy-inspektor-chodzho",
   "title": "Надлюдина! Старший інспектор Чоджьо",
   "names": [
-    "Choujun! Choujou-senpai"
+    "Choujun! Choujou-senpai",
+    "Choujun Choujousenpai"
   ],
   "tags": [
-    "Надлюдина Старший інспектор Чоджьо",
-    "Choujun Choujousenpai",
-    "комедія"
+    "Гарем",
+    "Комедія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пародія",
+    "Суперсили",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -39,7 +45,12 @@
         "https://t.me/ridnyiholos/11554"
       ],
       "posterSource": "https://t.me/ridnyiholos/12192",
-      "poster": "assets/posters/tg-12192.webp"
+      "poster": "assets/posters/tg-12192.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62696"
+      }
     }
   ]
 }

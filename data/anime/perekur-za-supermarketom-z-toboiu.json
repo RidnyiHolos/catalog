@@ -3,9 +3,11 @@
   "title": "Перекур за супермаркетом з тобою",
   "names": [],
   "tags": [
-    "Перекур за супермаркетом з тобою",
-    "Super no Ura de Yani Suu Futari",
-    "романтика"
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -25,7 +27,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ckcmfmv"
+          "url": "https://fex.net/uk/s/aospfz8"
         }
       ],
       "credits": [
@@ -88,8 +90,14 @@
         "https://t.me/ridnyiholos/9010"
       ],
       "posterSource": "https://t.me/ridnyiholos/11073",
-      "poster": "assets/posters/tg-11073.webp"
+      "poster": "assets/posters/tg-11073.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62076"
+      }
     }
   ],
-  "description": "Єдине, що допомагає виснаженому офісному працівнику Сасакі переживати важкі робочі дні — усмішка Ямади, касирки з цілодобового магазину, куди він часто заходить після роботи."
+  "description": "Єдине, що допомагає виснаженому офісному працівнику Сасакі переживати важкі робочі дні — усмішка Ямади, касирки з цілодобового магазину, куди він часто заходить після роботи.",
+  "originalTitle": "Super no Ura de Yani Suu Futari"
 }

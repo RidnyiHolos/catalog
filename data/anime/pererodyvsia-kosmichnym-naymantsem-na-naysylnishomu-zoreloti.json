@@ -5,10 +5,23 @@
     "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
   ],
   "tags": [
-    "Переродився космічним найманцем на найсильнішому зорельоті",
-    "Mezametara Saikyou Soubi to Uchuusenmochi Datta node Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-    "екшн",
-    "наукова фантастика"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Космос",
+    "Кримінал",
+    "Меха",
+    "Наукова фантастика",
+    "Покоївки",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -88,7 +101,13 @@
         "https://t.me/ridnyiholos/12296"
       ],
       "posterSource": "https://t.me/ridnyiholos/12278",
-      "poster": "assets/posters/space-mercenary.webp"
+      "poster": "assets/posters/space-mercenary.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60948"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
 }

@@ -3,8 +3,9 @@
   "title": "Дощ, ти та",
   "names": [],
   "tags": [
-    "Дощ ти та",
-    "With you and the rain"
+    "Комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +20,12 @@
           "url": "https://t.me/mediareser/7477"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nn0mosv"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7451"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/clrkoov"
         }
       ],
       "credits": [
@@ -59,7 +60,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5603"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59619"
+      }
     }
-  ]
+  ],
+  "originalTitle": "With you and the rain"
 }

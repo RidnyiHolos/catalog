@@ -1,12 +1,20 @@
 {
   "id": "z-druziamy-dytynstva-romantychna-komediia-ne-vykhodyt",
   "title": "З друзями дитинства романтична комедія не виходить",
-  "names": [],
-  "tags": [
-    "З друзями дитинства романтична комедія не виходить",
-    "Osananajimi to wa LoveCom ni Naranai",
+  "names": [
     "ромком",
     "З друзями дитинства ромком не виходить"
+  ],
+  "tags": [
+    "Гарем",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Пародія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -17,16 +25,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/e5b1yxc"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/3164"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3126"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kebnb1r"
         }
       ],
       "credits": [
@@ -70,7 +78,13 @@
       "sources": [
         "https://t.me/ridnyiholos/7956",
         "https://t.me/ridnyiholos/6919"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61359"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Osananajimi to wa LoveCom ni Naranai"
 }

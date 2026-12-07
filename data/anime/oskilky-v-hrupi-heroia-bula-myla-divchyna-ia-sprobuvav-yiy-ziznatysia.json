@@ -1,10 +1,22 @@
 {
   "id": "oskilky-v-hrupi-heroia-bula-myla-divchyna-ia-sprobuvav-yiy-ziznatysia",
   "title": "Оскільки в групі Героя була мила дівчина, я спробував їй зізнатися",
-  "names": [],
+  "names": [
+    "Оскільки в групі була мила дівчина"
+  ],
   "tags": [
-    "Оскільки в групі була мила дівчина",
-    "Yuusha Party ni Kawaii Ko ga Ita node Kokuhaku shitemita"
+    "Аристократія",
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Покоївки",
+    "Пригоди",
+    "Романтика",
+    "Романтична комедія",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +31,12 @@
           "url": "https://t.me/mediareser/3626"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/xvzeb8y"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3576"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/0kbxykx"
         }
       ],
       "credits": [
@@ -67,7 +79,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8044"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61983"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yuusha Party ni Kawaii Ko ga Ita node Kokuhaku shitemita"
 }

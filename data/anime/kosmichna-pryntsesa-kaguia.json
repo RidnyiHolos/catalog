@@ -3,8 +3,22 @@
   "title": "Космічна принцеса Каґуя!",
   "names": [],
   "tags": [
-    "Космічна принцеса Каґуя",
-    "Chou Kahuya hime"
+    "Айдоли",
+    "Бойовик",
+    "Відеоігри",
+    "Віртуальна реальність",
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Музика",
+    "Надприродне",
+    "Наукова фантастика",
+    "Переродження",
+    "Подорожі в часі",
+    "Фентезі",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,7 +33,11 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/rhKaguyaHime"
+          "url": "https://t.me/rhKaguyaHime/4"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/rhKaguyaHime/3"
         }
       ],
       "credits": [
@@ -78,7 +96,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7130"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/62896"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Chou Kahuya hime"
 }

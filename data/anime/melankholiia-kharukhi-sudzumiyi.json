@@ -1,11 +1,27 @@
 {
   "id": "melankholiia-kharukhi-sudzumiyi",
   "title": "Меланхолія Харухі Судзумії",
-  "names": [],
-  "tags": [
+  "names": [
     "Меланхолія Харухі Сузумії",
-    "The melancholy of Haruhi Suzumiya",
     "Haruhi Suzumiya no yuuutsu"
+  ],
+  "tags": [
+    "Детектив",
+    "Комедія",
+    "Любовний трикутник",
+    "Магія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пародія",
+    "Подорожі в часі",
+    "Покоївки",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -16,12 +32,12 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vs5ba2d"
-        },
-        {
           "label": "ТГ · архів",
           "url": "https://t.me/rhHaruhi"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/plkf6nb"
         }
       ],
       "credits": [
@@ -44,7 +60,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1001"
-      ]
+      ],
+      "premiere": {
+        "year": 2006,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/849"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The melancholy of Haruhi Suzumiya"
 }

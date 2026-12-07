@@ -1,10 +1,18 @@
 {
   "id": "blakytna-korobka",
   "title": "Блакитна коробка",
-  "names": [],
-  "tags": [
+  "names": [
     "Блакитна коробка 2",
     "Ao no Hako 2"
+  ],
+  "tags": [
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Спорт",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -23,23 +31,11 @@
         },
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/11915"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/11916"
-        },
-        {
-          "label": "ТГ · озвучення",
           "url": "https://t.me/BlueBoxRhMVO"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/BlueBoxRh"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rnxpktl"
         }
       ],
       "credits": [
@@ -91,7 +87,12 @@
           "poster": "assets/posters/tg-12144.webp",
           "posterSource": "https://t.me/ridnyiholos/12144"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61323"
+      }
     }
   ],
   "originalTitle": "Ao no Hako",

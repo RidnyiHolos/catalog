@@ -3,8 +3,17 @@
   "title": "Три сестри Мікадоно на диво прості",
   "names": [],
   "tags": [
-    "Три сестри Мікадоно на диво прості",
-    "Dealing with Mikadono Sisters Is a Breeze"
+    "Айдоли",
+    "Бойові мистецтва",
+    "Гарем",
+    "Комедія",
+    "Кулінарія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +28,12 @@
           "url": "https://t.me/mediareser/6853"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vv1b5tb"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6850"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bvfnczx"
         }
       ],
       "credits": [
@@ -68,7 +77,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5478",
         "https://t.me/ridnyiholos/5412"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59207"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Dealing with Mikadono Sisters Is a Breeze"
 }

@@ -3,8 +3,15 @@
   "title": "Ательє чаклунських капелюхів",
   "names": [],
   "tags": [
-    "Ательє чаклунських капелюхів",
-    "Tongari Bôshi no Atorie"
+    "Драма",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Сейнен",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -15,16 +22,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/cxc7eeo"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/3866"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3843"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/al9payk"
         }
       ],
       "credits": [
@@ -83,7 +90,13 @@
       ],
       "poster": "assets/posters/archive-tg-9339.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9339"
+      "posterSource": "https://t.me/ridnyiholos/9339",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/51553"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tongari Bôshi no Atorie"
 }

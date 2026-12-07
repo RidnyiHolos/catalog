@@ -1,11 +1,16 @@
 {
   "id": "moia-nezhrabna-nastavnytsia",
   "title": "Моя незграбна наставниця",
-  "names": [],
-  "tags": [
-    "Моя незграбна наставниця",
-    "My Awkward Senpai",
+  "names": [
     "Bukiyou Na Senpai"
+  ],
+  "tags": [
+    "Відеоігри",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -20,12 +25,12 @@
           "url": "https://t.me/mediareser/6200"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mlrafxt"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6184"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kp9cdlm"
         }
       ],
       "credits": [
@@ -65,7 +70,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6698",
         "https://t.me/ridnyiholos/6685"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60531"
+      }
     }
-  ]
+  ],
+  "originalTitle": "My Awkward Senpai"
 }

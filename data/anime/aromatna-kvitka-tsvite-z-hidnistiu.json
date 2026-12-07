@@ -3,8 +3,14 @@
   "title": "Ароматна квітка цвіте з гідністю",
   "names": [],
   "tags": [
-    "Ароматна квітка цвіте з гідністю",
-    "Kaoru Hana wa Rin to Saku"
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Романтика",
+    "Школа",
+    "Шьоджьо",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/7379"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/z6bcvx4"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7377"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/8xfalbp"
         }
       ],
       "credits": [
@@ -65,7 +71,13 @@
         "https://t.me/ridnyiholos/5550",
         "https://t.me/ridnyiholos/4717",
         "https://t.me/ridnyiholos/4546"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59845"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kaoru Hana wa Rin to Saku"
 }

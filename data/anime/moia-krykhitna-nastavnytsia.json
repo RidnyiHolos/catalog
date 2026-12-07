@@ -3,7 +3,12 @@
   "title": "Моя Крихітна Наставниця",
   "names": [],
   "tags": [
-    "Моя Крихітна Наставниця"
+    "Еччі",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -12,16 +17,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/Nastavnicya"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/3tmbenp"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "versailles",
@@ -31,7 +27,12 @@
       "sources": [
         "https://t.me/ridnyiholos/933",
         "https://t.me/ridnyiholos/831"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53379"
+      }
     }
   ],
   "originalTitle": "Uchi no Kaisha no Chiisai Senpai no Hanashi"

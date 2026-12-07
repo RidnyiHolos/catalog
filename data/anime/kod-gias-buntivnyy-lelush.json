@@ -2,11 +2,27 @@
   "id": "kod-gias-buntivnyy-lelush",
   "title": "Код Ґіас - Бунтівний Лелуш",
   "names": [
-    "Code Geass - Hangyaku no Lelouch"
-  ],
-  "tags": [
+    "Code Geass - Hangyaku no Lelouch",
     "Код Ґіас",
     "Code Giass"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Кримінал",
+    "Магія",
+    "Меха",
+    "Наукова фантастика",
+    "Помста",
+    "Психологія",
+    "Суперсили",
+    "Таємниця",
+    "Трилер",
+    "Школа",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -54,7 +70,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/107"
-      ]
+      ],
+      "premiere": {
+        "year": 2006,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/1575"
+      }
     }
   ]
 }

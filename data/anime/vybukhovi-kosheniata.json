@@ -1,11 +1,12 @@
 {
   "id": "vybukhovi-kosheniata",
   "title": "Вибухові Кошенята",
-  "names": [],
+  "names": [
+    "НЕАніме"
+  ],
   "tags": [
-    "Вибухові кошенята",
-    "НЕАніме",
-    "Exploding kittens"
+    "Комедія",
+    "Надприродне"
   ],
   "releases": [
     {
@@ -18,10 +19,6 @@
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/rhexplodingkittens"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/34rvlkn"
         }
       ],
       "credits": [
@@ -56,7 +53,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9540"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "summer",
+        "source": "https://media.netflix.com/en/only-on-netflix/81459282"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Exploding kittens"
 }

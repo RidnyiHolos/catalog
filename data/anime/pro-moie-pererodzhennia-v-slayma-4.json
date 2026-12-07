@@ -1,10 +1,21 @@
 {
   "id": "pro-moie-pererodzhennia-v-slayma-4",
   "title": "Про моє переродження в слайма 4",
-  "names": [],
+  "names": [
+    "Про моє переродження в слайма"
+  ],
   "tags": [
-    "Про моє переродження в слайма",
-    "Tensei Shitara Suraimu Datta Ken"
+    "Бойовик",
+    "Демони",
+    "Дівоче кохання",
+    "Комедія",
+    "Магія",
+    "Подорожі в часі",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -24,7 +35,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/mleyd4o"
+          "url": "https://fex.net/uk/s/nnx0mbc"
         }
       ],
       "credits": [
@@ -106,7 +117,14 @@
         "https://t.me/ridnyiholos/9450"
       ],
       "posterSource": "https://t.me/ridnyiholos/11071",
-      "poster": "assets/posters/tg-11071.webp"
+      "poster": "assets/posters/tg-11071.webp",
+      "seasonNumber": 4,
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59970"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tensei Shitara Suraimu Datta Ken"
 }

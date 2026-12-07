@@ -3,8 +3,14 @@
   "title": "Подружився з другою за популярністю дівчиною в класі",
   "names": [],
   "tags": [
-    "Подружився з другою за популярністю дівчиною в класі",
-    "Class de 2 banme ni Kawaii Onnanoko to Tomodachi ni Natta"
+    "Відеоігри",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/3456"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mv4srmv"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3436"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/0dcm7lb"
         }
       ],
       "credits": [
@@ -74,7 +80,13 @@
       ],
       "poster": "assets/posters/archive-tg-9514.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9514"
+      "posterSource": "https://t.me/ridnyiholos/9514",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/56734"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Class de 2 banme ni Kawaii Onnanoko to Tomodachi ni Natta"
 }

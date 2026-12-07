@@ -3,8 +3,12 @@
   "title": "Погана дівчинка",
   "names": [],
   "tags": [
-    "Погана дівчинка",
-    "Bad girl"
+    "Дівоче кохання",
+    "Комедія",
+    "Романтика",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +23,12 @@
           "url": "https://t.me/mediareser/7437"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/5xltdr3"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7422"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/3epy7lk"
         }
       ],
       "credits": [
@@ -77,7 +81,13 @@
         "https://t.me/ridnyiholos/6109",
         "https://t.me/ridnyiholos/5458",
         "https://t.me/ridnyiholos/4678"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59161"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Bad girl"
 }

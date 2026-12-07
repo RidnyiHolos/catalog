@@ -3,8 +3,13 @@
   "title": "Між нами крижана стіна",
   "names": [],
   "tags": [
-    "Між нами крижана стіна",
-    "Koori no Jouheki"
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Школа",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,8 +24,12 @@
           "url": "https://t.me/RHMVOTheRampartsOfIce"
         },
         {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RHSUBTheRampartsOfIce/18"
+        },
+        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vllmvfe"
+          "url": "https://fex.net/uk/s/r0mmbza"
         }
       ],
       "credits": [
@@ -71,7 +80,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9476"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60852"
+      }
     },
     {
       "id": "season-2",
@@ -157,7 +171,12 @@
           "poster": "assets/posters/tg-12230.webp",
           "posterSource": "https://t.me/ridnyiholos/12230"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64534"
+      }
     }
   ],
   "redirects": [

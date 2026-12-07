@@ -1,10 +1,22 @@
 {
   "id": "kaydzhiu-no8",
   "title": "Кайджю №8",
-  "names": [],
+  "names": [
+    "Кайджю 8"
+  ],
   "tags": [
-    "Кайджю 8",
-    "Kaiju No 8"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Військові",
+    "Драма",
+    "Жахи",
+    "Комедія",
+    "Наукова фантастика",
+    "Пригоди",
+    "Психологія",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -16,15 +28,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1420/2002"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rtype7e"
+          "url": "https://t.me/mediareser/7263/7288"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/1420/1957"
+          "url": "https://t.me/mediareser/7263/7287"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fbfl9mc"
         }
       ],
       "credits": [
@@ -79,7 +91,12 @@
         "https://t.me/ridnyiholos/1630",
         "https://t.me/ridnyiholos/1447",
         "https://t.me/ridnyiholos/1420"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/52588"
+      }
     },
     {
       "id": "season-2",
@@ -95,12 +112,12 @@
           "url": "https://t.me/mediareser/7291"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/0azntfz"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7289"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/apl0f5v"
         }
       ],
       "credits": [
@@ -156,7 +173,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5552",
         "https://t.me/ridnyiholos/4459"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59177"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kaiju No 8"
 }

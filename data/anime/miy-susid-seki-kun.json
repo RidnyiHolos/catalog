@@ -5,8 +5,10 @@
     "Tonari no Seki-kun"
   ],
   "tags": [
-    "Мій сусід Секі кун",
-    "Tonari no Seki kun"
+    "Комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -20,11 +22,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vmlbrs1"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/751"
+          "url": "https://fex.net/uk/s/vsvpesy"
         }
       ],
       "credits": [
@@ -43,7 +41,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1140"
-      ]
+      ],
+      "premiere": {
+        "year": 2014,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/18139"
+      }
     },
     {
       "id": "other",
@@ -56,11 +59,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vmlbrs1"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/751"
+          "url": "https://fex.net/uk/s/vsvpesy"
         }
       ],
       "credits": [
@@ -83,7 +82,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1205"
-      ]
+      ],
+      "premiere": {
+        "year": 2014,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/18139"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tonari no Seki-kun"
 }

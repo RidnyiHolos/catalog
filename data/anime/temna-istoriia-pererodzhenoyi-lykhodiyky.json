@@ -2,12 +2,20 @@
   "id": "temna-istoriia-pererodzhenoyi-lykhodiyky",
   "title": "Темна історія переродженої лиходійки",
   "names": [
-    "Темна історія переродженої лиходійки OVA"
+    "Темна історія переродженої лиходійки OVA",
+    "Не темна добродійка"
   ],
   "tags": [
-    "Не темна добродійка",
-    "Темна історія переродженої лиходійки",
-    "Tensei Akujo no Kuro Rekishi"
+    "Аристократія",
+    "Комедія",
+    "Королівський двір",
+    "Лиходійка",
+    "Магія",
+    "Пародія",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -22,12 +30,12 @@
           "url": "https://t.me/mediareser/5869"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rrbvdc4"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5845"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kxfzf3n"
         }
       ],
       "credits": [
@@ -67,7 +75,12 @@
       "sources": [
         "https://t.me/ridnyiholos/6837"
       ],
-      "description": "Коноха Сато має темне минуле. Адже свої підліткові роки вона провела, пишучи надто самозакохані фентезійні романтичні фанфіки — свою «Темну історію». Але тепер, коли вона опинилася в ролі найогиднішої лиходійки цієї історії, пам’ятати кожну дрібницю стає питанням життя і смерті."
+      "description": "Коноха Сато має темне минуле. Адже свої підліткові роки вона провела, пишучи надто самозакохані фентезійні романтичні фанфіки — свою «Темну історію». Але тепер, коли вона опинилася в ролі найогиднішої лиходійки цієї історії, пам’ятати кожну дрібницю стає питанням життя і смерті.",
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/58146"
+      }
     },
     {
       "id": "ova",
@@ -80,15 +93,11 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/11000"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rrbvdc4"
+          "url": "https://t.me/mediareser/5869/5954"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/10948"
+          "url": "https://t.me/mediareser/5845/5901"
         }
       ],
       "credits": [
@@ -128,7 +137,13 @@
       "sources": [
         "https://t.me/ridnyiholos/8504",
         "https://t.me/ridnyiholos/8109"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63266"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tensei Akujo no Kuro Rekishi"
 }

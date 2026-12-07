@@ -3,13 +3,23 @@
   "title": "Доктор Стоун: Наука Майбутнього",
   "names": [
     "Доктор Стоун: Наука Майбутнього Ч.2",
-    "Доктор Стоун: Наука Майбутнього Ч.3"
-  ],
-  "tags": [
+    "Доктор Стоун: Наука Майбутнього Ч.3",
     "Dr Stone Science Future Part 2",
-    "Доктор Стоун Наука Майбутнього",
     "Доктор Стоун 4",
     "Dr Stone Science Future Part 3"
+  ],
+  "tags": [
+    "Бойовик",
+    "Виживання",
+    "Війна",
+    "Драма",
+    "Комедія",
+    "Космос",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -24,12 +34,12 @@
           "url": "https://t.me/mediareser/2170"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/sxv4vro"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2156"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/clzpavy"
         }
       ],
       "credits": [
@@ -69,7 +79,12 @@
       "sources": [
         "https://t.me/ridnyiholos/5515",
         "https://t.me/ridnyiholos/4773"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/61322"
+      }
     },
     {
       "id": "season-4-part-3",
@@ -81,16 +96,16 @@
       ],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/sxv4vro"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/2242"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2237"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/clzpavy"
         }
       ],
       "credits": [
@@ -138,7 +153,12 @@
       ],
       "poster": "assets/posters/archive-tg-9528.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9528"
+      "posterSource": "https://t.me/ridnyiholos/9528",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62568"
+      }
     }
   ],
   "originalTitle": "Dr. Stone: Science Future",

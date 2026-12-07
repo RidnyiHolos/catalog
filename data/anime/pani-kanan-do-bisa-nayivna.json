@@ -1,11 +1,24 @@
 {
   "id": "pani-kanan-do-bisa-nayivna",
   "title": "Пані Канан до біса наївна",
-  "names": [],
-  "tags": [
-    "Пані Канан до біса наївна",
-    "Kanan sama wa Akumade Choroi",
+  "names": [
     "Mistress Kanan is Devilishly Easy"
+  ],
+  "tags": [
+    "Гарем",
+    "Демони",
+    "Дівоче кохання",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Надприродне",
+    "Пародія",
+    "Покоївки",
+    "Романтика",
+    "Романтична комедія",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -83,7 +96,13 @@
         "https://t.me/ridnyiholos/9839"
       ],
       "posterSource": "https://t.me/ridnyiholos/10702",
-      "poster": "assets/posters/tg-10702.webp"
+      "poster": "assets/posters/tg-10702.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61501"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kanan sama wa Akumade Choroi"
 }

@@ -3,11 +3,28 @@
   "title": "Я переродився в торговий автомат і тепер блукаю підземеллям",
   "names": [
     "Я переродився в торговий автомат і тепер блукаю підземеллям 3",
-    "Я переродився в торговий автомат і тепер блукаю підземеллям 2"
+    "Я переродився в торговий автомат і тепер блукаю підземеллям 2",
+    "Торговий автомат"
   ],
   "tags": [
-    "Торговий автомат",
-    "Jidou Hanbaiki"
+    "Аристократія",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Виживання",
+    "Війна",
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пародія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -18,12 +35,8 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/lsdp9oe"
-        },
-        {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/rhvender"
+          "url": "https://t.me/mediareser/2945/2983"
         }
       ],
       "credits": [
@@ -34,7 +47,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/915"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/52619"
+      }
     },
     {
       "id": "season-2",
@@ -50,12 +68,12 @@
           "url": "https://t.me/mediareser/3005"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/xdeytca"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2999"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/prtzd0p"
         }
       ],
       "credits": [
@@ -98,7 +116,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5410"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/56700"
+      }
     },
     {
       "id": "season-3",
@@ -114,12 +137,12 @@
           "url": "https://t.me/mediareser/3103"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/adlxzpy"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3084"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/xcxy5kl"
         }
       ],
       "credits": [
@@ -175,7 +198,13 @@
       ],
       "poster": "assets/posters/archive-tg-9530.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9530"
+      "posterSource": "https://t.me/ridnyiholos/9530",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62512"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Jidou Hanbaiki"
 }

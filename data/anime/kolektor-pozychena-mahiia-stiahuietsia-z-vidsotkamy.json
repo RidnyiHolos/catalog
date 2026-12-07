@@ -5,10 +5,15 @@
     "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
   ],
   "tags": [
-    "Колектор позичена магія стягується з відсотками",
-    "Kashita Maryoku wa Revo Barai de Kyousei Choushuu",
-    "екшн",
-    "фентезі"
+    "Бойовик",
+    "Вигнанець",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Підземелля",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -96,7 +101,13 @@
         "https://t.me/ridnyiholos/12295"
       ],
       "posterSource": "https://t.me/ridnyiholos/12295",
-      "poster": "assets/posters/tg-12295.webp"
+      "poster": "assets/posters/tg-12295.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62922"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
 }

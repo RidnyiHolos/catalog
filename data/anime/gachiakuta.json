@@ -3,8 +3,21 @@
   "title": "Ґачіакута",
   "names": [],
   "tags": [
-    "Ґачіакута",
-    "Gachiakuta"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Виживання",
+    "Драма",
+    "Комедія",
+    "Надприродне",
+    "Помста",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Психологія",
+    "Суперсили",
+    "Таємниця",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -19,12 +32,12 @@
           "url": "https://t.me/mediareser/5303"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nfsdp5l"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5153"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kzkd5xv"
         }
       ],
       "credits": [
@@ -71,7 +84,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6721"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59062"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Gachiakuta"
 }

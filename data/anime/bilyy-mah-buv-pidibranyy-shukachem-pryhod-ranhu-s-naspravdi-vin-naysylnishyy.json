@@ -1,11 +1,21 @@
 {
   "id": "bilyy-mah-buv-pidibranyy-shukachem-pryhod-ranhu-s-naspravdi-vin-naysylnishyy",
   "title": "Білий маг був підібраний шукачем пригод рангу S: Насправді він найсильніший!",
-  "names": [],
-  "tags": [
-    "Білий маг був підібраний шукачем пригод рангу S Насправді він найсильніший",
-    "Scooped Up by an S Ranked Adventurerd",
+  "names": [
     "Білий Маг"
+  ],
+  "tags": [
+    "Бойовик",
+    "Вигнанець",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -20,12 +30,12 @@
           "url": "https://t.me/mediareser/4685"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/oyvdlds"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4683"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bdo3da6"
         }
       ],
       "credits": [
@@ -66,7 +76,13 @@
         "https://t.me/ridnyiholos/5609",
         "https://t.me/ridnyiholos/5553",
         "https://t.me/ridnyiholos/5454"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59424"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Scooped Up by an S Ranked Adventurerd"
 }

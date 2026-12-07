@@ -3,8 +3,13 @@
   "title": "Ходімо в караоке!",
   "names": [],
   "tags": [
-    "Ходімо в караоке",
-    "Karaoke Iko"
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Музика",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/6968"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vxad9k2"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6966"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/emsdzys"
         }
       ],
       "credits": [
@@ -63,7 +68,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5523"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60131"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Karaoke Iko"
 }

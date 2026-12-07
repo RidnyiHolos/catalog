@@ -1,10 +1,18 @@
 {
   "id": "alkhimichna-kramnytsia-sarasy",
   "title": "Алхімічна крамниця Сараси",
-  "names": [],
+  "names": [
+    "Алхімічна крамничка сараси"
+  ],
   "tags": [
-    "Алхімічна крамничка сараси",
-    "Shinmai Renkinjutsushi no Tenpo Keiei"
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -15,12 +23,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/6750"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/y9kd91l"
+          "url": "https://fex.net/uk/s/yaraam6"
         }
       ],
       "credits": [
@@ -68,7 +72,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6880",
         "https://t.me/ridnyiholos/4208"
-      ]
+      ],
+      "premiere": {
+        "year": 2022,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/49849"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Shinmai Renkinjutsushi no Tenpo Keiei"
 }

@@ -9,8 +9,13 @@
     "Ultraman Final"
   ],
   "tags": [
-    "Ультрамен",
-    "Ultraman"
+    "Айдоли",
+    "Бойовик",
+    "Драма",
+    "Космос",
+    "Наукова фантастика",
+    "Сейнен",
+    "Суперсили"
   ],
   "releases": [
     {
@@ -23,16 +28,12 @@
       ],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/3c5okel"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/224/606"
-        },
-        {
           "label": "ТГ · архів",
           "url": "https://t.me/rhultraman"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/amrcctf"
         }
       ],
       "credits": [
@@ -56,7 +57,12 @@
       "sources": [
         "https://t.me/ridnyiholos/1028",
         "https://t.me/ridnyiholos/811"
-      ]
+      ],
+      "premiere": {
+        "year": 2019,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/36871"
+      }
     },
     {
       "id": "season-2",
@@ -70,11 +76,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/nnxnld7"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/854/1099"
+          "url": "https://fex.net/uk/s/xvxvkdx"
         }
       ],
       "credits": [
@@ -97,7 +99,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1255"
-      ]
+      ],
+      "premiere": {
+        "year": 2022,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/39935"
+      }
     },
     {
       "id": "season-3",
@@ -110,11 +117,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ebzb7r5"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1202"
+          "url": "https://fex.net/uk/s/e35ekxd"
         }
       ],
       "credits": [
@@ -137,7 +140,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1762"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/51653"
+      }
     }
   ],
   "originalTitle": "Ultraman",

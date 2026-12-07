@@ -3,8 +3,14 @@
   "title": "Донька короля демонів занадто добра",
   "names": [],
   "tags": [
-    "Донька короля демонів занадто добра",
-    "Maou no Musume wa Yasashisugiru"
+    "Аристократія",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Сейнен",
+    "Фентезі",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/3410"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rkn1dzd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3380"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/7aysdlk"
         }
       ],
       "credits": [
@@ -75,7 +81,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7862"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61884"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Maou no Musume wa Yasashisugiru"
 }

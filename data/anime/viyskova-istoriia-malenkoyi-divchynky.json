@@ -3,8 +3,18 @@
   "title": "Військова історія маленької дівчинки",
   "names": [],
   "tags": [
-    "Військова історія маленької дівчинки",
-    "Yojo Senki Saga of Tanya the Evil"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Магія",
+    "Помста",
+    "Психологія",
+    "Сейнен",
+    "Трилер",
+    "Фентезі",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -26,7 +36,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/v0md7sk"
+          "url": "https://fex.net/uk/s/ydskxor"
         }
       ],
       "credits": [
@@ -81,7 +91,13 @@
         "https://t.me/ridnyiholos/10440"
       ],
       "posterSource": "https://t.me/ridnyiholos/11016",
-      "poster": "assets/posters/tg-11016.webp"
+      "poster": "assets/posters/tg-11016.webp",
+      "premiere": {
+        "year": 2017,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/32615"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yojo Senki Saga of Tanya the Evil"
 }

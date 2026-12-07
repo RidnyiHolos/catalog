@@ -1,12 +1,21 @@
 {
   "id": "podayte-miaso-monstra-miledi",
   "title": "Подайте м'ясо монстра, міледі!",
-  "names": [],
-  "tags": [
+  "names": [
     "Подайте мясо монстра",
     "Мясо монстра",
-    "Pass The Monster Meat Milady",
     "Akujiki Reijou to Kyouketsu Koushaku"
+  ],
+  "tags": [
+    "Аристократія",
+    "Комедія",
+    "Королівський двір",
+    "Кулінарія",
+    "Лиходійка",
+    "Магія",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -21,12 +30,12 @@
           "url": "https://t.me/mediareser/6529"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/b9cscad"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6418"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/r2lm71t"
         }
       ],
       "credits": [
@@ -65,7 +74,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6908"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60162"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Pass The Monster Meat Milady"
 }

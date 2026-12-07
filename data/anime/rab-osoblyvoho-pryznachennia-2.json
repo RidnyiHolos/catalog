@@ -1,10 +1,27 @@
 {
   "id": "rab-osoblyvoho-pryznachennia-2",
   "title": "Раб особливого призначення 2",
-  "names": [],
+  "names": [
+    "Хлопчик раб"
+  ],
   "tags": [
-    "Хлопчик раб",
-    "Mato Seihei no Slave"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Гарем",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Кримінал",
+    "Надприродне",
+    "Помста",
+    "Пригоди",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +36,12 @@
           "url": "https://t.me/mediareser/4515"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dpbks6k"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4484"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/okdsf70"
         }
       ],
       "credits": [
@@ -72,7 +89,14 @@
       "sources": [
         "https://t.me/ridnyiholos/7978",
         "https://t.me/ridnyiholos/6966"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/58505"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mato Seihei no Slave"
 }

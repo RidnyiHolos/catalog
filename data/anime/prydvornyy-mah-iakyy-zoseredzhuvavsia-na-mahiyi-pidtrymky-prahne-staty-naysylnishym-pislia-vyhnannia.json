@@ -1,11 +1,19 @@
 {
   "id": "prydvornyy-mah-iakyy-zoseredzhuvavsia-na-mahiyi-pidtrymky-prahne-staty-naysylnishym-pislia-vyhnannia",
   "title": "Придворний маг, який зосереджувався на магії підтримки, прагне стати найсильнішим після вигнання",
-  "names": [],
-  "tags": [
+  "names": [
     "Придворний маг",
-    "Mikata ga Yowasugite Hojo Mahou",
     "The Banished Court Magician Aims to Become the Strongest"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Драма",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -20,12 +28,12 @@
           "url": "https://t.me/mediareser/6067"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tpb1taa"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6039"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/5rdmplt"
         }
       ],
       "credits": [
@@ -70,7 +78,13 @@
         "https://t.me/ridnyiholos/6923",
         "https://t.me/ridnyiholos/6717",
         "https://t.me/ridnyiholos/5759"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61276"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mikata ga Yowasugite Hojo Mahou"
 }

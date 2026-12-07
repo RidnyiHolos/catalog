@@ -3,8 +3,19 @@
   "title": "Любощі-труднощі",
   "names": [],
   "tags": [
-    "Любощі труднощі",
-    "Toraburu"
+    "Бойовик",
+    "Гарем",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Магічні дівчата",
+    "Наукова фантастика",
+    "Пародія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,12 +26,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/5196"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ycvz8em"
+          "url": "https://fex.net/uk/s/mkvpety"
         }
       ],
       "credits": [
@@ -71,7 +78,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/3358"
-      ]
+      ],
+      "premiere": {
+        "year": 2008,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/3455"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Toraburu"
 }

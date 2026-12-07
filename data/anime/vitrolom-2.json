@@ -3,8 +3,15 @@
   "title": "Вітролом 2",
   "names": [],
   "tags": [
-    "Вітролом 2",
-    "Wind Breaker 2"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +26,12 @@
           "url": "https://t.me/mediareser/8140"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vkctead"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/8138"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kep2zsr"
         }
       ],
       "credits": [
@@ -75,7 +82,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4336"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59160"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Wind Breaker 2"
 }

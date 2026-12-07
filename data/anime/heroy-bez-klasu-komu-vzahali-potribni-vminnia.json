@@ -1,12 +1,23 @@
 {
   "id": "heroy-bez-klasu-komu-vzahali-potribni-vminnia",
   "title": "Герой без класу: кому взагалі потрібні вміння?!",
-  "names": [],
-  "tags": [
+  "names": [
     "Герой без сексу як проігнорити всіх дівчат щоб стати найсильнішим",
     "Хлопчик у штанях",
-    "Герой без класу",
-    "Mushoku no Eiyuu Betsu ni Skill nanka Ira Nakattan Daga"
+    "Герой без класу"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -21,12 +32,12 @@
           "url": "https://t.me/mediareser/5733"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/z0sdmsa"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5714"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/frfvz2v"
         }
       ],
       "credits": [
@@ -73,7 +84,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6640"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/56854"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mushoku no Eiyuu Betsu ni Skill nanka Ira Nakattan Daga"
 }

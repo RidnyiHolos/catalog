@@ -3,8 +3,13 @@
   "title": "Рок — це заняття для леді",
   "names": [],
   "tags": [
-    "Рок це заняття для леді",
-    "Rock wa Lady no Tashinamideshite"
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Музика",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/8110"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rorbeo9"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/8108"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/admskks"
         }
       ],
       "credits": [
@@ -72,7 +77,13 @@
       "sources": [
         "https://t.me/ridnyiholos/4388",
         "https://t.me/ridnyiholos/3486"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59360"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Rock wa Lady no Tashinamideshite"
 }

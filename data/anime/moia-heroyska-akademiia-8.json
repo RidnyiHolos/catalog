@@ -1,12 +1,22 @@
 {
   "id": "moia-heroyska-akademiia-8",
   "title": "Моя геройська академія 8",
-  "names": [],
-  "tags": [
+  "names": [
     "Супердітки 8",
-    "Моя геройська академія 8",
-    "My Hero Academia Final Season",
     "Boku no Hero Academia"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Драма",
+    "Комедія",
+    "Наукова фантастика",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -21,12 +31,12 @@
           "url": "https://t.me/mediareser/2984"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vtkvyc7"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3007"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/65yylb9"
         }
       ],
       "credits": [
@@ -90,7 +100,14 @@
       "sources": [
         "https://t.me/ridnyiholos/6577",
         "https://t.me/ridnyiholos/6576"
-      ]
+      ],
+      "seasonNumber": 8,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60098"
+      }
     }
-  ]
+  ],
+  "originalTitle": "My Hero Academia Final Season"
 }

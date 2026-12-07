@@ -2,16 +2,22 @@
   "id": "lytsar-skelet-v-inshomu-sviti",
   "title": "Лицар-скелет в іншому світі",
   "names": [
-    "Лицар-скелет в іншому світі II"
+    "Лицар-скелет в іншому світі II",
+    "Лицар скелет в іншому світі 2",
+    "Gaikotsu Kishi sama Tadaima Isekai e Odekakechuu"
   ],
   "tags": [
-    "Лицар скелет в іншому світі 2",
-    "Gaikotsu Kishi sama Tadaima Isekai e Odekakechuu 2",
-    "Лицар скелет в іншому світі",
-    "Gaikotsu Kishi sama Tadaima Isekai e Odekakechuu",
-    "екшин",
-    "пригоди",
-    "фентезі"
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -22,16 +28,16 @@
       "names": [],
       "links": [
         {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/8859"
+        },
+        {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/20317"
+          "url": "https://t.me/mediareser/8861"
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/f0not4m"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/8859"
+          "url": "https://fex.net/uk/s/eamyaby"
         }
       ],
       "credits": [
@@ -83,7 +89,12 @@
       "sources": [
         "https://t.me/ridnyiholos/9361"
       ],
-      "description": "Прокинувшись після гри в онлайн-гру, чоловік раптом опиняється у її світі в образі свого персонажа — Арка. Проте є одна проблема: його аватаром був скелет, тож тепер йому доводиться приховувати зовнішність, аби не привертати зайвої уваги."
+      "description": "Прокинувшись після гри в онлайн-гру, чоловік раптом опиняється у її світі в образі свого персонажа — Арка. Проте є одна проблема: його аватаром був скелет, тож тепер йому доводиться приховувати зовнішність, аби не привертати зайвої уваги.",
+      "premiere": {
+        "year": 2022,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/48760"
+      }
     },
     {
       "id": "season-2",
@@ -159,7 +170,13 @@
         "https://t.me/ridnyiholos/10812"
       ],
       "posterSource": "https://t.me/ridnyiholos/11083",
-      "poster": "assets/posters/tg-11083.webp"
+      "poster": "assets/posters/tg-11083.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60522"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Gaikotsu Kishi sama Tadaima Isekai e Odekakechuu 2"
 }

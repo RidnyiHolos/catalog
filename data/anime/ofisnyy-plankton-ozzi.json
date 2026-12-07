@@ -2,11 +2,19 @@
   "id": "ofisnyy-plankton-ozzi",
   "title": "Офісний Планктон Оззі",
   "names": [
-    "Kachou Ouji"
+    "Kachou Ouji",
+    "Legend of Black Heaven"
   ],
   "tags": [
-    "Офісний планктон Оззі",
-    "Legend of Black Heaven"
+    "Бойовик",
+    "Війна",
+    "Драма",
+    "Комедія",
+    "Космос",
+    "Музика",
+    "Наукова фантастика",
+    "Пригоди",
+    "Щодення"
   ],
   "releases": [
     {
@@ -42,7 +50,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/98"
-      ]
+      ],
+      "premiere": {
+        "year": 1999,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/1025"
+      }
     }
   ]
 }

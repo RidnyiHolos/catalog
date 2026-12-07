@@ -3,8 +3,16 @@
   "title": "Негідники не мріють про Санта Клауса",
   "names": [],
   "tags": [
-    "Негідники не мріють про Санта Клауса",
-    "Seishun Buta"
+    "Айдоли",
+    "Драма",
+    "Комедія",
+    "Надприродне",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/7347"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/zokofvl"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7345"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dtkc9nr"
         }
       ],
       "credits": [
@@ -68,7 +76,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5640",
         "https://t.me/ridnyiholos/4928"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/57433"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Seishun Buta"
 }

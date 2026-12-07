@@ -5,13 +5,22 @@
     "Psyren"
   ],
   "tags": [
-    "Псайрен",
-    "Psyren",
-    "екшн",
-    "романтика",
-    "наукова фантастика",
-    "надприродне",
-    "трилер"
+    "Бойовик",
+    "Виживання",
+    "Драма",
+    "Надприродне",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Суперсили",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -82,7 +91,13 @@
         "https://t.me/ridnyiholos/11910"
       ],
       "posterSource": "https://t.me/ridnyiholos/11910",
-      "poster": "assets/posters/tg-11910.webp"
+      "poster": "assets/posters/tg-11910.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63098"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Psyren"
 }

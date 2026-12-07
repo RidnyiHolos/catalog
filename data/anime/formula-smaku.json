@@ -1,13 +1,18 @@
 {
   "id": "formula-smaku",
   "title": "Формула смаку",
-  "names": [],
-  "tags": [
+  "names": [
     "Хлопчик у фартушку",
-    "Формула смаку",
     "Кухня Ферма",
-    "Fermat no ryouri",
     "Хлопчик в кітелі"
+  ],
+  "tags": [
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -24,6 +29,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7317"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/czb1t77"
         }
       ],
       "credits": [
@@ -67,7 +76,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5835",
         "https://t.me/ridnyiholos/4748"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60697"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Fermat no ryouri"
 }

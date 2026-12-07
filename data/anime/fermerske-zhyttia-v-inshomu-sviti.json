@@ -3,8 +3,19 @@
   "title": "Фермерське життя в іншому світі",
   "names": [],
   "tags": [
-    "Фермерське життя в іншому світі",
-    "Isekai Nonbiri Nouka"
+    "Вампіри",
+    "Гарем",
+    "Демони",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Покоївки",
+    "Пригоди",
+    "Сейнен",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -81,7 +92,12 @@
         "https://t.me/ridnyiholos/12256"
       ],
       "posterSource": "https://t.me/ridnyiholos/12256",
-      "poster": "assets/posters/farming-life.webp"
+      "poster": "assets/posters/farming-life.webp",
+      "premiere": {
+        "year": 2023,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/51462"
+      }
     },
     {
       "id": "season-2",
@@ -93,16 +109,16 @@
       ],
       "links": [
         {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/2759"
+        },
+        {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/17676"
+          "url": "https://t.me/mediareser/2667"
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/alza4nn"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/2759"
+          "url": "https://fex.net/uk/s/mppclnf"
         }
       ],
       "credits": [
@@ -163,7 +179,13 @@
         "https://t.me/ridnyiholos/9344",
         "https://t.me/ridnyiholos/9340",
         "https://t.me/ridnyiholos/8138"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62146"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Isekai Nonbiri Nouka"
 }

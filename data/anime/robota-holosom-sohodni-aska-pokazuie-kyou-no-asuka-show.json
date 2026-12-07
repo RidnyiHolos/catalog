@@ -2,16 +2,16 @@
   "id": "robota-holosom-sohodni-aska-pokazuie-kyou-no-asuka-show",
   "title": "Сьогодні Аска показує",
   "names": [
-    "Робота_Голосом #Сьогодні_Аска_показує #Kyou_no_Asuka_Show"
+    "Робота_Голосом #Сьогодні_Аска_показує #Kyou_no_Asuka_Show",
+    "короткі епізоди."
   ],
   "tags": [
-    "Сьогодні Аска показує",
-    "Kyou no Asuka Show",
+    "Еччі",
     "Комедія",
-    "повсякденність",
-    "еччі",
-    "шьонен",
-    "короткі епізоди."
+    "Сейнен",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -23,7 +23,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ad4dnrc"
+          "url": "https://fex.net/uk/s/2srbomz"
         }
       ],
       "credits": [
@@ -46,7 +46,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/198"
-      ]
+      ],
+      "premiere": {
+        "year": 2012,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/15005"
+      }
     }
   ],
   "originalTitle": "Kyou no Asuka Show"

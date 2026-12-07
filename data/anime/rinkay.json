@@ -3,8 +3,7 @@
   "title": "Рінкай!",
   "names": [],
   "tags": [
-    "Рінкай",
-    "Rinkai"
+    "Спорт"
   ],
   "releases": [
     {
@@ -16,11 +15,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/yy5mbyd"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1404/2070"
+          "url": "https://fex.net/uk/s/39ztcmo"
         }
       ],
       "credits": [
@@ -43,7 +38,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1660"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/54859"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Rinkai"
 }

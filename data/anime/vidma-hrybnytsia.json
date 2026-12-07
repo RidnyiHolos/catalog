@@ -1,11 +1,19 @@
 {
   "id": "vidma-hrybnytsia",
   "title": "Відьма-грибниця",
-  "names": [],
-  "tags": [
-    "Відьма грибниця",
-    "Champignon no Majo",
+  "names": [
     "Champignon Witch"
+  ],
+  "tags": [
+    "Аристократія",
+    "Драма",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -20,12 +28,12 @@
           "url": "https://t.me/mediareser/4831"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ozebccx"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4815"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bo8tp9r"
         }
       ],
       "credits": [
@@ -72,7 +80,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8174"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60509"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Champignon no Majo"
 }

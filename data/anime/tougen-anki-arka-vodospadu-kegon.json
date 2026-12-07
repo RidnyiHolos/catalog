@@ -2,11 +2,21 @@
   "id": "tougen-anki-arka-vodospadu-kegon",
   "title": "Тоуґен Анкі: арка Водоспаду Кеґон",
   "names": [
-    "Tougen Anki: Nikko Kegon no Taki-hen"
+    "Tougen Anki: Nikko Kegon no Taki-hen",
+    "Tougen Anki Nikko Kegon no Takihen"
   ],
   "tags": [
-    "Тоуґен Анкі арка Водоспаду Кеґон",
-    "Tougen Anki Nikko Kegon no Takihen"
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Надприродне",
+    "Помста",
+    "Суперсили",
+    "Таємниця",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -15,20 +25,7 @@
       "kind": "season",
       "brand": "ridnyi-holos",
       "names": [],
-      "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/s/6lzden2"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/11895"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/11896"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "eydzh",
@@ -79,7 +76,12 @@
         "https://t.me/ridnyiholos/11138"
       ],
       "posterSource": "https://t.me/ridnyiholos/11138",
-      "poster": "assets/posters/tg-11138.webp"
+      "poster": "assets/posters/tg-11138.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63181"
+      }
     },
     {
       "id": "season-2",
@@ -157,7 +159,12 @@
         "https://t.me/ridnyiholos/12270"
       ],
       "posterSource": "https://t.me/ridnyiholos/12270",
-      "poster": "assets/posters/tougen-anki-s2.webp"
+      "poster": "assets/posters/tougen-anki-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63181"
+      }
     }
   ]
 }

@@ -1,10 +1,20 @@
 {
   "id": "castlevania-zamok-transilvaniyi",
   "title": "Castlevania (Замок Трансільванії)",
-  "names": [],
-  "tags": [
-    "Castlevania",
+  "names": [
     "Замок Трансільваннії"
+  ],
+  "tags": [
+    "Бойовик",
+    "Вампіри",
+    "Демони",
+    "Драма",
+    "Жахи",
+    "Магія",
+    "Надприродне",
+    "Помста",
+    "Пригоди",
+    "Історичне"
   ],
   "releases": [
     {
@@ -13,7 +23,12 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zm7mzpk"
+        }
+      ],
       "credits": [
         {
           "personId": "povitrianyy-zmiy",
@@ -42,7 +57,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/133"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "summer",
+        "source": "https://anime-planet.com/anime/castlevania"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Castlevania"
 }

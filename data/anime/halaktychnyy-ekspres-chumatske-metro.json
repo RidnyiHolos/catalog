@@ -1,10 +1,16 @@
 {
   "id": "halaktychnyy-ekspres-chumatske-metro",
   "title": "Галактичний експрес «Чумацьке☆метро",
-  "names": [],
-  "tags": [
-    "Ginga Tokkyuu Milky Subway",
+  "names": [
     "Галактичний експрес"
+  ],
+  "tags": [
+    "Комедія",
+    "Космос",
+    "Кримінал",
+    "Кіберпанк",
+    "Наукова фантастика",
+    "Пригоди"
   ],
   "releases": [
     {
@@ -13,12 +19,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/10282"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "deeman",
@@ -27,7 +28,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5497"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/61274"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ginga Tokkyuu Milky Subway"
 }

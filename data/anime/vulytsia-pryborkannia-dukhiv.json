@@ -2,11 +2,19 @@
   "id": "vulytsia-pryborkannia-dukhiv",
   "title": "Вулиця приборкання духів",
   "names": [
-    "Zhen Hun Jie"
-  ],
-  "tags": [
     "Zhen Hun Jie",
     "Rakshasa Stree"
+  ],
+  "tags": [
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -17,12 +25,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/10228"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/a2zdftf"
+          "url": "https://fex.net/uk/s/foos5df"
         }
       ],
       "credits": [
@@ -61,7 +65,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9223"
-      ]
+      ],
+      "premiere": {
+        "year": 2016,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/33350"
+      }
     },
     {
       "id": "season-2",
@@ -132,7 +141,13 @@
         "https://t.me/ridnyiholos/11980"
       ],
       "posterSource": "https://t.me/ridnyiholos/11980",
-      "poster": "assets/posters/tg-11980.webp"
+      "poster": "assets/posters/tg-11980.webp",
+      "premiere": {
+        "year": 2019,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/40733"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Zhen Hun Jie"
 }

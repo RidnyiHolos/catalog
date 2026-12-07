@@ -3,8 +3,14 @@
   "title": "Альмочка хоче мати сім'ю!",
   "names": [],
   "tags": [
-    "Альмочка хоче мати сімю",
-    "Alma chan Wants to Be a Family"
+    "Айдоли",
+    "Комедія",
+    "Наукова фантастика",
+    "Покоївки",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -31,7 +37,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6618"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60781"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Alma chan Wants to Be a Family"
 }

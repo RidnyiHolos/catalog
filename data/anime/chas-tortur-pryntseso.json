@@ -1,10 +1,22 @@
 {
   "id": "chas-tortur-pryntseso",
   "title": "Час тортур, принцесо",
-  "names": [],
+  "names": [
+    "Час тортур принцесо 2"
+  ],
   "tags": [
-    "Час тортур принцесо 2",
-    "Himesama Goumon no Jikan desu"
+    "Аристократія",
+    "Вампіри",
+    "Демони",
+    "Еччі",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пародія",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +31,12 @@
           "url": "https://t.me/mediareser/3320"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nvcytdy"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3352"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/z7erear"
         }
       ],
       "credits": [
@@ -68,7 +80,13 @@
       "sources": [
         "https://t.me/ridnyiholos/8032",
         "https://t.me/ridnyiholos/7933"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/55774"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Himesama Goumon no Jikan desu"
 }

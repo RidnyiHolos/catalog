@@ -1,10 +1,14 @@
 {
   "id": "rh-sub-kreatyv-khamidashi",
   "title": "РГ SUB] Креатив Хамідаші!",
-  "names": [],
+  "names": [
+    "Креатив Хамідаші"
+  ],
   "tags": [
-    "Креатив Хамідаші",
-    "Hamidashi Creative"
+    "Кулінарія",
+    "Романтика",
+    "Школа",
+    "Ігри"
   ],
   "releases": [
     {
@@ -13,12 +17,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2678"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "dzhek-riden",
@@ -27,7 +26,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/2320"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/56461"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Hamidashi Creative"
 }

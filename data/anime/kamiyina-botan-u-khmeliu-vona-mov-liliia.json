@@ -3,8 +3,17 @@
   "title": "Каміїна Ботан: у хмелю вона — мов лілія",
   "names": [],
   "tags": [
-    "Каміїна Ботан у хмелю вона мов лілія",
-    "Kamiina Botan Yoeru Sugata wa Yuri no Hana"
+    "Відеоігри",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Любовний трикутник",
+    "Пригоди",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +28,12 @@
           "url": "https://t.me/mediareser/1735"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/b3vffax"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1724"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/vdnbksf"
         }
       ],
       "credits": [
@@ -84,7 +93,13 @@
       "sources": [
         "https://t.me/ridnyiholos/9684",
         "https://t.me/ridnyiholos/9412"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61186"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kamiina Botan Yoeru Sugata wa Yuri no Hana"
 }

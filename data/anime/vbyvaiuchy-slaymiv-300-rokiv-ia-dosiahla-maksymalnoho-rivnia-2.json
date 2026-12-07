@@ -1,10 +1,21 @@
 {
   "id": "vbyvaiuchy-slaymiv-300-rokiv-ia-dosiahla-maksymalnoho-rivnia-2",
   "title": "Вбиваючи слаймів 300 років, я досягла максимального рівня 2",
-  "names": [],
+  "names": [
+    "Вбиваючи слаймів 300 років 2"
+  ],
   "tags": [
-    "Вбиваючи слаймів 300 років 2",
-    "Slime Taoshite 300 nen Shiranai Uchi ni Level MAX ni Nattemashita"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Демони",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Покоївки",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +30,12 @@
           "url": "https://t.me/mediareser/5230"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/cd4ptye"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5192"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rkz8skf"
         }
       ],
       "credits": [
@@ -67,7 +78,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4378"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/50738"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Slime Taoshite 300 nen Shiranai Uchi ni Level MAX ni Nattemashita"
 }

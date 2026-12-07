@@ -1,10 +1,23 @@
 {
   "id": "supervymirna-fortetsia-makross",
   "title": "Супервимірна фортеця Макросс",
-  "names": [],
-  "tags": [
-    "Macross",
+  "names": [
     "Макросс"
+  ],
+  "tags": [
+    "Айдоли",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Космос",
+    "Любовний трикутник",
+    "Меха",
+    "Музика",
+    "Наукова фантастика",
+    "Пригоди",
+    "Романтика"
   ],
   "releases": [
     {
@@ -16,11 +29,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/xl7o3vr"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1155"
+          "url": "https://fex.net/uk/s/4znmpyn"
         }
       ],
       "credits": [
@@ -39,7 +48,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1585"
-      ]
+      ],
+      "premiere": {
+        "year": 1982,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/1088"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Macross"
 }

@@ -1,10 +1,24 @@
 {
   "id": "vesele-upravlinnia-volodinniamy-arystokrata-moia-vyrobnycha-mahiia-peretvoryt-bezimenne-selo-na-naymohutnishe-misto-fortetsiu",
   "title": "Веселе управління володіннями аристократа: моя виробнича магія перетворить безіменне село на наймогутніше місто-фортецю",
-  "names": [],
+  "names": [
+    "Веселе управління володіннями"
+  ],
   "tags": [
-    "Веселе управління володіннями",
-    "Okiraku Ryoushu no Tanoshii Ryouchi Bouei Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Покоївки",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +33,12 @@
           "url": "https://t.me/mediareser/3802"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/9np6dar"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/3775"
         },
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/13949"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/6na0btl"
         }
       ],
       "credits": [
@@ -80,7 +94,13 @@
       "sources": [
         "https://t.me/ridnyiholos/8188",
         "https://t.me/ridnyiholos/8004"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61549"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni"
 }

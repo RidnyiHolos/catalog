@@ -5,7 +5,10 @@
     "Hibi wa Sugiredo Meshi Umashi"
   ],
   "tags": [
-    "Їжа для душі"
+    "Комедія",
+    "Кулінарія",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -88,7 +91,12 @@
         "https://t.me/ridnyiholos/12184"
       ],
       "posterSource": "https://t.me/ridnyiholos/12184",
-      "poster": "assets/posters/tg-12184.webp"
+      "poster": "assets/posters/tg-12184.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60658"
+      }
     }
   ]
 }

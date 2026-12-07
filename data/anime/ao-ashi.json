@@ -2,11 +2,16 @@
   "id": "ao-ashi",
   "title": "Ао Аші",
   "names": [
-    "Ao Ashi"
-  ],
-  "tags": [
+    "Ao Ashi",
     "Ао Аші 2",
     "Ao Ashi 2"
+  ],
+  "tags": [
+    "Драма",
+    "Романтика",
+    "Сейнен",
+    "Спорт",
+    "Школа"
   ],
   "releases": [
     {
@@ -95,7 +100,12 @@
         "https://t.me/ridnyiholos/12154"
       ],
       "posterSource": "https://t.me/ridnyiholos/12165",
-      "poster": "assets/posters/tg-12165.webp"
+      "poster": "assets/posters/tg-12165.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61603"
+      }
     }
   ]
 }

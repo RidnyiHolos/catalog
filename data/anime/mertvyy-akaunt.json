@@ -1,10 +1,19 @@
 {
   "id": "mertvyy-akaunt",
   "title": "Мертвий Акаунт",
-  "names": [],
+  "names": [
+    "Мертвий Аккаунт"
+  ],
   "tags": [
-    "Мертвий Аккаунт",
-    "Dead Account"
+    "Бойовик",
+    "Драма",
+    "Жахи",
+    "Комедія",
+    "Надприродне",
+    "Помста",
+    "Суперсили",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -16,15 +25,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/14187"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/m7vtlyb"
+          "url": "https://t.me/mediareser/5569"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/14185"
+          "url": "https://t.me/mediareser/5595"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/4vynpls"
         }
       ],
       "credits": [
@@ -68,7 +77,13 @@
       "sources": [
         "https://t.me/ridnyiholos/8204",
         "https://t.me/ridnyiholos/7908"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61196"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Dead Account"
 }

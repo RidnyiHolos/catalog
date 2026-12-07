@@ -1,10 +1,15 @@
 {
   "id": "ianhol-po-susidstvu-mene-rozbeshchuie-2",
   "title": "Янгол по сусідству мене розбещує 2",
-  "names": [],
+  "names": [
+    "Янгол по сусідству мене розбещує"
+  ],
   "tags": [
-    "Янгол по сусідству мене розбещує",
-    "Otonari no Tenshi"
+    "Комедія",
+    "Кримінал",
+    "Романтика",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,16 +20,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/eepm20z"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/1892"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1888"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/yz8m2nc"
         }
       ],
       "credits": [
@@ -71,7 +76,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9272"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/56876"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Otonari no Tenshi"
 }

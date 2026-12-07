@@ -2,13 +2,17 @@
   "id": "krapli-boha",
   "title": "Краплі Бога",
   "names": [
-    "Drops Of God"
-  ],
-  "tags": [
-    "Краплі Бога",
-    "Drops of God",
+    "Drops Of God",
     "Kami no Shizuku",
     "ВиннийБатлЗаХату"
+  ],
+  "tags": [
+    "Драма",
+    "Кулінарія",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Щодення"
   ],
   "releases": [
     {
@@ -83,7 +87,13 @@
         "https://t.me/ridnyiholos/12216"
       ],
       "posterSource": "https://t.me/ridnyiholos/12216",
-      "poster": "assets/posters/tg-12216.webp"
+      "poster": "assets/posters/tg-12216.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62981"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Drops Of God"
 }

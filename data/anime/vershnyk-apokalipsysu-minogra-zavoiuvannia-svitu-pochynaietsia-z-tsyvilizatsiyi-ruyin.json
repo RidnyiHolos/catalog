@@ -1,11 +1,21 @@
 {
   "id": "vershnyk-apokalipsysu-minogra-zavoiuvannia-svitu-pochynaietsia-z-tsyvilizatsiyi-ruyin",
   "title": "Вершник апокаліпсису Міноґра: Завоювання світу починається з цивілізації руїн",
-  "names": [],
-  "tags": [
+  "names": [
     "Хлопчик в топіку",
-    "Міноґра",
-    "Mynoghra"
+    "Міноґра"
+  ],
+  "tags": [
+    "Бойовик",
+    "Відеоігри",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -25,7 +35,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/p27vcft"
+          "url": "https://fex.net/uk/s/vbknstr"
         }
       ],
       "credits": [
@@ -73,7 +83,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5561",
         "https://t.me/ridnyiholos/5504"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59130"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mynoghra"
 }

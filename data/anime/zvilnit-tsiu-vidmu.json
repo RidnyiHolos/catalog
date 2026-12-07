@@ -3,8 +3,8 @@
   "title": "Звільніть цю відьму",
   "names": [],
   "tags": [
-    "Звільніть цю відьму",
-    "Release that Witch"
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -16,7 +16,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/33tn0lp"
+          "url": "https://fex.net/uk/s/oevddcp"
         }
       ],
       "credits": [
@@ -68,7 +68,13 @@
       "sources": [
         "https://t.me/ridnyiholos/8344",
         "https://t.me/ridnyiholos/7781"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://anidb.net/anime/19716"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Release that Witch"
 }

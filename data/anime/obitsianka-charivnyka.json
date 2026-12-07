@@ -3,11 +3,13 @@
   "title": "Обіцянка чарівника",
   "names": [],
   "tags": [
-    "Обіцянка чарівника",
-    "Mahoutsukai no Yakusoku",
-    "фентезі",
-    "ісекай",
-    "магія"
+    "Війна",
+    "Джьосей",
+    "Магія",
+    "Фентезі",
+    "Щодення",
+    "Ігри",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -18,16 +20,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/4091"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ftnd9ts"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/4079"
+          "url": "https://fex.net/uk/s/tesxckr"
         }
       ],
       "credits": [
@@ -55,8 +49,14 @@
       "sources": [
         "https://t.me/ridnyiholos/3378",
         "https://t.me/ridnyiholos/3375"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/57152"
+      }
     }
   ],
-  "description": "Акіра, звичайна дівчина, несподівано опиняється у фентезійному світі, куди її прикликають маги як Велику Мудру, здатну врятувати світ від Великої Лихоманки."
+  "description": "Акіра, звичайна дівчина, несподівано опиняється у фентезійному світі, куди її прикликають маги як Велику Мудру, здатну врятувати світ від Великої Лихоманки.",
+  "originalTitle": "Mahoutsukai no Yakusoku"
 }

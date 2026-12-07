@@ -3,8 +3,13 @@
   "title": "Хочу завершити гру в кохання",
   "names": [],
   "tags": [
-    "Хочу завершити гру в кохання",
-    "Aishiteru game wo owarasetai"
+    "Відеоігри",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/3526"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rms1nx0"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3563"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/aa7ffst"
         }
       ],
       "credits": [
@@ -71,7 +76,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9452"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61839"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Aishiteru game wo owarasetai"
 }

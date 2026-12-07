@@ -5,8 +5,22 @@
     "Darling in the FranXX"
   ],
   "tags": [
-    "Милий у Франксі",
-    "Darling in the FranXX"
+    "Бойовик",
+    "Виживання",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Космос",
+    "Любовний трикутник",
+    "Меха",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -38,7 +52,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/131"
-      ]
+      ],
+      "premiere": {
+        "year": 2018,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/35849"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Darling in the FranXX"
 }

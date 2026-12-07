@@ -2,11 +2,18 @@
   "id": "bullet-bullet",
   "title": "Буллет/Буллет",
   "names": [
-    "Bullet/Bullet"
+    "Bullet/Bullet",
+    "Хлопчик за кермом"
   ],
   "tags": [
-    "Хлопчик за кермом",
-    "Bullet Bullet"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди"
   ],
   "releases": [
     {
@@ -21,12 +28,12 @@
           "url": "https://t.me/mediareser/6782"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/coo3zmo"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6780"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/b9tbs5o"
         }
       ],
       "credits": [
@@ -94,7 +101,12 @@
       "sources": [
         "https://t.me/ridnyiholos/4947",
         "https://t.me/ridnyiholos/4597"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53722"
+      }
     }
   ],
   "originalTitle": "Bullet/Bullet"

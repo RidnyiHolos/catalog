@@ -61,19 +61,6 @@ function originalName(value) {
   return originalScript.test(value) && !cyrillic.test(value);
 }
 
-function originalTagKey(tag) {
-  return tag.toLowerCase().normalize('NFKC').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-}
-
-function originalFromTags(item, tagCounts) {
-  const tag = item.tags.find(value => {
-    const key = originalTagKey(value);
-    return originalName(value) && key.length >= 3 && tagCounts.get(key) === 1 &&
-      !/^(?:anime|anitube|fex|hajime|mvo|dvo|dub|sub|tba|trailer|pv|ai ?remaster|web ?rip|bd ?rip|web ?dl|\d+p)$/iu.test(key);
-  });
-  return tag?.replace(/\s+/gu, ' ').trim();
-}
-
 function fillDisplayTitles(anime) {
   const sourceTitle = anime.title;
   anime.title = sourceTitle.replace(/^(?:\[)?(?:РГ|RH)\s+(?:MVO|DVO|SUB|DUB)\s*\]\s*/iu, '');
@@ -138,7 +125,6 @@ const peopleIds = new Set(people.map(person => person.id));
 const animeIds = new Set(anime.map(item => item.id));
 const animeRedirects = new Set();
 const personRedirects = new Set();
-const tagCounts = new Map();
 
 for (const person of people) {
   const owner = `profile ${person.id}`;
@@ -175,6 +161,15 @@ for (const item of anime) {
     assert(nonempty(release.title) && strings(release.names ?? []), `${owner}: invalid release title or names`);
     assert(['season', 'movie', 'ova', 'special', 'other'].includes(release.kind), `${owner}: invalid kind`);
     assert(['ridnyi-holos', 'robota-holosom'].includes(release.brand), `${owner}: invalid brand`);
+    assert(release.seasonNumber === undefined || (release.kind === 'season' && Number.isInteger(release.seasonNumber) && release.seasonNumber > 0),
+      `${owner}: invalid season number`);
+    if (release.premiere !== undefined) {
+      assert(release.premiere && typeof release.premiere === 'object', `${owner}: invalid premiere`);
+      const { year, season, source } = release.premiere;
+      assert(Number.isInteger(year) && year >= 1900 && year < 2100, `${owner}: invalid premiere year`);
+      assert(season === undefined || ['winter', 'spring', 'summer', 'fall'].includes(season), `${owner}: invalid premiere season`);
+      assert(source === undefined || isPublicUrl(source), `${owner}: invalid premiere source`);
+    }
     await asset(release.poster, 'posters', owner);
     if (release.kind === 'movie' && release.poster) {
       assert(!moviePosters.has(release.poster), `${owner}: poster is already used for another film in this title`);
@@ -201,11 +196,7 @@ for (const item of anime) {
     }
   }
   fillDisplayTitles(item);
-  for (const key of new Set(item.tags.map(originalTagKey))) {
-    tagCounts.set(key, (tagCounts.get(key) ?? 0) + 1);
-  }
 }
-for (const item of anime) item.originalTitle ??= originalFromTags(item, tagCounts);
 
 const teamMarkPath = 'assets/posters/team-mark.webp';
 const teamMark = await lstat(join(root, teamMarkPath)).catch(error => {

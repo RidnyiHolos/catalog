@@ -1,12 +1,28 @@
 {
   "id": "chy-mozhu-ia-deshcho-poprosyty",
   "title": "Чи можу я дещо попросити?",
-  "names": [],
-  "tags": [
+  "names": [
     "Закривавлена дівчина",
-    "Чи можу я дещо попросити",
-    "May I Ask for One Final Thing",
     "Bukiyou Na Senpai"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Лиходійка",
+    "Магія",
+    "Пародія",
+    "Помста",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,12 +37,12 @@
           "url": "https://t.me/mediareser/6331"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/el7ttva"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6316"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cska09c"
         }
       ],
       "credits": [
@@ -73,7 +89,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6693"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/59846"
+      }
     }
-  ]
+  ],
+  "originalTitle": "May I Ask for One Final Thing"
 }

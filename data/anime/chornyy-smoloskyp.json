@@ -1,13 +1,21 @@
 {
   "id": "chornyy-smoloskyp",
   "title": "Чорний смолоскип",
-  "names": [],
+  "names": [
+    "Black Torch"
+  ],
   "tags": [
-    "Чорний смолоскип",
-    "Black Tourch",
-    "Black Torch",
-    "бойовик",
-    "надприродне"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -76,7 +84,13 @@
         "https://t.me/ridnyiholos/10935"
       ],
       "posterSource": "https://t.me/ridnyiholos/10935",
-      "poster": "assets/posters/tg-10935.webp"
+      "poster": "assets/posters/tg-10935.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/61169"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Black Tourch"
 }

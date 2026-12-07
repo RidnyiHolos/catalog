@@ -5,8 +5,14 @@
     "Ameku M.D. Doctor Detective"
   ],
   "tags": [
-    "Амеку Лікарка Детектив",
-    "Ameku M D Doctor Detective"
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Медицина",
+    "Сейнен",
+    "Таємниця",
+    "Щодення"
   ],
   "releases": [
     {
@@ -23,16 +29,12 @@
           "url": "https://t.me/mediareser/6670"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/zfx89to"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6668"
         },
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/4005"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/t24odpo"
         }
       ],
       "credits": [
@@ -56,10 +58,16 @@
       "sources": [
         "https://t.me/ridnyiholos/3477",
         "https://t.me/ridnyiholos/3473"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/58600"
+      }
     }
   ],
   "redirects": [
     "rh-sub-ameku-likarka-detektyv"
-  ]
+  ],
+  "originalTitle": "Ameku M.D. Doctor Detective"
 }

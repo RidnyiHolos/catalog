@@ -3,8 +3,22 @@
   "title": "Селянин 999 рівня",
   "names": [],
   "tags": [
-    "Селянин 999 рівня",
-    "Level 999 no Murabito"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Виживання",
+    "Гарем",
+    "Демони",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Пародія",
+    "Помста",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +33,12 @@
           "url": "https://t.me/mediareser/848"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mleyd4o"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/875"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/2epap59"
         }
       ],
       "credits": [
@@ -77,7 +91,13 @@
         "https://t.me/ridnyiholos/10831"
       ],
       "posterSource": "https://t.me/ridnyiholos/10831",
-      "poster": "assets/posters/tg-10831.webp"
+      "poster": "assets/posters/tg-10831.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62322"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Level 999 no Murabito"
 }

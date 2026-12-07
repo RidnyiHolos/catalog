@@ -5,9 +5,15 @@
     "Fool Night"
   ],
   "tags": [
-    "Ніч Дурнів",
+    "Детектив",
     "Драма",
-    "Наукова фантастика"
+    "Кримінал",
+    "Кіберпанк",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Психологія",
+    "Сейнен",
+    "Трилер"
   ],
   "releases": [
     {
@@ -20,16 +26,16 @@
       ],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/11891"
-        },
-        {
           "label": "FEX",
           "url": "https://fex.net/s/lvo3o2f"
         },
         {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/fool_night_rh/31"
+        },
+        {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/11892"
+          "url": "https://t.me/fool_night_rh/17"
         }
       ],
       "credits": [
@@ -102,7 +108,12 @@
         "https://t.me/ridnyiholos/12092"
       ],
       "posterSource": "https://t.me/ridnyiholos/12092",
-      "poster": "assets/posters/tg-12092.webp"
+      "poster": "assets/posters/tg-12092.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64459"
+      }
     }
   ]
 }

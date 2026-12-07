@@ -1,12 +1,18 @@
 {
   "id": "korolivstvo-6",
   "title": "Королівство 6",
-  "names": [],
-  "tags": [
-    "Королівство 6",
-    "Kingdom 6th",
+  "names": [
     "Kingdom Season 6",
     "Китайський хлопчик 6"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Сейнен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -33,7 +39,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6787"
-      ]
+      ],
+      "seasonNumber": 6,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61517"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kingdom 6th"
 }

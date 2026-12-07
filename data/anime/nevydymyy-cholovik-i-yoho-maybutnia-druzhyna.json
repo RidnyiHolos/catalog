@@ -1,11 +1,19 @@
 {
   "id": "nevydymyy-cholovik-i-yoho-maybutnia-druzhyna",
   "title": "Невидимий чоловік і його майбутня дружина",
-  "names": [],
-  "tags": [
-    "Невидимий чоловік і його майбутня дружина",
-    "The Invisible Man and His Soon to Be Wife",
+  "names": [
     "Toumei Otoko to Ningen Onna Sonouchi Fuufu ni Naru Futari"
+  ],
+  "tags": [
+    "Детектив",
+    "Комедія",
+    "Надприродне",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Щодення"
   ],
   "releases": [
     {
@@ -32,7 +40,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8353"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60395"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The Invisible Man and His Soon to Be Wife"
 }

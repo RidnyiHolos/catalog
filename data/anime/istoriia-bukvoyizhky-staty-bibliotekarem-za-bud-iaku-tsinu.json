@@ -1,11 +1,17 @@
 {
   "id": "istoriia-bukvoyizhky-staty-bibliotekarem-za-bud-iaku-tsinu",
   "title": "Історія буквоїжки: Стати бібліотекарем за будь-яку ціну",
-  "names": [],
-  "tags": [
-    "Історія буквоїжки Стати бібліотекарем за будь яку ціну",
-    "Honzuki no Gekokujou Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Ryoushu no Youjo",
+  "names": [
     "Історія буквоїжки Стати бібліотекарем за будь яку ціну 4 сезон"
+  ],
+  "tags": [
+    "Джьосей",
+    "Драма",
+    "Кулінарія",
+    "Магія",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -81,7 +87,13 @@
         "https://t.me/ridnyiholos/11103"
       ],
       "posterSource": "https://t.me/ridnyiholos/11143",
-      "poster": "assets/posters/tg-11143.webp"
+      "poster": "assets/posters/tg-11143.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/57466"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Honzuki no Gekokujou Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Ryoushu no Youjo"
 }

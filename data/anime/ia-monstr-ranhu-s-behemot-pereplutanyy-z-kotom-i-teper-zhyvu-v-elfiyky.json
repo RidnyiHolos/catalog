@@ -1,16 +1,26 @@
 {
   "id": "ia-monstr-ranhu-s-behemot-pereplutanyy-z-kotom-i-teper-zhyvu-v-elfiyky",
   "title": "Я монстр рангу S, Бегемот, переплутаний з котом і тепер живу в ельфійки",
-  "names": [],
-  "tags": [
+  "names": [
     "Бегекіт",
-    "Я монстр рангу S Бегемот",
-    "S Rank Monster no Behemoth dakedo Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu",
-    "бойовик",
-    "комедія",
-    "фентезі",
-    "пригоди",
-    "еччі"
+    "Я монстр рангу S Бегемот"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Гарем",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,16 +31,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3973"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/akntfbp"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/3957"
+          "url": "https://fex.net/uk/s/arsn0fx"
         }
       ],
       "credits": [
@@ -74,8 +76,14 @@
       "sources": [
         "https://t.me/ridnyiholos/3312",
         "https://t.me/ridnyiholos/3286"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/58473"
+      }
     }
   ],
-  "description": "Колишній лицар, перероджений у бегемота, намагається вижити у новому світі та захистити дівчину-ельфа, яка врятувала його. Він приховує свою справжню сутність, але постійно потрапляє у халепи, де змушений використовувати свої сили."
+  "description": "Колишній лицар, перероджений у бегемота, намагається вижити у новому світі та захистити дівчину-ельфа, яка врятувала його. Він приховує свою справжню сутність, але постійно потрапляє у халепи, де змушений використовувати свої сили.",
+  "originalTitle": "S Rank Monster no Behemoth dakedo Neko to Machigawarete Elf Musume no Pet toshite Kurashitemasu"
 }

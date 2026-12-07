@@ -3,8 +3,13 @@
   "title": "Ми з тобою повні протилежності",
   "names": [],
   "tags": [
-    "Ми з тобою повні протилежності",
-    "Seihantai na Kimi to Boku"
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -26,7 +31,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ex3ldnf"
+          "url": "https://fex.net/uk/s/coeoala"
         }
       ],
       "credits": [
@@ -81,7 +86,13 @@
         "https://t.me/ridnyiholos/10371"
       ],
       "posterSource": "https://t.me/ridnyiholos/11192",
-      "poster": "assets/posters/tg-11192.webp"
+      "poster": "assets/posters/tg-11192.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63832"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Seihantai na Kimi to Boku"
 }

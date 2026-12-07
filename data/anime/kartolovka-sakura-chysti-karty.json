@@ -2,16 +2,26 @@
   "id": "kartolovka-sakura-chysti-karty",
   "title": "Картоловка Сакура: Чисті Карти",
   "names": [
-    "Cardcaptor Sakura Clear Card"
-  ],
-  "tags": [
-    "Картоловка",
-    "Картоловка Сакура Чисті Карти",
     "Cardcaptor Sakura Clear Card",
+    "Картоловка",
     "Cardcaptor",
     "Clamp",
     "Картоловка Сакура",
     "Cardcaptor Sakura"
+  ],
+  "tags": [
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Магічні дівчата",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -22,16 +32,7 @@
       "names": [
         "Cardcaptor Sakura Clear Card"
       ],
-      "links": [
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/469/1149"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/sxsll1k"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "aspid",
@@ -75,10 +76,16 @@
         "https://t.me/ridnyiholos/1278",
         "https://t.me/ridnyiholos/787",
         "https://t.me/ridnyiholos/535"
-      ]
+      ],
+      "premiere": {
+        "year": 2018,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/33354"
+      }
     }
   ],
   "redirects": [
     "kartolovka-sakura-prozori-karty"
-  ]
+  ],
+  "originalTitle": "Cardcaptor Sakura Clear Card"
 }

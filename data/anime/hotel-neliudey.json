@@ -2,13 +2,16 @@
   "id": "hotel-neliudey",
   "title": "Готель нелюдей",
   "names": [
-    "Hotel Inhumans"
+    "Hotel Inhumans",
+    "Готель нелюдей 2",
+    "Hotel Inhumans 2"
   ],
   "tags": [
-    "Готель нелюдей 2",
-    "Hotel Inhumans 2",
-    "Готель нелюдей",
-    "Hotel Inhumans"
+    "Айдоли",
+    "Бойовик",
+    "Драма",
+    "Дівоче кохання",
+    "Кримінал"
   ],
   "releases": [
     {
@@ -19,16 +22,16 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/11922"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/5617"
         },
         {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5599"
+        },
+        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/0ex4cxd"
+          "url": "https://fex.net/uk/s/zctmkor"
         }
       ],
       "credits": [
@@ -75,7 +78,12 @@
         "https://t.me/ridnyiholos/5568"
       ],
       "posterSource": "https://t.me/ridnyiholos/11172",
-      "poster": "assets/posters/tg-11172.webp"
+      "poster": "assets/posters/tg-11172.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60260"
+      }
     },
     {
       "id": "season-2",
@@ -91,12 +99,12 @@
           "url": "https://t.me/mediareser/11922"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/5617"
-        },
-        {
           "label": "FEX",
           "url": "https://fex.net/s/dbkffm5"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11921"
         }
       ],
       "credits": [
@@ -151,7 +159,13 @@
         "https://t.me/ridnyiholos/11923"
       ],
       "posterSource": "https://t.me/ridnyiholos/12294",
-      "poster": "assets/posters/hotel-inhumans-s2.webp"
+      "poster": "assets/posters/hotel-inhumans-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62590"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Hotel Inhumans"
 }

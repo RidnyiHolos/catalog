@@ -3,8 +3,19 @@
   "title": "Переродження: Життя з нуля в іншому світі",
   "names": [],
   "tags": [
-    "Переродження Життя з нуля в іншому світі",
-    "Re Zero kara Hajimeru Isekai Seikatsu"
+    "Бойовик",
+    "Детектив",
+    "Драма",
+    "Магія",
+    "Подорожі в часі",
+    "Покоївки",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Трилер",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,12 +32,12 @@
           "url": "https://t.me/mediareser/871"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vlx6yzc"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/922"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/remzn1y"
         }
       ],
       "credits": [
@@ -99,7 +110,13 @@
         "https://t.me/ridnyiholos/9176"
       ],
       "posterSource": "https://t.me/ridnyiholos/11110",
-      "poster": "assets/posters/tg-11110.webp"
+      "poster": "assets/posters/tg-11110.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61316"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Re Zero kara Hajimeru Isekai Seikatsu"
 }

@@ -2,11 +2,21 @@
   "id": "fantazm-yokhane-sontse-v-dzerkali",
   "title": "Фантазм Йохане Сонце в дзеркалі",
   "names": [
-    "Genjitsu no Yohane Sunshine in the Mirror"
-  ],
-  "tags": [
+    "Genjitsu no Yohane Sunshine in the Mirror",
     "Фантазм Йохане",
     "Genjitsu no Yohane"
+  ],
+  "tags": [
+    "Айдоли",
+    "Демони",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Музика",
+    "Пригоди",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -20,15 +30,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/mdkptd2"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/144"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/Yohane_Sunshine"
+          "url": "https://fex.net/uk/s/mkmfkey"
         }
       ],
       "credits": [
@@ -73,7 +75,12 @@
         "https://t.me/ridnyiholos/1172",
         "https://t.me/ridnyiholos/974",
         "https://t.me/ridnyiholos/817"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/52214"
+      }
     }
   ]
 }

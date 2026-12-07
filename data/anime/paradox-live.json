@@ -4,7 +4,16 @@
   "names": [
     "Paradox Live"
   ],
-  "tags": [],
+  "tags": [
+    "Айдоли",
+    "Драма",
+    "Комедія",
+    "Кіберпанк",
+    "Музика",
+    "Наукова фантастика",
+    "Психологія",
+    "Суперсили"
+  ],
   "releases": [
     {
       "id": "other",
@@ -16,10 +25,6 @@
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/onima_media/8/243"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dmdsaxp"
         }
       ],
       "credits": [
@@ -127,7 +132,12 @@
         "https://t.me/ridnyiholos/1014",
         "https://t.me/ridnyiholos/978",
         "https://t.me/ridnyiholos/966"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/51956"
+      }
     }
   ],
   "originalTitle": "Paradox Live"

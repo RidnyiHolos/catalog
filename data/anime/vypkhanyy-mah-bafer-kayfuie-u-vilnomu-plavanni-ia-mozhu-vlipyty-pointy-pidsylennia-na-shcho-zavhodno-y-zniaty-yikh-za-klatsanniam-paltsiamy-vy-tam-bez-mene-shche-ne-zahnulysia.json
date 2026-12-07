@@ -3,9 +3,17 @@
   "title": "Випханий маг-бафер кайфує у вільному плаванні. Я можу вліпити поінти підсилення на що завгодно й зняти їх за клацанням пальцями — ви там без мене ще не загнулися?",
   "names": [],
   "tags": [
-    "екшн",
-    "пригоди",
-    "фентезі"
+    "Бойовик",
+    "Вигнанець",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Пародія",
+    "Помста",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -83,7 +91,12 @@
         "https://t.me/ridnyiholos/11315"
       ],
       "posterSource": "https://t.me/ridnyiholos/11325",
-      "poster": "assets/posters/tg-11325.webp"
+      "poster": "assets/posters/tg-11325.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63431"
+      }
     }
   ],
   "originalTitle": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru"

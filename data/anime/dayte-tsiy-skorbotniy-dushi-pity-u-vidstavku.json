@@ -1,15 +1,21 @@
 {
   "id": "dayte-tsiy-skorbotniy-dushi-pity-u-vidstavku",
   "title": "Дайте цій скорботній душі піти у відставку",
-  "names": [],
-  "tags": [
+  "names": [
     "Андрій не плач",
-    "Дайте цій скорботній душі піти у відставку",
-    "Nageki no Bourei wa Intai shitai",
-    "Let This Grieving Soul Retire",
+    "Let This Grieving Soul Retire"
+  ],
+  "tags": [
     "Бойовик",
-    "пригоди",
-    "фентезі"
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пародія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -24,12 +30,12 @@
           "url": "https://t.me/mediareser/6166"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nlz4tnb"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6105"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sfranxa"
         }
       ],
       "credits": [
@@ -77,8 +83,14 @@
       "sources": [
         "https://t.me/ridnyiholos/6590",
         "https://t.me/ridnyiholos/2465"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/58172"
+      }
     }
   ],
-  "description": "Настав золотий вік для мисливців за скарбами, які грабують скарбниці по всьому світу в пошуках слави, незважаючи на небезпеки. Незліченні багатства, слава та могутність чекають на тих, хто переможе."
+  "description": "Настав золотий вік для мисливців за скарбами, які грабують скарбниці по всьому світу в пошуках слави, незважаючи на небезпеки. Незліченні багатства, слава та могутність чекають на тих, хто переможе.",
+  "originalTitle": "Nageki no Bourei wa Intai shitai"
 }

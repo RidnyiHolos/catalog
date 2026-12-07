@@ -1,12 +1,20 @@
 {
   "id": "moia-susidka-vampirka",
   "title": "Моя сусідка — вампірка",
-  "names": [],
+  "names": [
+    "Моя сусідка"
+  ],
   "tags": [
-    "Моя сусідка вампірка",
-    "Tonari No Kyuuketsuki San",
-    "Моя сусідка",
-    "Tonari no Kyuuketsuki san"
+    "Вампіри",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Надприродне",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -17,16 +25,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/13706"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/sylnkx0"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/13666"
+          "url": "https://fex.net/uk/s/bfoea9z"
         }
       ],
       "credits": [
@@ -96,8 +96,14 @@
         "https://t.me/ridnyiholos/6802",
         "https://t.me/ridnyiholos/6800",
         "https://t.me/ridnyiholos/1012"
-      ]
+      ],
+      "premiere": {
+        "year": 2018,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/37579"
+      }
     }
   ],
-  "description": "Акарі Амано шукала в лісі маєток вампіра, бо люди кажуть, що там живе молода дівчина, яка не старіє, але вона заблукала. Її рятує молода дівчина Софі, яка виявляється тим самим вампіром, якого вона шукала!"
+  "description": "Акарі Амано шукала в лісі маєток вампіра, бо люди кажуть, що там живе молода дівчина, яка не старіє, але вона заблукала. Її рятує молода дівчина Софі, яка виявляється тим самим вампіром, якого вона шукала!",
+  "originalTitle": "Tonari No Kyuuketsuki San"
 }

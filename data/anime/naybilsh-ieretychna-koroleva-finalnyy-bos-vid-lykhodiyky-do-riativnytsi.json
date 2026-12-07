@@ -3,7 +3,18 @@
   "title": "Найбільш єретична королева — фінальний бос: від лиходійки до рятівниці",
   "names": [],
   "tags": [
-    "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu"
+    "Аристократія",
+    "Бойовик",
+    "Гарем",
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Лиходійка",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -20,12 +31,12 @@
           "url": "https://t.me/mediareser/2852"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tddmstk"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3003"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dlo7oay"
         }
       ],
       "credits": [
@@ -77,7 +88,13 @@
       "sources": [
         "https://t.me/ridnyiholos/9386",
         "https://t.me/ridnyiholos/9353"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61931"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu"
 }

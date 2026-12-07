@@ -3,8 +3,18 @@
   "title": "Таємниці мовчазної відьми",
   "names": [],
   "tags": [
-    "Таємниці мовчазної відьми",
-    "Secrets of the Silent Witch"
+    "Аристократія",
+    "Бойовик",
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Магічні дівчата",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -19,12 +29,12 @@
           "url": "https://t.me/mediareser/7083"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/zftzzbs"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7079"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/e2xnt5c"
         }
       ],
       "credits": [
@@ -63,7 +73,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5683"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59459"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Secrets of the Silent Witch"
 }

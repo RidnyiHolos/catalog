@@ -1,10 +1,23 @@
 {
   "id": "3kh3-oka-bezsmertni-3x3-eyes-sazan-aizu",
   "title": "3х3 Ока Безсмертні (3x3 Eyes Sazan aizu)",
-  "names": [],
-  "tags": [
+  "names": [
     "3х3 Ока",
     "3х3 Eyes Sazan aizu"
+  ],
+  "tags": [
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Жахи",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -16,7 +29,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/bybstyf"
+          "url": "https://fex.net/uk/s/ko3v1ly"
         }
       ],
       "credits": [
@@ -39,7 +52,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/511"
-      ]
+      ],
+      "premiere": {
+        "year": 1991,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/300"
+      }
     }
   ]
 }

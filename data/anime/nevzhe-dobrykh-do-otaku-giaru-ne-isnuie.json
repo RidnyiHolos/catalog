@@ -3,10 +3,15 @@
   "title": "Невже добрих до отаку ґяру не існує!?",
   "names": [],
   "tags": [
-    "Невже добрих до отаку ґяру не існує",
-    "Otaku ni Yasashii Gal wa Inai",
+    "Відеоігри",
+    "Дівоче кохання",
     "Комедія",
-    "Романтика"
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -21,12 +26,12 @@
           "url": "https://t.me/mediareser/2761"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tzyveee"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2757"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/zd5xmbk"
         }
       ],
       "credits": [
@@ -76,8 +81,14 @@
       ],
       "poster": "assets/posters/archive-tg-9652.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9652"
+      "posterSource": "https://t.me/ridnyiholos/9652",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62604"
+      }
     }
   ],
-  "description": "Такуя Сео — типовий отаку, який сидить позаду найпопулярніших дівчат класу, Іджічі та Амане. Здається, вони з абсолютно різних «світів»."
+  "description": "Такуя Сео — типовий отаку, який сидить позаду найпопулярніших дівчат класу, Іджічі та Амане. Здається, вони з абсолютно різних «світів».",
+  "originalTitle": "Otaku ni Yasashii Gal wa Inai"
 }

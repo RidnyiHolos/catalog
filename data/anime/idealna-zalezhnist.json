@@ -1,12 +1,14 @@
 {
   "id": "idealna-zalezhnist",
   "title": "Ідеальна залежність",
-  "names": [],
-  "tags": [
-    "Ідеальна залежність",
-    "Компіляція",
-    "Perfect Addiction",
+  "names": [
     "шьонен-ай"
+  ],
+  "tags": [
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Хлопчаче кохання"
   ],
   "releases": [
     {
@@ -73,7 +75,12 @@
       ],
       "posterSource": "https://t.me/ridnyiholos/10999",
       "poster": "assets/posters/tg-10999.webp",
-      "description": "Акіхіто — студент коледжу, одержимий зовнішністю та плотськими насолодами, але він не може терпіти вродливого, та водночас відстороненого Сае. Ситуація досягає апогею, коли на вечірці для одиноких Акіхіто отримує відмову від дівчини, яка поклала око на Сае."
+      "description": "Акіхіто — студент коледжу, одержимий зовнішністю та плотськими насолодами, але він не може терпіти вродливого, та водночас відстороненого Сае. Ситуація досягає апогею, коли на вечірці для одиноких Акіхіто отримує відмову від дівчини, яка поклала око на Сае.",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63514"
+      }
     },
     {
       "id": "other",
@@ -133,7 +140,13 @@
         "https://t.me/ridnyiholos/11298"
       ],
       "posterSource": "https://t.me/ridnyiholos/11298",
-      "poster": "assets/posters/perfect-addiction.webp"
+      "poster": "assets/posters/perfect-addiction.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63514"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Perfect Addiction"
 }

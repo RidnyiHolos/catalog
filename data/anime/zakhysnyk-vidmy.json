@@ -3,8 +3,19 @@
   "title": "Захисник Відьми",
   "names": [],
   "tags": [
-    "Захисник Відьми",
-    "Witch Watch"
+    "Вампіри",
+    "Драма",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Надприродне",
+    "Пародія",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +30,12 @@
           "url": "https://t.me/mediareser/7680"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/cr1k7ol"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7626"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dzpxvb6"
         }
       ],
       "credits": [
@@ -68,7 +79,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6630",
         "https://t.me/ridnyiholos/4922"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59597"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Witch Watch"
 }

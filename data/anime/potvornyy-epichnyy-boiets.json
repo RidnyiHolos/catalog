@@ -1,10 +1,18 @@
 {
   "id": "potvornyy-epichnyy-boiets",
   "title": "Потворний епічний боєць",
-  "names": [],
-  "tags": [
-    "Потворний епічний боєць",
+  "names": [
     "Uglymug еpicfighter"
+  ],
+  "tags": [
+    "Бойовик",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/7125"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/3ty4kmb"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7081"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/plktf8e"
         }
       ],
       "credits": [
@@ -59,7 +67,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7407"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60316"
+      }
     }
   ],
   "originalTitle": "Busamen Gachi Fighter"

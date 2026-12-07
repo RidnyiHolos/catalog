@@ -1,10 +1,17 @@
 {
   "id": "kolyshniy-narechenyy-sestry-zakokhuietsia-v-znedolenu-ledi",
   "title": "Колишній наречений сестри закохується в знедолену леді",
-  "names": [],
+  "names": [
+    "Колишній наречений сестри"
+  ],
   "tags": [
-    "Колишній наречений сестри",
-    "Betrothed to My Sister s Ex"
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Покоївки",
+    "Романтика",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -19,12 +26,12 @@
           "url": "https://t.me/mediareser/7128"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rxttyve"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7123"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kplxmx1"
         }
       ],
       "credits": [
@@ -63,7 +70,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5461"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59421"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Betrothed to My Sister s Ex"
 }

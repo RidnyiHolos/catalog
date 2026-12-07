@@ -2,11 +2,21 @@
   "id": "mf-ghost",
   "title": "Ем-Еф Ґост",
   "names": [
-    "MF Ghost"
+    "MF Ghost",
+    "MF Ghost 3"
   ],
   "tags": [
-    "MF Ghost 3",
-    "MF Ghost"
+    "Бойовик",
+    "Детектив",
+    "Драма",
+    "Любовний трикутник",
+    "Наукова фантастика",
+    "Романтика",
+    "Сейнен",
+    "Спорт",
+    "Трилер",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -21,12 +31,8 @@
           "url": "https://t.me/mediareser/4299"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/4403"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/4386"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/denfarp"
         }
       ],
       "credits": [
@@ -54,7 +60,12 @@
       "sources": [
         "https://t.me/ridnyiholos/2180",
         "https://t.me/ridnyiholos/9697"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/50695"
+      }
     },
     {
       "id": "season-2",
@@ -65,15 +76,11 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3393"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dvdcx2k"
+          "url": "https://t.me/mediareser/4334"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2715"
+          "url": "https://t.me/mediareser/4320"
         }
       ],
       "credits": [
@@ -110,7 +117,12 @@
         "https://t.me/ridnyiholos/3009",
         "https://t.me/ridnyiholos/2840",
         "https://t.me/ridnyiholos/2414"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57559"
+      }
     },
     {
       "id": "season-3",
@@ -122,16 +134,8 @@
       ],
       "links": [
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/13793"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/4403"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dvdcx2k"
         },
         {
           "label": "ТГ · субтитри",
@@ -183,7 +187,12 @@
       "sources": [
         "https://t.me/ridnyiholos/8279",
         "https://t.me/ridnyiholos/9697"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60602"
+      }
     }
   ],
   "redirects": [

@@ -1,11 +1,15 @@
 {
   "id": "bortovyy-zhurnal-van-pis-ostriv-ryboliudey",
   "title": "Бортовий журнал Ван Піс: Острів Риболюдей",
-  "names": [],
-  "tags": [
+  "names": [
     "Ван Піс",
-    "One Piece",
     "One Piece Log Fish Man Island Saga Edit"
+  ],
+  "tags": [
+    "Бойовик",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -16,16 +20,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/3036"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3036"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/r50yrbv"
+          "url": "https://fex.net/uk/s/1cob4my"
         }
       ],
       "credits": [
@@ -69,7 +65,13 @@
       "sources": [
         "https://t.me/ridnyiholos/3863",
         "https://t.me/ridnyiholos/3834"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://www.toei-animation-usa.com/one-piece.html"
+      }
     }
-  ]
+  ],
+  "originalTitle": "One Piece"
 }

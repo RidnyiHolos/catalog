@@ -1,11 +1,21 @@
 {
   "id": "skhozhe-naysylnisha-profesiia-ne-heroy-chy-mudrets-a-nibyto-otsiniuvach",
   "title": "Схоже, найсильніша професія — не Герой чи Мудрець, а нібито Оцінювач?!",
-  "names": [],
-  "tags": [
+  "names": [
     "Найсильніша професія оцінювач",
-    "Хпочик в шортиках повернення",
-    "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi Kari Rashii desu yo"
+    "Хпочик в шортиках повернення"
+  ],
+  "tags": [
+    "Бойовик",
+    "Комедія",
+    "Магія",
+    "Покоївки",
+    "Пригоди",
+    "Підземелля",
+    "Сейнен",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -20,12 +30,12 @@
           "url": "https://t.me/mediareser/1353"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/a6dr1ox"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1336"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/oyyrab5"
         }
       ],
       "credits": [
@@ -81,8 +91,14 @@
       "sources": [
         "https://t.me/ridnyiholos/9950",
         "https://t.me/ridnyiholos/8768"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62825"
+      }
     }
   ],
-  "description": "Хібікі, звичайний старшокласник, раптово переноситься до іншого світу й опиняється сам посеред безкраїх фантазійних рівнин, населених монстрами. Його єдина навичка — не бойова, а лише «Оцінювання»!"
+  "description": "Хібікі, звичайний старшокласник, раптово переноситься до іншого світу й опиняється сам посеред безкраїх фантазійних рівнин, населених монстрами. Його єдина навичка — не бойова, а лише «Оцінювання»!",
+  "originalTitle": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi Kari Rashii desu yo"
 }

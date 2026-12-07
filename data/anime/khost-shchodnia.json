@@ -3,8 +3,8 @@
   "title": "Хост Щодня",
   "names": [],
   "tags": [
-    "Хост Щодня",
-    "Everyday Host"
+    "Комедія",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -24,7 +24,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/axes5ef"
+          "url": "https://fex.net/uk/s/rv4zdbl"
         }
       ],
       "credits": [
@@ -64,7 +64,13 @@
       "sources": [
         "https://t.me/ridnyiholos/8438",
         "https://t.me/ridnyiholos/5392"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60535"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Everyday Host"
 }

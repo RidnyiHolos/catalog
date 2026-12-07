@@ -3,8 +3,14 @@
   "title": "Діти сім'ї Шіунджі",
   "names": [],
   "tags": [
-    "Діти сімї Шіунджі",
-    "Shiundji ke no Komodachi"
+    "Гарем",
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/7850"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/pldcsbc"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7848"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/7dvlzd6"
         }
       ],
       "credits": [
@@ -68,7 +74,13 @@
       "sources": [
         "https://t.me/ridnyiholos/4387",
         "https://t.me/ridnyiholos/4382"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58131"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Shiundji ke no Komodachi"
 }

@@ -3,8 +3,15 @@
   "title": "Лише мене дратує сестричка друга",
   "names": [],
   "tags": [
-    "Лише мене дратує сестричка друга",
-    "My Friends Little Sister Has It In for Me"
+    "Війна",
+    "Гарем",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -31,7 +38,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6770"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/47158"
+      }
     }
-  ]
+  ],
+  "originalTitle": "My Friends Little Sister Has It In for Me"
 }

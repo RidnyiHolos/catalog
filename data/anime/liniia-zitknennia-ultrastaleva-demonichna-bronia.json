@@ -1,12 +1,17 @@
 {
   "id": "liniia-zitknennia-ultrastaleva-demonichna-bronia",
   "title": "Лінія Зіткнення: Ультрасталева Демонічна Броня",
-  "names": [],
-  "tags": [
-    "Лінія Зіткнення Ультрасталева Демонічна Броня",
+  "names": [
     "Лінія Зіткнення",
-    "Kyoukai Senki Kyokkou no Souki",
     "Kyoukai Senki"
+  ],
+  "tags": [
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Меха",
+    "Наукова фантастика",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -17,12 +22,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1687"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/dt8bxkc"
+          "url": "https://fex.net/uk/s/lspssmm"
         }
       ],
       "credits": [
@@ -41,7 +42,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1644"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/54495"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kyoukai Senki Kyokkou no Souki"
 }

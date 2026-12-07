@@ -5,8 +5,13 @@
     "My Home Hero"
   ],
   "tags": [
-    "Мій Домашній Герой",
-    "My Home Hero"
+    "Бойовик",
+    "Драма",
+    "Кримінал",
+    "Психологія",
+    "Сейнен",
+    "Таємниця",
+    "Трилер"
   ],
   "releases": [
     {
@@ -19,12 +24,8 @@
       ],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/391/2533"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vosx5yc"
+          "url": "https://fex.net/uk/s/0xmo4ex"
         }
       ],
       "credits": [
@@ -72,7 +73,13 @@
       "sources": [
         "https://t.me/ridnyiholos/1877",
         "https://t.me/ridnyiholos/645"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/52092"
+      }
     }
-  ]
+  ],
+  "originalTitle": "My Home Hero"
 }

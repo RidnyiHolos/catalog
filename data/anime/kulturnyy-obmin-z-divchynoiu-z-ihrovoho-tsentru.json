@@ -1,11 +1,16 @@
 {
   "id": "kulturnyy-obmin-z-divchynoiu-z-ihrovoho-tsentru",
   "title": "Культурний обмін з дівчиною, з ігрового центру",
-  "names": [],
-  "tags": [
-    "Культурний обмін з дівчиною з ігрового центру",
-    "Cultural exchange vith a game cent e girl",
+  "names": [
     "Культурний обмін з дівнчиною з ігрового центру"
+  ],
+  "tags": [
+    "Відеоігри",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -17,15 +22,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/7726"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/cnyn6ye"
+          "url": "https://t.me/mediareser/7206"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/7699/7701"
+          "url": "https://t.me/mediareser/7166"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/c4nf2x1"
         }
       ],
       "credits": [
@@ -69,7 +74,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6155",
         "https://t.me/ridnyiholos/5564"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59689"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Cultural exchange vith a game cent e girl"
 }

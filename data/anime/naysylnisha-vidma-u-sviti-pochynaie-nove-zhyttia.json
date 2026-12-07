@@ -5,10 +5,18 @@
     "Sekai Saikyou no Majo, Hajimemashita"
   ],
   "tags": [
-    "Найсильніша відьма у світі починає нове життя",
-    "пригоди",
-    "комедія",
-    "фентезі"
+    "Бойовик",
+    "Вигнанець",
+    "Відеоігри",
+    "Комедія",
+    "Магія",
+    "Пародія",
+    "Пригоди",
+    "Підземелля",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -84,7 +92,12 @@
         "https://t.me/ridnyiholos/12210"
       ],
       "posterSource": "https://t.me/ridnyiholos/12210",
-      "poster": "assets/posters/tg-12210.webp"
+      "poster": "assets/posters/tg-12210.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64084"
+      }
     }
   ]
 }

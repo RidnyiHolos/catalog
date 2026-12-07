@@ -2,12 +2,20 @@
   "id": "khoch-ia-y-boiazka-panianka-ale-prystala-na-pari-khytroho-narechenoho",
   "title": "Хоч я й боязка панянка, але пристала на парі хитрого нареченого",
   "names": [
-    "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
+    "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
+    "Yowaki Max Reijou nanoni Ratsuwan Konyakushasama no Kake ni Notte Shimatta"
   ],
   "tags": [
-    "Хоч я й боязка панянка але пристала на парі хитрого нареченого",
-    "Yowaki Max Reijou nanoni Ratsuwan Konyakushasama no Kake ni Notte Shimatta",
-    "романтика"
+    "Аристократія",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Лиходійка",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -34,7 +42,12 @@
         "https://t.me/ridnyiholos/12189"
       ],
       "posterSource": "https://t.me/ridnyiholos/12189",
-      "poster": "assets/posters/tg-12189.webp"
+      "poster": "assets/posters/tg-12189.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62753"
+      }
     }
   ]
 }

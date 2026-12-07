@@ -5,8 +5,11 @@
     "Dark Summoner to Dekiteiru"
   ],
   "tags": [
-    "Я зустрічаюся з темною заклиначкою",
-    "Dark Summoner to Dekiteiru"
+    "Еччі",
+    "Комедія",
+    "Романтика",
+    "Сейнен",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -74,7 +77,13 @@
         "https://t.me/ridnyiholos/12293"
       ],
       "posterSource": "https://t.me/ridnyiholos/12293",
-      "poster": "assets/posters/dark-summoner.webp"
+      "poster": "assets/posters/dark-summoner.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://kitsu.app/anime/50990"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Dark Summoner to Dekiteiru"
 }

@@ -3,8 +3,12 @@
   "title": "Тільки я стаю сильнішим, поїдаючи монстрів",
   "names": [],
   "tags": [
-    "Тільки я стаю сильнішим поїдаючи монстрів",
-    "Mamonogurai no Boukensha  Ore dake Mamono wo Kuratte Tsuyoku Naru"
+    "Бойовик",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -78,7 +82,13 @@
         "https://t.me/ridnyiholos/9285",
         "https://t.me/ridnyiholos/8836",
         "https://t.me/ridnyiholos/8769"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63304"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mamonogurai no Boukensha Ore dake Mamono wo Kuratte Tsuyoku Naru"
 }

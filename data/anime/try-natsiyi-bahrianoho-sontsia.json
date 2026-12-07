@@ -3,8 +3,16 @@
   "title": "Три нації багряного сонця",
   "names": [],
   "tags": [
-    "Три нації багряного сонця",
-    "Nippon Sengoku"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Наукова фантастика",
+    "Помста",
+    "Постапокаліпсис",
+    "Психологія",
+    "Сейнен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/899"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/k4pvmfs"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/873"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nnf35vy"
         }
       ],
       "credits": [
@@ -79,7 +87,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/9320"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63375"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Nippon Sengoku"
 }

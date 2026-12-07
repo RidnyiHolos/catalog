@@ -2,14 +2,21 @@
   "id": "detektyvka-vzhe-mertva",
   "title": "Детективка вже мертва",
   "names": [
-    "Tantei wa Mou, Shindeiru"
+    "Tantei wa Mou, Shindeiru",
+    "Детективка вже мертва 2",
+    "Tantei wa Mou Shindeiru Season 2"
   ],
   "tags": [
-    "Детективка вже мертва 2",
-    "Tantei wa Mou Shindeiru Season 2",
-    "романтика",
-    "комедія",
-    "детектив"
+    "Айдоли",
+    "Вампіри",
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Надприродне",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Школа"
   ],
   "releases": [
     {
@@ -81,7 +88,12 @@
         "https://t.me/ridnyiholos/12206"
       ],
       "posterSource": "https://t.me/ridnyiholos/12228",
-      "poster": "assets/posters/tg-12228.webp"
+      "poster": "assets/posters/tg-12228.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/52480"
+      }
     }
   ]
 }

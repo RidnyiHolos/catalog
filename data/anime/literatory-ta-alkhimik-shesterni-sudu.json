@@ -3,8 +3,18 @@
   "title": "Літератори та Алхімік Шестерні Суду",
   "names": [],
   "tags": [
-    "Літератори та Алхімік Шестерні Суду",
-    "Bungou to Alchemist Shinpan no Haguruma"
+    "Бойовик",
+    "Детектив",
+    "Кримінал",
+    "Кулінарія",
+    "Магія",
+    "Надприродне",
+    "Переродження",
+    "Пригоди",
+    "Фентезі",
+    "Школа",
+    "Ігри",
+    "Історичне"
   ],
   "releases": [
     {
@@ -31,7 +41,13 @@
       "sources": [
         "https://t.me/ridnyiholos/9879",
         "https://t.me/ridnyiholos/8247"
-      ]
+      ],
+      "premiere": {
+        "year": 2020,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/40934"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Bungou to Alchemist Shinpan no Haguruma"
 }

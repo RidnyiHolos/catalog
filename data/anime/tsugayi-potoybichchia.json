@@ -3,8 +3,18 @@
   "title": "Цуґаї потойбіччя",
   "names": [],
   "tags": [
-    "Цуґаї потойбіччя",
-    "Yomi No Tsugai"
+    "Бойовик",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Надприродне",
+    "Пригоди",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -15,16 +25,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mleyd4o"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/132"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3247"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ycfrmvo"
         }
       ],
       "credits": [
@@ -92,7 +102,13 @@
         "https://t.me/ridnyiholos/8500"
       ],
       "posterSource": "https://t.me/ridnyiholos/10927",
-      "poster": "assets/posters/tg-10927.webp"
+      "poster": "assets/posters/tg-10927.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62001"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yomi No Tsugai"
 }

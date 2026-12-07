@@ -3,8 +3,13 @@
   "title": "Незбагненна Ахарен 2",
   "names": [],
   "tags": [
-    "Незбагненна Ахарен 2",
-    "Aharen san wa hakarenai 2"
+    "Дівоче кохання",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/7530"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nzrknbk"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7528"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bkcmke8"
         }
       ],
       "credits": [
@@ -59,7 +64,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4672"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59466"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Aharen san wa hakarenai 2"
 }

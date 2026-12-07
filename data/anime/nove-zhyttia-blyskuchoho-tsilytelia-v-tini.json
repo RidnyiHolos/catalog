@@ -3,8 +3,18 @@
   "title": "Нове життя блискучого цілителя в тіні",
   "names": [],
   "tags": [
-    "Нове життя блискучого цілителя в тіні",
-    "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi Yami Healer toshite Tanoshiku Ikiru"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Гарем",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Медицина",
+    "Помста",
+    "Романтика",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -19,12 +29,12 @@
           "url": "https://t.me/mediareser/8065"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tmytdlf"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/8051"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cll9btc"
         }
       ],
       "credits": [
@@ -63,7 +73,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4340"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58359"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi Yami Healer toshite Tanoshiku Ikiru"
 }

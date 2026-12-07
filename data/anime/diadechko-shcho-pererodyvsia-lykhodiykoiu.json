@@ -1,13 +1,23 @@
 {
   "id": "diadechko-shcho-pererodyvsia-lykhodiykoiu",
   "title": "Дядечко, що переродився лиходійкою",
-  "names": [],
+  "names": [
+    "Arafou Otoko no Isekai Tsuuhan Seikatsu"
+  ],
   "tags": [
-    "Дядечко що переродився лиходійкою",
-    "Arafou Otoko no Isekai Tsuuhan Seikatsu",
-    "фентезі",
-    "комедія",
-    "ісекай"
+    "Аристократія",
+    "Відеоігри",
+    "Комедія",
+    "Королівський двір",
+    "Лиходійка",
+    "Магія",
+    "Пародія",
+    "Покоївки",
+    "Сейнен",
+    "Фентезі",
+    "Школа",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -18,16 +28,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/4178"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/pnmnzrd"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/4178"
+          "url": "https://fex.net/uk/s/rdcebaf"
         }
       ],
       "credits": [
@@ -68,7 +70,12 @@
         "https://t.me/ridnyiholos/3414",
         "https://t.me/ridnyiholos/3413",
         "https://t.me/ridnyiholos/2662"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/57719"
+      }
     }
   ],
   "description": "Кендзабуро Тондабаяші, 52-річний держслужбовець, несподівано перевтілюється в Ґрейс Овернь, лиходійку зі світу отоме-гри. Зіткнувшись з незнайомим світом магії та інтриг, він використовує свій життєвий досвід та несподівані здібності, щоб адаптуватися до нової ролі. Чи зможе колишній бюрократ змінити долю лиходійки та знайти своє щастя в цьому фантастичному світі?",

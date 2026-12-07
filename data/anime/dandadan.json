@@ -5,8 +5,24 @@
     "Dandadan"
   ],
   "tags": [
-    "Дандадан",
-    "Dandadan"
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Жахи",
+    "Комедія",
+    "Любовний трикутник",
+    "Меха",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пародія",
+    "Психологія",
+    "Романтика",
+    "Суперсили",
+    "Таємниця",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -23,12 +39,12 @@
           "url": "https://t.me/dandandanRH/40"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/psp9rb6"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/dandandanRH/39"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/cdnolc4"
         }
       ],
       "credits": [
@@ -73,7 +89,12 @@
         "https://t.me/ridnyiholos/2451",
         "https://t.me/ridnyiholos/2450",
         "https://t.me/ridnyiholos/2158"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57334"
+      }
     },
     {
       "id": "season-1-part-2",
@@ -86,15 +107,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/7563"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ppxatzl"
+          "url": "https://t.me/mediareser/7010"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/7558"
+          "url": "https://t.me/mediareser/7008"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/v2naeaa"
         }
       ],
       "credits": [
@@ -138,7 +159,14 @@
       "sources": [
         "https://t.me/ridnyiholos/5425",
         "https://t.me/ridnyiholos/5422"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60543"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Dandadan"
 }

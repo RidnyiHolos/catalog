@@ -3,8 +3,13 @@
   "title": "Звичайна подорож",
   "names": [],
   "tags": [
-    "Звичайна подорож",
-    "Zatsu Tabi"
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Пригоди",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/7572"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/krsayzx"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7568"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fylcmxs"
         }
       ],
       "credits": [
@@ -59,7 +64,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4500"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/55514"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Zatsu Tabi"
 }

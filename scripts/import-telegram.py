@@ -174,6 +174,8 @@ def release_links(post, mode):
         path = urlsplit(address).path
         if path.startswith(('/+', '/joinchat', '/c/')):
             continue
+        if host in ('t.me', 'telegram.me') and path.strip('/').split('/', 1)[0].casefold() == 'rh_medialib':
+            continue
         if host == 'fex.net' and re.match(r'^/(?:[a-z]{2}/)?s/[^/]+$', path, flags=re.I):
             choices.append(('FEX', address))
         elif host in ('t.me', 'telegram.me') and path.startswith('/mediareser_smartphone/'):
@@ -346,8 +348,8 @@ def run(args):
                 release['names'].append(name)
         for tag in TAG.findall(text):
             tag = re.sub(r'_(?:MVO|SUB|DVO|DUB)$', '', tag, flags=re.I).replace('_', ' ')
-            if normalize(tag) not in ('рг', 'рідний голос', 'робота голосом', 'mvo', 'sub', 'dvo', 'dub') and 2 < len(tag) < 140:
-                anime['tags'].append(tag)
+            if normalize(tag) not in (normalize(anime['title']), 'рг', 'рідний голос', 'робота голосом', 'mvo', 'sub', 'dvo', 'dub') and 2 < len(tag) < 140:
+                anime['names'].append(tag)
         for genre_list in re.findall(r'^\s*Жанр(?:и)?\s*:\s*([^\n]+)', plain(text), re.I | re.M):
             anime['tags'].extend(genre.strip() for genre in re.split('[,;/]', genre_list) if 2 < len(genre.strip()) < 36)
         description = if_description(text)

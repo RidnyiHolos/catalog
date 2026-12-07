@@ -5,8 +5,12 @@
     "Hotaru no Yomeiri"
   ],
   "tags": [
-    "Весілля світлячка",
-    "Романтика"
+    "Бойовик",
+    "Виживання",
+    "Джьосей",
+    "Драма",
+    "Романтика",
+    "Історичне"
   ],
   "releases": [
     {
@@ -82,7 +86,12 @@
         "https://t.me/ridnyiholos/12246"
       ],
       "posterSource": "https://t.me/ridnyiholos/12246",
-      "poster": "assets/posters/tg-12246.webp"
+      "poster": "assets/posters/tg-12246.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63293"
+      }
     }
   ]
 }

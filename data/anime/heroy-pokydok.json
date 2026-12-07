@@ -3,8 +3,16 @@
   "title": "Герой покидьок",
   "names": [],
   "tags": [
-    "Герой покидьок",
-    "Yuusha No Kuzu"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Наукова фантастика",
+    "Помста",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/5386"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/p40sppy"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5356"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bylcx7v"
         }
       ],
       "credits": [
@@ -92,7 +100,13 @@
       ],
       "poster": "assets/posters/archive-tg-9463.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9463"
+      "posterSource": "https://t.me/ridnyiholos/9463",
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61217"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Yuusha No Kuzu"
 }

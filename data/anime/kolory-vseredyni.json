@@ -3,13 +3,14 @@
   "title": "Кольори всередині",
   "names": [
     "The Colors Within",
-    "Kimi no Iro"
+    "Kimi no Iro",
+    "Colors Within"
   ],
   "tags": [
-    "Кольори всередині",
-    "Colors Within",
-    "музика",
-    "драма"
+    "Драма",
+    "Музика",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -21,11 +22,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RHColorsWithin/3"
+          "url": "https://t.me/rhcolorswithin/3"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/rhcolorswithin/2"
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/zzpzenf"
+          "url": "https://fex.net/uk/s/nlcck0a"
         }
       ],
       "credits": [
@@ -91,7 +96,12 @@
       ],
       "poster": "assets/posters/archive-tg-5039.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/5039"
+      "posterSource": "https://t.me/ridnyiholos/5039",
+      "premiere": {
+        "year": 2024,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53747"
+      }
     }
   ],
   "description": "Старшокласниця Тоцуко бачить емоції людей як кольори. Разом із Кімі та тихим меломаном Руї вона створює гурт. Репетиції у старій церкві на острові допомагають трьом підліткам зблизитися й зрозуміти себе."

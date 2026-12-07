@@ -1,10 +1,14 @@
 {
   "id": "kaydzhiu-no8-shchodenne-zhyttia-narumi",
   "title": "Кайджю №8: Щоденне життя Нарумі",
-  "names": [],
-  "tags": [
-    "Kaijuu RH",
+  "names": [
     "Кайджю РГ"
+  ],
+  "tags": [
+    "Комедія",
+    "Наукова фантастика",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -73,7 +77,13 @@
         "https://t.me/ridnyiholos/11064"
       ],
       "posterSource": "https://t.me/ridnyiholos/11064",
-      "poster": "assets/posters/tg-11064.webp"
+      "poster": "assets/posters/tg-11064.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63138"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kaijuu RH"
 }

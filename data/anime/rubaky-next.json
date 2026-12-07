@@ -3,11 +3,20 @@
   "title": "Рубаки: Продовження",
   "names": [
     "Рубаки Next",
-    "Slayers Next"
+    "Slayers Next",
+    "Slayers"
   ],
   "tags": [
-    "Рубаки Next",
-    "Slayers"
+    "Бойовик",
+    "Демони",
+    "Комедія",
+    "Королівський двір",
+    "Магія",
+    "Пародія",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -21,7 +30,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/c14vys4"
+          "url": "https://fex.net/uk/s/llbp4ec"
         }
       ],
       "credits": [
@@ -49,7 +58,12 @@
       "sources": [
         "https://t.me/ridnyiholos/537",
         "https://t.me/ridnyiholos/458"
-      ]
+      ],
+      "premiere": {
+        "year": 1996,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/535"
+      }
     }
   ],
   "originalTitle": "Slayers Next"

@@ -5,7 +5,17 @@
     "Magic Knight Rayearth (2026)"
   ],
   "tags": [
-    "Чарівний лицар Рейарт"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Меха",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Шьоджьо",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -85,7 +95,12 @@
         "https://t.me/ridnyiholos/12211"
       ],
       "posterSource": "https://t.me/ridnyiholos/12211",
-      "poster": "assets/posters/tg-12211.webp"
+      "poster": "assets/posters/tg-12211.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/59204"
+      }
     }
   ]
 }

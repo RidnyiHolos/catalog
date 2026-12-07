@@ -3,8 +3,13 @@
   "title": "Туди-сюди",
   "names": [],
   "tags": [
-    "Acchi Kocchi",
-    "Туди сюди"
+    "Комедія",
+    "Кулінарія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,12 +20,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/7204"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/delcysn"
+          "url": "https://fex.net/uk/s/obrrts5"
         }
       ],
       "credits": [
@@ -63,7 +64,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8704"
-      ]
+      ],
+      "premiere": {
+        "year": 2012,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/12291"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Acchi Kocchi"
 }

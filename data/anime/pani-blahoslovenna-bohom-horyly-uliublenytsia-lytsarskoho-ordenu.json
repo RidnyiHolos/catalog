@@ -1,10 +1,21 @@
 {
   "id": "pani-blahoslovenna-bohom-horyly-uliublenytsia-lytsarskoho-ordenu",
   "title": "Пані, благословенна богом горили, улюблениця лицарського ордену",
-  "names": [],
+  "names": [
+    "Пані благословенна богом горил"
+  ],
   "tags": [
-    "Пані благословенна богом горил",
-    "Gorilla no Kami Kara Kago Sareta Reijo wa Oritsu Kishdan de Kawaigareru"
+    "Аристократія",
+    "Комедія",
+    "Кримінал",
+    "Магія",
+    "Пародія",
+    "Романтика",
+    "Романтична комедія",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -19,12 +30,12 @@
           "url": "https://t.me/mediareser/7526"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/znc6edc"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7512"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bbcypy9"
         }
       ],
       "credits": [
@@ -71,7 +82,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4399"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59935"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Gorilla no Kami Kara Kago Sareta Reijo wa Oritsu Kishdan de Kawaigareru"
 }

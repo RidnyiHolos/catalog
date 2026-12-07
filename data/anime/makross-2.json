@@ -3,8 +3,20 @@
   "title": "Макросс 2",
   "names": [],
   "tags": [
-    "Macross 2",
-    "Макросс 2"
+    "Айдоли",
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Космос",
+    "Любовний трикутник",
+    "Меха",
+    "Музика",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Романтика",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -16,11 +28,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/yny8lml"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1988"
+          "url": "https://fex.net/uk/s/orbpe6s"
         }
       ],
       "credits": [
@@ -39,7 +47,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1755"
-      ]
+      ],
+      "premiere": {
+        "year": 1992,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/1262"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Macross 2"
 }

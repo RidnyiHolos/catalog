@@ -1,10 +1,24 @@
 {
   "id": "hospodar-maysterni-cherez-neporozuminnia-istoriia-riznorobochoho-hrupy-iakyy-naspravdi-mav-ranh-sss-u-vsomu-krim-boiu",
   "title": "Господар майстерні, через непорозуміння: Історія різноробочого групи, який насправді мав ранг SSS у всьому, крім бою",
-  "names": [],
+  "names": [
+    "Хлопчик в шортиках"
+  ],
   "tags": [
-    "Хлопчик в шортиках",
-    "The Unavare Atelier Meister"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Гарем",
+    "Демони",
+    "Комедія",
+    "Кримінал",
+    "Кулінарія",
+    "Магія",
+    "Наукова фантастика",
+    "Пригоди",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -17,10 +31,6 @@
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/7598"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rnrsl1c"
         },
         {
           "label": "ТГ · субтитри",
@@ -64,7 +74,13 @@
       "sources": [
         "https://t.me/ridnyiholos/4300",
         "https://t.me/ridnyiholos/3480"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60140"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The Unavare Atelier Meister"
 }

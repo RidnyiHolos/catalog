@@ -6,10 +6,16 @@
     "Toaru Anbu no Item"
   ],
   "tags": [
-    "Певний таємничий загін ITEM",
-    "екшн",
-    "фентезі",
-    "наукова фантастика"
+    "Бойовик",
+    "Драма",
+    "Еччі",
+    "Кримінал",
+    "Наукова фантастика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -89,7 +95,12 @@
         "https://t.me/ridnyiholos/12272"
       ],
       "posterSource": "https://t.me/ridnyiholos/12272",
-      "poster": "assets/posters/item.webp"
+      "poster": "assets/posters/item.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61014"
+      }
     }
   ],
   "originalTitle": "Toaru Anbu no Item"

@@ -1,11 +1,17 @@
 {
   "id": "istoriyi-divchat-iaki-ne-zmohly-staty-charivnytsiamy",
   "title": "Історії дівчат, які не змогли стати чарівницями",
-  "names": [],
+  "names": [
+    "The Stories of Girls Who Couldn t Be Magicians"
+  ],
   "tags": [
-    "Mahoutsukai ni Narenakatta Onnanoko no Hanashi",
-    "The Stories of Girls Who Couldn t Be Magicians",
-    "фентезі"
+    "Драма",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Фентезі",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -16,16 +22,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3762"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/pl2bmz6"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2663"
+          "url": "https://fex.net/uk/s/dvcp8t1"
         }
       ],
       "credits": [
@@ -66,10 +64,16 @@
         "https://t.me/ridnyiholos/3054",
         "https://t.me/ridnyiholos/2458",
         "https://t.me/ridnyiholos/2387"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/58173"
+      }
     }
   ],
   "redirects": [
     "rh-sub-istoriyi-divchat-iaki-ne-zmohly-staty-charivnytsiamy"
-  ]
+  ],
+  "originalTitle": "Mahoutsukai ni Narenakatta Onnanoko no Hanashi"
 }

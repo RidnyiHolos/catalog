@@ -3,8 +3,17 @@
   "title": "Мао",
   "names": [],
   "tags": [
-    "Мао",
-    "Mao"
+    "Бойовик",
+    "Демони",
+    "Драма",
+    "Надприродне",
+    "Подорожі в часі",
+    "Романтика",
+    "Таємниця",
+    "Школа",
+    "Шьонен",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -79,7 +88,13 @@
         "https://t.me/ridnyiholos/9417"
       ],
       "posterSource": "https://t.me/ridnyiholos/11069",
-      "poster": "assets/posters/tg-11069.webp"
+      "poster": "assets/posters/tg-11069.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62048"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mao"
 }

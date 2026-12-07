@@ -6,8 +6,10 @@
     "Dark Machine: The Animation"
   ],
   "tags": [
-    "Dark Machine Анімація",
-    "наукова фантастика"
+    "Бойовик",
+    "Відеоігри",
+    "Меха",
+    "Наукова фантастика"
   ],
   "releases": [
     {
@@ -82,7 +84,12 @@
         "https://t.me/ridnyiholos/12212"
       ],
       "posterSource": "https://t.me/ridnyiholos/12212",
-      "poster": "assets/posters/tg-12212.webp"
+      "poster": "assets/posters/tg-12212.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/59415"
+      }
     }
   ],
   "description": "У недалекому майбутньому кіберспорт Dark Machine стає світовим феноменом, що змінює навіть економіку Японії. Єдине спеціальне економічне місто, присвячене грі, — Ґолден-Веллі, яким править найкращий гравець Аджіма, сьомий носій титулу Сенкі — найсильнішого гравця в грі."

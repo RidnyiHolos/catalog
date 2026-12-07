@@ -1,14 +1,25 @@
 {
   "id": "dolia-dyvna-pidrobka",
   "title": "Доля/Дивна підробка",
-  "names": [],
-  "tags": [
-    "Доля Дивна підробка",
-    "Fate strange Fake",
+  "names": [
     "Rekishi",
-    "Rekish",
-    "бойовик",
-    "фентезі"
+    "Rekish"
+  ],
+  "tags": [
+    "Бойовик",
+    "Вампіри",
+    "Війна",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Психологія",
+    "Суперсили",
+    "Таємниця",
+    "Трилер",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -20,19 +31,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3731"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ob37ncs"
+          "url": "https://t.me/mediareser/5601"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/14157"
+          "url": "https://t.me/mediareser/5615"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3729"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ovd9rt5"
         }
       ],
       "credits": [
@@ -81,7 +88,12 @@
         "https://t.me/ridnyiholos/8021",
         "https://t.me/ridnyiholos/8003",
         "https://t.me/ridnyiholos/2363"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/55830"
+      }
     },
     {
       "id": "movie",
@@ -91,15 +103,13 @@
       "poster": "assets/posters/archive-fate-whispers-of-dawn.webp",
       "posterSource": "https://www.aniplex.co.jp/lineup/strangefake_wod/",
       "posterHasWordmark": true,
-      "names": ["Fate/strange Fake -Whispers of Dawn-"],
+      "names": [
+        "Fate/strange Fake -Whispers of Dawn-"
+      ],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/3731"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ob37ncs"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/5615/5644"
         }
       ],
       "credits": [
@@ -142,7 +152,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6921"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53127"
+      }
     }
   ],
   "originalTitle": "Fate/strange Fake",

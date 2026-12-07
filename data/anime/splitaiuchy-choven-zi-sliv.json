@@ -2,12 +2,15 @@
   "id": "splitaiuchy-choven-zi-sliv",
   "title": "Сплітаючи човен зі слів",
   "names": [
-    "Fune wo Amu"
+    "Fune wo Amu",
+    "The Great Passage"
   ],
   "tags": [
-    "Сплітаючи човен зі слів",
-    "Fune Wo Amu",
-    "The Great Passage"
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Щодення"
   ],
   "releases": [
     {
@@ -21,7 +24,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/s/ydaenmx"
+          "url": "https://fex.net/uk/s/yryn8f5"
         }
       ],
       "credits": [
@@ -48,7 +51,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/184"
-      ]
+      ],
+      "premiere": {
+        "year": 2016,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/32948"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Fune wo Amu"
 }

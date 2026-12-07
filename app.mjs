@@ -8,12 +8,13 @@ const roleNames = {
 };
 const profileRoleNames = { voice: 'Дабер', sound: 'Звукар', translation: 'Перекладач', editing: 'Редактор' };
 const primaryProfileRoles = ['voice', 'sound', 'translation'];
-const statusNames = { member: 'Учасник команди', former: 'Колишній учасник', guest: 'Гість' };
+const statusNames = { member: 'Учасник команди', invited: 'Запрошені' };
 const kindNames = { season: 'Сезон', movie: 'Фільм', ova: 'OVA', special: 'Спецвипуск', other: 'Реліз' };
+const premiereSeasonNames = { winter: 'Зима', spring: 'Весна', summer: 'Літо', fall: 'Осінь' };
 const collator = new Intl.Collator('uk', { numeric: true });
 const plural = new Intl.PluralRules('uk');
 const pageSize = 24;
-const browse = { query: '', kind: '', count: pageSize, teamQuery: '', status: '' };
+const browse = { query: '', kind: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: '' };
 
 let data;
 let byAnime;
@@ -96,7 +97,7 @@ function cover(anime) {
 function releaseHeading(release) {
   const match = /^season-(\d+)(?:-part-(\d+))?$/u.exec(release.id);
   if (release.kind === 'season' && match) {
-    const label = `Сезон ${match[1]}${match[2] ? `, частина ${match[2]}` : ''}`;
+    const label = release.seasonNumber ? `Сезон ${release.seasonNumber}` : `Сезон ${match[1]}${match[2] ? `, частина ${match[2]}` : ''}`;
     const name = /^(?:сезон\s+\d+(?:,\s*частина\s+\d+)?|\d+\s+сезон)$/iu.test(release.title) ? '' : release.title;
     return { label, name };
   }
@@ -108,15 +109,18 @@ function releaseHeading(release) {
 
 function animeCard(anime, release, work = false) {
   const isMovie = release?.kind === 'movie';
-  const featured = isMovie || (work && release?.poster) ? release : cover(anime);
+  const hasDateFilter = browse.year || browse.season;
+  const featured = (isMovie || ((work || hasDateFilter) && release?.poster)) ? release : cover(anime);
   const info = work ? releaseHeading(release) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
+  const premiere = !work && release?.premiere;
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
     ${poster(featured, isMovie ? release.title : anime.title)}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
       ${releaseCaption ? `<p class="card-release">${escape(releaseCaption)}</p>` : ''}
+      ${premiere ? `<p class="card-release">${escape([premiereSeasonNames[premiere.season], premiere.year].filter(Boolean).join(' '))}</p>` : ''}
     </div></a></article>`;
 }
 
@@ -126,13 +130,54 @@ function fieldsFor(anime) {
     ...(anime.originalTitle ? [entry(anime.originalTitle, 4)] : []),
     ...(anime.tags ?? []).map(tag => entry(tag, 1)),
     ...anime.releases.flatMap(release => {
-      const fields = [entry(`${anime.title} ${release.title}`, 5, release),
+      const premiere = release.premiere ?? {};
+      const premiereFields = premiere.year ? [entry(String(premiere.year), 2, release)] : [];
+      if (premiere.season) {
+        const season = premiereSeasonNames[premiere.season];
+        premiereFields.push(entry(season, 2, release), entry(`${season} ${premiere.year}`, 3, release),
+          entry(`${premiere.year} ${season}`, 3, release));
+      }
+      const fields = [entry(`${anime.title} ${release.title}`, 5, release), ...premiereFields,
         ...(release.names ?? []).map(name => entry(name, 5, release))];
       if (!(release.title === anime.title || /^(сезон\s+\d+|\d+\s+сезон|сезон|реліз|фільм|ova)$/iu.test(release.title))) {
         fields.push(entry(release.title, 5, release));
       }
       return fields;
     })];
+}
+
+function releaseMatches(release) {
+  return (!browse.kind || release.kind === browse.kind) &&
+    (!browse.year || release.premiere?.year === Number(browse.year)) &&
+    (!browse.season || release.premiere?.season === browse.season);
+}
+
+function animeMatchesTags(anime) {
+  const tags = anime.tags ?? [];
+  return browse.tags.every(selected => tags.includes(selected));
+}
+
+function matchingReleases(anime) {
+  if (!animeMatchesTags(anime)) return [];
+  return anime.releases.filter(releaseMatches);
+}
+
+function tagFilters() {
+  const tags = [...new Set(data.anime.flatMap(anime => anime.tags ?? []))].sort(collator.compare);
+  if (!tags.length) return '';
+  return `<details class="tag-filters"><summary>${tagFilterLabel()}</summary><div class="tag-filter-list">${tags.map(tag =>
+    `<label><input type="checkbox" data-tag-filter="${escape(tag)}"${browse.tags.includes(tag) ? ' checked' : ''}><span>${escape(tag)}</span></label>`).join('')}</div></details>`;
+}
+
+function tagFilterLabel() {
+  return browse.tags.length ? `Теми · ${browse.tags.length}` : 'Теми';
+}
+
+function premiereFilters() {
+  const years = [...new Set(data.anime.flatMap(anime => anime.releases.map(release => release.premiere?.year).filter(Boolean)))].sort((a, b) => b - a);
+  const seasons = Object.entries(premiereSeasonNames);
+  return `<label class="facet-select"><span>Рік</span><select id="catalog-year" aria-label="Рік виходу"><option value="">Усі</option>${years.map(year => `<option value="${year}"${String(year) === String(browse.year) ? ' selected' : ''}>${year}</option>`).join('')}</select></label>
+    <label class="facet-select"><span>Сезон</span><select id="catalog-season" aria-label="Сезон виходу"><option value="">Усі</option>${seasons.map(([key, name]) => `<option value="${key}"${key === browse.season ? ' selected' : ''}>${name}</option>`).join('')}</select></label>`;
 }
 
 function searchInput(id, value, label, placeholder) {
@@ -161,16 +206,22 @@ function distinctAnime(matches) {
 }
 
 function renderCatalogResults() {
-  const selected = ({ anime, release }) => !browse.kind || (release ? release.kind === browse.kind : anime.releases.some(item => item.kind === browse.kind));
-  const matches = normalize(browse.query) ? matchFields(searchFields.filter(selected), browse.query) : null;
-  const direct = matches ? distinctAnime(matches.exact) : data.anime.map(anime => ({ anime })).filter(selected);
-  const similar = matches && direct.length === 0 ? distinctAnime(matches.similar).slice(0, 8) : [];
+  const dateFiltered = browse.year || browse.season;
+  const selected = ({ anime, release }) => release ? releaseMatches(release) && animeMatchesTags(anime) : matchingReleases(anime).length > 0;
+  const query = normalize(browse.query);
+  const matches = query ? matchFields(searchFields.filter(selected), query) : null;
+  const direct = matches ? distinctAnime(matches.exact) : data.anime.flatMap(anime => {
+    const matching = matchingReleases(anime);
+    return matching.length ? [{ anime, release: dateFiltered ? matching[0] : undefined }] : [];
+  });
+  const dateQuery = /^(?:\d{4}|(?:зима|весна|літо|осінь)(?: \d{4})?|\d{4} (?:зима|весна|літо|осінь))$/u.test(query);
+  const similar = matches && direct.length === 0 && !dateQuery ? distinctAnime(matches.similar).slice(0, 8) : [];
   const found = direct.length ? direct : similar;
   const heading = similar.length ? 'Схожі назви' : browse.query.trim() ? 'Результати пошуку' : 'Усі тайтли';
   main.querySelector('#results-heading').textContent = heading;
   main.querySelector('#catalog-count').textContent = quantity(found.length, 'тайтл', 'тайтли', 'тайтлів');
   const results = main.querySelector('#catalog-results');
-  results.innerHTML = found.length ? `<div class="card-grid">${found.slice(0, browse.count).map(({ anime, release }) => animeCard(anime, release)).join('')}</div>
+  results.innerHTML = found.length ? `<div class="card-grid">${found.slice(0, browse.count).map(({ anime, release }) => animeCard(anime, release ?? (dateFiltered ? matchingReleases(anime)[0] : undefined))).join('')}</div>
     ${found.length > browse.count ? '<div class="more-row"><button class="more-button" id="show-more" type="button">Показати ще</button></div>' : ''}` :
     '<div class="empty-state"><h3>Нічого не знайдено</h3><p>Спробуй іншу назву або зміни фільтр.</p></div>';
   results.querySelector('#show-more')?.addEventListener('click', () => {
@@ -188,8 +239,8 @@ function renderCatalog() {
     <div class="hero-art" aria-hidden="true">${data.teamMark ? `<img src="./${escape(data.teamMark)}" alt="">` : '<svg viewBox="0 0 240 160" fill="none"><path d="M20 80h20m18-25v50m25-74v98m25-116v134m25-111v84m25-64v43m25-32v21m20-10h17" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>'}</div>
     </div></section>
     <section class="catalog"><div class="shell">
-    <div class="catalog-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва аніме або тег')}
-    ${filterButtons('Тип релізу', browse.kind, [['', 'Усі'], ['season', 'Серіали'], ['movie', 'Фільми'], ['ova', 'OVA']])}</div>
+    <div class="catalog-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва, тема або сезон виходу')}
+    <div class="catalog-facets">${filterButtons('Тип релізу', browse.kind, [['', 'Усі'], ['season', 'Серіали'], ['movie', 'Фільми'], ['ova', 'OVA']])}${premiereFilters()}${tagFilters()}</div></div>
     <div class="section-heading"><h2 id="results-heading">Усі тайтли</h2><span id="catalog-count" role="status"></span></div>
     <div id="catalog-results"></div></div></section>`;
   main.querySelector('#catalog-search').addEventListener('input', event => {
@@ -205,26 +256,57 @@ function renderCatalog() {
     setFilter(browse.kind);
     renderCatalogResults();
   });
+  for (const id of ['catalog-year', 'catalog-season']) {
+    main.querySelector(`#${id}`).addEventListener('change', event => {
+      browse[id === 'catalog-year' ? 'year' : 'season'] = event.target.value;
+      browse.count = pageSize;
+      renderCatalogResults();
+    });
+  }
+  main.querySelector('.tag-filters')?.addEventListener('change', event => {
+    if (!event.target.matches('[data-tag-filter]')) return;
+    browse.tags = [...main.querySelectorAll('[data-tag-filter]:checked')].map(input => input.dataset.tagFilter);
+    main.querySelector('.tag-filters summary').textContent = tagFilterLabel();
+    browse.count = pageSize;
+    renderCatalogResults();
+  });
   renderCatalogResults();
 }
 
+function teamStatus(person) {
+  return person.status === 'member' ? 'member' : 'invited';
+}
+
 function statusBadge(person) {
-  return person.status ? `<span class="status" data-status="${escape(person.status)}">${escape(statusNames[person.status])}</span>` : '';
+  const status = teamStatus(person);
+  return `<span class="status" data-status="${status}">${statusNames[status]}</span>`;
 }
 
 function initials(name) {
   return [...name.trim()].slice(0, 2).join('').toLocaleUpperCase('uk');
 }
 
+function orderedRoles(roles) {
+  const unique = new Set(roles);
+  return [...new Set([...primaryProfileRoles, ...unique])].filter(role => unique.has(role));
+}
+
+function profileRoleName(role) {
+  return profileRoleNames[role] ?? roleNames[role] ?? role;
+}
+
 function renderTeamResults() {
   const query = normalize(browse.teamQuery);
-  const people = data.people.filter(person => (!browse.status || person.status === browse.status) &&
+  const people = data.people.filter(person => (!browse.status || teamStatus(person) === browse.status) &&
     (!query || [person.name, ...person.aliases].some(name => normalize(name).includes(query))));
   main.querySelector('#team-count').textContent = quantity(people.length, 'профіль', 'профілі', 'профілів');
   main.querySelector('#team-results').innerHTML = people.length ? `<div class="person-grid">${people.map(person => {
-    const count = workByPerson.get(person.id)?.length ?? 0;
+    const works = workByPerson.get(person.id) ?? [];
+    const roles = orderedRoles(works.flatMap(work => work.roles));
+    const tags = roles.map(role => `<li>${escape(profileRoleName(role))}</li>`).join('');
     return `<article class="person-card"><a href="${personHref(person)}"><div class="avatar" aria-hidden="true">${escape(initials(person.name))}</div>
-      <div><h3>${escape(person.name)}</h3><p>${quantity(count, 'робота', 'роботи', 'робіт')}</p>${statusBadge(person)}</div></a></article>`;
+      <div><h3>${escape(person.name)}</h3><p>${quantity(works.length, 'робота', 'роботи', 'робіт')}</p>
+      ${tags ? `<ul class="person-role-tags" aria-label="Ролі">${tags}</ul>` : ''}${statusBadge(person)}</div></a></article>`;
   }).join('')}</div>` : '<div class="empty-state"><h3>Профілів не знайдено</h3><p>Спробуй інший нік або зміни фільтр.</p></div>';
 }
 
@@ -263,9 +345,11 @@ function crumbs(section, label) {
 
 function renderRelease(anime, release, active) {
   const { label, name } = releaseHeading(release);
+  const { year, season } = release.premiere ?? {};
   return `<article class="release release-tile" id="release-${release.id}" tabindex="-1"${active ? ' data-active="true"' : ''}>
     <div class="release-head"><div><h3>${escape(label)}</h3>
     ${name ? `<p class="release-name">${escape(name)}</p>` : ''}</div><a class="release-permalink" href="${animeHref(anime, release)}" aria-label="Посилання на ${escape([label, name].filter(Boolean).join(' · '))}">${icon('link')}</a></div>
+    ${year ? `<div class="chips" aria-label="Прем’єра"><button type="button" class="chip" data-premiere-year="${year}">${year}</button>${season ? `<button type="button" class="chip" data-premiere-season="${season}">${premiereSeasonNames[season]}</button>` : ''}</div>` : ''}
     ${release.kind === 'movie' || (release.poster && release.poster !== cover(anime).poster) ? `<div class="release-cover${release.kind === 'movie' ? ' film-cover' : ''}">${poster(release, release.title)}</div>` : ''}
     ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}
     ${release.credits.length ? `<dl class="credit-list">${creditGroups(release.credits)}</dl>` : ''}
@@ -301,10 +385,11 @@ function renderAnime(anime, active) {
     <div class="section-heading"><h2>Сезони та релізи</h2></div>
     <div class="release-list release-grid">${anime.releases.map(release => renderRelease(anime, release, release.id === active)).join('')}</div>
     </div></section>`;
-  main.querySelector('.chips')?.addEventListener('click', event => {
-    const tag = event.target.closest('[data-tag]');
-    if (!tag) return;
-    Object.assign(browse, { query: tag.dataset.tag, kind: '', count: pageSize });
+  main.querySelector('.detail').addEventListener('click', event => {
+    const chip = event.target.closest('[data-tag], [data-premiere-year], [data-premiere-season]');
+    if (!chip) return;
+    const { tag, premiereYear = '', premiereSeason = '' } = chip.dataset;
+    Object.assign(browse, { query: '', kind: '', year: premiereYear, season: premiereSeason, tags: tag ? [tag] : [], count: pageSize });
     location.hash = '#/';
   });
 }
@@ -319,11 +404,27 @@ function socialIcon(social) {
 function personWorks(works) {
   if (!works.length) return '<div class="empty-state"><p>У каталозі ще немає робіт учасника.</p></div>';
   const groups = groupBy(works.flatMap(work => work.roles.map(role => ({ ...work, role }))), work => work.role);
-  const roles = [...new Set([...primaryProfileRoles, ...groups.keys()])].filter(role => groups.has(role));
-  return roles.map(role => `<section class="work-role">
-    <h3 class="work-role-heading">${escape(profileRoleNames[role] ?? roleNames[role] ?? role)}</h3>
-    <div class="card-grid work-grid">${groups.get(role).map(({ anime, release }) => animeCard(anime, release, true)).join('')}</div>
+  return orderedRoles(groups.keys()).map((role, index) => `<section class="work-role">
+    <h3 class="work-role-heading" id="work-role-${index}">${escape(profileRoleName(role))}</h3>
+    <div class="card-grid work-grid" id="work-grid-${index}">${groups.get(role).map(({ anime, release }) => animeCard(anime, release, true)).join('')}</div>
+    <div class="work-more-row" hidden><button type="button" class="more-button" id="work-more-${index}"
+      aria-controls="work-grid-${index}" aria-labelledby="work-more-${index} work-role-${index}" aria-expanded="false">Показати ще</button></div>
     </section>`).join('');
+}
+
+function updateWorkRows() {
+  const grids = main.querySelectorAll('.work-grid');
+  if (!grids.length) return;
+  const columns = Number(getComputedStyle(grids[0]).getPropertyValue('--card-columns'));
+  for (const grid of grids) {
+    const controls = grid.nextElementSibling;
+    const button = controls.firstElementChild;
+    const expanded = button.getAttribute('aria-expanded') === 'true';
+    controls.hidden = grid.childElementCount <= columns;
+    for (const [index, card] of [...grid.children].entries()) {
+      card.hidden = !expanded && index >= columns;
+    }
+  }
 }
 
 function renderPerson(person) {
@@ -340,6 +441,18 @@ function renderPerson(person) {
     <div class="section-heading"><h2>Роботи</h2><span>${quantity(works.length, 'реліз', 'релізи', 'релізів')}</span></div>
     ${personWorks(works)}
     </div></section>`;
+  updateWorkRows();
+  main.querySelectorAll('.work-more-row button').forEach(button => {
+    button.addEventListener('click', () => {
+      const expand = button.getAttribute('aria-expanded') === 'false';
+      const grid = document.getElementById(button.getAttribute('aria-controls'));
+      const nextLink = expand ? grid.querySelector('[hidden] > a') : null;
+      button.setAttribute('aria-expanded', String(expand));
+      button.textContent = expand ? 'Згорнути' : 'Показати ще';
+      updateWorkRows();
+      nextLink?.focus();
+    });
+  });
 }
 
 function route(focus = false) {
@@ -413,6 +526,7 @@ async function start() {
     searchFields = data.anime.flatMap(fieldsFor);
     route();
     window.addEventListener('hashchange', () => route(true));
+    window.addEventListener('resize', updateWorkRows);
   } catch (error) {
     console.error(error);
     main.innerHTML = '<section class="shell empty-state"><h1>Каталог не завантажився</h1><p>Онови сторінку, щоб спробувати знову.</p><button type="button" id="retry">Оновити</button></section>';

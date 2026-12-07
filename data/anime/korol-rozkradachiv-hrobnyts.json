@@ -1,16 +1,23 @@
 {
   "id": "korol-rozkradachiv-hrobnyts",
   "title": "Король розкрадачів гробниць",
-  "names": [],
-  "tags": [
-    "Король розкрадачів гробниць",
-    "Tomb Raider King",
+  "names": [
     "Dogulwang",
-    "Соло левелінг temu версія",
-    "бойовик",
-    "пригоди",
-    "фентезі",
-    "шьонен"
+    "Соло левелінг temu версія"
+  ],
+  "tags": [
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Подорожі в часі",
+    "Помста",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -21,16 +28,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mleyd4o"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/1332"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1428"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rkyfnza"
         }
       ],
       "credits": [
@@ -84,7 +91,13 @@
         "https://t.me/ridnyiholos/9718"
       ],
       "posterSource": "https://t.me/ridnyiholos/11122",
-      "poster": "assets/posters/tg-11122.webp"
+      "poster": "assets/posters/tg-11122.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63316"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tomb Raider King"
 }

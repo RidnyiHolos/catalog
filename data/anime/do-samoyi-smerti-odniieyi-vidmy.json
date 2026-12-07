@@ -3,8 +3,16 @@
   "title": "До самої смерті однієї відьми",
   "names": [],
   "tags": [
-    "До самої смерті однієї відьми",
-    "Aru Majo ga Shinu made"
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Кулінарія",
+    "Магічні дівчата",
+    "Магія",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Фентезі",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/7907"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/1ss0nfz"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7893"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/natyoz9"
         }
       ],
       "credits": [
@@ -64,7 +72,13 @@
       "sources": [
         "https://t.me/ridnyiholos/4331",
         "https://t.me/ridnyiholos/4242"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59169"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Aru Majo ga Shinu made"
 }

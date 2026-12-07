@@ -1,11 +1,24 @@
 {
   "id": "polumiani-vohnebortsi-3",
   "title": "Полум'яні вогнеборці 3",
-  "names": [],
-  "tags": [
-    "Полумяні вогнеборці 3",
-    "Enen no Shoubouta",
+  "names": [
     "Enen no Shouboutai"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Демони",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Подорожі в часі",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -20,12 +33,12 @@
           "url": "https://t.me/mediareser/5078"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rcpeozd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5034"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/c1odlpx"
         }
       ],
       "credits": [
@@ -87,7 +100,14 @@
         "https://t.me/ridnyiholos/7072",
         "https://t.me/ridnyiholos/6980",
         "https://t.me/ridnyiholos/4342"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/51818"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Enen no Shoubouta"
 }

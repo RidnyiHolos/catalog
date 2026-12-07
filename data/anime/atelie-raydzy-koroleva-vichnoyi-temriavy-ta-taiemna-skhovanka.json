@@ -1,10 +1,19 @@
 {
   "id": "atelie-raydzy-koroleva-vichnoyi-temriavy-ta-taiemna-skhovanka",
   "title": "Ательє Райдзи Королева вічної темряви та таємна схованка",
-  "names": [],
+  "names": [
+    "Ательє Райдзи"
+  ],
   "tags": [
-    "Ательє Райдзи",
-    "Ryza"
+    "Аристократія",
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Щодення",
+    "Ігри"
   ],
   "releases": [
     {
@@ -15,16 +24,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/f3ekcz9"
-        },
-        {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/atelierRyzaRH"
+          "url": "https://t.me/mediareser/3779/3827"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/atelierRyzaRH/17"
+          "url": "https://t.me/mediareser/3779/3826"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bzky7ae"
         }
       ],
       "credits": [
@@ -49,7 +58,13 @@
         "https://t.me/ridnyiholos/973",
         "https://t.me/ridnyiholos/834",
         "https://t.me/ridnyiholos/781"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/54760"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ryza"
 }

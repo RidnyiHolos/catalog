@@ -3,8 +3,16 @@
   "title": "Теоґонія",
   "names": [],
   "tags": [
-    "Теоґонія",
-    "Teogonia"
+    "Аристократія",
+    "Бойовик",
+    "Виживання",
+    "Війна",
+    "Драма",
+    "Магія",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -24,7 +32,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/r6tftav"
+          "url": "https://fex.net/uk/s/zrecevr"
         }
       ],
       "credits": [
@@ -64,7 +72,13 @@
       "sources": [
         "https://t.me/ridnyiholos/4700",
         "https://t.me/ridnyiholos/4654"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58614"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Teogonia"
 }

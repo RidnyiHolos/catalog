@@ -3,8 +3,18 @@
   "title": "Легенда про легендарних героїв",
   "names": [],
   "tags": [
-    "Легенда про легендарних героїв",
-    "Densetsu no Yuusha no Densetsu"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -77,7 +87,13 @@
         "https://t.me/ridnyiholos/11667"
       ],
       "posterSource": "https://t.me/ridnyiholos/11667",
-      "poster": "assets/posters/legendary-heroes.webp"
+      "poster": "assets/posters/legendary-heroes.webp",
+      "premiere": {
+        "year": 2010,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/8086"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Densetsu no Yuusha no Densetsu"
 }

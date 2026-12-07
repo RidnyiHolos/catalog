@@ -1,12 +1,22 @@
 {
   "id": "kataloh-elektryky-khkh-stolittia-evryka-euryka",
   "title": "Каталог електрики ХХ століття: Еврика, еурика",
-  "names": [],
+  "names": [
+    "Sparks of Tomorrow"
+  ],
   "tags": [
-    "Каталог електрики ХХ століття Еврика еурика",
-    "Nijusseiki Denki Mokuroku Eureka Evrika",
-    "Sparks of Tomorrow",
-    "драма"
+    "Війна",
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Любовний трикутник",
+    "Наукова фантастика",
+    "Пригоди",
+    "Романтика",
+    "Школа",
+    "Шьонен",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -80,7 +90,13 @@
         "https://t.me/ridnyiholos/10502"
       ],
       "posterSource": "https://t.me/ridnyiholos/11077",
-      "poster": "assets/posters/tg-11077.webp"
+      "poster": "assets/posters/tg-11077.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62856"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Nijusseiki Denki Mokuroku Eureka Evrika"
 }

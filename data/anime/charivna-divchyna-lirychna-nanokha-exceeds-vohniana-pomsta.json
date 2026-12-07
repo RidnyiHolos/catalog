@@ -2,12 +2,22 @@
   "id": "charivna-divchyna-lirychna-nanokha-exceeds-vohniana-pomsta",
   "title": "Чарівна дівчина Лірична Наноха: Вогняна помста",
   "names": [
-    "Чарівна дівчина Лірична Наноха EXCEEDS: Вогняна помста"
+    "Чарівна дівчина Лірична Наноха EXCEEDS: Вогняна помста",
+    "Чарівна дівчина Лірична Наноха EXCEEDS"
   ],
   "tags": [
-    "Чарівна дівчина Лірична Наноха EXCEEDS",
-    "Mahou Shoujo Lyrical Nanoha EXCEEDS",
-    "бойовик"
+    "Бойовик",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -36,8 +46,14 @@
         "https://t.me/ridnyiholos/10925"
       ],
       "posterSource": "https://t.me/ridnyiholos/10925",
-      "poster": "assets/posters/tg-10925.webp"
+      "poster": "assets/posters/tg-10925.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60637"
+      }
     }
   ],
-  "description": "Тридцять років тому раптова поява невідомих інвазивних інопланетних форм життя ледь не призвела до кінця світу."
+  "description": "Тридцять років тому раптова поява невідомих інвазивних інопланетних форм життя ледь не призвела до кінця світу.",
+  "originalTitle": "Mahou Shoujo Lyrical Nanoha EXCEEDS"
 }

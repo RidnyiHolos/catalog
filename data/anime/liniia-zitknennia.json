@@ -3,8 +3,16 @@
   "title": "Лінія Зіткнення",
   "names": [],
   "tags": [
-    "Лінія Зіткнення",
-    "Kyoukai Senki"
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Кримінал",
+    "Меха",
+    "Наукова фантастика",
+    "Помста",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -15,12 +23,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/7152"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ryv6vl7"
+          "url": "https://fex.net/uk/s/pdz3fbk"
         }
       ],
       "credits": [
@@ -55,7 +59,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4780"
-      ]
+      ],
+      "premiere": {
+        "year": 2021,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/48466"
+      }
     },
     {
       "id": "season-2",
@@ -65,12 +74,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/7152"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/yeeme3t"
+          "url": "https://fex.net/uk/s/amzbntc"
         }
       ],
       "credits": [
@@ -116,7 +121,12 @@
       ],
       "poster": "assets/posters/archive-tg-10389.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/10389"
+      "posterSource": "https://t.me/ridnyiholos/10389",
+      "premiere": {
+        "year": 2022,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/50678"
+      }
     }
   ],
   "originalTitle": "Kyoukai Senki",

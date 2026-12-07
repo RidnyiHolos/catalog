@@ -3,8 +3,16 @@
   "title": "Ішура",
   "names": [],
   "tags": [
-    "Ішура",
-    "Ishura"
+    "Аристократія",
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Магія",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -13,12 +21,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/16291"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "legat",
@@ -55,7 +58,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7550"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/54449"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ishura"
 }

@@ -5,8 +5,21 @@
     "Macross 7"
   ],
   "tags": [
-    "Macross 7",
-    "Макросс 7"
+    "Айдоли",
+    "Бойовик",
+    "Вампіри",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Комедія",
+    "Космос",
+    "Любовний трикутник",
+    "Меха",
+    "Музика",
+    "Наукова фантастика",
+    "Пригоди",
+    "Романтика",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -20,11 +33,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/bsffrmm"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/2496"
+          "url": "https://fex.net/uk/s/oedd02x"
         }
       ],
       "credits": [
@@ -47,7 +56,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5436"
-      ]
+      ],
+      "premiere": {
+        "year": 1994,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/1397"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Macross 7"
 }

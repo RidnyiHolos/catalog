@@ -3,12 +3,24 @@
   "title": "Прагнення до вершини 2!",
   "names": [
     "Прагнення до вершини 2! Diebuster",
-    "Top wo Nerae 2! Diebuster"
-  ],
-  "tags": [
-    "Прагнення до вершини 2",
+    "Top wo Nerae 2! Diebuster",
     "Diebuster",
     "Top wo Nerae 2"
+  ],
+  "tags": [
+    "Бойовик",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Дівоче кохання",
+    "Еччі",
+    "Комедія",
+    "Космос",
+    "Меха",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пригоди",
+    "Суперсили"
   ],
   "releases": [
     {
@@ -22,7 +34,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/ru/s/xmd8b6p"
+          "url": "https://fex.net/uk/s/s8npyvf"
         }
       ],
       "credits": [
@@ -45,7 +57,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/176"
-      ]
+      ],
+      "premiere": {
+        "year": 2004,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/1002"
+      }
     }
   ],
   "originalTitle": "Top wo Nerae 2! Diebuster"

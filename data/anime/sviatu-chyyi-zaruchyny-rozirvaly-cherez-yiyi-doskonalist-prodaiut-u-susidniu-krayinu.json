@@ -1,10 +1,22 @@
 {
   "id": "sviatu-chyyi-zaruchyny-rozirvaly-cherez-yiyi-doskonalist-prodaiut-u-susidniu-krayinu",
   "title": "Святу, чиї заручини розірвали через її досконалість, продають у сусідню країну",
-  "names": [],
+  "names": [
+    "Свята чиї заручини розірвали"
+  ],
   "tags": [
-    "Свята чиї заручини розірвали",
-    "Kanpeki Sugite Kawaige ga Nai to Konyaku Haki Sareta Seijo wa Ringoku ni Urareru"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Демони",
+    "Драма",
+    "Королівський двір",
+    "Магія",
+    "Переродження",
+    "Помста",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -19,12 +31,12 @@
           "url": "https://t.me/mediareser/8025"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/cefzbdb"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/8023"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mpaset2"
         }
       ],
       "credits": [
@@ -59,7 +71,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4335"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60157"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kanpeki Sugite Kawaige ga Nai to Konyaku Haki Sareta Seijo wa Ringoku ni Urareru"
 }

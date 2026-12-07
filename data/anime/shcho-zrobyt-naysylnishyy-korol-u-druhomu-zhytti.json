@@ -2,15 +2,28 @@
   "id": "shcho-zrobyt-naysylnishyy-korol-u-druhomu-zhytti",
   "title": "Що зробить найсильніший король у другому житті?",
   "names": [
-    "Що зробить найсильніший король у другому житті? 2"
-  ],
-  "tags": [
+    "Що зробить найсильніший король у другому житті? 2",
     "Найсильніший король",
     "Початок після кінця",
-    "The Beginning After The End",
     "Saikyô no Ôsama Nidome no Jinsei wa Nani wo Suru",
     "Що зробить найсильніший король у другому житті 2 сезон 2",
     "Saikyou no Ousama Nidome no Jinsei wa Nani o Suru Season 2"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Гарем",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -25,12 +38,12 @@
           "url": "https://t.me/mediareser/2510"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tvsdxpn"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2493"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/orl3p92"
         }
       ],
       "credits": [
@@ -77,7 +90,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4326"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60146"
+      }
     },
     {
       "id": "season-2",
@@ -94,12 +112,12 @@
           "url": "https://t.me/mediareser/2581"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/xys2dae"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2566"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kxvyy8a"
         }
       ],
       "credits": [
@@ -160,7 +178,13 @@
         "https://t.me/ridnyiholos/9376",
         "https://t.me/ridnyiholos/9372"
       ],
-      "description": "У другому сезоні історія Артура Лейвіна продовжується після його переродження з могутнього короля в новому магічному світі. Він стає сильнішим, опановує нові здібності та поступово дізнається правду про небезпеки, що загрожують континенту."
+      "description": "У другому сезоні історія Артура Лейвіна продовжується після його переродження з могутнього короля в новому магічному світі. Він стає сильнішим, опановує нові здібності та поступово дізнається правду про небезпеки, що загрожують континенту.",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61831"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The Beginning After The End"
 }

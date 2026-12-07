@@ -2,11 +2,18 @@
   "id": "chitose-u-pliashtsi-ramune",
   "title": "Чітосе у пляшці рамуне",
   "names": [
-    "Chitose-kun wa Ramune Bin no Naka"
+    "Chitose-kun wa Ramune Bin no Naka",
+    "Чітосе у пляшці рамуне 2"
   ],
   "tags": [
-    "Чітосе у пляшці рамуне 2",
-    "Чітосе у пляшці рамуне"
+    "Гарем",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -94,7 +101,12 @@
           "poster": "assets/posters/tg-11223.webp",
           "posterSource": "https://t.me/ridnyiholos/11223"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62484"
+      }
     }
   ],
   "originalTitle": "Chitose-kun wa Ramune Bin no Naka",

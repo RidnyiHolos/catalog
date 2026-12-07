@@ -1,10 +1,25 @@
 {
   "id": "mahichna-bytva-3",
   "title": "Магічна битва 3",
-  "names": [],
+  "names": [
+    "Магічна битва"
+  ],
   "tags": [
-    "Магічна битва",
-    "Jujutsu Kaisen"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Виживання",
+    "Демони",
+    "Драма",
+    "Жахи",
+    "Комедія",
+    "Магія",
+    "Надприродне",
+    "Психологія",
+    "Суперсили",
+    "Трилер",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -19,12 +34,12 @@
           "url": "https://t.me/mediareser/4665"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/eocexro"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4639"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ds9vfd6"
         }
       ],
       "credits": [
@@ -79,7 +94,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7980"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/57658"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Jujutsu Kaisen"
 }

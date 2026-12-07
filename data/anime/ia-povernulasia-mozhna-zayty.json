@@ -3,8 +3,13 @@
   "title": "Я повернулася… можна зайти",
   "names": [],
   "tags": [
-    "Я повернулася можна зайти",
-    "Tadaima Ojamasaremasu"
+    "Дівоче кохання",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/3382"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dbsx5xz"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3378"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tnse2l3"
         }
       ],
       "credits": [
@@ -79,7 +84,13 @@
       ],
       "poster": "assets/posters/archive-tg-9420.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9420"
+      "posterSource": "https://t.me/ridnyiholos/9420",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63014"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tadaima Ojamasaremasu"
 }

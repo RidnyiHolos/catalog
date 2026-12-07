@@ -3,8 +3,16 @@
   "title": "Ласкаво просимо до школи демонів, Ірумо",
   "names": [],
   "tags": [
-    "Ласкаво просимо до школи демонів Ірумо",
-    "Mairimashita Iruma kun"
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Музика",
+    "Надприродне",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -26,7 +34,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/04vfems"
+          "url": "https://fex.net/uk/s/oemmbkz"
         }
       ],
       "credits": [
@@ -95,7 +103,13 @@
         "https://t.me/ridnyiholos/9342"
       ],
       "posterSource": "https://t.me/ridnyiholos/11072",
-      "poster": "assets/posters/tg-11072.webp"
+      "poster": "assets/posters/tg-11072.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60310"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Mairimashita Iruma kun"
 }

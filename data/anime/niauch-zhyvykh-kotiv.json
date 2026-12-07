@@ -1,12 +1,21 @@
 {
   "id": "niauch-zhyvykh-kotiv",
   "title": "Няуч живих котів",
-  "names": [],
-  "tags": [
+  "names": [
     "Котопокаліпсис",
-    "Nyaight of the Living Cat",
-    "Няуч живих котів 2",
-    "Няуч Живих Котів 2"
+    "Няуч живих котів 2"
+  ],
+  "tags": [
+    "Бойовик",
+    "Виживання",
+    "Драма",
+    "Жахи",
+    "Комедія",
+    "Наукова фантастика",
+    "Пародія",
+    "Постапокаліпсис",
+    "Трилер",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -21,12 +30,12 @@
           "url": "https://t.me/mediareser/6642"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/rbek3md"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6640"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/b1amary"
         }
       ],
       "credits": [
@@ -65,7 +74,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6234"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/58197"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Nyaight of the Living Cat"
 }

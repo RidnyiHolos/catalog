@@ -3,8 +3,14 @@
   "title": "Тамоне, який ти зараз?",
   "names": [],
   "tags": [
-    "Тамоне який ти зараз",
-    "Tamon Kun Sma Docchi"
+    "Айдоли",
+    "Комедія",
+    "Любовний трикутник",
+    "Музика",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьоджьо"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/3955"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/mrnfdoc"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3926"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dfrfm1o"
         }
       ],
       "credits": [
@@ -63,7 +69,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7984"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/59047"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tamon Kun Sma Docchi"
 }

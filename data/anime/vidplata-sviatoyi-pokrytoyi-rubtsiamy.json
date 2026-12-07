@@ -2,13 +2,21 @@
   "id": "vidplata-sviatoyi-pokrytoyi-rubtsiamy",
   "title": "Відплата святої, покритої рубцями",
   "names": [
-    "Kizu darake Seijo yori Houfuku wo Komete"
-  ],
-  "tags": [
+    "Kizu darake Seijo yori Houfuku wo Komete",
     "Відплата святої покритої рубцями 2",
     "Kizu darake Seijo yori Houfuku wo Komete 2",
-    "Відплата святої покритої рубцями",
     "With Vengeance Sincerely Your Broken Saintess"
+  ],
+  "tags": [
+    "Аристократія",
+    "Драма",
+    "Королівський двір",
+    "Лиходійка",
+    "Помста",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо",
+    "Історичне"
   ],
   "releases": [
     {
@@ -19,16 +27,16 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/11888"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/6882"
         },
         {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6880"
+        },
+        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/detzx4f"
+          "url": "https://fex.net/uk/s/nn28exc"
         }
       ],
       "credits": [
@@ -71,7 +79,12 @@
         "https://t.me/ridnyiholos/5593"
       ],
       "posterSource": "https://t.me/ridnyiholos/11127",
-      "poster": "assets/posters/tg-11127.webp"
+      "poster": "assets/posters/tg-11127.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59961"
+      }
     },
     {
       "id": "season-2",
@@ -97,7 +110,7 @@
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/6880"
+          "url": "https://t.me/mediareser/11888"
         }
       ],
       "credits": [
@@ -142,7 +155,12 @@
         "https://t.me/ridnyiholos/12274"
       ],
       "posterSource": "https://t.me/ridnyiholos/12274",
-      "poster": "assets/posters/saint-revenge-s2.webp"
+      "poster": "assets/posters/saint-revenge-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64180"
+      }
     }
   ]
 }

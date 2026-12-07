@@ -3,8 +3,20 @@
   "title": "Кримінальна книга Арне",
   "names": [],
   "tags": [
-    "Кримінальна книга Арне",
-    "The Casebook of Arne"
+    "Аристократія",
+    "Бойовик",
+    "Вампіри",
+    "Детектив",
+    "Джьосей",
+    "Драма",
+    "Дівоче кохання",
+    "Жахи",
+    "Комедія",
+    "Надприродне",
+    "Пригоди",
+    "Психологія",
+    "Таємниця",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -19,12 +31,12 @@
           "url": "https://t.me/mediareser/3697"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/4l8at0n"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3654"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/arl7zkb"
         }
       ],
       "credits": [
@@ -67,7 +79,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7947"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60255"
+      }
     }
-  ]
+  ],
+  "originalTitle": "The Casebook of Arne"
 }

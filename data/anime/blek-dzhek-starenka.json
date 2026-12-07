@@ -3,8 +3,10 @@
   "title": "Блек Джек: Старенька",
   "names": [],
   "tags": [
-    "Блек Джек Старенька",
-    "Black Jack Obaa chan"
+    "Бойовик",
+    "Драма",
+    "Медицина",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -15,12 +17,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/5695"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/yo2kzmd"
+          "url": "https://fex.net/uk/s/n0otdfl"
         }
       ],
       "credits": [
@@ -39,7 +37,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/3433"
-      ]
+      ],
+      "premiere": {
+        "year": 2000,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/10055"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Black Jack Obaa chan"
 }

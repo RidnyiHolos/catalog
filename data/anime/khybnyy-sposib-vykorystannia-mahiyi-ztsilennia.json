@@ -5,7 +5,21 @@
     "Chiyu Mahou no Machigatta Tsukaikata"
   ],
   "tags": [
-    "Хибний спосіб використання магії зцілення"
+    "Бойовик",
+    "Виживання",
+    "Війна",
+    "Військові",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -92,7 +106,12 @@
         "https://t.me/ridnyiholos/11789"
       ],
       "posterSource": "https://t.me/ridnyiholos/11789",
-      "poster": "assets/posters/tg-11789.webp"
+      "poster": "assets/posters/tg-11789.webp",
+      "premiere": {
+        "year": 2024,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/49613"
+      }
     }
   ]
 }

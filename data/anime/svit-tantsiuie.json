@@ -3,9 +3,10 @@
   "title": "Світ танцює",
   "names": [],
   "tags": [
-    "Світ танцює",
-    "World Is Dancing",
-    "драма"
+    "Війна",
+    "Драма",
+    "Сейнен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -74,7 +75,13 @@
         "https://t.me/ridnyiholos/10984"
       ],
       "posterSource": "https://t.me/ridnyiholos/10984",
-      "poster": "assets/posters/tg-10984.webp"
+      "poster": "assets/posters/tg-10984.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63347"
+      }
     }
-  ]
+  ],
+  "originalTitle": "World Is Dancing"
 }

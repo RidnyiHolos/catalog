@@ -5,10 +5,15 @@
     "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu"
   ],
   "tags": [
-    "Я відьма небайдужий мені лицар замовив приготувати зілля кохання",
-    "Doumo Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
-    "фентезі",
-    "романтика"
+    "Аристократія",
+    "Джьосей",
+    "Комедія",
+    "Королівський двір",
+    "Магія",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -75,7 +80,13 @@
         "https://t.me/ridnyiholos/12178"
       ],
       "posterSource": "https://t.me/ridnyiholos/12178",
-      "poster": "assets/posters/tg-12178.webp"
+      "poster": "assets/posters/tg-12178.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63409"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu"
 }

@@ -1,12 +1,21 @@
 {
   "id": "klub-krasunchykiv-zakhysnykiv-zemli-khaykara",
   "title": "Клуб красунчиків захисників Землі Хайкара",
-  "names": [],
+  "names": [
+    "Хлопчики Чарівниці"
+  ],
   "tags": [
-    "Хлопчики Чарівниці",
-    "Клуб красунчиків захисників Землі Хайкара",
-    "Binan Kouko Chikyuu Bouei bu Haikara",
-    "Хлопчики чарівниці"
+    "Комедія",
+    "Магічні дівчата",
+    "Магія",
+    "Наукова фантастика",
+    "Пародія",
+    "Помста",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -21,12 +30,12 @@
           "url": "https://t.me/mediareser/6576"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/yvrk9do"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6574"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/st5fz9k"
         }
       ],
       "credits": [
@@ -74,7 +83,13 @@
       "sources": [
         "https://t.me/ridnyiholos/7012",
         "https://t.me/ridnyiholos/5067"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/61239"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Binan Kouko Chikyuu Bouei bu Haikara"
 }

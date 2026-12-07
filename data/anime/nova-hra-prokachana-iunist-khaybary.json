@@ -3,10 +3,13 @@
   "title": "Нова гра: Прокачана юність Хайбари",
   "names": [],
   "tags": [
-    "Нова гра прокачана юність Хайбари",
-    "Haibara kun no Tsuyokute Seishun New Game",
     "Комедія",
-    "Романтика"
+    "Любовний трикутник",
+    "Подорожі в часі",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -21,12 +24,12 @@
           "url": "https://t.me/mediareser/1971"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ntpb8ss"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1960"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/crna8rn"
         }
       ],
       "credits": [
@@ -76,8 +79,14 @@
       ],
       "poster": "assets/posters/archive-tg-10282.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/10282"
+      "posterSource": "https://t.me/ridnyiholos/10282",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/61943"
+      }
     }
   ],
-  "description": "Студент Нацукі Хайбара жалкує про свої невдалі шкільні роки. Та раптом він повертається на сім років у минуле — за місяць до старшої школи."
+  "description": "Студент Нацукі Хайбара жалкує про свої невдалі шкільні роки. Та раптом він повертається на сім років у минуле — за місяць до старшої школи.",
+  "originalTitle": "Haibara kun no Tsuyokute Seishun New Game"
 }

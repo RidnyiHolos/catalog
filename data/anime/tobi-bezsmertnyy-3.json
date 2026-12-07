@@ -1,12 +1,21 @@
 {
   "id": "tobi-bezsmertnyy-3",
   "title": "Тобі безсмертний 3",
-  "names": [],
-  "tags": [
-    "Тобі безсмертний 3",
-    "To You Eternity Season 3",
+  "names": [
     "Fumetsu no Anata e Season 3",
     "Хлопчик в кожушку 3"
+  ],
+  "tags": [
+    "Бойовик",
+    "Виживання",
+    "Драма",
+    "Дівоче кохання",
+    "Надприродне",
+    "Пригоди",
+    "Психологія",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -17,16 +26,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/lapsydt"
-        },
-        {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/5902"
         },
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5835"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/c6tyf90"
         }
       ],
       "credits": [
@@ -81,7 +90,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8442"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/54703"
+      }
     }
-  ]
+  ],
+  "originalTitle": "To You Eternity Season 3"
 }

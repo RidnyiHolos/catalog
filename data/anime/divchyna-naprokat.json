@@ -3,17 +3,24 @@
   "title": "Дівчина напрокат",
   "names": [
     "Дівчина напрокат 5",
-    "Дівчина напрокат 4"
-  ],
-  "tags": [
-    "Дівчина напрокат 5",
-    "Rent a Girlfriend",
-    "Крінжа5",
-    "Дівчина напрокат",
-    "Kanojo Okarishimasu",
     "Дівчина напрокат 4",
+    "Крінжа5",
+    "Kanojo Okarishimasu",
     "Крінжа4",
     "Дівчина на прокат 4"
+  ],
+  "tags": [
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Пародія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -30,16 +37,12 @@
           "url": "https://t.me/mediareser/1585"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dpz2d8z"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1569"
         },
         {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/7511"
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rsrpf9v"
         }
       ],
       "credits": [
@@ -86,7 +89,12 @@
         "https://t.me/ridnyiholos/5391",
         "https://t.me/ridnyiholos/4745",
         "https://t.me/ridnyiholos/4585"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59277"
+      }
     },
     {
       "id": "season-5",
@@ -103,12 +111,12 @@
           "url": "https://t.me/mediareser/1636"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/p7oxtvt"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1634"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ov5xbnv"
         }
       ],
       "credits": [
@@ -161,7 +169,12 @@
       ],
       "poster": "assets/posters/archive-tg-9446.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9446"
+      "posterSource": "https://t.me/ridnyiholos/9446",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62485"
+      }
     }
   ],
   "originalTitle": "Rent a Girlfriend",

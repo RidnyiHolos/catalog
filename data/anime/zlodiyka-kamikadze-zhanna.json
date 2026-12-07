@@ -5,8 +5,24 @@
     "Kamikaze Kaitou Jeanne"
   ],
   "tags": [
-    "Злодійка камікадзе Жанна",
-    "Kamikaze Kaitou Jeanne"
+    "Бойовик",
+    "Демони",
+    "Детектив",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Любовний трикутник",
+    "Магічні дівчата",
+    "Магія",
+    "Надприродне",
+    "Переродження",
+    "Пригоди",
+    "Романтика",
+    "Таємниця",
+    "Фентезі",
+    "Школа",
+    "Шьоджьо",
+    "Історичне"
   ],
   "releases": [
     {
@@ -17,7 +33,12 @@
       "names": [
         "Kamikaze Kaitou Jeanne"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dbxorls"
+        }
+      ],
       "credits": [
         {
           "personId": "bills-spirit",
@@ -42,7 +63,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/106"
-      ]
+      ],
+      "premiere": {
+        "year": 1999,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/142"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Kamikaze Kaitou Jeanne"
 }

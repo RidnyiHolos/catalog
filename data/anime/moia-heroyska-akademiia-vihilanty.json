@@ -1,10 +1,21 @@
 {
   "id": "moia-heroyska-akademiia-vihilanty",
   "title": "Моя геройська академія Вігіланти",
-  "names": [],
+  "names": [
+    "Моя геройська академія Вігіланти 2 сезон"
+  ],
   "tags": [
-    "Моя геройська академія Вігіланти 2 сезон",
-    "Vijirante Boku no Hîrô Akademia Irîgarusu"
+    "Айдоли",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Драма",
+    "Комедія",
+    "Наукова фантастика",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -22,12 +33,12 @@
           "url": "https://t.me/mediareser/2943"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/4fzspnt"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2909"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/8ypalfn"
         }
       ],
       "credits": [
@@ -84,7 +95,13 @@
         "https://t.me/ridnyiholos/8038",
         "https://t.me/ridnyiholos/8031",
         "https://t.me/ridnyiholos/6838"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61942"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Vijirante Boku no Hîrô Akademia Irîgarusu"
 }

@@ -3,8 +3,9 @@
   "title": "Зірки★Класики",
   "names": [],
   "tags": [
-    "Зірки Класики",
-    "Classic Stars"
+    "Айдоли",
+    "Музика",
+    "Школа"
   ],
   "releases": [
     {
@@ -15,8 +16,16 @@
       "names": [],
       "links": [
         {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/7852"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/7809"
+        },
+        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/nc3pvxc"
+          "url": "https://fex.net/uk/s/oeadxrb"
         }
       ],
       "credits": [
@@ -69,7 +78,13 @@
         "https://t.me/ridnyiholos/7190",
         "https://t.me/ridnyiholos/5638",
         "https://t.me/ridnyiholos/3654"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59199"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Classic Stars"
 }

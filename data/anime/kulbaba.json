@@ -3,8 +3,13 @@
   "title": "Кульбаба",
   "names": [],
   "tags": [
-    "Кульбаба",
-    "Dandelion"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Надприродне",
+    "Сейнен",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -13,7 +18,12 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/+9uQazmSCc7JkNGEy"
+        }
+      ],
       "credits": [
         {
           "personId": "tenebris",
@@ -29,7 +39,13 @@
       ],
       "poster": "assets/posters/archive-tg-9220.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9220"
+      "posterSource": "https://t.me/ridnyiholos/9220",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63572"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Dandelion"
 }

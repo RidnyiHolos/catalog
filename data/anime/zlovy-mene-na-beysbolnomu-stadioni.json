@@ -1,10 +1,15 @@
 {
   "id": "zlovy-mene-na-beysbolnomu-stadioni",
   "title": "Злови мене на бейсбольному стадіоні!",
-  "names": [],
+  "names": [
+    "Бейсбол"
+  ],
   "tags": [
-    "Бейсбол",
-    "Ballpark de Tsukamaete"
+    "Комедія",
+    "Романтика",
+    "Сейнен",
+    "Спорт",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/7949"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dcptkpr"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7947"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/azmtlz7"
         }
       ],
       "credits": [
@@ -69,7 +74,13 @@
         "https://t.me/ridnyiholos/6985",
         "https://t.me/ridnyiholos/6662",
         "https://t.me/ridnyiholos/3920"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60293"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Ballpark de Tsukamaete"
 }

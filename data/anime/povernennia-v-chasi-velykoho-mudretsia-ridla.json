@@ -3,8 +3,13 @@
   "title": "Повернення в часі великого мудреця Рідла",
   "names": [],
   "tags": [
-    "Повернення в часі великого мудреця Рідла",
-    "Daikenja Riddle no Jikan Gyakkou"
+    "Бойовик",
+    "Драма",
+    "Магія",
+    "Подорожі в часі",
+    "Пригоди",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -74,7 +79,13 @@
       ],
       "poster": "assets/posters/archive-tg-9464.webp",
       "posterHasWordmark": true,
-      "posterSource": "https://t.me/ridnyiholos/9464"
+      "posterSource": "https://t.me/ridnyiholos/9464",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63433"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Daikenja Riddle no Jikan Gyakkou"
 }

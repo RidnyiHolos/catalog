@@ -3,8 +3,14 @@
   "title": "Літні кишеньки",
   "names": [],
   "tags": [
-    "Літні кишеньки",
-    "Summer Pockets"
+    "Драма",
+    "Кулінарія",
+    "Надприродне",
+    "Романтика",
+    "Таємниця",
+    "Фентезі",
+    "Щодення",
+    "Ігри"
   ],
   "releases": [
     {
@@ -19,12 +25,12 @@
           "url": "https://t.me/mediareser/7684"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/lzzyfy6"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7682"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/4betlle"
         }
       ],
       "credits": [
@@ -59,7 +65,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5694"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/50694"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Summer Pockets"
 }

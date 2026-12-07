@@ -1,11 +1,20 @@
 {
   "id": "zavidna-planeta",
   "title": "Завідна Планета",
-  "names": [],
-  "tags": [
-    "Завідна Планета",
-    "Clockwork Planet",
+  "names": [
     "Завідна Планет"
+  ],
+  "tags": [
+    "Бойовик",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Романтика",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -17,15 +26,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/ltmoy5m"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/966"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/966/1639(субтитри"
+          "url": "https://fex.net/uk/s/kynazkx"
         }
       ],
       "credits": [
@@ -49,7 +50,13 @@
       "sources": [
         "https://t.me/ridnyiholos/1523",
         "https://t.me/ridnyiholos/1510"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/32407"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Clockwork Planet"
 }

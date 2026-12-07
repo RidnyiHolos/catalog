@@ -3,10 +3,11 @@
   "title": "Герцог, який сказав: “Я не збираюся тебе кохати”, чомусь тепер мене обожнює",
   "names": [],
   "tags": [
-    "Герцог який сказав Я не збираюся тебе кохати чомусь тепер мене обожнює",
-    "Kimi wo Aisuru Ki wa Nai to Itta Jiki Koushaku sama ga Nazeka Dekiai shitekimasu",
-    "фентезі",
-    "романтика"
+    "Королівський двір",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо",
+    "Історичне"
   ],
   "releases": [
     {
@@ -35,8 +36,14 @@
         "https://t.me/ridnyiholos/10982"
       ],
       "posterSource": "https://t.me/ridnyiholos/10982",
-      "poster": "assets/posters/tg-10982.webp"
+      "poster": "assets/posters/tg-10982.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63537"
+      }
     }
   ],
-  "description": "Ельза, донька занепалої аристократичної родини, отримує пропозицію шлюбу від Юліуса — впливового шляхтича. «Чому така шляхетна людина хоче одружитися зі мною?» — дивується Ельза."
+  "description": "Ельза, донька занепалої аристократичної родини, отримує пропозицію шлюбу від Юліуса — впливового шляхтича. «Чому така шляхетна людина хоче одружитися зі мною?» — дивується Ельза.",
+  "originalTitle": "Kimi wo Aisuru Ki wa Nai to Itta Jiki Koushaku sama ga Nazeka Dekiai shitekimasu"
 }

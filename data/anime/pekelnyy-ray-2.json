@@ -3,8 +3,23 @@
   "title": "Пекельний рай 2",
   "names": [],
   "tags": [
-    "Пекельний рай 2",
-    "Jigokuraku"
+    "Аристократія",
+    "Бойовик",
+    "Бойові мистецтва",
+    "Виживання",
+    "Драма",
+    "Жахи",
+    "Надприродне",
+    "Помста",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Суперсили",
+    "Таємниця",
+    "Трилер",
+    "Фентезі",
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -19,12 +34,12 @@
           "url": "https://t.me/mediareser/3793"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tymdtz8"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3742"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/f7z5nll"
         }
       ],
       "credits": [
@@ -67,7 +82,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8024"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/55825"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Jigokuraku"
 }

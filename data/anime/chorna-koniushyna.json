@@ -2,11 +2,28 @@
   "id": "chorna-koniushyna",
   "title": "Чорна Конюшина",
   "names": [
-    "Black Clover"
-  ],
-  "tags": [
+    "Black Clover",
     "Чорна Конюшина 2",
     "Black Clover 2"
+  ],
+  "tags": [
+    "Бойовик",
+    "Війна",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Кулінарія",
+    "Любовний трикутник",
+    "Магія",
+    "Переродження",
+    "Помста",
+    "Пригоди",
+    "Підземелля",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Історичне"
   ],
   "releases": [
     {
@@ -15,20 +32,7 @@
       "kind": "season",
       "brand": "ridnyi-holos",
       "names": [],
-      "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/s/osldftk"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/11905"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/11906"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "eydzh",
@@ -88,7 +92,12 @@
         "https://t.me/ridnyiholos/11149"
       ],
       "posterSource": "https://t.me/ridnyiholos/11151",
-      "poster": "assets/posters/tg-11151.webp"
+      "poster": "assets/posters/tg-11151.webp",
+      "premiere": {
+        "year": 2017,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/34572"
+      }
     },
     {
       "id": "season-2",
@@ -179,7 +188,12 @@
         "https://t.me/ridnyiholos/12264"
       ],
       "posterSource": "https://t.me/ridnyiholos/12265",
-      "poster": "assets/posters/black-clover-s2.webp"
+      "poster": "assets/posters/black-clover-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61967"
+      }
     }
   ]
 }

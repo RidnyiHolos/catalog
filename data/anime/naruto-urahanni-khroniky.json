@@ -2,12 +2,26 @@
   "id": "naruto-urahanni-khroniky",
   "title": "Наруто Ураганні хроніки",
   "names": [
-    "Naruto: Shippuuden"
-  ],
-  "tags": [
-    "Наруто Ураганні хроніки",
+    "Naruto: Shippuuden",
     "Наруто",
     "Naruto"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Магія",
+    "Надприродне",
+    "Помста",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -115,7 +129,12 @@
         "https://t.me/ridnyiholos/12283"
       ],
       "posterSource": "https://t.me/ridnyiholos/12283",
-      "poster": "assets/posters/naruto-shippuden.webp"
+      "poster": "assets/posters/naruto-shippuden.webp",
+      "premiere": {
+        "year": 2007,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/1735"
+      }
     }
   ]
 }

@@ -1,10 +1,27 @@
 {
   "id": "ne-dumay-shcho-taka-iak-ty-zmozhe-peremohty-korolia-demoniv-mene-vyhnaly-z-hrupy-heroyiv-tozh-zalyshte-mene-v-spokoyi",
   "title": "Не думай, що така, як ти, зможе перемогти короля демонів. Мене вигнали з групи героїв, тож залиште мене в спокої",
-  "names": [],
+  "names": [
+    "Не думай що така як ти"
+  ],
   "tags": [
-    "Не думай що така як ти",
-    "Omae Gotoki ga Maou ni Kateru to Omouna"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Демони",
+    "Драма",
+    "Дівоче кохання",
+    "Жахи",
+    "Магія",
+    "Помста",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Щодення"
   ],
   "releases": [
     {
@@ -16,15 +33,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/14448"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/4snofmt"
+          "url": "https://t.me/mediareser/4598"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/14302"
+          "url": "https://t.me/mediareser/4555"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/a29pokp"
         }
       ],
       "credits": [
@@ -68,7 +85,13 @@
       "sources": [
         "https://t.me/ridnyiholos/7982",
         "https://t.me/ridnyiholos/7975"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61587"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Omae Gotoki ga Maou ni Kateru to Omouna"
 }

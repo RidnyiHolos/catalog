@@ -1,11 +1,15 @@
 {
   "id": "numo-hraty",
   "title": "Нумо грати!",
-  "names": [],
-  "tags": [
-    "Нумо грати",
-    "Lets Play",
+  "names": [
     "Lets Play Quest darake no My Life"
+  ],
+  "tags": [
+    "Відеоігри",
+    "Драма",
+    "Комедія",
+    "Романтика",
+    "Щодення"
   ],
   "releases": [
     {
@@ -20,12 +24,12 @@
           "url": "https://t.me/mediareser/6037"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/bd0skdc"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5998"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nrpzpsx"
         }
       ],
       "credits": [
@@ -80,7 +84,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6737"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61773"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Lets Play"
 }

@@ -3,8 +3,17 @@
   "title": "Тріґан Зорегляд 2",
   "names": [],
   "tags": [
-    "Тріґан Зорегляд 2",
-    "Trigan Stargaze 2"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Космос",
+    "Наукова фантастика",
+    "Помста",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Психологія",
+    "Суперсили",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -31,7 +40,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8010"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/54863"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Trigan Stargaze 2"
 }

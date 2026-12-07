@@ -3,8 +3,15 @@
   "title": "Я сказав: “Залиште це мені, а самі йдіть” — і через 10 років став легендою",
   "names": [],
   "tags": [
-    "Я сказав Залиште це мені а самі йдіть і через 10 років став легендою",
-    "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10nen ga Tattara Densetsu ni Natteita"
+    "Аристократія",
+    "Бойовик",
+    "Вампіри",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,6 +28,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/448"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/13"
         }
       ],
       "credits": [
@@ -74,7 +85,13 @@
         "https://t.me/ridnyiholos/10807"
       ],
       "posterSource": "https://t.me/ridnyiholos/10972",
-      "poster": "assets/posters/tg-10972.webp"
+      "poster": "assets/posters/tg-10972.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62617"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Koko wa Ore ni Makasete Saki ni Ike to Itte kara 10nen ga Tattara Densetsu ni Natteita"
 }

@@ -1,13 +1,25 @@
 {
   "id": "smachna-podorozh-pokynutoyi-sviatoyi-v-inshomu-sviti-pryklykala-budynok-na-kolesakh-za-dopomohoiu-prykhovanoho-vminnia",
   "title": "Смачна подорож покинутої святої в іншому світі: Прикликала будинок на колесах за допомогою прихованого вміння",
-  "names": [],
-  "tags": [
+  "names": [
     "вигнана свята",
-    "Suterare Seijo no Isekai Gohan Tabi Kakure Skill de Camping Car wo Shoukan shimashita",
-    "фентезі",
-    "романтика",
     "гурман"
+  ],
+  "tags": [
+    "Бойовик",
+    "Вигнанець",
+    "Демони",
+    "Джьосей",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Пригоди",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -24,6 +36,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/cvl7rrc"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/200"
         }
       ],
       "credits": [
@@ -76,8 +92,14 @@
         "https://t.me/ridnyiholos/10970"
       ],
       "posterSource": "https://t.me/ridnyiholos/10970",
-      "poster": "assets/posters/tg-10970.webp"
+      "poster": "assets/posters/tg-10970.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63752"
+      }
     }
   ],
-  "description": "Рін Таканаші, доглядальниця у віці близько тридцяти років, була безцеремонно викинута як «сміття», незважаючи на те, що її було покликано як святу."
+  "description": "Рін Таканаші, доглядальниця у віці близько тридцяти років, була безцеремонно викинута як «сміття», незважаючи на те, що її було покликано як святу.",
+  "originalTitle": "Suterare Seijo no Isekai Gohan Tabi Kakure Skill de Camping Car wo Shoukan shimashita"
 }

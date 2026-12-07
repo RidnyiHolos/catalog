@@ -1,11 +1,22 @@
 {
   "id": "lykhodiyka-iaku-do-nestiamy-kokhaie-prynts-susidnoyi-krayiny",
   "title": "Лиходійка, яку до нестями кохає принц сусідньої країни",
-  "names": [],
-  "tags": [
-    "Лиходійка яку до нестями кохає принц сусідньої країни",
-    "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru",
+  "names": [
     "The Villainess Is Adored by the Prince of the Neighbor Kingdom"
+  ],
+  "tags": [
+    "Аристократія",
+    "Відеоігри",
+    "Драма",
+    "Королівський двір",
+    "Лиходійка",
+    "Любовний трикутник",
+    "Магія",
+    "Романтика",
+    "Фентезі",
+    "Шьоджьо",
+    "Ісекай",
+    "Історичне"
   ],
   "releases": [
     {
@@ -20,12 +31,12 @@
           "url": "https://t.me/mediareser/4317"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/nv0kpae"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4301"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/0fstrdn"
         }
       ],
       "credits": [
@@ -76,7 +87,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8151"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/62000"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru"
 }

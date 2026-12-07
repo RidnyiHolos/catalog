@@ -2,10 +2,23 @@
   "id": "kiberpank-ti-shcho-bizhat-po-kraiu",
   "title": "Кіберпанк: Ті, що біжать по краю",
   "names": [
-    "Cyberpunk: Edgerunners"
+    "Cyberpunk: Edgerunners",
+    "Кіберпанк Ті що біжать по краю 2"
   ],
   "tags": [
-    "Кіберпанк Ті що біжать по краю 2"
+    "Бойовик",
+    "Військові",
+    "Драма",
+    "Жахи",
+    "Кримінал",
+    "Кіберпанк",
+    "Наукова фантастика",
+    "Помста",
+    "Психологія",
+    "Романтика",
+    "Суперсили",
+    "Таємниця",
+    "Трилер"
   ],
   "releases": [
     {
@@ -93,7 +106,12 @@
         "https://t.me/ridnyiholos/11421"
       ],
       "posterSource": "https://t.me/ridnyiholos/11453",
-      "poster": "assets/posters/tg-11453.webp"
+      "poster": "assets/posters/tg-11453.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61990"
+      }
     }
   ]
 }

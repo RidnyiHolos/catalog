@@ -3,8 +3,12 @@
   "title": "Леді Баґ і Супер-кіт",
   "names": [],
   "tags": [
-    "Леді Баґ і Супер кіт",
-    "Miraculous World"
+    "Бойовик",
+    "Комедія",
+    "Магічні дівчата",
+    "Пригоди",
+    "Романтика",
+    "Суперсили"
   ],
   "releases": [
     {
@@ -16,10 +20,6 @@
         "Леді Баґ і Супер-кіт (6-й сезон)"
       ],
       "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/msepbtv"
-        },
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/rhladybug/3"
@@ -61,7 +61,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/3542"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://kitsu.app/anime/50014"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Miraculous World"
 }

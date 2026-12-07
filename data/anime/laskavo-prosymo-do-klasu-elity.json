@@ -1,11 +1,20 @@
 {
   "id": "laskavo-prosymo-do-klasu-elity",
   "title": "Ласкаво просимо до класу еліти",
-  "names": [],
-  "tags": [
-    "Ласкаво просимо до класу еліти",
-    "Classroom of the Elite",
+  "names": [
     "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu"
+  ],
+  "tags": [
+    "Бойові мистецтва",
+    "Виживання",
+    "Драма",
+    "Любовний трикутник",
+    "Помста",
+    "Психологія",
+    "Сейнен",
+    "Трилер",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -22,12 +31,12 @@
           "url": "https://t.me/mediareser/3271"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dzd6est"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/3249"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/df5xlzo"
         }
       ],
       "credits": [
@@ -92,8 +101,14 @@
         "https://t.me/ridnyiholos/9370",
         "https://t.me/ridnyiholos/9369",
         "https://t.me/ridnyiholos/8265"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59708"
+      }
     }
   ],
-  "description": "Коли Аянокоджі та його однокласники розпочинають другий рік у Старшій школі виховання лідерів, на них чекає нова хвиля складних іспитів і незвичайні першокурсники."
+  "description": "Коли Аянокоджі та його однокласники розпочинають другий рік у Старшій школі виховання лідерів, на них чекає нова хвиля складних іспитів і незвичайні першокурсники.",
+  "originalTitle": "Classroom of the Elite"
 }

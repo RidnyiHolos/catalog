@@ -1,11 +1,22 @@
 {
   "id": "hertsoh-smerti-i-yoho-temna-pokoyivka",
   "title": "Герцог Смерті і його темна покоївка",
-  "names": [],
-  "tags": [
+  "names": [
     "Герцог Смерті",
-    "Shinigami",
     "Bocchan to Kuro Maid"
+  ],
+  "tags": [
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Надприродне",
+    "Покоївки",
+    "Романтика",
+    "Романтична комедія",
+    "Таємниця",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -18,12 +29,16 @@
       ],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/advnvbo"
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6179/6251"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/115/682"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6179/6250"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ycsfr8k"
         }
       ],
       "credits": [
@@ -46,7 +61,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1050"
-      ]
+      ],
+      "seasonNumber": 2,
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/49858"
+      }
     },
     {
       "id": "season-1-part-3",
@@ -58,12 +79,16 @@
       ],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ebfal0s"
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/6314/6358"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/1396"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/6314/6356"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/2k7xobo"
         }
       ],
       "credits": [
@@ -82,7 +107,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1661"
-      ]
+      ],
+      "seasonNumber": 3,
+      "premiere": {
+        "year": 2024,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/56738"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Shinigami"
 }

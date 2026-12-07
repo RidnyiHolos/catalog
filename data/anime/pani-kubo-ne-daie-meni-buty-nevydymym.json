@@ -3,7 +3,12 @@
   "title": "Пані Кубо не дає мені бути невидимим",
   "names": [],
   "tags": [
-    "Пані Кубо не дає мені бути невидимим"
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,7 +20,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/nvyzbrs"
+          "url": "https://fex.net/uk/s/7rtacdm"
         }
       ],
       "credits": [
@@ -49,7 +54,12 @@
         "https://t.me/ridnyiholos/625",
         "https://t.me/ridnyiholos/554",
         "https://t.me/ridnyiholos/381"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/51815"
+      }
     }
   ],
   "originalTitle": "Kubo-san wa Mob wo Yurusanai"

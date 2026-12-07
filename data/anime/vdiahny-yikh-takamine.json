@@ -3,8 +3,17 @@
   "title": "Вдягни їх, Такаміне",
   "names": [],
   "tags": [
-    "Вдягни їх Такаміне",
-    "Haite Kudasai Takamine san"
+    "Дівоче кохання",
+    "Еччі",
+    "Комедія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Подорожі в часі",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +28,12 @@
           "url": "https://t.me/mediareser/7989"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/eemr59t"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7987"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ayfymez"
         }
       ],
       "credits": [
@@ -59,7 +68,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4329"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59457"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Haite Kudasai Takamine san"
 }

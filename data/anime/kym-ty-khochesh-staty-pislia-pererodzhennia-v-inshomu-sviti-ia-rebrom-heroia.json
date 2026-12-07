@@ -3,8 +3,16 @@
   "title": "Ким ти хочеш стати після переродження в іншому світі Я «Ребром героя",
   "names": [],
   "tags": [
-    "Ким ти хочеш стати після переродження в іншому світі Я Ребром героя",
-    "Megami Isekai Tensei Nani ni Naritai desu ka Ore Yuusha no Rokkotsu de"
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Дівоче кохання",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Пародія",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/2615"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ndp0frf"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/2696"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/37cylte"
         }
       ],
       "credits": [
@@ -100,7 +108,13 @@
       "sources": [
         "https://t.me/ridnyiholos/10074",
         "https://t.me/ridnyiholos/8327"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63376"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Megami Isekai Tensei Nani ni Naritai desu ka Ore Yuusha no Rokkotsu de"
 }

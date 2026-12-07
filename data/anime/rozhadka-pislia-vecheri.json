@@ -3,8 +3,13 @@
   "title": "Розгадка — після вечері",
   "names": [],
   "tags": [
-    "Розгадка після вечері",
-    "Nazotoki wa dina no ato de"
+    "Детектив",
+    "Джьосей",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Пародія",
+    "Таємниця"
   ],
   "releases": [
     {
@@ -19,12 +24,12 @@
           "url": "https://t.me/mediareser/8196"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/ptylbez"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/8194"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/fatapmk"
         }
       ],
       "credits": [
@@ -59,7 +64,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4344"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/60377"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Nazotoki wa dina no ato de"
 }

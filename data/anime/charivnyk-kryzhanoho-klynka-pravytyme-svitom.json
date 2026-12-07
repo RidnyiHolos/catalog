@@ -2,10 +2,20 @@
   "id": "charivnyk-kryzhanoho-klynka-pravytyme-svitom",
   "title": "Чарівник крижаного клинка правитиме світом",
   "names": [
-    "Hyouken no Majutsushi ga Sekai wo Suberu"
+    "Hyouken no Majutsushi ga Sekai wo Suberu",
+    "Чарівник крижаного клинка правитиме світом 2"
   ],
   "tags": [
-    "Чарівник крижаного клинка правитиме світом 2"
+    "Бойовик",
+    "Гарем",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -81,7 +91,12 @@
         "https://t.me/ridnyiholos/12229"
       ],
       "posterSource": "https://t.me/ridnyiholos/12254",
-      "poster": "assets/posters/ice-blade-s2.webp"
+      "poster": "assets/posters/ice-blade-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64254"
+      }
     }
   ]
 }

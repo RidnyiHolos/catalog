@@ -3,8 +3,16 @@
   "title": "Кобилички: Сіндерела Ґрей",
   "names": [],
   "tags": [
-    "Кобилички Сіндерела Ґрей",
-    "Uma Musume Cinderella Gray"
+    "Айдоли",
+    "Драма",
+    "Комедія",
+    "Кулінарія",
+    "Переродження",
+    "Сейнен",
+    "Спорт",
+    "Школа",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/5940"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/fzmobdv"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6053"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/k1cdolt"
         }
       ],
       "credits": [
@@ -80,7 +88,13 @@
       "sources": [
         "https://t.me/ridnyiholos/6860",
         "https://t.me/ridnyiholos/5499"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59636"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Uma Musume Cinderella Gray"
 }

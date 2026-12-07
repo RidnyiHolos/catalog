@@ -2,12 +2,21 @@
   "id": "akademiia-iunykh-vidom",
   "title": "Академія юних відьом",
   "names": [
-    "Little Witch Academia"
+    "Little Witch Academia",
+    "академия юных ведьм"
   ],
   "tags": [
-    "Академія Юних Відьом",
-    "little witch academia",
-    "академия юных ведьм"
+    "Бойовик",
+    "Драма",
+    "Комедія",
+    "Кримінал",
+    "Магічні дівчата",
+    "Магія",
+    "Наукова фантастика",
+    "Пригоди",
+    "Сейнен",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -21,7 +30,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/xdzrs4n"
+          "url": "https://fex.net/uk/s/7okf0np"
         }
       ],
       "credits": [
@@ -62,7 +71,13 @@
         "https://t.me/ridnyiholos/405",
         "https://t.me/ridnyiholos/389",
         "https://t.me/ridnyiholos/291"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/33489"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Little Witch Academia"
 }

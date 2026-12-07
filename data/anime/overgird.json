@@ -2,14 +2,20 @@
   "id": "overgird",
   "title": "Оверґірд",
   "names": [
-    "Tempal: Item no Chikara"
+    "Tempal: Item no Chikara",
+    "Розраби Скотиняки"
   ],
   "tags": [
-    "Оверґірд",
-    "Tempal Item no Chikara",
-    "екшн",
-    "фентезі",
-    "Розраби Скотиняки"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Відеоігри",
+    "Віртуальна реальність",
+    "Гарем",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -94,8 +100,14 @@
         "https://t.me/ridnyiholos/12215"
       ],
       "posterSource": "https://t.me/ridnyiholos/12282",
-      "poster": "assets/posters/overgeared.webp"
+      "poster": "assets/posters/overgeared.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/64340"
+      }
     }
   ],
-  "description": "Шін Йонву, відомий у грі як Ґрід, — невдаха в житті та гравець низького рівня у популярній VR-грі «Satisfy». Та одного дня він знаходить могутній предмет і отримує рідкісний легендарний клас — «Спадкоємець Пагми»."
+  "description": "Шін Йонву, відомий у грі як Ґрід, — невдаха в житті та гравець низького рівня у популярній VR-грі «Satisfy». Та одного дня він знаходить могутній предмет і отримує рідкісний легендарний клас — «Спадкоємець Пагми».",
+  "originalTitle": "Tempal: Item no Chikara"
 }

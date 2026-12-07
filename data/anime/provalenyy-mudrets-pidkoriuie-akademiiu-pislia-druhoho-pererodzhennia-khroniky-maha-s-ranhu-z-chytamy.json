@@ -1,13 +1,22 @@
 {
   "id": "provalenyy-mudrets-pidkoriuie-akademiiu-pislia-druhoho-pererodzhennia-khroniky-maha-s-ranhu-z-chytamy",
   "title": "Провалений мудрець підкорює академію після другого переродження: хроніки мага S-рангу з читами",
-  "names": [],
+  "names": [
+    "Провалений мудрець підкорює академію"
+  ],
   "tags": [
-    "Провалений мудрець підкорює академію",
-    "Rakudai Kenja no Gakuin Musou",
-    "фентезі",
-    "пригоди",
-    "екшин"
+    "Бойовик",
+    "Гарем",
+    "Демони",
+    "Кримінал",
+    "Магія",
+    "Подорожі в часі",
+    "Помста",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -27,7 +36,7 @@
         },
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/zklvrz3"
+          "url": "https://fex.net/uk/s/yadlnzd"
         }
       ],
       "credits": [
@@ -82,7 +91,13 @@
         "https://t.me/ridnyiholos/10329"
       ],
       "posterSource": "https://t.me/ridnyiholos/10736",
-      "poster": "assets/posters/tg-10736.webp"
+      "poster": "assets/posters/tg-10736.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/63508"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Rakudai Kenja no Gakuin Musou"
 }

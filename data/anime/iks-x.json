@@ -1,9 +1,25 @@
 {
   "id": "iks-x",
   "title": "Ікс (X)",
-  "names": [],
-  "tags": [
+  "names": [
     "CLAMP"
+  ],
+  "tags": [
+    "Бойовик",
+    "Драма",
+    "Жахи",
+    "Кіберпанк",
+    "Магія",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пригоди",
+    "Психологія",
+    "Романтика",
+    "Суперсили",
+    "Таємниця",
+    "Фентезі",
+    "Шьоджьо",
+    "Щодення"
   ],
   "releases": [
     {
@@ -12,12 +28,7 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/yvexso8"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "demo",
@@ -38,7 +49,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/450"
-      ]
+      ],
+      "premiere": {
+        "year": 2001,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/156"
+      }
     }
   ]
 }

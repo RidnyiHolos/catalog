@@ -6,10 +6,14 @@
     "Lonely Castle in the Mirror"
   ],
   "tags": [
-    "Самотній замок у дзеркалі",
-    "Kagami no Kojou",
-    "драма",
-    "фентезі"
+    "Відеоігри",
+    "Драма",
+    "Подорожі в часі",
+    "Сейнен",
+    "Таємниця",
+    "Фентезі",
+    "Школа",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -22,12 +26,16 @@
       ],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/xyx64kb"
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/RH_Anime_film/4"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_Anime_film"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/RH_Anime_film/3"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/p1k2tr4"
         }
       ],
       "credits": [
@@ -48,8 +56,14 @@
         "https://t.me/ridnyiholos/728"
       ],
       "poster": "assets/posters/official-lonely-castle.webp",
-      "posterSource": "https://movies.shochiku.co.jp/kagaminokojo/news/221014info/"
+      "posterSource": "https://movies.shochiku.co.jp/kagaminokojo/news/221014info/",
+      "premiere": {
+        "year": 2022,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/51116"
+      }
     }
   ],
-  "description": "Кокоро знаходить у дзеркалі прохід до замку, де зустрічає шістьох інших школярів. Дівчина у вовчій масці пропонує їм гру, і підліткам доводиться з’ясувати, що їх пов’язує."
+  "description": "Кокоро знаходить у дзеркалі прохід до замку, де зустрічає шістьох інших школярів. Дівчина у вовчій масці пропонує їм гру, і підліткам доводиться з’ясувати, що їх пов’язує.",
+  "originalTitle": "Kagami no Kojou"
 }

@@ -1,11 +1,25 @@
 {
   "id": "mah-kunon-nevydiushchyy-shcho-bachyt",
   "title": "Маг Кунон: Невидющий що бачить",
-  "names": [],
-  "tags": [
+  "names": [
     "Маг кунон",
-    "Сліпий хлопчик",
-    "Majutsushi Kunon wa Mieteiru"
+    "Сліпий хлопчик"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Гарем",
+    "Комедія",
+    "Королівський двір",
+    "Кулінарія",
+    "Магія",
+    "Покоївки",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Фентезі",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -20,12 +34,12 @@
           "url": "https://t.me/mediareser/4482"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/bm7olke"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/4468"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tpprxfs"
         }
       ],
       "credits": [
@@ -64,7 +78,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/8086"
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/60810"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Majutsushi Kunon wa Mieteiru"
 }

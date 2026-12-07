@@ -3,8 +3,16 @@
   "title": "2.5 Вимірне Зваблення",
   "names": [],
   "tags": [
-    "2 5 Вимірне Зваблення",
-    "2 5 jigen no Ririsa"
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -15,16 +23,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/2081"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/pzze7cv"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/2081"
+          "url": "https://fex.net/uk/s/xk9nrmt"
         }
       ],
       "credits": [
@@ -69,7 +69,13 @@
         "https://t.me/ridnyiholos/2509",
         "https://t.me/ridnyiholos/2410",
         "https://t.me/ridnyiholos/1683"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53802"
+      }
     }
-  ]
+  ],
+  "originalTitle": "2 5 jigen no Ririsa"
 }

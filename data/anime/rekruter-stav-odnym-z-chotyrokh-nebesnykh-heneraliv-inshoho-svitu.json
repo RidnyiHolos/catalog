@@ -1,15 +1,25 @@
 {
   "id": "rekruter-stav-odnym-z-chotyrokh-nebesnykh-heneraliv-inshoho-svitu",
   "title": "Рекрутер став одним з чотирьох небесних генералів іншого світу",
-  "names": [],
-  "tags": [
+  "names": [
     "Рекрутер став одним з чотирьох",
-    "Salaryman ga Isekai ni Ittara Shitenno ni Natta Hanashi",
-    "Sarariman ga Isekai ni Ittara Shitenno ni Natta Hanashi",
-    "фентезі",
-    "пригоди",
-    "комедія",
-    "ісекай"
+    "Sarariman ga Isekai ni Ittara Shitenno ni Natta Hanashi"
+  ],
+  "tags": [
+    "Аристократія",
+    "Бойовик",
+    "Демони",
+    "Еччі",
+    "Комедія",
+    "Кулінарія",
+    "Магія",
+    "Надприродне",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -20,16 +30,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/4014"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/l3koez3"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/4001"
+          "url": "https://fex.net/uk/s/nyt1lny"
         }
       ],
       "credits": [
@@ -57,11 +59,17 @@
       "sources": [
         "https://t.me/ridnyiholos/3308",
         "https://t.me/ridnyiholos/3303"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/59349"
+      }
     }
   ],
   "redirects": [
     "rh-sub-rekruter-stav-odnym-z-chotyrokh-nebesnykh-heneraliv-inshoho-svitu"
   ],
-  "description": "Денносуке Учімура, звичайний офісний працівник, раптово опиняється в іншому світі, де Король Демонів пропонує йому стати одним з чотирьох найкращих генералів своєї армії."
+  "description": "Денносуке Учімура, звичайний офісний працівник, раптово опиняється в іншому світі, де Король Демонів пропонує йому стати одним з чотирьох найкращих генералів своєї армії.",
+  "originalTitle": "Salaryman ga Isekai ni Ittara Shitenno ni Natta Hanashi"
 }

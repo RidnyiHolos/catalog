@@ -3,8 +3,17 @@
   "title": "Нізащо у світі я не стану твоєю коханою! Лише",
   "names": [],
   "tags": [
-    "Нізащо у світі я не стану твоєю коханою Лише",
-    "Watashi ga Koibito ni Nareru Wake Nai jan Muri Muri"
+    "Відеоігри",
+    "Гарем",
+    "Дівоче кохання",
+    "Еччі",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +28,12 @@
           "url": "https://t.me/mediareser/6604"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/paelmm9"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6602"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/18ydymp"
         }
       ],
       "credits": [
@@ -63,7 +72,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7067"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60326"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Watashi ga Koibito ni Nareru Wake Nai jan Muri Muri"
 }

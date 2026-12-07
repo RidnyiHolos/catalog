@@ -5,9 +5,12 @@
     "Osake wa Fuufu ni Natte Kara"
   ],
   "tags": [
-    "Любов як коктейль",
-    "Osake wa Fuufu ni Natte kara",
-    "Osake wa Fuufu ni Natte Kara"
+    "Комедія",
+    "Кулінарія",
+    "Романтика",
+    "Романтична комедія",
+    "Сейнен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -18,12 +21,7 @@
       "names": [
         "Osake wa Fuufu ni Natte Kara"
       ],
-      "links": [
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/11491"
-        }
-      ],
+      "links": [],
       "credits": [
         {
           "personId": "bills-spirit",
@@ -53,7 +51,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5845",
         "https://t.me/ridnyiholos/108"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/35484"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Osake wa Fuufu ni Natte Kara"
 }

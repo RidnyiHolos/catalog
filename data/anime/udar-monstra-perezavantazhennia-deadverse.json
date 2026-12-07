@@ -2,11 +2,13 @@
   "id": "udar-monstra-perezavantazhennia-deadverse",
   "title": "Удар монстра: Перезавантаження світу мертвих",
   "names": [
-    "Удар монстра Перезавантаження Deadverse"
-  ],
-  "tags": [
     "Удар монстра Перезавантаження Deadverse",
     "Monste Strike Deadverse Reloaded"
+  ],
+  "tags": [
+    "Бойовик",
+    "Фентезі",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,12 +23,12 @@
           "url": "https://t.me/mediareser/5400"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/v8lkkdy"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5382"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lfk19bd"
         }
       ],
       "credits": [
@@ -73,7 +75,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/7440"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/62066"
+      }
     }
   ],
   "originalTitle": "Monster Strike: Deadverse Reloaded"

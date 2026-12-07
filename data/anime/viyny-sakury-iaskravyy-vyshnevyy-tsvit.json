@@ -2,12 +2,30 @@
   "id": "viyny-sakury-iaskravyy-vyshnevyy-tsvit",
   "title": "Війни Сакури. Яскравий вишневий цвіт",
   "names": [
-    "Sakura Taisen Ouka Kenran"
-  ],
-  "tags": [
+    "Sakura Taisen Ouka Kenran",
     "Війни Сакури",
     "Sakura Taisen",
     "Sakura Wars"
+  ],
+  "tags": [
+    "Бойовик",
+    "Бойові мистецтва",
+    "Військові",
+    "Гарем",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Меха",
+    "Надприродне",
+    "Наукова фантастика",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Ігри",
+    "Історичне"
   ],
   "releases": [
     {
@@ -21,7 +39,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/fdv5byf"
+          "url": "https://fex.net/uk/s/bvoyszy"
         }
       ],
       "credits": [
@@ -48,7 +66,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/234"
-      ]
+      ],
+      "premiere": {
+        "year": 1997,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/1165"
+      }
     }
   ]
 }

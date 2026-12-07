@@ -5,9 +5,20 @@
     "Tensei Goblin dakedo Shitsumon Aru?"
   ],
   "tags": [
-    "Я переродився гобліном питання є",
-    "фентезі",
-    "Tensei Goblin dakedo Shitsumon Aru"
+    "Аристократія",
+    "Бойовик",
+    "Гарем",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -88,7 +99,13 @@
         "https://t.me/ridnyiholos/11244"
       ],
       "posterSource": "https://t.me/ridnyiholos/12198",
-      "poster": "assets/posters/tg-12198.webp"
+      "poster": "assets/posters/tg-12198.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63712"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tensei Goblin dakedo Shitsumon Aru?"
 }

@@ -5,8 +5,17 @@
     "86"
   ],
   "tags": [
-    "Вісімдесят шість",
-    "Eighty Six"
+    "Бойовик",
+    "Виживання",
+    "Війна",
+    "Військові",
+    "Драма",
+    "Кіберпанк",
+    "Меха",
+    "Наукова фантастика",
+    "Постапокаліпсис",
+    "Сейнен",
+    "Суперсили"
   ],
   "releases": [
     {
@@ -87,7 +96,12 @@
         "https://t.me/ridnyiholos/10719"
       ],
       "posterSource": "https://t.me/ridnyiholos/11357",
-      "poster": "assets/posters/tg-11357.webp"
+      "poster": "assets/posters/tg-11357.webp",
+      "premiere": {
+        "year": 2021,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/41457"
+      }
     },
     {
       "id": "season-1-part-1",
@@ -105,6 +119,10 @@
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/8897"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/exf6rxo"
         }
       ],
       "credits": [
@@ -121,7 +139,12 @@
         "https://t.me/ridnyiholos/11230"
       ],
       "posterSource": "https://t.me/ridnyiholos/11230",
-      "poster": "assets/posters/tg-11230.webp"
+      "poster": "assets/posters/tg-11230.webp",
+      "premiere": {
+        "year": 2021,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/41457"
+      }
     },
     {
       "id": "season-1-part-2",
@@ -206,7 +229,13 @@
         "https://t.me/ridnyiholos/12078"
       ],
       "posterSource": "https://t.me/ridnyiholos/12201",
-      "poster": "assets/posters/tg-12201.webp"
+      "poster": "assets/posters/tg-12201.webp",
+      "premiere": {
+        "year": 2021,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/48569"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Eighty Six"
 }

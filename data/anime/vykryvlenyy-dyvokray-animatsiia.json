@@ -1,10 +1,17 @@
 {
   "id": "vykryvlenyy-dyvokray-animatsiia",
   "title": "Викривлений Дивокрай Анімація",
-  "names": [],
+  "names": [
+    "Викривлений дивокрай"
+  ],
   "tags": [
-    "Викривлений дивокрай",
-    "Twisted Wonderland"
+    "Магія",
+    "Пригоди",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Ігри",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +26,12 @@
           "url": "https://t.me/mediareser/5752"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/dpl1ktr"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5748"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/d4b5lxk"
         }
       ],
       "credits": [
@@ -79,7 +86,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/6663"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/50139"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Twisted Wonderland"
 }

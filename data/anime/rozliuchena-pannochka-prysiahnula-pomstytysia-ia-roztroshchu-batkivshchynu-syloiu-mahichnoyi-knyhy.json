@@ -1,13 +1,25 @@
 {
   "id": "rozliuchena-pannochka-prysiahnula-pomstytysia-ia-roztroshchu-batkivshchynu-syloiu-mahichnoyi-knyhy",
   "title": "Розлючена панночка присягнула помститися Я розтрощу батьківщину силою магічної книги",
-  "names": [],
+  "names": [
+    "Розлючена панночка"
+  ],
   "tags": [
-    "Розлючена панночка",
-    "Buchigire Reijou wa Houfuku wo Chikaimashita Madousho no Chikara de Sokoku wo Tatakitsubushimasu",
-    "розлючена панночка",
-    "драма",
-    "фентезі"
+    "Аристократія",
+    "Війна",
+    "Драма",
+    "Королівський двір",
+    "Кримінал",
+    "Лиходійка",
+    "Любовний трикутник",
+    "Магія",
+    "Покоївки",
+    "Помста",
+    "Романтика",
+    "Фентезі",
+    "Шьонен",
+    "Щодення",
+    "Історичне"
   ],
   "releases": [
     {
@@ -22,12 +34,12 @@
           "url": "https://t.me/mediareser/8414"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/n4dr9r2"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/9464"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/9fvzvbm"
         }
       ],
       "credits": [
@@ -81,8 +93,14 @@
         "https://t.me/ridnyiholos/10913"
       ],
       "posterSource": "https://t.me/ridnyiholos/11088",
-      "poster": "assets/posters/tg-11088.webp"
+      "poster": "assets/posters/tg-11088.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/62289"
+      }
     }
   ],
-  "description": "Елізабет Лейстон, донька могутнього прем’єр-міністра Галдорії, здається ідеальною шляхетною леді та майбутньою королевою. Але коли її наречений публічно принижує її, розриває заручини й починає поширювати про неї чутки, терпінню Елізабет настає кінець."
+  "description": "Елізабет Лейстон, донька могутнього прем’єр-міністра Галдорії, здається ідеальною шляхетною леді та майбутньою королевою. Але коли її наречений публічно принижує її, розриває заручини й починає поширювати про неї чутки, терпінню Елізабет настає кінець.",
+  "originalTitle": "Buchigire Reijou wa Houfuku wo Chikaimashita Madousho no Chikara de Sokoku wo Tatakitsubushimasu"
 }

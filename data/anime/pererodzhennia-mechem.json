@@ -2,11 +2,26 @@
   "id": "pererodzhennia-mechem",
   "title": "Переродження мечем",
   "names": [
-    "Tensei shitara Ken deshita"
-  ],
-  "tags": [
+    "Tensei shitara Ken deshita",
     "Переродження мечем 2",
     "Tensei shitara Ken deshita 2"
+  ],
+  "tags": [
+    "Бойовик",
+    "Військові",
+    "Демони",
+    "Комедія",
+    "Королівський двір",
+    "Кримінал",
+    "Кулінарія",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Підземелля",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -83,7 +98,12 @@
         "https://t.me/ridnyiholos/12208"
       ],
       "posterSource": "https://t.me/ridnyiholos/12209",
-      "poster": "assets/posters/tg-12209.webp"
+      "poster": "assets/posters/tg-12209.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/53913"
+      }
     }
   ]
 }

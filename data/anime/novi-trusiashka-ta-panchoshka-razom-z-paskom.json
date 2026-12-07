@@ -1,10 +1,22 @@
 {
   "id": "novi-trusiashka-ta-panchoshka-razom-z-paskom",
   "title": "Нові Трусяшка та Панчошка разом з Паском",
-  "names": [],
+  "names": [
+    "Трусяшка та панчошка"
+  ],
   "tags": [
-    "Трусяшка та панчошка",
-    "Panty Stocking with Garterbelt"
+    "Бойовик",
+    "Військові",
+    "Демони",
+    "Еччі",
+    "Комедія",
+    "Магічні дівчата",
+    "Надприродне",
+    "Пародія",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -19,12 +31,12 @@
           "url": "https://t.me/mediareser/6910"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/kxke48p"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6908"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ps67eey"
         }
       ],
       "credits": [
@@ -63,7 +75,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5507"
-      ]
+      ],
+      "premiere": {
+        "year": 2010,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/8795"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Panty Stocking with Garterbelt"
 }

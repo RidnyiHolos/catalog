@@ -2,11 +2,21 @@
   "id": "guilty-gear-strive-dual-rulers",
   "title": "Ґілті Ґір: Страйв — Дуал Рулерс",
   "names": [
-    "Guilty Gear: Strive - Dual Rulers"
+    "Guilty Gear: Strive - Dual Rulers",
+    "Ґілті Ґір"
   ],
   "tags": [
-    "Ґілті Ґір",
-    "Guilty Gear Strive Dual Rulers"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Демони",
+    "Драма",
+    "Магія",
+    "Наукова фантастика",
+    "Подорожі в часі",
+    "Постапокаліпсис",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -21,12 +31,12 @@
           "url": "https://t.me/mediareser/7985"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/1nbenms"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/7963"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/dvxlcsv"
         }
       ],
       "credits": [
@@ -61,7 +71,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/4077"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59070"
+      }
     }
   ],
   "originalTitle": "Guilty Gear: Strive - Dual Rulers"

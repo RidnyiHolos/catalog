@@ -3,8 +3,19 @@
   "title": "Лазар",
   "names": [],
   "tags": [
-    "Лазар",
-    "Lazarus"
+    "Бойовик",
+    "Військові",
+    "Детектив",
+    "Драма",
+    "Дівоче кохання",
+    "Комедія",
+    "Кримінал",
+    "Кіберпанк",
+    "Наукова фантастика",
+    "Пригоди",
+    "Таємниця",
+    "Трилер",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -15,16 +26,8 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/5901"
-        },
-        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/anfbs2n"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/5886"
+          "url": "https://fex.net/uk/s/8vd3nst"
         }
       ],
       "credits": [
@@ -85,7 +88,13 @@
         "https://t.me/ridnyiholos/4405",
         "https://t.me/ridnyiholos/4398",
         "https://t.me/ridnyiholos/3518"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/56038"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Lazarus"
 }

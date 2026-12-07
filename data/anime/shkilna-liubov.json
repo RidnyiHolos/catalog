@@ -2,11 +2,18 @@
   "id": "shkilna-liubov",
   "title": "Шкільна любов",
   "names": [
-    "Tsuredure Children / 徒然チルドレン"
+    "Tsuredure Children / 徒然チルドレン",
+    "Tsuredure Children"
   ],
   "tags": [
-    "Tsuredure Children",
-    "Шкільна любов"
+    "Драма",
+    "Комедія",
+    "Любовний трикутник",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -46,7 +53,12 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/110"
-      ]
+      ],
+      "premiere": {
+        "year": 2017,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/34902"
+      }
     }
   ]
 }

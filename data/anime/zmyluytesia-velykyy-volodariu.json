@@ -2,10 +2,18 @@
   "id": "zmyluytesia-velykyy-volodariu",
   "title": "Змилуйтеся, великий володарю!",
   "names": [
-    "Da Wang Rao Ming"
+    "Da Wang Rao Ming",
+    "Змилуйтеся великий володарю 3"
   ],
   "tags": [
-    "Змилуйтеся великий володарю 3"
+    "Бойовик",
+    "Бойові мистецтва",
+    "Демони",
+    "Комедія",
+    "Магія",
+    "Пригоди",
+    "Суперсили",
+    "Фентезі"
   ],
   "releases": [
     {
@@ -36,7 +44,12 @@
         "https://t.me/ridnyiholos/11850"
       ],
       "posterSource": "https://t.me/ridnyiholos/11850",
-      "poster": "assets/posters/tg-11850.webp"
+      "poster": "assets/posters/tg-11850.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60597"
+      }
     }
   ]
 }

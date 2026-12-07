@@ -2,15 +2,30 @@
   "id": "ziavyvsia-dykyy-ostanniy-bos",
   "title": "З’явився дикий останній бос",
   "names": [
-    "Yasei no Last Boss ga Arawareta!"
-  ],
-  "tags": [
+    "Yasei no Last Boss ga Arawareta!",
     "Зявився дикий останній бос 2",
     "Yasei no Last Boss ga Arawareta 2",
     "хлопчик жинка",
-    "Зявився дикий останній бос",
     "Yasei no Rasu Bosu ga Arawareta",
     "A Wild Last Boss Appeared"
+  ],
+  "tags": [
+    "Бойовик",
+    "Вампіри",
+    "Відеоігри",
+    "Війна",
+    "Демони",
+    "Драма",
+    "Комедія",
+    "Лиходійка",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Сейнен",
+    "Суперсили",
+    "Фентезі",
+    "Шьонен",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -21,16 +36,16 @@
       "names": [],
       "links": [
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/11717"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5980"
         },
         {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/5996"
+        },
+        {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/4sct8bb"
+          "url": "https://fex.net/uk/s/t3cdlpm"
         }
       ],
       "credits": [
@@ -100,7 +115,12 @@
         "https://t.me/ridnyiholos/6597"
       ],
       "posterSource": "https://t.me/ridnyiholos/11157",
-      "poster": "assets/posters/tg-11157.webp"
+      "poster": "assets/posters/tg-11157.webp",
+      "premiere": {
+        "year": 2025,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/59644"
+      }
     },
     {
       "id": "season-2",
@@ -126,7 +146,7 @@
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/5980"
+          "url": "https://t.me/mediareser/11716"
         }
       ],
       "credits": [
@@ -179,7 +199,12 @@
         "https://t.me/ridnyiholos/12285"
       ],
       "posterSource": "https://t.me/ridnyiholos/12285",
-      "poster": "assets/posters/last-boss-s2.webp"
+      "poster": "assets/posters/last-boss-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/63140"
+      }
     }
   ]
 }

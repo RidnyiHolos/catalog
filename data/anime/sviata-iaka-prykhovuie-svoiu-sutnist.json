@@ -5,11 +5,14 @@
     "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu"
   ],
   "tags": [
-    "Свята яка приховує свою сутність",
-    "Tensei shita Daiseijo wa Seijo de Aru Koto wo Hitakakusu",
-    "екшн",
-    "фентезі",
-    "пригоди"
+    "Аристократія",
+    "Бойовик",
+    "Комедія",
+    "Магія",
+    "Переродження",
+    "Пригоди",
+    "Фентезі",
+    "Шьонен"
   ],
   "releases": [
     {
@@ -85,7 +88,13 @@
         "https://t.me/ridnyiholos/12290"
       ],
       "posterSource": "https://t.me/ridnyiholos/12290",
-      "poster": "assets/posters/seijo-hides-her-identity.webp"
+      "poster": "assets/posters/seijo-hides-her-identity.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/61153"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu"
 }

@@ -2,10 +2,19 @@
   "id": "mah-shcho-povernuvsia-osoblyvyy",
   "title": "Маг, що повернувся, — особливий",
   "names": [
-    "Kikansha no Mahou wa Tokubetsu desu"
+    "Kikansha no Mahou wa Tokubetsu desu",
+    "Маг що повернувся особливий 2"
   ],
   "tags": [
-    "Маг що повернувся особливий 2"
+    "Аристократія",
+    "Бойовик",
+    "Гарем",
+    "Магія",
+    "Подорожі в часі",
+    "Пригоди",
+    "Романтика",
+    "Фентезі",
+    "Школа"
   ],
   "releases": [
     {
@@ -85,7 +94,12 @@
         "https://t.me/ridnyiholos/12217"
       ],
       "posterSource": "https://t.me/ridnyiholos/12268",
-      "poster": "assets/posters/returners-magic-s2.webp"
+      "poster": "assets/posters/returners-magic-s2.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/57612"
+      }
     }
   ]
 }

@@ -1,12 +1,16 @@
 {
   "id": "krasunia-z-novoyi-shkoly-vyiavylasia-moieiu-podruhoiu-dytynstva-iaku-ia-kolys-vvazhav-khloptsem",
   "title": "Красуня з нової школи виявилася моєю подругою дитинства, яку я колись вважав хлопцем",
-  "names": [],
+  "names": [
+    "друзі дитинства"
+  ],
   "tags": [
-    "друзі дитинства",
-    "Tenkou saki no Seiso Karen na Bishoujo ga Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken",
-    "комедія",
-    "романтика"
+    "Еччі",
+    "Комедія",
+    "Романтика",
+    "Романтична комедія",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,6 +23,14 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/7lylten"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/238"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/225"
         }
       ],
       "credits": [
@@ -64,8 +76,14 @@
         "https://t.me/ridnyiholos/10964"
       ],
       "posterSource": "https://t.me/ridnyiholos/11015",
-      "poster": "assets/posters/tg-11015.webp"
+      "poster": "assets/posters/tg-11015.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/56735"
+      }
     }
   ],
-  "description": "Я знову зустрів свою подругу дитинства, і вона виросла в прекрасну й невинну дівчину."
+  "description": "Я знову зустрів свою подругу дитинства, і вона виросла в прекрасну й невинну дівчину.",
+  "originalTitle": "Tenkou saki no Seiso Karen na Bishoujo ga Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken"
 }

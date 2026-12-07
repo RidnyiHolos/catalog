@@ -3,8 +3,12 @@
   "title": "Гра брехунів",
   "names": [],
   "tags": [
-    "Гра брехунів",
-    "LIAR GAME"
+    "Драма",
+    "Кримінал",
+    "Психологія",
+    "Сейнен",
+    "Трилер",
+    "Ігри"
   ],
   "releases": [
     {
@@ -88,7 +92,13 @@
         "https://t.me/ridnyiholos/9077"
       ],
       "posterSource": "https://t.me/ridnyiholos/11983",
-      "poster": "assets/posters/tg-11983.webp"
+      "poster": "assets/posters/tg-11983.webp",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62331"
+      }
     }
-  ]
+  ],
+  "originalTitle": "LIAR GAME"
 }

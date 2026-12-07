@@ -1,10 +1,25 @@
 {
   "id": "vitaiemo-v-restorani-vyhnantsia",
   "title": "Вітаємо в ресторані вигнанця!",
-  "names": [],
+  "names": [
+    "Ресторан вигнанця"
+  ],
   "tags": [
-    "Ресторан вигнанця",
-    "Tsuihosha Shokudo e Yokoso"
+    "Аристократія",
+    "Бойовик",
+    "Вигнанець",
+    "Драма",
+    "Комедія",
+    "Королівський двір",
+    "Кримінал",
+    "Кулінарія",
+    "Магія",
+    "Помста",
+    "Пригоди",
+    "Підземелля",
+    "Фентезі",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -16,15 +31,15 @@
       "links": [
         {
           "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/7820"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/l1rzskk"
+          "url": "https://t.me/mediareser/6982"
         },
         {
           "label": "ТГ · субтитри",
-          "url": "https://t.me/RH_MediaLib/7556"
+          "url": "https://t.me/mediareser/6980"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/3ppdpxz"
         }
       ],
       "credits": [
@@ -64,7 +79,13 @@
       "sources": [
         "https://t.me/ridnyiholos/5426",
         "https://t.me/ridnyiholos/5420"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60523"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Tsuihosha Shokudo e Yokoso"
 }

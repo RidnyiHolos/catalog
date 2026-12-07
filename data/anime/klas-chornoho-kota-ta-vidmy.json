@@ -3,8 +3,17 @@
   "title": "Клас чорного кота та відьми",
   "names": [],
   "tags": [
-    "Клас чорного кота та відьми",
-    "Kuroneko to Majo no Kyoushitsu"
+    "Бойовик",
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Пародія",
+    "Підземелля",
+    "Романтика",
+    "Фентезі",
+    "Школа",
+    "Шьонен",
+    "Щодення"
   ],
   "releases": [
     {
@@ -14,10 +23,6 @@
       "brand": "ridnyi-holos",
       "names": [],
       "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/1mvfzzz"
-        },
         {
           "label": "ТГ · озвучення",
           "url": "https://t.me/mediareser/11955"
@@ -103,7 +108,12 @@
           "poster": "assets/posters/tg-11948.webp",
           "posterSource": "https://t.me/ridnyiholos/11948"
         }
-      ]
+      ],
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/62171"
+      }
     }
   ],
   "originalTitle": "Kuroneko to Majo no Kyoushitsu",

@@ -1,10 +1,20 @@
 {
   "id": "detektyvy-v-tsi-dni-prosto",
   "title": "Детективи в ці дні просто",
-  "names": [],
+  "names": [
+    "Детективи в ці дні"
+  ],
   "tags": [
-    "Детективи в ці дні",
-    "Detectives these days are crazy"
+    "Детектив",
+    "Комедія",
+    "Кримінал",
+    "Пародія",
+    "Пригоди",
+    "Романтика",
+    "Сейнен",
+    "Таємниця",
+    "Школа",
+    "Щодення"
   ],
   "releases": [
     {
@@ -19,12 +29,12 @@
           "url": "https://t.me/mediareser/6698"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tm5zxdd"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/6696"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/2val5ym"
         }
       ],
       "credits": [
@@ -63,8 +73,14 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/5400"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/59632"
+      }
     }
   ],
-  "description": "Наґумо Кейічіро був геніальним детективом ще зі школи. Жодна справа не була для нього занадто складною. Але що стається з геніальними детективами, коли вони стають старшими?"
+  "description": "Наґумо Кейічіро був геніальним детективом ще зі школи. Жодна справа не була для нього занадто складною. Але що стається з геніальними детективами, коли вони стають старшими?",
+  "originalTitle": "Detectives these days are crazy"
 }

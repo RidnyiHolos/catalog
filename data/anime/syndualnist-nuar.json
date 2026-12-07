@@ -3,8 +3,16 @@
   "title": "Синдуальність: Нуар",
   "names": [],
   "tags": [
-    "Синдуальність Нуар",
-    "Synduality"
+    "Айдоли",
+    "Бойовик",
+    "Виживання",
+    "Драма",
+    "Еччі",
+    "Комедія",
+    "Кіберпанк",
+    "Меха",
+    "Наукова фантастика",
+    "Постапокаліпсис"
   ],
   "releases": [
     {
@@ -15,12 +23,16 @@
       "names": [],
       "links": [
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/tbtptrf"
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/noirsyn/16"
         },
         {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/371/695"
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/noirsyn/15"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/7zypaee"
         }
       ],
       "credits": [
@@ -44,7 +56,12 @@
       "sources": [
         "https://t.me/ridnyiholos/1070",
         "https://t.me/ridnyiholos/1060"
-      ]
+      ],
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/53026"
+      }
     },
     {
       "id": "season-1-part-2",
@@ -58,11 +75,7 @@
       "links": [
         {
           "label": "FEX",
-          "url": "https://fex.net/uk/s/vtppk3y"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/RH_MediaLib/837/1342"
+          "url": "https://fex.net/uk/s/kzo24mz"
         }
       ],
       "credits": [
@@ -85,7 +98,13 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/1388"
-      ]
+      ],
+      "premiere": {
+        "year": 2024,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/56731"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Synduality"
 }

@@ -3,8 +3,16 @@
   "title": "Яндере темна ельфійка переслідує мене з іншого світу!",
   "names": [],
   "tags": [
-    "Яндере темна ельфійка переслідує мене з іншого світу",
-    "Chotto Dake Ai ga Omoi Dark Elf ga Isekai Kara Oikakete Kita"
+    "Еччі",
+    "Комедія",
+    "Магія",
+    "Надприродне",
+    "Романтика",
+    "Романтична комедія",
+    "Фентезі",
+    "Школа",
+    "Щодення",
+    "Ісекай"
   ],
   "releases": [
     {
@@ -19,12 +27,12 @@
           "url": "https://t.me/mediareser/6023"
         },
         {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/bfynab3"
-        },
-        {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/5994"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/lrpca1c"
         }
       ],
       "credits": [
@@ -60,7 +68,13 @@
       "sources": [
         "https://t.me/ridnyiholos/4363",
         "https://t.me/ridnyiholos/4362"
-      ]
+      ],
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59745"
+      }
     }
-  ]
+  ],
+  "originalTitle": "Chotto Dake Ai ga Omoi Dark Elf ga Isekai Kara Oikakete Kita"
 }
