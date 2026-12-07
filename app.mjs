@@ -328,8 +328,9 @@ function renderTeamResults() {
     (!query || [person.name, ...person.aliases].some(name => normalize(name).includes(query))))
     .map(person => {
       const works = workByPerson.get(person.id) ?? [];
-      return { person, count: works.length, roles: orderedRoles(works.flatMap(work => work.roles)) };
-    }).filter(({ roles }) => !browse.teamRole || roles.includes(browse.teamRole));
+      const count = browse.teamRole ? works.filter(work => work.roles.includes(browse.teamRole)).length : works.length;
+      return { person, count, roles: orderedRoles(works.flatMap(work => work.roles)) };
+    }).filter(({ count }) => !browse.teamRole || count > 0);
   const countDifference = (a, b) => a.count - b.count;
   const sort = {
     'works-desc': (a, b) => countDifference(b, a), 'works-asc': countDifference,
