@@ -77,7 +77,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/60326"
-      }
+      },
+      "poster": "assets/posters/official-mal-60326.jpg",
+      "posterSource": "https://myanimelist.net/anime/60326"
     }
   ],
   "originalTitle": "Watashi ga Koibito ni Nareru Wake Nai jan Muri Muri"

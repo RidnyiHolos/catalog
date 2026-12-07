@@ -92,7 +92,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/62000"
-      }
+      },
+      "poster": "assets/posters/official-mal-62000.jpg",
+      "posterSource": "https://myanimelist.net/anime/62000"
     }
   ],
   "originalTitle": "Akuyaku Reijou wa Ringoku no Outaishi ni Dekiai sareru"

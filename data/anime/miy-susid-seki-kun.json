@@ -46,7 +46,9 @@
         "year": 2014,
         "season": "winter",
         "source": "https://myanimelist.net/anime/18139"
-      }
+      },
+      "poster": "assets/posters/official-seki-kun.jpg",
+      "posterSource": "https://myanimelist.net/anime/18139"
     },
     {
       "id": "other",

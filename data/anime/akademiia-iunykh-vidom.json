@@ -76,7 +76,9 @@
         "year": 2017,
         "season": "winter",
         "source": "https://myanimelist.net/anime/33489"
-      }
+      },
+      "poster": "assets/posters/official-mal-33489.jpg",
+      "posterSource": "https://myanimelist.net/anime/33489"
     }
   ],
   "originalTitle": "Little Witch Academia"

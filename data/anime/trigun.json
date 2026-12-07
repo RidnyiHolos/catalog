@@ -41,7 +41,9 @@
         "year": 1998,
         "season": "spring",
         "source": "https://myanimelist.net/anime/6"
-      }
+      },
+      "poster": "assets/posters/official-mal-6.jpg",
+      "posterSource": "https://myanimelist.net/anime/6"
     }
   ],
   "originalTitle": "Trigun"

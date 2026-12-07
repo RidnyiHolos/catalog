@@ -51,7 +51,9 @@
         "year": 2025,
         "season": "winter",
         "source": "https://myanimelist.net/anime/57648"
-      }
+      },
+      "poster": "assets/posters/official-mal-57648.jpg",
+      "posterSource": "https://myanimelist.net/anime/57648"
     }
   ],
   "description": "Кадзухіро Кітасе — звичайний офісний працівник, чиїм єдиним захопленням є сон. Але насправді, його сни — це портал у фантастичний світ, де він стає Кадзухіхо, відважним шукачем пригод.",

@@ -76,7 +76,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59070"
-      }
+      },
+      "poster": "assets/posters/official-mal-59070.jpg",
+      "posterSource": "https://myanimelist.net/anime/59070"
     }
   ],
   "originalTitle": "Guilty Gear: Strive - Dual Rulers"

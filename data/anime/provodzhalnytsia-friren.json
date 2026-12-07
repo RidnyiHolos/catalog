@@ -193,7 +193,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/59978"
-      }
+      },
+      "poster": "assets/posters/official-mal-59978.jpg",
+      "posterSource": "https://myanimelist.net/anime/59978"
     }
   ],
   "originalTitle": "Sousou no Frieren"

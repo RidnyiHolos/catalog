@@ -57,7 +57,9 @@
         "year": 1991,
         "season": "summer",
         "source": "https://myanimelist.net/anime/300"
-      }
+      },
+      "poster": "assets/posters/official-mal-300.jpg",
+      "posterSource": "https://myanimelist.net/anime/300"
     }
   ]
 }

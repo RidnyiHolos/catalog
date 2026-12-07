@@ -99,7 +99,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61549"
-      }
+      },
+      "poster": "assets/posters/official-mal-61549.jpg",
+      "posterSource": "https://myanimelist.net/anime/61549"
     }
   ],
   "originalTitle": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei Seisankei Majutsu de Na mo Naki Mura wo Saikyou no Jousai Toshi ni"

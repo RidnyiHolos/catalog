@@ -67,7 +67,9 @@
         "year": 2024,
         "season": "spring",
         "source": "https://myanimelist.net/anime/55717"
-      }
+      },
+      "poster": "assets/posters/official-mal-55717.jpg",
+      "posterSource": "https://myanimelist.net/anime/55717"
     }
   ],
   "redirects": [

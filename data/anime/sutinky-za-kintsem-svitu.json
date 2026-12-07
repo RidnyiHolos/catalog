@@ -77,7 +77,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/61917"
-      }
+      },
+      "poster": "assets/posters/official-mal-61917.jpg",
+      "posterSource": "https://myanimelist.net/anime/61917"
     }
   ],
   "originalTitle": "Towa no Yuugure"

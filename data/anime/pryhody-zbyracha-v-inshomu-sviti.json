@@ -82,7 +82,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/61174"
-      }
+      },
+      "poster": "assets/posters/official-mal-61174.jpg",
+      "posterSource": "https://myanimelist.net/anime/61174"
     }
   ],
   "originalTitle": "Sozai Saishuka no Isekai Ryokouki"

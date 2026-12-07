@@ -61,7 +61,9 @@
         "year": 2017,
         "season": "fall",
         "source": "https://myanimelist.net/anime/35180"
-      }
+      },
+      "poster": "assets/posters/official-mal-35180.jpg",
+      "posterSource": "https://myanimelist.net/anime/35180"
     }
   ],
   "originalTitle": "3-gatsu no Lion"

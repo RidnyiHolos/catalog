@@ -68,7 +68,9 @@
         "year": 1999,
         "season": "winter",
         "source": "https://myanimelist.net/anime/142"
-      }
+      },
+      "poster": "assets/posters/official-mal-142.jpg",
+      "posterSource": "https://myanimelist.net/anime/142"
     }
   ],
   "originalTitle": "Kamikaze Kaitou Jeanne"

@@ -74,7 +74,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/57888"
-      }
+      },
+      "poster": "assets/posters/official-mal-57888.jpg",
+      "posterSource": "https://myanimelist.net/anime/57888"
     }
   ],
   "originalTitle": "Dad is a Hero Mom is a Spirit Im a Reincarnator"

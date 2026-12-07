@@ -96,7 +96,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/54703"
-      }
+      },
+      "poster": "assets/posters/official-mal-54703.jpg",
+      "posterSource": "https://myanimelist.net/anime/54703"
     }
   ],
   "originalTitle": "To You Eternity Season 3"

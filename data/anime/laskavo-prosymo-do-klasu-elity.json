@@ -106,7 +106,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59708"
-      }
+      },
+      "poster": "assets/posters/official-mal-59708.jpg",
+      "posterSource": "https://myanimelist.net/anime/59708"
     }
   ],
   "description": "Коли Аянокоджі та його однокласники розпочинають другий рік у Старшій школі виховання лідерів, на них чекає нова хвиля складних іспитів і незвичайні першокурсники.",

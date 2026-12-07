@@ -73,7 +73,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61663"
-      }
+      },
+      "poster": "assets/posters/official-mal-61663.jpg",
+      "posterSource": "https://myanimelist.net/anime/61663"
     }
   ],
   "originalTitle": "Uruwashi no Yoi no Tsuki"

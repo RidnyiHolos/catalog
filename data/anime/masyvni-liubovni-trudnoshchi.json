@@ -84,7 +84,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/57189"
-      }
+      },
+      "poster": "assets/posters/official-mal-57189.jpg",
+      "posterSource": "https://myanimelist.net/anime/57189"
     }
   ],
   "originalTitle": "Plus sized Misadventures in Love"

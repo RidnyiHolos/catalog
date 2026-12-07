@@ -69,7 +69,9 @@
         "year": 2012,
         "season": "spring",
         "source": "https://myanimelist.net/anime/12291"
-      }
+      },
+      "poster": "assets/posters/official-mal-12291.jpg",
+      "posterSource": "https://myanimelist.net/anime/12291"
     }
   ],
   "originalTitle": "Acchi Kocchi"

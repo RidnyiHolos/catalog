@@ -76,7 +76,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/60157"
-      }
+      },
+      "poster": "assets/posters/official-mal-60157.jpg",
+      "posterSource": "https://myanimelist.net/anime/60157"
     }
   ],
   "originalTitle": "Kanpeki Sugite Kawaige ga Nai to Konyaku Haki Sareta Seijo wa Ringoku ni Urareru"

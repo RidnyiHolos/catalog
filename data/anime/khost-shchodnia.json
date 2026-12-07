@@ -69,7 +69,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/60535"
-      }
+      },
+      "poster": "assets/posters/official-mal-60535.jpg",
+      "posterSource": "https://myanimelist.net/anime/60535"
     }
   ],
   "originalTitle": "Everyday Host"

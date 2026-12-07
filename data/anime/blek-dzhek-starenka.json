@@ -42,7 +42,9 @@
         "year": 2000,
         "season": "fall",
         "source": "https://myanimelist.net/anime/10055"
-      }
+      },
+      "poster": "assets/posters/official-mal-10055.jpg",
+      "posterSource": "https://myanimelist.net/anime/10055"
     }
   ],
   "originalTitle": "Black Jack Obaa chan"

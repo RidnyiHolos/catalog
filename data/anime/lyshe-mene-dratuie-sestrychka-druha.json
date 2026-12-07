@@ -43,7 +43,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/47158"
-      }
+      },
+      "poster": "assets/posters/official-mal-47158.jpg",
+      "posterSource": "https://myanimelist.net/anime/47158"
     }
   ],
   "originalTitle": "My Friends Little Sister Has It In for Me"

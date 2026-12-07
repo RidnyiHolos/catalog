@@ -184,7 +184,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/62146"
-      }
+      },
+      "poster": "assets/posters/official-mal-62146.jpg",
+      "posterSource": "https://myanimelist.net/anime/62146"
     }
   ],
   "originalTitle": "Isekai Nonbiri Nouka"

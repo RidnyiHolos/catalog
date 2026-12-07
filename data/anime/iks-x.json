@@ -54,7 +54,9 @@
         "year": 2001,
         "season": "fall",
         "source": "https://myanimelist.net/anime/156"
-      }
+      },
+      "poster": "assets/posters/official-mal-156.jpg",
+      "posterSource": "https://myanimelist.net/anime/156"
     }
   ]
 }

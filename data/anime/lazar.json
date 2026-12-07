@@ -93,7 +93,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/56038"
-      }
+      },
+      "poster": "assets/posters/official-mal-56038.jpg",
+      "posterSource": "https://myanimelist.net/anime/56038"
     }
   ],
   "originalTitle": "Lazarus"

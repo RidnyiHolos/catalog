@@ -106,7 +106,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/51818"
-      }
+      },
+      "poster": "assets/posters/official-mal-51818.jpg",
+      "posterSource": "https://myanimelist.net/anime/51818"
     }
   ],
   "originalTitle": "Enen no Shoubouta"

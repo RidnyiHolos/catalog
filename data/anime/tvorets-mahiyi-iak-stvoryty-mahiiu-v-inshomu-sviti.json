@@ -59,7 +59,9 @@
         "year": 2025,
         "season": "winter",
         "source": "https://myanimelist.net/anime/59265"
-      }
+      },
+      "poster": "assets/posters/official-mal-59265.jpg",
+      "posterSource": "https://myanimelist.net/anime/59265"
     }
   ],
   "description": "Марі та Шіон — брат і сестра, які живуть у світі без магії. Марі — енергійна дівчинка, яка любить тренуватися і захищати свого молодшого брата. Шіон — допитливий хлопчик, який захоплений ідеєю магії.",

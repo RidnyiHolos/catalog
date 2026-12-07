@@ -125,7 +125,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61325"
-      }
+      },
+      "poster": "assets/posters/official-mal-61325.jpg",
+      "posterSource": "https://myanimelist.net/anime/61325"
     }
   ],
   "originalTitle": "Douse Koishite Shimaunda"

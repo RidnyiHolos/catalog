@@ -56,7 +56,9 @@
         "year": 2016,
         "season": "fall",
         "source": "https://myanimelist.net/anime/32948"
-      }
+      },
+      "poster": "assets/posters/official-mal-32948.jpg",
+      "posterSource": "https://myanimelist.net/anime/32948"
     }
   ],
   "originalTitle": "Fune wo Amu"

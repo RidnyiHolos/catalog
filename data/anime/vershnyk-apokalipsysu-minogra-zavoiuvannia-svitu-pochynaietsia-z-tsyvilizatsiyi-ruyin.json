@@ -88,7 +88,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/59130"
-      }
+      },
+      "poster": "assets/posters/official-mal-59130.jpg",
+      "posterSource": "https://myanimelist.net/anime/59130"
     }
   ],
   "originalTitle": "Mynoghra"

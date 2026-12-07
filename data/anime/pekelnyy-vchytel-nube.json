@@ -87,7 +87,9 @@
         "year": 1996,
         "season": "spring",
         "source": "https://myanimelist.net/anime/2012"
-      }
+      },
+      "poster": "assets/posters/official-mal-2012.jpg",
+      "posterSource": "https://myanimelist.net/anime/2012"
     }
   ],
   "originalTitle": "Jigoku Sensei Nube"

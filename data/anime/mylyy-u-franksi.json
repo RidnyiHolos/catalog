@@ -57,7 +57,9 @@
         "year": 2018,
         "season": "winter",
         "source": "https://myanimelist.net/anime/35849"
-      }
+      },
+      "poster": "assets/posters/official-mal-35849.jpg",
+      "posterSource": "https://myanimelist.net/anime/35849"
     }
   ],
   "originalTitle": "Darling in the FranXX"

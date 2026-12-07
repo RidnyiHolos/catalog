@@ -51,7 +51,9 @@
         "year": 2012,
         "season": "summer",
         "source": "https://myanimelist.net/anime/15005"
-      }
+      },
+      "poster": "assets/posters/official-mal-15005.jpg",
+      "posterSource": "https://myanimelist.net/anime/15005"
     }
   ],
   "originalTitle": "Kyou no Asuka Show"

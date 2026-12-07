@@ -183,7 +183,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/61831"
-      }
+      },
+      "poster": "assets/posters/official-mal-61831.jpg",
+      "posterSource": "https://myanimelist.net/anime/61831"
     }
   ],
   "originalTitle": "The Beginning After The End"

@@ -59,7 +59,9 @@
         "year": 1996,
         "season": "winter",
         "source": "https://myanimelist.net/anime/45"
-      }
+      },
+      "poster": "assets/posters/official-mal-45.jpg",
+      "posterSource": "https://myanimelist.net/anime/45"
     }
   ],
   "originalTitle": "Kenshin"

@@ -72,7 +72,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/60316"
-      }
+      },
+      "poster": "assets/posters/official-mal-60316.jpg",
+      "posterSource": "https://myanimelist.net/anime/60316"
     }
   ],
   "originalTitle": "Busamen Gachi Fighter"

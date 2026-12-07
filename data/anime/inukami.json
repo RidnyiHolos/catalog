@@ -61,7 +61,9 @@
         "year": 2006,
         "season": "spring",
         "source": "https://myanimelist.net/anime/940"
-      }
+      },
+      "poster": "assets/posters/official-mal-940.jpg",
+      "posterSource": "https://myanimelist.net/anime/940"
     }
   ],
   "originalTitle": "Inukami!"

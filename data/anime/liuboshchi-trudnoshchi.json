@@ -83,7 +83,9 @@
         "year": 2008,
         "season": "spring",
         "source": "https://myanimelist.net/anime/3455"
-      }
+      },
+      "poster": "assets/posters/official-mal-3455.jpg",
+      "posterSource": "https://myanimelist.net/anime/3455"
     }
   ],
   "originalTitle": "Toraburu"

@@ -61,7 +61,9 @@
         "year": 2008,
         "season": "winter",
         "source": "https://myanimelist.net/anime/3299"
-      }
+      },
+      "poster": "assets/posters/official-mal-3299.jpg",
+      "posterSource": "https://myanimelist.net/anime/3299"
     }
   ]
 }

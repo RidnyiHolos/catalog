@@ -88,7 +88,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/55825"
-      }
+      },
+      "poster": "assets/posters/official-mal-55825.jpg",
+      "posterSource": "https://myanimelist.net/anime/55825"
     }
   ],
   "originalTitle": "Jigokuraku"

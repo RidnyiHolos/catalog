@@ -90,7 +90,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61587"
-      }
+      },
+      "poster": "assets/posters/official-mal-61587.jpg",
+      "posterSource": "https://myanimelist.net/anime/61587"
     }
   ],
   "originalTitle": "Omae Gotoki ga Maou ni Kateru to Omouna"

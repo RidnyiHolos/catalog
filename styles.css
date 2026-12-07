@@ -647,21 +647,6 @@ select:focus-visible {
   transform: scale(1.045);
 }
 
-.legacy-mark {
-  position: absolute;
-  z-index: 3;
-  right: .65rem;
-  bottom: .65rem;
-  width: 42px;
-  height: 42px;
-  padding: .28rem;
-  border: 2px solid rgba(255, 255, 255, .9);
-  border-radius: 50%;
-  background: rgba(33, 22, 75, .72);
-  object-fit: contain;
-  box-shadow: 0 4px 12px rgba(14, 5, 33, .25);
-}
-
 .poster-placeholder {
   position: absolute;
   inset: 0;

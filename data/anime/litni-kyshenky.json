@@ -70,7 +70,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/50694"
-      }
+      },
+      "poster": "assets/posters/official-mal-50694.jpg",
+      "posterSource": "https://myanimelist.net/anime/50694"
     }
   ],
   "originalTitle": "Summer Pockets"

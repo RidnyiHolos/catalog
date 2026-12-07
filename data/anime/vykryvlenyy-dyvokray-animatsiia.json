@@ -91,7 +91,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/50139"
-      }
+      },
+      "poster": "assets/posters/official-mal-50139.jpg",
+      "posterSource": "https://myanimelist.net/anime/50139"
     }
   ],
   "originalTitle": "Twisted Wonderland"

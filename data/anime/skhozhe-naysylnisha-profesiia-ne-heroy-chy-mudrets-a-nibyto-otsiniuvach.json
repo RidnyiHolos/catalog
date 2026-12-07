@@ -96,7 +96,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/62825"
-      }
+      },
+      "poster": "assets/posters/official-mal-62825.jpg",
+      "posterSource": "https://myanimelist.net/anime/62825"
     }
   ],
   "description": "Хібікі, звичайний старшокласник, раптово переноситься до іншого світу й опиняється сам посеред безкраїх фантазійних рівнин, населених монстрами. Його єдина навичка — не бойова, а лише «Оцінювання»!",

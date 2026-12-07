@@ -73,7 +73,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://anidb.net/anime/19716"
-      }
+      },
+      "poster": "assets/posters/official-release-that-witch.jpg",
+      "posterSource": "https://www.bilibili.com/bangumi/media/md393778114"
     }
   ],
   "originalTitle": "Release that Witch"

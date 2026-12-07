@@ -95,7 +95,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/58505"
-      }
+      },
+      "poster": "assets/posters/official-mal-58505.jpg",
+      "posterSource": "https://myanimelist.net/anime/58505"
     }
   ],
   "originalTitle": "Mato Seihei no Slave"

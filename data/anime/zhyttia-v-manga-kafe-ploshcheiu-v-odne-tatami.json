@@ -86,7 +86,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/62018"
-      }
+      },
+      "poster": "assets/posters/official-mal-62018.jpg",
+      "posterSource": "https://myanimelist.net/anime/62018"
     }
   ],
   "description": "Мейко, дівчина з провінції, вступає до престижної школи для дівчат за умови участі у волонтерській програмі. Та замість звичайної шкільної діяльності вона опиняється жити й працювати в манґа-кафе.",

@@ -63,7 +63,9 @@
         "year": 2024,
         "season": "winter",
         "source": "https://myanimelist.net/anime/54449"
-      }
+      },
+      "poster": "assets/posters/official-mal-54449.jpg",
+      "posterSource": "https://myanimelist.net/anime/54449"
     }
   ],
   "originalTitle": "Ishura"

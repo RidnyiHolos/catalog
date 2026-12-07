@@ -85,7 +85,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/60071"
-      }
+      },
+      "poster": "assets/posters/official-mal-60071.jpg",
+      "posterSource": "https://myanimelist.net/anime/60071"
     }
   ],
   "originalTitle": "Odayaka Kizoku no Kyuuka no Susume"

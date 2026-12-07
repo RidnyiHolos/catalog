@@ -100,7 +100,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61942"
-      }
+      },
+      "poster": "assets/posters/official-mal-61942.jpg",
+      "posterSource": "https://myanimelist.net/anime/61942"
     }
   ],
   "originalTitle": "Vijirante Boku no Hîrô Akademia Irîgarusu"

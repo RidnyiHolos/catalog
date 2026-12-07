@@ -103,7 +103,9 @@
         "year": 2023,
         "season": "spring",
         "source": "https://myanimelist.net/anime/48981"
-      }
+      },
+      "poster": "assets/posters/official-mal-48981.jpg",
+      "posterSource": "https://myanimelist.net/anime/48981"
     }
   ],
   "redirects": [

@@ -97,7 +97,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/59027"
-      }
+      },
+      "poster": "assets/posters/official-mal-59027.jpg",
+      "posterSource": "https://myanimelist.net/anime/59027"
     }
   ],
   "originalTitle": "Spy x Family"

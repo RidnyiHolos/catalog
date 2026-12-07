@@ -80,7 +80,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/62066"
-      }
+      },
+      "poster": "assets/posters/official-mal-62066.jpg",
+      "posterSource": "https://myanimelist.net/anime/62066"
     }
   ],
   "originalTitle": "Monster Strike: Deadverse Reloaded"

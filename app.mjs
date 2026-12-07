@@ -78,12 +78,10 @@ function groupBy(items, keyFor) {
   return groups;
 }
 
-function poster({ poster: ref, brand, posterHasWordmark }, title, loading = 'lazy') {
+function poster({ poster: ref, posterHasWordmark }, title, loading = 'lazy') {
   const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
   const image = ref ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async">` : '';
-  const mark = ref && brand === 'robota-holosom' && !posterHasWordmark && data.teamMark ?
-    `<img class="legacy-mark" src="./${escape(data.teamMark)}" alt="Рідний Голос" loading="${loading}">` : '';
-  return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}${mark}</div>`;
+  return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}</div>`;
 }
 
 function cover(anime) {

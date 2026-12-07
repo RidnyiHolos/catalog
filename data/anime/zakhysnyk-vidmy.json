@@ -84,7 +84,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59597"
-      }
+      },
+      "poster": "assets/posters/official-mal-59597.jpg",
+      "posterSource": "https://myanimelist.net/anime/59597"
     }
   ],
   "originalTitle": "Witch Watch"

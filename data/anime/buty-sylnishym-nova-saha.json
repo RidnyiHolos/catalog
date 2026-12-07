@@ -75,7 +75,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/53397"
-      }
+      },
+      "poster": "assets/posters/official-mal-53397.jpg",
+      "posterSource": "https://myanimelist.net/anime/53397"
     }
   ],
   "originalTitle": "Tsuyokute new saga"

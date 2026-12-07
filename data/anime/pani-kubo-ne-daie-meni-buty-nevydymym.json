@@ -59,7 +59,9 @@
         "year": 2023,
         "season": "winter",
         "source": "https://myanimelist.net/anime/51815"
-      }
+      },
+      "poster": "assets/posters/official-mal-51815.jpg",
+      "posterSource": "https://myanimelist.net/anime/51815"
     }
   ],
   "originalTitle": "Kubo-san wa Mob wo Yurusanai"

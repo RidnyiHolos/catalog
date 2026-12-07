@@ -69,7 +69,9 @@
         "year": 2024,
         "season": "winter",
         "source": "https://myanimelist.net/anime/54722"
-      }
+      },
+      "poster": "assets/posters/official-mal-54722.jpg",
+      "posterSource": "https://myanimelist.net/anime/54722"
     }
   ],
   "originalTitle": "Mahou Shoujo ni Akogarete"

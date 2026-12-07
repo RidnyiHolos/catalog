@@ -59,7 +59,9 @@
         "year": 1996,
         "season": "spring",
         "source": "https://myanimelist.net/anime/535"
-      }
+      },
+      "poster": "assets/posters/official-mal-535.jpg",
+      "posterSource": "https://myanimelist.net/anime/535"
     }
   ],
   "originalTitle": "Slayers Next"

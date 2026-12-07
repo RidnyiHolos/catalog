@@ -80,7 +80,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/58146"
-      }
+      },
+      "poster": "assets/posters/official-mal-58146.jpg",
+      "posterSource": "https://myanimelist.net/anime/58146"
     },
     {
       "id": "ova",
@@ -142,7 +144,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/63266"
-      }
+      },
+      "poster": "assets/posters/official-villainess-ova.jpg",
+      "posterSource": "https://myanimelist.net/anime/63266"
     }
   ],
   "originalTitle": "Tensei Akujo no Kuro Rekishi"

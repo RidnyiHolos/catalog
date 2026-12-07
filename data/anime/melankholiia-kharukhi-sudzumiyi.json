@@ -65,7 +65,9 @@
         "year": 2006,
         "season": "spring",
         "source": "https://myanimelist.net/anime/849"
-      }
+      },
+      "poster": "assets/posters/official-mal-849.jpg",
+      "posterSource": "https://myanimelist.net/anime/849"
     }
   ],
   "originalTitle": "The melancholy of Haruhi Suzumiya"

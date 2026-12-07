@@ -45,7 +45,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/61517"
-      }
+      },
+      "poster": "assets/posters/official-mal-61517.jpg",
+      "posterSource": "https://myanimelist.net/anime/61517"
     }
   ],
   "originalTitle": "Kingdom 6th"

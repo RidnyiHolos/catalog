@@ -44,7 +44,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/38903"
-      }
+      },
+      "poster": "assets/posters/official-mal-38903.jpg",
+      "posterSource": "https://myanimelist.net/anime/38903"
     }
   ],
   "originalTitle": "Moonrise"

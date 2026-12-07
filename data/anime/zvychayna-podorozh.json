@@ -69,7 +69,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/55514"
-      }
+      },
+      "poster": "assets/posters/official-mal-55514.jpg",
+      "posterSource": "https://myanimelist.net/anime/55514"
     }
   ],
   "originalTitle": "Zatsu Tabi"

@@ -53,7 +53,9 @@
         "year": 1982,
         "season": "fall",
         "source": "https://myanimelist.net/anime/1088"
-      }
+      },
+      "poster": "assets/posters/official-mal-1088.jpg",
+      "posterSource": "https://myanimelist.net/anime/1088"
     }
   ],
   "originalTitle": "Macross"

@@ -84,7 +84,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61983"
-      }
+      },
+      "poster": "assets/posters/official-mal-61983.jpg",
+      "posterSource": "https://myanimelist.net/anime/61983"
     }
   ],
   "originalTitle": "Yuusha Party ni Kawaii Ko ga Ita node Kokuhaku shitemita"

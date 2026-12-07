@@ -111,7 +111,9 @@
         "year": 2024,
         "season": "winter",
         "source": "https://myanimelist.net/anime/55813"
-      }
+      },
+      "poster": "assets/posters/official-mal-55813.jpg",
+      "posterSource": "https://myanimelist.net/anime/55813"
     }
   ],
   "originalTitle": "Mashle: Magic and Muscles",

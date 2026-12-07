@@ -137,7 +137,9 @@
         "year": 2025,
         "season": "winter",
         "source": "https://myanimelist.net/anime/61271"
-      }
+      },
+      "poster": "assets/posters/official-mal-61271.jpg",
+      "posterSource": "https://myanimelist.net/anime/61271"
     }
   ],
   "originalTitle": "NEET Kunoichi to Nazeka Dousei Hajimemashita"

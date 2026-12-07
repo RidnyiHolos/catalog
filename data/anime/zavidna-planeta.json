@@ -55,7 +55,9 @@
         "year": 2017,
         "season": "spring",
         "source": "https://myanimelist.net/anime/32407"
-      }
+      },
+      "poster": "assets/posters/official-mal-32407.jpg",
+      "posterSource": "https://myanimelist.net/anime/32407"
     }
   ],
   "originalTitle": "Clockwork Planet"

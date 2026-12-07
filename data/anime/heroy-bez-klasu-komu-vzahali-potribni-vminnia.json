@@ -89,7 +89,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/56854"
-      }
+      },
+      "poster": "assets/posters/official-mal-56854.jpg",
+      "posterSource": "https://myanimelist.net/anime/56854"
     }
   ],
   "originalTitle": "Mushoku no Eiyuu Betsu ni Skill nanka Ira Nakattan Daga"

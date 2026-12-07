@@ -46,7 +46,9 @@
         "year": 2020,
         "season": "spring",
         "source": "https://myanimelist.net/anime/40934"
-      }
+      },
+      "poster": "assets/posters/official-mal-40934.jpg",
+      "posterSource": "https://myanimelist.net/anime/40934"
     }
   ],
   "originalTitle": "Bungou to Alchemist Shinpan no Haguruma"

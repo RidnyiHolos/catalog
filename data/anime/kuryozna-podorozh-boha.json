@@ -76,7 +76,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/62544"
-      }
+      },
+      "poster": "assets/posters/official-mal-62544.jpg",
+      "posterSource": "https://myanimelist.net/anime/62544"
     }
   ],
   "originalTitle": "Shen Zai Jiong Tu"

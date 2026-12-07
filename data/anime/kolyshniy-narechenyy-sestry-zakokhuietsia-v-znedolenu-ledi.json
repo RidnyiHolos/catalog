@@ -75,7 +75,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/59421"
-      }
+      },
+      "poster": "assets/posters/official-mal-59421.jpg",
+      "posterSource": "https://myanimelist.net/anime/59421"
     }
   ],
   "originalTitle": "Betrothed to My Sister s Ex"

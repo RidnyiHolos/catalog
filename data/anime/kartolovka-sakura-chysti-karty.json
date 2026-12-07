@@ -81,7 +81,9 @@
         "year": 2018,
         "season": "winter",
         "source": "https://myanimelist.net/anime/33354"
-      }
+      },
+      "poster": "assets/posters/official-mal-33354.jpg",
+      "posterSource": "https://myanimelist.net/anime/33354"
     }
   ],
   "redirects": [

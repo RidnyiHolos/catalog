@@ -192,7 +192,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/60602"
-      }
+      },
+      "poster": "assets/posters/official-mal-60602.jpg",
+      "posterSource": "https://myanimelist.net/anime/60602"
     }
   ],
   "redirects": [

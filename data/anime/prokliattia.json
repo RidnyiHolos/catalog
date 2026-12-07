@@ -51,7 +51,9 @@
         "year": 1990,
         "season": "spring",
         "source": "https://myanimelist.net/anime/9646"
-      }
+      },
+      "poster": "assets/posters/official-mal-9646.jpg",
+      "posterSource": "https://myanimelist.net/anime/9646"
     }
   ],
   "originalTitle": "Goddamn"

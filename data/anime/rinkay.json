@@ -43,7 +43,9 @@
         "year": 2024,
         "season": "spring",
         "source": "https://myanimelist.net/anime/54859"
-      }
+      },
+      "poster": "assets/posters/official-mal-54859.jpg",
+      "posterSource": "https://myanimelist.net/anime/54859"
     }
   ],
   "originalTitle": "Rinkai"

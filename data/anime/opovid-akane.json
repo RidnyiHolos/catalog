@@ -39,7 +39,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/62164"
-      }
+      },
+      "poster": "assets/posters/official-mal-62164.jpg",
+      "posterSource": "https://myanimelist.net/anime/62164"
     }
   ],
   "originalTitle": "Akane banashi"

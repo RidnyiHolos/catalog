@@ -71,7 +71,9 @@
         "year": 1997,
         "season": "fall",
         "source": "https://myanimelist.net/anime/1165"
-      }
+      },
+      "poster": "assets/posters/official-mal-1165.jpg",
+      "posterSource": "https://myanimelist.net/anime/1165"
     }
   ]
 }

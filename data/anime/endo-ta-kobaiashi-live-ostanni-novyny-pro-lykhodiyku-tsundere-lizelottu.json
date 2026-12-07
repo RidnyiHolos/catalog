@@ -91,7 +91,9 @@
         "year": 2023,
         "season": "winter",
         "source": "https://myanimelist.net/anime/50652"
-      }
+      },
+      "poster": "assets/posters/official-mal-50652.jpg",
+      "posterSource": "https://myanimelist.net/anime/50652"
     }
   ],
   "originalTitle": "Tsunlise"

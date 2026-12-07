@@ -73,7 +73,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59745"
-      }
+      },
+      "poster": "assets/posters/official-mal-59745.jpg",
+      "posterSource": "https://myanimelist.net/anime/59745"
     }
   ],
   "originalTitle": "Chotto Dake Ai ga Omoi Dark Elf ga Isekai Kara Oikakete Kita"

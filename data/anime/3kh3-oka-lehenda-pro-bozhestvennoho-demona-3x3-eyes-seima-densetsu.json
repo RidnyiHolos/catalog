@@ -56,7 +56,9 @@
         "year": 1995,
         "season": "summer",
         "source": "https://myanimelist.net/anime/1225"
-      }
+      },
+      "poster": "assets/posters/official-mal-1225.jpg",
+      "posterSource": "https://myanimelist.net/anime/1225"
     }
   ]
 }

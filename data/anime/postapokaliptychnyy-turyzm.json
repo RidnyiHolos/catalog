@@ -74,7 +74,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/61072"
-      }
+      },
+      "poster": "assets/posters/official-mal-61072.jpg",
+      "posterSource": "https://myanimelist.net/anime/61072"
     }
   ],
   "originalTitle": "Shuumatsu Touring"

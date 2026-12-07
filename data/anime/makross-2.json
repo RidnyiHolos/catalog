@@ -52,7 +52,9 @@
         "year": 1992,
         "season": "spring",
         "source": "https://myanimelist.net/anime/1262"
-      }
+      },
+      "poster": "assets/posters/official-mal-1262.jpg",
+      "posterSource": "https://myanimelist.net/anime/1262"
     }
   ],
   "originalTitle": "Macross 2"

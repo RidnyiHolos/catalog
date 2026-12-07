@@ -46,7 +46,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/54863"
-      }
+      },
+      "poster": "assets/posters/official-mal-54863.jpg",
+      "posterSource": "https://myanimelist.net/anime/54863"
     }
   ],
   "originalTitle": "Trigan Stargaze 2"

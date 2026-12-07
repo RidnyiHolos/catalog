@@ -78,7 +78,9 @@
         "year": 2023,
         "season": "spring",
         "source": "https://myanimelist.net/anime/52092"
-      }
+      },
+      "poster": "assets/posters/official-mal-52092.jpg",
+      "posterSource": "https://myanimelist.net/anime/52092"
     }
   ],
   "originalTitle": "My Home Hero"

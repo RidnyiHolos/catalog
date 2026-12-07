@@ -137,7 +137,9 @@
         "year": 2023,
         "season": "fall",
         "source": "https://myanimelist.net/anime/51956"
-      }
+      },
+      "poster": "assets/posters/official-mal-51956.jpg",
+      "posterSource": "https://myanimelist.net/anime/51956"
     }
   ],
   "originalTitle": "Paradox Live"

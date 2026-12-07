@@ -54,7 +54,9 @@
         "year": 2025,
         "season": "winter",
         "source": "https://myanimelist.net/anime/57152"
-      }
+      },
+      "poster": "assets/posters/official-mal-57152.jpg",
+      "posterSource": "https://myanimelist.net/anime/57152"
     }
   ],
   "description": "Акіра, звичайна дівчина, несподівано опиняється у фентезійному світі, куди її прикликають маги як Велику Мудру, здатну врятувати світ від Великої Лихоманки.",

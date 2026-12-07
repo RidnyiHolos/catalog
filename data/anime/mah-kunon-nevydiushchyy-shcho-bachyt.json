@@ -83,7 +83,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/60810"
-      }
+      },
+      "poster": "assets/posters/official-mal-60810.jpg",
+      "posterSource": "https://myanimelist.net/anime/60810"
     }
   ],
   "originalTitle": "Majutsushi Kunon wa Mieteiru"

@@ -85,7 +85,9 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/58811"
-      }
+      },
+      "poster": "assets/posters/official-mal-58811.jpg",
+      "posterSource": "https://myanimelist.net/anime/58811"
     }
   ],
   "originalTitle": "Tougen Anki"

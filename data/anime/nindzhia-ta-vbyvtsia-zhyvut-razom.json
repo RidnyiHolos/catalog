@@ -94,7 +94,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/58725"
-      }
+      },
+      "poster": "assets/posters/official-mal-58725.jpg",
+      "posterSource": "https://myanimelist.net/anime/58725"
     }
   ],
   "originalTitle": "Ninja to Koroshiya no Futarigurashi"

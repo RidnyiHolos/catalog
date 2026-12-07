@@ -93,7 +93,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/61931"
-      }
+      },
+      "poster": "assets/posters/official-mal-61931.jpg",
+      "posterSource": "https://myanimelist.net/anime/61931"
     }
   ],
   "originalTitle": "Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu"

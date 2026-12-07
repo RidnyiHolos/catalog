@@ -78,7 +78,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/58359"
-      }
+      },
+      "poster": "assets/posters/official-mal-58359.jpg",
+      "posterSource": "https://myanimelist.net/anime/58359"
     }
   ],
   "originalTitle": "Isshun de Chiryou shiteita noni Yakutatazu to Tsuihou sareta Tensai Chiyushi Yami Healer toshite Tanoshiku Ikiru"

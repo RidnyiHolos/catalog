@@ -94,7 +94,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/60226"
-      }
+      },
+      "poster": "assets/posters/official-mal-60226.jpg",
+      "posterSource": "https://myanimelist.net/anime/60226"
     },
     {
       "id": "ova",

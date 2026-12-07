@@ -82,7 +82,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59360"
-      }
+      },
+      "poster": "assets/posters/official-mal-59360.jpg",
+      "posterSource": "https://myanimelist.net/anime/59360"
     }
   ],
   "originalTitle": "Rock wa Lady no Tashinamideshite"

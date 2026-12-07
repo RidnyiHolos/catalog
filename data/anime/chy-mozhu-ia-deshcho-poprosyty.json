@@ -94,7 +94,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/59846"
-      }
+      },
+      "poster": "assets/posters/official-mal-59846.jpg",
+      "posterSource": "https://myanimelist.net/anime/59846"
     }
   ],
   "originalTitle": "May I Ask for One Final Thing"

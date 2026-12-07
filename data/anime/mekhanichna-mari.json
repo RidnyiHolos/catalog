@@ -80,7 +80,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/59484"
-      }
+      },
+      "poster": "assets/posters/official-mal-59484.jpg",
+      "posterSource": "https://myanimelist.net/anime/59484"
     }
   ],
   "description": "Заможний, вродливий і успішний, Артур Луї Зетес добре знає людську жадібність. Постійно підозрюючи оточення, він утратив віру в людство, тож робить доволі дивне прохання — знайти йому ідеальну служницю-робота.",

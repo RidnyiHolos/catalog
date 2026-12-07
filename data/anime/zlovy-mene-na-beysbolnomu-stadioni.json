@@ -79,7 +79,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/60293"
-      }
+      },
+      "poster": "assets/posters/official-mal-60293.jpg",
+      "posterSource": "https://myanimelist.net/anime/60293"
     }
   ],
   "originalTitle": "Ballpark de Tsukamaete"

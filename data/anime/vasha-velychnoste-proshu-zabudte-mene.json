@@ -41,7 +41,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/62428"
-      }
+      },
+      "poster": "assets/posters/official-mal-62428.jpg",
+      "posterSource": "https://myanimelist.net/anime/62428"
     }
   ],
   "originalTitle": "Forget That Night Your Majesty"

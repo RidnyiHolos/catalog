@@ -92,7 +92,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/63375"
-      }
+      },
+      "poster": "assets/posters/official-mal-63375.jpg",
+      "posterSource": "https://myanimelist.net/anime/63375"
     }
   ],
   "originalTitle": "Nippon Sengoku"

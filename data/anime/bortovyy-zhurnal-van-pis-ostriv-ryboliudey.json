@@ -70,7 +70,9 @@
         "year": 2024,
         "season": "fall",
         "source": "https://www.toei-animation-usa.com/one-piece.html"
-      }
+      },
+      "poster": "assets/posters/official-one-piece-fishman.jpg",
+      "posterSource": "https://animecorner.me/db/anime/one-piece-log-fish-man-island-saga"
     }
   ],
   "originalTitle": "One Piece"

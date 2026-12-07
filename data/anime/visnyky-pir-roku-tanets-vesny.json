@@ -88,7 +88,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/61443"
-      }
+      },
+      "poster": "assets/posters/official-mal-61443.jpg",
+      "posterSource": "https://myanimelist.net/anime/61443"
     }
   ],
   "description": "Колись у світі існувала лише Зима, але самотність породила Весну. Згодом з’явилися Літо й Осінь, а ті, хто підтримують цей вічний цикл, стали відомі як Представники пір року.",

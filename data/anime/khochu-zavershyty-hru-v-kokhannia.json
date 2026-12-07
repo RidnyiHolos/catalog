@@ -81,7 +81,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/61839"
-      }
+      },
+      "poster": "assets/posters/official-mal-61839.jpg",
+      "posterSource": "https://myanimelist.net/anime/61839"
     }
   ],
   "originalTitle": "Aishiteru game wo owarasetai"

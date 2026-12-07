@@ -93,7 +93,9 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/56009"
-      }
+      },
+      "poster": "assets/posters/official-mal-56009.jpg",
+      "posterSource": "https://myanimelist.net/anime/56009"
     }
   ],
   "originalTitle": "Yuusha kei ni Shosu Choubatsu Yuusha 9004 tai Keimu Kiroku"

@@ -58,7 +58,9 @@
         "year": 2024,
         "season": "summer",
         "source": "https://media.netflix.com/en/only-on-netflix/81459282"
-      }
+      },
+      "poster": "assets/posters/official-exploding-kittens.png",
+      "posterSource": "https://en.wikipedia.org/wiki/File:Exploding_Kittens_poster.png"
     }
   ],
   "originalTitle": "Exploding kittens"

@@ -120,7 +120,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/61851"
-      }
+      },
+      "poster": "assets/posters/official-mal-61851.jpg",
+      "posterSource": "https://myanimelist.net/anime/61851"
     }
   ],
   "originalTitle": "Isekai Quartet 3"

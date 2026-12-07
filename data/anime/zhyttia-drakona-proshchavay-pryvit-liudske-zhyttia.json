@@ -57,7 +57,9 @@
         "year": 2024,
         "season": "fall",
         "source": "https://myanimelist.net/anime/58445"
-      }
+      },
+      "poster": "assets/posters/official-mal-58445.jpg",
+      "posterSource": "https://myanimelist.net/anime/58445"
     }
   ],
   "redirects": [

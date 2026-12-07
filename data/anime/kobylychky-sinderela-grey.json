@@ -93,7 +93,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59636"
-      }
+      },
+      "poster": "assets/posters/official-mal-59636.jpg",
+      "posterSource": "https://myanimelist.net/anime/59636"
     }
   ],
   "originalTitle": "Uma Musume Cinderella Gray"

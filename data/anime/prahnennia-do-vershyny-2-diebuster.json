@@ -62,7 +62,9 @@
         "year": 2004,
         "season": "fall",
         "source": "https://myanimelist.net/anime/1002"
-      }
+      },
+      "poster": "assets/posters/official-mal-1002.jpg",
+      "posterSource": "https://myanimelist.net/anime/1002"
     }
   ],
   "originalTitle": "Top wo Nerae 2! Diebuster"

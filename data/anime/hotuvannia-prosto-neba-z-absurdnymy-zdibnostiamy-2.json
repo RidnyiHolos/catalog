@@ -91,7 +91,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/57025"
-      }
+      },
+      "poster": "assets/posters/official-mal-57025.jpg",
+      "posterSource": "https://myanimelist.net/anime/57025"
     }
   ],
   "originalTitle": "Tondemo Skill de Isekai Hourou Meshi 2"

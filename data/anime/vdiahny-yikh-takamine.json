@@ -73,7 +73,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59457"
-      }
+      },
+      "poster": "assets/posters/official-mal-59457.jpg",
+      "posterSource": "https://myanimelist.net/anime/59457"
     }
   ],
   "originalTitle": "Haite Kudasai Takamine san"

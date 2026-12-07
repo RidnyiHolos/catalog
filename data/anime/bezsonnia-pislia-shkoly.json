@@ -52,7 +52,9 @@
         "year": 2023,
         "season": "spring",
         "source": "https://myanimelist.net/anime/50796"
-      }
+      },
+      "poster": "assets/posters/official-mal-50796.jpg",
+      "posterSource": "https://myanimelist.net/anime/50796"
     },
     {
       "id": "other",
@@ -89,7 +91,9 @@
         "year": 2023,
         "season": "spring",
         "source": "https://movie.ponycanyon.co.jp/movie/00046/"
-      }
+      },
+      "poster": "assets/posters/official-insomnia-film.jpg",
+      "posterSource": "https://kimisomu-movie.com/"
     }
   ],
   "originalTitle": "Kimi wa Houkago Insomnia"

@@ -73,7 +73,9 @@
         "year": 2014,
         "season": "winter",
         "source": "https://myanimelist.net/anime/20541"
-      }
+      },
+      "poster": "assets/posters/official-mal-20541.jpg",
+      "posterSource": "https://myanimelist.net/anime/20541"
     }
   ],
   "originalTitle": "Mikakunin de Shinkoukei"

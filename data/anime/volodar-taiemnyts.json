@@ -91,7 +91,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/49818"
-      }
+      },
+      "poster": "assets/posters/official-mal-49818.jpg",
+      "posterSource": "https://myanimelist.net/anime/49818"
     },
     {
       "id": "special-prey",
@@ -166,7 +168,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/62276"
-      }
+      },
+      "poster": "assets/posters/official-mal-62276.jpg",
+      "posterSource": "https://myanimelist.net/anime/62276"
     }
   ],
   "originalTitle": "Guimi Zhi Zhu",

@@ -80,7 +80,9 @@
         "year": 2010,
         "season": "fall",
         "source": "https://myanimelist.net/anime/8795"
-      }
+      },
+      "poster": "assets/posters/official-mal-8795.jpg",
+      "posterSource": "https://myanimelist.net/anime/8795"
     }
   ],
   "originalTitle": "Panty Stocking with Garterbelt"

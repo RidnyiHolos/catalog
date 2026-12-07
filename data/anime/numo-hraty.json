@@ -89,7 +89,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/61773"
-      }
+      },
+      "poster": "assets/posters/official-mal-61773.jpg",
+      "posterSource": "https://myanimelist.net/anime/61773"
     }
   ],
   "originalTitle": "Lets Play"

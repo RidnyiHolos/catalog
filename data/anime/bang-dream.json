@@ -125,7 +125,9 @@
         "year": 2019,
         "season": "winter",
         "source": "https://myanimelist.net/anime/37869"
-      }
+      },
+      "poster": "assets/posters/official-mal-37869.jpg",
+      "posterSource": "https://myanimelist.net/anime/37869"
     },
     {
       "id": "ova",

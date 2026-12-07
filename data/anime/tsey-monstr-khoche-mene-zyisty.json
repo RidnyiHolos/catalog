@@ -80,7 +80,9 @@
         "year": 2025,
         "season": "fall",
         "source": "https://myanimelist.net/anime/60168"
-      }
+      },
+      "poster": "assets/posters/official-mal-60168.jpg",
+      "posterSource": "https://myanimelist.net/anime/60168"
     }
   ],
   "originalTitle": "Watashi wo Tabetai Hitodenashir"

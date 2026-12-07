@@ -88,7 +88,9 @@
         "year": 2024,
         "season": "fall",
         "source": "https://myanimelist.net/anime/58172"
-      }
+      },
+      "poster": "assets/posters/official-mal-58172.jpg",
+      "posterSource": "https://myanimelist.net/anime/58172"
     }
   ],
   "description": "Настав золотий вік для мисливців за скарбами, які грабують скарбниці по всьому світу в пошуках слави, незважаючи на небезпеки. Незліченні багатства, слава та могутність чекають на тих, хто переможе.",

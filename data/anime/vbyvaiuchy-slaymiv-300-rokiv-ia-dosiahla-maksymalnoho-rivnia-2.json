@@ -84,7 +84,9 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/50738"
-      }
+      },
+      "poster": "assets/posters/official-mal-50738.jpg",
+      "posterSource": "https://myanimelist.net/anime/50738"
     }
   ],
   "originalTitle": "Slime Taoshite 300 nen Shiranai Uchi ni Level MAX ni Nattemashita"

@@ -99,7 +99,9 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/59551"
-      }
+      },
+      "poster": "assets/posters/official-mal-59551.jpg",
+      "posterSource": "https://myanimelist.net/anime/59551"
     }
   ],
   "originalTitle": "Gabare Nakamura kun"

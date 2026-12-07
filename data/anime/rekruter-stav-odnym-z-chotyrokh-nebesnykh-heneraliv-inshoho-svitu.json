@@ -64,7 +64,9 @@
         "year": 2025,
         "season": "winter",
         "source": "https://myanimelist.net/anime/59349"
-      }
+      },
+      "poster": "assets/posters/official-mal-59349.jpg",
+      "posterSource": "https://myanimelist.net/anime/59349"
     }
   ],
   "redirects": [
