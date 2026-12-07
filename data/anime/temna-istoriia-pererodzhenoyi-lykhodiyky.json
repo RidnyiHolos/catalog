@@ -82,7 +82,8 @@
         "source": "https://myanimelist.net/anime/58146"
       },
       "poster": "assets/posters/official-mal-58146.jpg",
-      "posterSource": "https://myanimelist.net/anime/58146"
+      "posterSource": "https://myanimelist.net/anime/58146",
+      "teamPublishedOn": "2026-01-05"
     },
     {
       "id": "ova",
@@ -146,7 +147,8 @@
         "source": "https://myanimelist.net/anime/63266"
       },
       "poster": "assets/posters/official-villainess-ova.jpg",
-      "posterSource": "https://myanimelist.net/anime/63266"
+      "posterSource": "https://myanimelist.net/anime/63266",
+      "teamPublishedOn": "2026-05-02"
     }
   ],
   "originalTitle": "Tensei Akujo no Kuro Rekishi"

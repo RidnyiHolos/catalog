@@ -48,7 +48,8 @@
         "source": "https://myanimelist.net/anime/18139"
       },
       "poster": "assets/posters/official-seki-kun.jpg",
-      "posterSource": "https://myanimelist.net/anime/18139"
+      "posterSource": "https://myanimelist.net/anime/18139",
+      "teamPublishedOn": "2024-01-19"
     },
     {
       "id": "other",
@@ -89,7 +90,8 @@
         "year": 2014,
         "season": "winter",
         "source": "https://myanimelist.net/anime/18139"
-      }
+      },
+      "teamPublishedOn": "2024-02-11"
     }
   ],
   "originalTitle": "Tonari no Seki-kun"

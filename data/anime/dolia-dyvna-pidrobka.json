@@ -95,7 +95,8 @@
         "source": "https://myanimelist.net/anime/55830"
       },
       "poster": "assets/posters/official-mal-55830.jpg",
-      "posterSource": "https://myanimelist.net/anime/55830"
+      "posterSource": "https://myanimelist.net/anime/55830",
+      "teamPublishedOn": "2026-03-29"
     },
     {
       "id": "movie",
@@ -159,7 +160,8 @@
         "year": 2023,
         "season": "summer",
         "source": "https://myanimelist.net/anime/53127"
-      }
+      },
+      "teamPublishedOn": "2026-01-12"
     }
   ],
   "originalTitle": "Fate/strange Fake",

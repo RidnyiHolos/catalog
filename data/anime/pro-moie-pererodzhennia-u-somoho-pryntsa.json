@@ -71,7 +71,8 @@
         "year": 2024,
         "season": "spring",
         "source": "https://myanimelist.net/anime/53516"
-      }
+      },
+      "teamPublishedOn": "2024-06-19"
     },
     {
       "id": "season-2",
@@ -146,7 +147,8 @@
         "source": "https://myanimelist.net/anime/59095"
       },
       "poster": "assets/posters/official-mal-59095.jpg",
-      "posterSource": "https://myanimelist.net/anime/59095"
+      "posterSource": "https://myanimelist.net/anime/59095",
+      "teamPublishedOn": "2025-10-11"
     }
   ],
   "originalTitle": "Tensei shitara Dai Nana Ouji Datta node, Kimama ni Majutsu wo Kiwamemasu"

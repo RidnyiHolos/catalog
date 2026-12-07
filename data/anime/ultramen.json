@@ -62,7 +62,8 @@
         "year": 2019,
         "season": "spring",
         "source": "https://myanimelist.net/anime/36871"
-      }
+      },
+      "teamPublishedOn": "2023-11-23"
     },
     {
       "id": "season-2",
@@ -104,7 +105,8 @@
         "year": 2022,
         "season": "spring",
         "source": "https://myanimelist.net/anime/39935"
-      }
+      },
+      "teamPublishedOn": "2024-02-22"
     },
     {
       "id": "season-3",
@@ -147,7 +149,8 @@
         "source": "https://myanimelist.net/anime/51653"
       },
       "poster": "assets/posters/official-mal-51653.jpg",
-      "posterSource": "https://myanimelist.net/anime/51653"
+      "posterSource": "https://myanimelist.net/anime/51653",
+      "teamPublishedOn": "2024-08-14"
     }
   ],
   "originalTitle": "Ultraman",

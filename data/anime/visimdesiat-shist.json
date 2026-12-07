@@ -101,7 +101,8 @@
         "year": 2021,
         "season": "spring",
         "source": "https://myanimelist.net/anime/41457"
-      }
+      },
+      "teamPublishedOn": "2026-10-16"
     },
     {
       "id": "season-1-part-1",
@@ -144,7 +145,8 @@
         "year": 2021,
         "season": "spring",
         "source": "https://myanimelist.net/anime/41457"
-      }
+      },
+      "teamPublishedOn": "2026-10-09"
     },
     {
       "id": "season-1-part-2",
@@ -234,7 +236,8 @@
         "year": 2021,
         "season": "fall",
         "source": "https://myanimelist.net/anime/48569"
-      }
+      },
+      "teamPublishedOn": "2026-12-02"
     }
   ],
   "originalTitle": "Eighty Six"

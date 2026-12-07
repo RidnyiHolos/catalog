@@ -35,7 +35,8 @@
         "year": 2024,
         "season": "fall",
         "source": "https://myanimelist.net/anime/57517"
-      }
+      },
+      "teamPublishedOn": "2024-12-22"
     },
     {
       "id": "season-1-part-2",
@@ -62,7 +63,8 @@
         "source": "https://myanimelist.net/anime/60603"
       },
       "poster": "assets/posters/official-mal-60603.jpg",
-      "posterSource": "https://myanimelist.net/anime/60603"
+      "posterSource": "https://myanimelist.net/anime/60603",
+      "teamPublishedOn": "2025-09-21"
     }
   ],
   "originalTitle": "Puniru wa Kawaii Slime"

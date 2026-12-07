@@ -785,11 +785,20 @@ select:focus-visible {
   font-weight: 850;
 }
 
-.person-card h3 {
-  margin: 0;
-  color: var(--plum);
-  font-size: 1rem;
+.person-card-name {
+  display: grid;
+  min-height: 58px;
+  margin: 0 0 .75rem;
+  padding: .65rem .8rem;
+  place-items: center;
+  border-radius: 17px 17px 17px 4px;
+  background: var(--violet-pale);
+  color: var(--violet-dark);
+  font-size: 1.125rem;
+  font-weight: 850;
   line-height: 1.2;
+  overflow-wrap: anywhere;
+  text-align: center;
 }
 
 .person-card p {

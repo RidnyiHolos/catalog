@@ -44,7 +44,8 @@
         "year": 2026,
         "season": "winter",
         "source": "https://myanimelist.net/anime/58861"
-      }
+      },
+      "teamPublishedOn": "2026-03-19"
     },
     {
       "id": "season-2",
@@ -124,7 +125,8 @@
         "year": 2026,
         "season": "summer",
         "source": "https://myanimelist.net/anime/63780"
-      }
+      },
+      "teamPublishedOn": "2026-09-22"
     }
   ],
   "originalTitle": "Hanazakari no Kimitachi"

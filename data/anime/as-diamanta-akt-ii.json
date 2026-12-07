@@ -50,7 +50,8 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/58877"
-      }
+      },
+      "teamPublishedOn": "2026-11-30"
     },
     {
       "id": "season-2-part-2",
@@ -81,7 +82,8 @@
         "year": 2026,
         "season": "fall",
         "source": "https://myanimelist.net/anime/64505"
-      }
+      },
+      "teamPublishedOn": "2026-10-11"
     }
   ]
 }

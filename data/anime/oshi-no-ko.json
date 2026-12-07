@@ -105,7 +105,8 @@
         "year": 2023,
         "season": "spring",
         "source": "https://myanimelist.net/anime/52034"
-      }
+      },
+      "teamPublishedOn": "2026-01-09"
     },
     {
       "id": "season-2",
@@ -190,7 +191,8 @@
         "year": 2024,
         "season": "summer",
         "source": "https://myanimelist.net/anime/55791"
-      }
+      },
+      "teamPublishedOn": "2026-02-03"
     },
     {
       "id": "season-3",
@@ -278,7 +280,8 @@
         "source": "https://myanimelist.net/anime/60058"
       },
       "poster": "assets/posters/official-mal-60058.jpg",
-      "posterSource": "https://myanimelist.net/anime/60058"
+      "posterSource": "https://myanimelist.net/anime/60058",
+      "teamPublishedOn": "2026-03-26"
     }
   ],
   "originalTitle": "Oshi no ko"

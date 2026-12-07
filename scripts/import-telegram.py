@@ -5,6 +5,7 @@ import collections
 import json
 import re
 import unicodedata
+from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
@@ -220,7 +221,8 @@ def records(args):
             text = post['text'] or ''
             links = MARKDOWN_LINK.findall(text)
             links.extend((url, url) for url in URL.findall(text) if url not in {link[1] for link in links})
-            posts.append({**post, 'text': text, 'links': links, 'date': post.get('date', '2026-10-12')})
+            posts.append({**post, 'text': text, 'links': links, 'date': post.get('date', '2026-10-12'),
+                          'dateKnown': bool(post.get('date'))})
     else:
         with args.posts.open(encoding='utf-8') as source:
             posts = [json.loads(line) for line in source if line.endswith('\n')]
@@ -400,6 +402,13 @@ def run(args):
                 has_new = True
         if has_new or not release['sources']:
             release['sources'].append(published)
+            if post.get('dateKnown', True):
+                try:
+                    published_on = date.fromisoformat(str(post.get('date', ''))[:10]).isoformat()
+                except ValueError:
+                    pass
+                else:
+                    release['teamPublishedOn'] = max(release.get('teamPublishedOn', ''), published_on)
         if links or post.get('photo'):
             topic_keys = unique(normalize(name) for name in candidate_names)
             for label, channel_mode in [('ТГ · озвучення', 'MVO'), ('ТГ · субтитри', 'SUB')]:

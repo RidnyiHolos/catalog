@@ -97,7 +97,8 @@
         "year": 2023,
         "season": "winter",
         "source": "https://myanimelist.net/anime/51462"
-      }
+      },
+      "teamPublishedOn": "2026-12-05"
     },
     {
       "id": "season-2",
@@ -186,7 +187,8 @@
         "source": "https://myanimelist.net/anime/62146"
       },
       "poster": "assets/posters/official-mal-62146.jpg",
-      "posterSource": "https://myanimelist.net/anime/62146"
+      "posterSource": "https://myanimelist.net/anime/62146",
+      "teamPublishedOn": "2026-06-22"
     }
   ],
   "originalTitle": "Isekai Nonbiri Nouka"

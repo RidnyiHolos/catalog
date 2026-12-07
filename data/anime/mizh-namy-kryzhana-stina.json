@@ -85,7 +85,8 @@
         "year": 2026,
         "season": "spring",
         "source": "https://myanimelist.net/anime/60852"
-      }
+      },
+      "teamPublishedOn": "2026-07-03"
     },
     {
       "id": "season-2",
@@ -176,7 +177,8 @@
         "year": 2026,
         "season": "fall",
         "source": "https://myanimelist.net/anime/64534"
-      }
+      },
+      "teamPublishedOn": "2026-12-03"
     }
   ],
   "redirects": [

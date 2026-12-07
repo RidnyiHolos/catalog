@@ -43,7 +43,8 @@
         "year": 2024,
         "season": "fall",
         "source": "https://myanimelist.net/anime/56647"
-      }
+      },
+      "teamPublishedOn": "2025-03-29"
     },
     {
       "id": "season-2",
@@ -78,7 +79,8 @@
         "source": "https://myanimelist.net/anime/61333"
       },
       "poster": "assets/posters/official-mal-61333.jpg",
-      "posterSource": "https://myanimelist.net/anime/61333"
+      "posterSource": "https://myanimelist.net/anime/61333",
+      "teamPublishedOn": "2026-04-02"
     }
   ],
   "originalTitle": "Ao no Miburo",

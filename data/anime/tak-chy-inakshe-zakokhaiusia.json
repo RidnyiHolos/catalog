@@ -64,7 +64,8 @@
         "year": 2025,
         "season": "winter",
         "source": "https://myanimelist.net/anime/58259"
-      }
+      },
+      "teamPublishedOn": "2025-07-12"
     },
     {
       "id": "season-2",
@@ -127,7 +128,8 @@
         "source": "https://myanimelist.net/anime/61325"
       },
       "poster": "assets/posters/official-mal-61325.jpg",
-      "posterSource": "https://myanimelist.net/anime/61325"
+      "posterSource": "https://myanimelist.net/anime/61325",
+      "teamPublishedOn": "2026-05-25"
     }
   ],
   "originalTitle": "Douse Koishite Shimaunda"

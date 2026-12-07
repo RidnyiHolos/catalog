@@ -114,10 +114,10 @@ function addSocialIcon(social) {
   social.label ??= labels[slug] ?? icon?.title ?? social.platform;
 }
 
-function displayOrder(anime) {
-  const hasImage = anime.poster || anime.releases.some(release => release.poster);
-  const modern = anime.releases.some(release => release.brand === 'ridnyi-holos');
-  return Number(Boolean(hasImage)) * 2 + Number(modern);
+function isCalendarDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/u.test(value)) return false;
+  const date = new Date(value);
+  return Number.isFinite(date.getTime()) && date.toISOString().startsWith(`${value}T`);
 }
 
 const [anime, people] = await Promise.all([records('anime'), records('people')]);
@@ -161,6 +161,7 @@ for (const item of anime) {
     assert(nonempty(release.title) && strings(release.names ?? []), `${owner}: invalid release title or names`);
     assert(['season', 'movie', 'ova', 'special', 'other'].includes(release.kind), `${owner}: invalid kind`);
     assert(['ridnyi-holos', 'robota-holosom'].includes(release.brand), `${owner}: invalid brand`);
+    assert(release.teamPublishedOn === undefined || isCalendarDate(release.teamPublishedOn), `${owner}: invalid team publication date`);
     assert(release.seasonNumber === undefined || (release.kind === 'season' && Number.isInteger(release.seasonNumber) && release.seasonNumber > 0),
       `${owner}: invalid season number`);
     if (release.premiere !== undefined) {
@@ -205,8 +206,6 @@ const teamMark = await lstat(join(root, teamMarkPath)).catch(error => {
 });
 if (teamMark) await asset(teamMarkPath, 'posters', 'team mark');
 
-const collator = new Intl.Collator('uk', { numeric: true });
-anime.sort((a, b) => displayOrder(b) - displayOrder(a) || collator.compare(a.title, b.title));
 const catalog = { anime, people, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
 
 assert(dirname(output) === root && basename(output) === 'dist', 'unexpected build directory');

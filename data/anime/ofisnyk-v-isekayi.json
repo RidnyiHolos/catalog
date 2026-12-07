@@ -96,7 +96,8 @@
         "source": "https://myanimelist.net/anime/60226"
       },
       "poster": "assets/posters/official-mal-60226.jpg",
-      "posterSource": "https://myanimelist.net/anime/60226"
+      "posterSource": "https://myanimelist.net/anime/60226",
+      "teamPublishedOn": "2026-03-24"
     },
     {
       "id": "ova",
@@ -173,7 +174,8 @@
         "year": 2026,
         "season": "spring",
         "source": "https://iseshachi.com/news/post-33/"
-      }
+      },
+      "teamPublishedOn": "2026-06-01"
     }
   ],
   "originalTitle": "Isekai no Sata wa Shachiku Shidai"

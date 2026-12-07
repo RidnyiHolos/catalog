@@ -95,7 +95,8 @@
         "year": 2025,
         "season": "spring",
         "source": "https://myanimelist.net/anime/60146"
-      }
+      },
+      "teamPublishedOn": "2025-06-18"
     },
     {
       "id": "season-2",
@@ -185,7 +186,8 @@
         "source": "https://myanimelist.net/anime/61831"
       },
       "poster": "assets/posters/official-mal-61831.jpg",
-      "posterSource": "https://myanimelist.net/anime/61831"
+      "posterSource": "https://myanimelist.net/anime/61831",
+      "teamPublishedOn": "2026-06-24"
     }
   ],
   "originalTitle": "The Beginning After The End"

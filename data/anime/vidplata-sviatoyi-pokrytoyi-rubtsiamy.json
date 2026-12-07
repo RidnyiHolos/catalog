@@ -84,7 +84,8 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/59961"
-      }
+      },
+      "teamPublishedOn": "2026-10-01"
     },
     {
       "id": "season-2",
@@ -160,7 +161,8 @@
         "year": 2026,
         "season": "fall",
         "source": "https://myanimelist.net/anime/64180"
-      }
+      },
+      "teamPublishedOn": "2026-12-06"
     }
   ]
 }

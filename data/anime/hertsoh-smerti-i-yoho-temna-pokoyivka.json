@@ -63,7 +63,8 @@
         "year": 2023,
         "season": "summer",
         "source": "https://myanimelist.net/anime/49858"
-      }
+      },
+      "teamPublishedOn": "2023-12-02"
     },
     {
       "id": "season-1-part-3",
@@ -111,7 +112,8 @@
         "source": "https://myanimelist.net/anime/56738"
       },
       "poster": "assets/posters/official-mal-56738.jpg",
-      "posterSource": "https://myanimelist.net/anime/56738"
+      "posterSource": "https://myanimelist.net/anime/56738",
+      "teamPublishedOn": "2024-07-08"
     }
   ],
   "originalTitle": "Shinigami"

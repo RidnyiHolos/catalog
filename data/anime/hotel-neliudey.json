@@ -83,7 +83,8 @@
         "year": 2025,
         "season": "summer",
         "source": "https://myanimelist.net/anime/60260"
-      }
+      },
+      "teamPublishedOn": "2026-10-04"
     },
     {
       "id": "season-2",
@@ -164,7 +165,8 @@
         "year": 2026,
         "season": "fall",
         "source": "https://myanimelist.net/anime/62590"
-      }
+      },
+      "teamPublishedOn": "2026-12-06"
     }
   ],
   "originalTitle": "Hotel Inhumans"

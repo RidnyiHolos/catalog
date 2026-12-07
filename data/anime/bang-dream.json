@@ -92,7 +92,8 @@
         "year": 2017,
         "season": "winter",
         "source": "https://myanimelist.net/anime/33573"
-      }
+      },
+      "teamPublishedOn": "2026-07-26"
     },
     {
       "id": "season-2",
@@ -127,7 +128,8 @@
         "source": "https://myanimelist.net/anime/37869"
       },
       "poster": "assets/posters/official-mal-37869.jpg",
-      "posterSource": "https://myanimelist.net/anime/37869"
+      "posterSource": "https://myanimelist.net/anime/37869",
+      "teamPublishedOn": "2025-07-14"
     },
     {
       "id": "ova",
@@ -200,7 +202,8 @@
         "year": 2017,
         "season": "fall",
         "source": "https://myanimelist.net/anime/34870"
-      }
+      },
+      "teamPublishedOn": "2026-11-25"
     }
   ],
   "originalTitle": "BanG Dream!"

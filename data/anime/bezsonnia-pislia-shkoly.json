@@ -54,7 +54,8 @@
         "source": "https://myanimelist.net/anime/50796"
       },
       "poster": "assets/posters/official-mal-50796.jpg",
-      "posterSource": "https://myanimelist.net/anime/50796"
+      "posterSource": "https://myanimelist.net/anime/50796",
+      "teamPublishedOn": "2023-07-03"
     },
     {
       "id": "other",
@@ -93,7 +94,8 @@
         "source": "https://movie.ponycanyon.co.jp/movie/00046/"
       },
       "poster": "assets/posters/official-insomnia-film.jpg",
-      "posterSource": "https://kimisomu-movie.com/"
+      "posterSource": "https://kimisomu-movie.com/",
+      "teamPublishedOn": "2024-11-18"
     }
   ],
   "originalTitle": "Kimi wa Houkago Insomnia"

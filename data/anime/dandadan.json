@@ -94,7 +94,8 @@
         "year": 2024,
         "season": "fall",
         "source": "https://myanimelist.net/anime/57334"
-      }
+      },
+      "teamPublishedOn": "2024-12-19"
     },
     {
       "id": "season-1-part-2",
@@ -167,7 +168,8 @@
         "source": "https://myanimelist.net/anime/60543"
       },
       "poster": "assets/posters/official-mal-60543.jpg",
-      "posterSource": "https://myanimelist.net/anime/60543"
+      "posterSource": "https://myanimelist.net/anime/60543",
+      "teamPublishedOn": "2025-09-18"
     }
   ],
   "originalTitle": "Dandadan"

@@ -96,7 +96,8 @@
         "year": 2024,
         "season": "spring",
         "source": "https://myanimelist.net/anime/52588"
-      }
+      },
+      "teamPublishedOn": "2024-06-29"
     },
     {
       "id": "season-2",
@@ -180,7 +181,8 @@
         "source": "https://myanimelist.net/anime/59177"
       },
       "poster": "assets/posters/official-mal-59177.jpg",
-      "posterSource": "https://myanimelist.net/anime/59177"
+      "posterSource": "https://myanimelist.net/anime/59177",
+      "teamPublishedOn": "2025-09-27"
     }
   ],
   "originalTitle": "Kaiju No 8"

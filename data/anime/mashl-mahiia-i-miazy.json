@@ -56,7 +56,8 @@
         "year": 2023,
         "season": "spring",
         "source": "https://myanimelist.net/anime/52211"
-      }
+      },
+      "teamPublishedOn": "2023-06-30"
     },
     {
       "id": "season-2",
@@ -113,7 +114,8 @@
         "source": "https://myanimelist.net/anime/55813"
       },
       "poster": "assets/posters/official-mal-55813.jpg",
-      "posterSource": "https://myanimelist.net/anime/55813"
+      "posterSource": "https://myanimelist.net/anime/55813",
+      "teamPublishedOn": "2024-03-30"
     }
   ],
   "originalTitle": "Mashle: Magic and Muscles",
