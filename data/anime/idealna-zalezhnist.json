@@ -29,6 +29,14 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/1137"
+        },
+        {
+          "label": "ТГ · озвучення · компіляція",
+          "url": "https://t.me/mediareser/12726"
+        },
+        {
+          "label": "ТГ · субтитри · компіляція",
+          "url": "https://t.me/mediareser/12727"
         }
       ],
       "credits": [
@@ -58,10 +66,6 @@
         },
         {
           "personId": "eydzh",
-          "role": "sound"
-        },
-        {
-          "personId": "razyrx",
           "role": "sound"
         },
         {
@@ -71,7 +75,8 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/10999",
-        "https://t.me/ridnyiholos/9574"
+        "https://t.me/ridnyiholos/9574",
+        "https://t.me/ridnyiholos/11298"
       ],
       "posterSource": "https://t.me/ridnyiholos/10999",
       "poster": "assets/posters/tg-10999.webp",
@@ -81,74 +86,13 @@
         "season": "summer",
         "source": "https://myanimelist.net/anime/63514"
       },
-      "teamPublishedOn": "2026-09-23"
-    },
-    {
-      "id": "other",
-      "title": "Ідеальна залежність",
-      "kind": "other",
-      "brand": "ridnyi-holos",
-      "names": [],
-      "links": [
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/12726"
-        },
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/12727"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/s/ofxya3t"
-        }
-      ],
-      "credits": [
-        {
-          "personId": "banshee",
-          "role": "translation"
-        },
-        {
-          "personId": "eydzh",
-          "role": "voice"
-        },
-        {
-          "personId": "lea",
-          "role": "voice"
-        },
-        {
-          "personId": "madmax",
-          "role": "voice"
-        },
-        {
-          "personId": "nesty",
-          "role": "voice"
-        },
-        {
-          "personId": "reymon",
-          "role": "voice"
-        },
-        {
-          "personId": "eydzh",
-          "role": "sound"
-        },
-        {
-          "personId": "vortexd",
-          "role": "poster"
-        }
-      ],
-      "sources": [
-        "https://t.me/ridnyiholos/11298"
-      ],
-      "posterSource": "https://t.me/ridnyiholos/11298",
-      "poster": "assets/posters/perfect-addiction.webp",
-      "premiere": {
-        "year": 2026,
-        "season": "summer",
-        "source": "https://myanimelist.net/anime/63514"
-      },
       "teamPublishedOn": "2026-10-12"
     }
   ],
-  "originalTitle": "Perfect Addiction"
+  "originalTitle": "Perfect Addiction",
+  "releaseRedirects": {
+    "idealna-zalezhnist": {
+      "other": "season-1"
+    }
+  }
 }

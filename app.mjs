@@ -5,6 +5,7 @@ const roleNames = {
   translation: 'Переклад', voice: 'Озвучення', sound: 'Робота зі звуком',
   editing: 'Редактура', poster: 'Постер',
   subtitles: 'Субтитри', timing: 'Таймінг', adaptation: 'Адаптація',
+  'song-translation': 'Переклад пісні', 'song-editing': 'Редактура переспіву',
 };
 const profileRoleNames = { translation: 'Перекладач', editing: 'Редактор' };
 const primaryProfileRoles = ['voice', 'sound', 'translation'];
@@ -518,9 +519,10 @@ function route(focus = false) {
   let label = 'Каталог аніме';
   const redirect = page === 'anime' ? animeRedirects.get(id) : undefined;
   const anime = page === 'anime' && byAnime.get(redirect?.animeId ?? id);
-  const targetRelease = redirect?.releases[requestedRelease] ?? requestedRelease;
+  const redirectedRelease = redirect?.releases[requestedRelease] ?? anime?.releaseRedirects?.[anime.id]?.[requestedRelease];
+  const targetRelease = redirectedRelease ?? requestedRelease;
   const active = redirect && !anime.releases.some(release => release.id === targetRelease) ? '' : targetRelease;
-  if (redirect) history.replaceState(history.state, '', animeHref(anime, active ? { id: active } : null));
+  if (redirect || redirectedRelease) history.replaceState(history.state, '', animeHref(anime, active ? { id: active } : null));
   const person = page === 'person' && byPerson.get(id);
   if (person && id !== person.id) history.replaceState(history.state, '', personHref(person));
   if (anime && (!active || anime.releases.some(release => release.id === active))) {

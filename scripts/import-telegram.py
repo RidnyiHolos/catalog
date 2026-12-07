@@ -56,11 +56,13 @@ def role_for(label):
         return 'voice'
     if 'звук' in label:
         return 'sound'
-    if label.startswith('редак'):
+    if label.startswith(('редак', 'редаг')):
         return 'editing'
     if label == 'таймінг':
         return 'timing'
-    return 'poster'
+    if label == 'постер' or label.startswith('прев'):
+        return 'poster'
+    return None
 
 
 def plain(text):
@@ -145,13 +147,22 @@ def social_link(url):
 
 def credit_rows(text):
     lines = text.splitlines()
+    song_credits = False
     for index, line in enumerate(lines):
+        if not line.strip():
+            song_credits = False
+        if re.match(r'^\s*над переспівом\b', plain(line), re.I):
+            song_credits = True
         match = ROLE_PATTERN.match(line)
         if not match:
             continue
         label, value = match.groups()
-        if label.lower().endswith('відео'):
+        role = role_for(label)
+        if role is None:
             continue
+        if song_credits and role not in ('translation', 'editing'):
+            continue
+        prefix = 'song-' if song_credits else ''
         if not value.strip() and index + 1 < len(lines):
             value = lines[index + 1]
             if ROLE_PATTERN.match(value):
@@ -161,7 +172,9 @@ def credit_rows(text):
             name = re.sub(r'^\s*(?:(?:\d{1,2}(?:[-–]\d{1,2}|\+|:|\.)\s*)|[-–—@*]+\s*)', '', name).strip(' .:!\u200b\ufeff')
             if (1 < len(name) <= 45 and len(name.split()) <= 5 and re.search(r'\w', name)
                     and not URL.search(name) and normalize(name) not in ('команда', 'робота голосом', 'рг', 'рідний голос', 'невідомо', 'відсутній', 'поки недоступне')):
-                yield name, role_for(label)
+                yield name, prefix + role
+                if label.lower() == 'переклад і редактура':
+                    yield name, prefix + 'editing'
 
 
 def release_links(post, mode):
@@ -253,6 +266,8 @@ def run(args):
     rules, manual = load_rules(args.rules)
     renames = {normalize(name): preferred for name, preferred in rules.get('people', {}).items()}
     credit_splits = {normalize(name): names for name, names in rules.get('creditSplits', {}).items()}
+    excluded_credits = {int(post_id): {(normalize(name), role) for name, role in entries}
+                        for post_id, entries in rules.get('excludeCreditsByPost', {}).items()}
     excluded = {normalize(title) for title in rules.get('exclude', [])}
     numbered_seasons = {normalize(title) for title in rules.get('numberedSeasons', [])}
     title_aliases = {normalize(title): replacement for title, replacement in rules.get('titleAliases', {}).items()}
@@ -278,12 +293,17 @@ def run(args):
         text = post['text']
         title = fixed_posts.get(post['id']) or parse_title(text)
         raw_credits = list(credit_rows(text))
+        excluded_for_post = excluded_credits.get(post['id'], ())
         credits = [(name, role) for raw_name, role in raw_credits
-                   for name in credit_splits.get(normalize(raw_name), [raw_name])]
+                   for name in credit_splits.get(normalize(raw_name), [raw_name])
+                   if (normalize(name), role) not in excluded_for_post]
         if not title or not credits or len(title) > 245:
             continue
         mode = 'SUB' if not any(role == 'voice' for _, role in credits) and re.search(r'субтитр|UKR SUB|(?:_| )SUB\b', text, re.I) else 'MVO' if any(role == 'voice' for _, role in credits) else ''
         links = release_links(post, mode)
+        compilation = bool(re.search(r'^\s*компіляція\s*[-–—:]\s*повний сезон\b', plain(text), re.I | re.M))
+        if compilation:
+            links = [(f'{label} · компіляція' if label.startswith('ТГ ·') else label, url) for label, url in links]
         if not (links or PROGRESS.search(text) or EPISODE.search(text)):
             continue
         era_brand = 'ridnyi-holos' if post['date'] >= args.brand_since else 'robota-holosom'
@@ -318,7 +338,7 @@ def run(args):
             primary = base
             kind = 'ova' if re.search(r'\b(?:OVA|OAD)\b', raw_primary, re.I) else 'movie' if (
                 re.search(r'\b(?:фільм|movie)\b', raw_primary, re.I) or re.search(r'додано\s+(?:повнометражний\s+)?фільм|повнометражка', text[:420], re.I)
-            ) else 'season' if (season or part or PROGRESS.search(text) or EPISODE.search(text)) else 'other'
+            ) else 'season' if (season or part or compilation or PROGRESS.search(text) or EPISODE.search(text)) else 'other'
             release_id = f'season-{season or 1}' if kind == 'season' else kind
             if part and kind == 'season':
                 release_id += f'-part-{part}'

@@ -59,12 +59,12 @@
           "role": "sound"
         },
         {
-          "personId": "eydzh",
+          "personId": "kotyavr",
           "role": "poster"
         },
         {
-          "personId": "kotyavr",
-          "role": "poster"
+          "personId": "eydzh",
+          "role": "editing"
         }
       ],
       "sources": [

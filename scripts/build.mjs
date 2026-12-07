@@ -191,9 +191,10 @@ for (const item of anime) {
     if (release.posterSource) assert(isPublicUrl(release.posterSource), `${owner}: invalid poster source`);
   }
   for (const [alias, redirects] of Object.entries(item.releaseRedirects ?? {})) {
-    assert(item.redirects?.includes(alias), `${item.id}: release redirect references unknown alias ${alias}`);
+    assert(alias === item.id || item.redirects?.includes(alias), `${item.id}: release redirect references unknown alias ${alias}`);
     for (const [from, to] of Object.entries(redirects)) {
       assert(idPattern.test(from) && releaseIds.has(to), `${item.id}: invalid release redirect ${from} to ${to}`);
+      assert(alias !== item.id || !releaseIds.has(from), `${item.id}: release redirect conflicts with existing release ${from}`);
     }
   }
   fillDisplayTitles(item);

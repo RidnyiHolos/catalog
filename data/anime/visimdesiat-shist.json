@@ -19,11 +19,12 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-1-part-1",
+      "title": "Сезон 1, частина 1",
       "kind": "season",
       "brand": "ridnyi-holos",
       "names": [
+        "86 (Частина 1)",
         "86",
         "86 (1 сезон)"
       ],
@@ -45,6 +46,10 @@
         {
           "personId": "madmax",
           "role": "translation"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
         },
         {
           "personId": "akula",
@@ -85,58 +90,11 @@
         {
           "personId": "razyrx",
           "role": "sound"
-        },
-        {
-          "personId": "vortexd",
-          "role": "poster"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/11357",
-        "https://t.me/ridnyiholos/10719"
-      ],
-      "posterSource": "https://t.me/ridnyiholos/11357",
-      "poster": "assets/posters/tg-11357.webp",
-      "premiere": {
-        "year": 2021,
-        "season": "spring",
-        "source": "https://myanimelist.net/anime/41457"
-      },
-      "teamPublishedOn": "2026-10-16"
-    },
-    {
-      "id": "season-1-part-1",
-      "title": "Сезон 1, частина 1",
-      "kind": "season",
-      "brand": "ridnyi-holos",
-      "names": [
-        "86 (Частина 1)"
-      ],
-      "links": [
-        {
-          "label": "ТГ · субтитри",
-          "url": "https://t.me/mediareser/8899"
-        },
-        {
-          "label": "ТГ · озвучення",
-          "url": "https://t.me/mediareser/8897"
-        },
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/exf6rxo"
-        }
-      ],
-      "credits": [
-        {
-          "personId": "madmax",
-          "role": "translation"
-        },
-        {
-          "personId": "vortexd",
-          "role": "poster"
-        }
-      ],
-      "sources": [
+        "https://t.me/ridnyiholos/10719",
         "https://t.me/ridnyiholos/11230"
       ],
       "posterSource": "https://t.me/ridnyiholos/11230",
@@ -146,7 +104,7 @@
         "season": "spring",
         "source": "https://myanimelist.net/anime/41457"
       },
-      "teamPublishedOn": "2026-10-09"
+      "teamPublishedOn": "2026-10-16"
     },
     {
       "id": "season-1-part-2",
@@ -240,5 +198,10 @@
       "teamPublishedOn": "2026-12-02"
     }
   ],
-  "originalTitle": "Eighty Six"
+  "originalTitle": "Eighty Six",
+  "releaseRedirects": {
+    "visimdesiat-shist": {
+      "season-1": "season-1-part-1"
+    }
+  }
 }

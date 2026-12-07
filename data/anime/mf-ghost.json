@@ -37,36 +37,35 @@
       ],
       "credits": [
         {
-          "personId": "eydzh",
+          "personId": "diadko-grey",
+          "role": "translation"
+        },
+        {
+          "personId": "lea",
           "role": "voice"
         },
         {
-          "personId": "hajime",
+          "personId": "hornist",
           "role": "voice"
         },
         {
-          "personId": "tenebris",
+          "personId": "hrozova-khmara",
           "role": "voice"
         },
         {
-          "personId": "tibrick",
+          "personId": "diadko-grey",
           "role": "voice"
-        },
-        {
-          "personId": "vortexd",
-          "role": "poster"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/2180",
-        "https://t.me/ridnyiholos/9697"
+        "https://t.me/ridnyiholos/2180"
       ],
       "premiere": {
         "year": 2023,
         "season": "fall",
         "source": "https://myanimelist.net/anime/50695"
       },
-      "teamPublishedOn": "2026-07-15"
+      "teamPublishedOn": "2024-11-10"
     },
     {
       "id": "season-2",

@@ -57,12 +57,12 @@
           "role": "voice"
         },
         {
-          "personId": "eydzh",
+          "personId": "yoshivaru-aychi",
           "role": "poster"
         },
         {
-          "personId": "yoshivaru-aychi",
-          "role": "poster"
+          "personId": "eydzh",
+          "role": "editing"
         }
       ],
       "sources": [

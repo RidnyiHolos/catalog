@@ -37,10 +37,15 @@
         {
           "personId": "opium",
           "role": "voice"
+        },
+        {
+          "personId": "yamaha-373",
+          "role": "translation"
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/1140"
+        "https://t.me/ridnyiholos/1140",
+        "https://t.me/ridnyiholos/1205"
       ],
       "premiere": {
         "year": 2014,
@@ -49,50 +54,13 @@
       },
       "poster": "assets/posters/official-seki-kun.jpg",
       "posterSource": "https://myanimelist.net/anime/18139",
-      "teamPublishedOn": "2024-01-19"
-    },
-    {
-      "id": "other",
-      "title": "Мій сусід Секі-кун",
-      "kind": "other",
-      "brand": "robota-holosom",
-      "names": [
-        "Tonari no Seki-kun"
-      ],
-      "links": [
-        {
-          "label": "FEX",
-          "url": "https://fex.net/uk/s/vsvpesy"
-        }
-      ],
-      "credits": [
-        {
-          "personId": "smu",
-          "role": "translation"
-        },
-        {
-          "personId": "yamaha-373",
-          "role": "translation"
-        },
-        {
-          "personId": "eydzh",
-          "role": "voice"
-        },
-        {
-          "personId": "opium",
-          "role": "voice"
-        }
-      ],
-      "sources": [
-        "https://t.me/ridnyiholos/1205"
-      ],
-      "premiere": {
-        "year": 2014,
-        "season": "winter",
-        "source": "https://myanimelist.net/anime/18139"
-      },
       "teamPublishedOn": "2024-02-11"
     }
   ],
-  "originalTitle": "Tonari no Seki-kun"
+  "originalTitle": "Tonari no Seki-kun",
+  "releaseRedirects": {
+    "miy-susid-seki-kun": {
+      "other": "season-1"
+    }
+  }
 }
