@@ -1,7 +1,8 @@
 {
   "id": "hotuvannia-prosto-neba-z-absurdnymy-zdibnostiamy-2",
-  "title": "Готування просто неба з абсурдними здібностями 2",
+  "title": "Готування просто неба з абсурдними здібностями",
   "names": [
+    "Готування просто неба з абсурдними здібностями 2",
     "Хавчик понад усе"
   ],
   "tags": [
@@ -17,11 +18,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Готування просто неба з абсурдними здібностями 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -86,7 +89,6 @@
         "https://t.me/ridnyiholos/6747",
         "https://t.me/ridnyiholos/5758"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -97,5 +99,10 @@
       "teamPublishedOn": "2025-12-23"
     }
   ],
-  "originalTitle": "Tondemo Skill de Isekai Hourou Meshi 2"
+  "originalTitle": "Tondemo Skill de Isekai Hourou Meshi 2",
+  "releaseRedirects": {
+    "hotuvannia-prosto-neba-z-absurdnymy-zdibnostiamy-2": {
+      "season-1": "season-2"
+    }
+  }
 }

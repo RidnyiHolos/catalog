@@ -99,8 +99,8 @@
       "teamPublishedOn": "2024-12-19"
     },
     {
-      "id": "season-1-part-2",
-      "title": "Сезон 1, частина 2",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
       "names": [
@@ -162,7 +162,6 @@
         "https://t.me/ridnyiholos/5425",
         "https://t.me/ridnyiholos/5422"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2025,
         "season": "summer",
@@ -173,5 +172,10 @@
       "teamPublishedOn": "2025-09-18"
     }
   ],
-  "originalTitle": "Dandadan"
+  "originalTitle": "Dandadan",
+  "releaseRedirects": {
+    "dandadan": {
+      "season-1-part-2": "season-2"
+    }
+  }
 }

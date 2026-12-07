@@ -1,8 +1,8 @@
 {
   "id": "pro-moie-pererodzhennia-v-slayma-4",
-  "title": "Про моє переродження в слайма 4",
+  "title": "Про моє переродження в слайма",
   "names": [
-    "Про моє переродження в слайма"
+    "Про моє переродження в слайма 4"
   ],
   "tags": [
     "Бойовик",
@@ -18,11 +18,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-4",
+      "title": "Сезон 4",
       "kind": "season",
       "brand": "ridnyi-holos",
-      "names": [],
+      "names": [
+        "Про моє переродження в слайма 4"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -117,7 +119,6 @@
       ],
       "posterSource": "https://t.me/ridnyiholos/11071",
       "poster": "assets/posters/tg-11071.webp",
-      "seasonNumber": 4,
       "premiere": {
         "year": 2026,
         "season": "spring",
@@ -126,5 +127,10 @@
       "teamPublishedOn": "2026-09-27"
     }
   ],
-  "originalTitle": "Tensei Shitara Suraimu Datta Ken"
+  "originalTitle": "Tensei Shitara Suraimu Datta Ken",
+  "releaseRedirects": {
+    "pro-moie-pererodzhennia-v-slayma-4": {
+      "season-1": "season-4"
+    }
+  }
 }

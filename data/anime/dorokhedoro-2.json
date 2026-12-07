@@ -1,8 +1,8 @@
 {
   "id": "dorokhedoro-2",
-  "title": "Дорохедоро 2",
+  "title": "Дорохедоро",
   "names": [
-    "Дорохедоро"
+    "Дорохедоро 2"
   ],
   "tags": [
     "Бойовик",
@@ -24,11 +24,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Дорохедоро 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -89,7 +91,6 @@
         "https://t.me/ridnyiholos/8859",
         "https://t.me/ridnyiholos/8164"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2026,
         "season": "spring",
@@ -101,5 +102,10 @@
     }
   ],
   "description": "Діра все ще потопає в хаосі, а таємниця особистості Каймана стає дедалі заплутанішою. Поки головний герой разом із вірною Нікайдо продовжує полювання на магів, щоб повернути своє справжнє обличчя, конфлікт із родиною Ена переходить на новий рівень.",
-  "originalTitle": "Dorohedoro"
+  "originalTitle": "Dorohedoro",
+  "releaseRedirects": {
+    "dorokhedoro-2": {
+      "season-1": "season-2"
+    }
+  }
 }

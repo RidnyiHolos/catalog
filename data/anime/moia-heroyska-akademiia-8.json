@@ -1,7 +1,8 @@
 {
   "id": "moia-heroyska-akademiia-8",
-  "title": "Моя геройська академія 8",
+  "title": "Моя геройська академія",
   "names": [
+    "Моя геройська академія 8",
     "Супердітки 8",
     "Boku no Hero Academia"
   ],
@@ -20,11 +21,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-8",
+      "title": "Сезон 8",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Моя геройська академія 8"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -101,7 +104,6 @@
         "https://t.me/ridnyiholos/6577",
         "https://t.me/ridnyiholos/6576"
       ],
-      "seasonNumber": 8,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -112,5 +114,10 @@
       "teamPublishedOn": "2025-12-13"
     }
   ],
-  "originalTitle": "My Hero Academia Final Season"
+  "originalTitle": "My Hero Academia Final Season",
+  "releaseRedirects": {
+    "moia-heroyska-akademiia-8": {
+      "season-1": "season-8"
+    }
+  }
 }

@@ -16,8 +16,8 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
@@ -87,5 +87,10 @@
       "teamPublishedOn": "2025-10-05"
     }
   ],
-  "originalTitle": "Seishun Buta"
+  "originalTitle": "Seishun Buta",
+  "releaseRedirects": {
+    "nehidnyky-ne-mriiut-pro-santa-klausa": {
+      "season-1": "season-2"
+    }
+  }
 }

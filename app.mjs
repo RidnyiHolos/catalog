@@ -113,15 +113,18 @@ function animeCard(anime, release, work = false) {
   const isMovie = release?.kind === 'movie';
   const hasDateFilter = browse.year || browse.season;
   const featured = (isMovie || ((work || hasDateFilter) && release?.poster)) ? release : cover(anime);
-  const info = work ? releaseHeading(release) : null;
+  const cardRelease = release ?? (anime.releases.length === 1 ? anime.releases[0] : null);
+  const season = Number(/^season-(\d+)/u.exec(cardRelease?.id ?? '')?.[1]);
+  const laterSeason = cardRelease?.kind === 'season' && season > 1;
+  const info = work || laterSeason ? releaseHeading(cardRelease) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
-  const premiere = !work && release?.premiere;
+  const premiere = !work && (release ?? (laterSeason ? cardRelease : null))?.premiere;
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
     ${poster(featured, isMovie ? release.title : anime.title)}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
-      ${releaseCaption ? `<p class="card-release">${escape(releaseCaption)}</p>` : ''}
+      ${releaseCaption ? `<p class="${work ? 'card-release' : 'card-season'}">${escape(releaseCaption)}</p>` : ''}
       ${premiere ? `<p class="card-release">${escape([premiereSeasonNames[premiere.season], premiere.year].filter(Boolean).join(' '))}</p>` : ''}
     </div></a></article>`;
 }

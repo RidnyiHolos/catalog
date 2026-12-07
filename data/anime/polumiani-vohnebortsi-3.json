@@ -1,7 +1,8 @@
 {
   "id": "polumiani-vohnebortsi-3",
-  "title": "Полум'яні вогнеборці 3",
+  "title": "Полум'яні вогнеборці",
   "names": [
+    "Полум'яні вогнеборці 3",
     "Enen no Shouboutai"
   ],
   "tags": [
@@ -22,11 +23,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Полум'яні вогнеборці 3"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -101,7 +104,6 @@
         "https://t.me/ridnyiholos/6980",
         "https://t.me/ridnyiholos/4342"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2025,
         "season": "spring",
@@ -112,5 +114,10 @@
       "teamPublishedOn": "2026-04-03"
     }
   ],
-  "originalTitle": "Enen no Shoubouta"
+  "originalTitle": "Enen no Shoubouta",
+  "releaseRedirects": {
+    "polumiani-vohnebortsi-3": {
+      "season-1": "season-3"
+    }
+  }
 }

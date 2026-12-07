@@ -1,7 +1,8 @@
 {
   "id": "zolote-bozhestvo-final",
-  "title": "Золоте Божество: Фінал",
+  "title": "Золоте Божество",
   "names": [
+    "Золоте Божество: Фінал",
     "Golden Kamuy Season 5"
   ],
   "tags": [
@@ -21,11 +22,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-5",
+      "title": "Фінал",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Золоте Божество: Фінал"
+      ],
       "links": [
         {
           "label": "ТГ · субтитри",
@@ -55,5 +58,10 @@
       "teamPublishedOn": "2026-03-30"
     }
   ],
-  "originalTitle": "Golden Kamuy Saishuushou"
+  "originalTitle": "Golden Kamuy Saishuushou",
+  "releaseRedirects": {
+    "zolote-bozhestvo-final": {
+      "season-1": "season-5"
+    }
+  }
 }

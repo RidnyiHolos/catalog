@@ -1,7 +1,8 @@
 {
   "id": "simia-shpyhuna-3",
-  "title": "Сім'я шпигуна 3",
+  "title": "Сім'я шпигуна",
   "names": [
+    "Сім'я шпигуна 3",
     "Сім я шпигуна 3",
     "Spy x Family Season 3"
   ],
@@ -21,11 +22,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Сім'я шпигуна 3"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -90,7 +93,6 @@
         "https://t.me/ridnyiholos/6783",
         "https://t.me/ridnyiholos/6781"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -101,5 +103,10 @@
       "teamPublishedOn": "2025-12-27"
     }
   ],
-  "originalTitle": "Spy x Family"
+  "originalTitle": "Spy x Family",
+  "releaseRedirects": {
+    "simia-shpyhuna-3": {
+      "season-1": "season-3"
+    }
+  }
 }

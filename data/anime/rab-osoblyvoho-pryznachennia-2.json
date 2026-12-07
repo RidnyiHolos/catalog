@@ -1,7 +1,8 @@
 {
   "id": "rab-osoblyvoho-pryznachennia-2",
-  "title": "Раб особливого призначення 2",
+  "title": "Раб особливого призначення",
   "names": [
+    "Раб особливого призначення 2",
     "Хлопчик раб"
   ],
   "tags": [
@@ -25,11 +26,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Раб особливого призначення 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -90,7 +93,6 @@
         "https://t.me/ridnyiholos/7978",
         "https://t.me/ridnyiholos/6966"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2026,
         "season": "winter",
@@ -101,5 +103,10 @@
       "teamPublishedOn": "2026-03-26"
     }
   ],
-  "originalTitle": "Mato Seihei no Slave"
+  "originalTitle": "Mato Seihei no Slave",
+  "releaseRedirects": {
+    "rab-osoblyvoho-pryznachennia-2": {
+      "season-1": "season-2"
+    }
+  }
 }

@@ -39,8 +39,8 @@
       "teamPublishedOn": "2024-12-22"
     },
     {
-      "id": "season-1-part-2",
-      "title": "Сезон 1, частина 2",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
       "names": [
@@ -56,7 +56,6 @@
       "sources": [
         "https://t.me/ridnyiholos/5483"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2025,
         "season": "summer",
@@ -67,5 +66,10 @@
       "teamPublishedOn": "2025-09-21"
     }
   ],
-  "originalTitle": "Puniru wa Kawaii Slime"
+  "originalTitle": "Puniru wa Kawaii Slime",
+  "releaseRedirects": {
+    "puniru-myla-slaymka": {
+      "season-1-part-2": "season-2"
+    }
+  }
 }

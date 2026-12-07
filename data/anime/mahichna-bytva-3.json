@@ -1,8 +1,8 @@
 {
   "id": "mahichna-bytva-3",
-  "title": "Магічна битва 3",
+  "title": "Магічна битва",
   "names": [
-    "Магічна битва"
+    "Магічна битва 3"
   ],
   "tags": [
     "Бойовик",
@@ -23,11 +23,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Магічна битва 3"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -95,7 +97,6 @@
       "sources": [
         "https://t.me/ridnyiholos/7980"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2026,
         "season": "winter",
@@ -106,5 +107,10 @@
       "teamPublishedOn": "2026-03-26"
     }
   ],
-  "originalTitle": "Jujutsu Kaisen"
+  "originalTitle": "Jujutsu Kaisen",
+  "releaseRedirects": {
+    "mahichna-bytva-3": {
+      "season-1": "season-3"
+    }
+  }
 }

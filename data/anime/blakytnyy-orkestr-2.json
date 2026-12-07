@@ -1,7 +1,8 @@
 {
   "id": "blakytnyy-orkestr-2",
-  "title": "Блакитний оркестр 2",
+  "title": "Блакитний оркестр",
   "names": [
+    "Блакитний оркестр 2",
     "Скрипучий Хлопчик"
   ],
   "tags": [
@@ -14,11 +15,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "ridnyi-holos",
-      "names": [],
+      "names": [
+        "Блакитний оркестр 2"
+      ],
       "links": [
         {
           "label": "FEX",
@@ -93,7 +96,6 @@
       ],
       "posterSource": "https://t.me/ridnyiholos/10556",
       "poster": "assets/posters/tg-10556.webp",
-      "seasonNumber": 2,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -102,5 +104,10 @@
       "teamPublishedOn": "2026-09-01"
     }
   ],
-  "originalTitle": "Ao no Orchestra"
+  "originalTitle": "Ao no Orchestra",
+  "releaseRedirects": {
+    "blakytnyy-orkestr-2": {
+      "season-1": "season-2"
+    }
+  }
 }

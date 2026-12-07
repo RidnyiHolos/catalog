@@ -1,7 +1,9 @@
 {
   "id": "trigan-zorehliad-2",
-  "title": "Тріґан Зорегляд 2",
-  "names": [],
+  "title": "Тріґан Зорегляд",
+  "names": [
+    "Тріґан Зорегляд 2"
+  ],
   "tags": [
     "Бойовик",
     "Драма",
@@ -17,11 +19,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Тріґан Зорегляд 2"
+      ],
       "links": [
         {
           "label": "ТГ · субтитри",
@@ -41,7 +45,6 @@
       "sources": [
         "https://t.me/ridnyiholos/8010"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2026,
         "season": "winter",
@@ -52,5 +55,10 @@
       "teamPublishedOn": "2026-03-28"
     }
   ],
-  "originalTitle": "Trigan Stargaze 2"
+  "originalTitle": "Trigan Stargaze 2",
+  "releaseRedirects": {
+    "trigan-zorehliad-2": {
+      "season-1": "season-2"
+    }
+  }
 }

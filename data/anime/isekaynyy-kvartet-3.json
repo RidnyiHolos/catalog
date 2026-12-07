@@ -1,7 +1,8 @@
 {
   "id": "isekaynyy-kvartet-3",
-  "title": "Ісекайний квартет 3",
+  "title": "Ісекайний квартет",
   "names": [
+    "Ісекайний квартет 3",
     "Ісекайні хлопчики"
   ],
   "tags": [
@@ -15,11 +16,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Ісекайний квартет 3"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -115,7 +118,6 @@
       "sources": [
         "https://t.me/ridnyiholos/6981"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -126,5 +128,10 @@
       "teamPublishedOn": "2026-01-16"
     }
   ],
-  "originalTitle": "Isekai Quartet 3"
+  "originalTitle": "Isekai Quartet 3",
+  "releaseRedirects": {
+    "isekaynyy-kvartet-3": {
+      "season-1": "season-3"
+    }
+  }
 }

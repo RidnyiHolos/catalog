@@ -1,7 +1,8 @@
 {
   "id": "zavtrashniy-dzho-2",
-  "title": "ЗАВТРАШНІЙ ДЖО 2",
+  "title": "ЗАВТРАШНІЙ ДЖО",
   "names": [
+    "ЗАВТРАШНІЙ ДЖО 2",
     "Tomorrows Joe 2"
   ],
   "tags": [
@@ -18,11 +19,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "ridnyi-holos",
-      "names": [],
+      "names": [
+        "ЗАВТРАШНІЙ ДЖО 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -80,7 +83,6 @@
       ],
       "posterSource": "https://t.me/ridnyiholos/12141",
       "poster": "assets/posters/tg-12141.webp",
-      "seasonNumber": 2,
       "premiere": {
         "year": 1980,
         "season": "fall",
@@ -89,5 +91,10 @@
       "teamPublishedOn": "2026-11-29"
     }
   ],
-  "originalTitle": "Ashita no Joe 2"
+  "originalTitle": "Ashita no Joe 2",
+  "releaseRedirects": {
+    "zavtrashniy-dzho-2": {
+      "season-1": "season-2"
+    }
+  }
 }

@@ -1,9 +1,9 @@
 {
   "id": "vanpanchmen-3",
-  "title": "Ванпанчмен 3",
+  "title": "Ванпанчмен",
   "names": [
-    "Лисий хлопчик",
-    "Ванпанчмен"
+    "Ванпанчмен 3",
+    "Лисий хлопчик"
   ],
   "tags": [
     "Бойовик",
@@ -19,11 +19,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Ванпанчмен 3"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -96,7 +98,6 @@
         "https://t.me/ridnyiholos/6798",
         "https://t.me/ridnyiholos/6720"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -107,5 +108,10 @@
       "teamPublishedOn": "2025-12-28"
     }
   ],
-  "originalTitle": "OnePunchMan"
+  "originalTitle": "OnePunchMan",
+  "releaseRedirects": {
+    "vanpanchmen-3": {
+      "season-1": "season-3"
+    }
+  }
 }

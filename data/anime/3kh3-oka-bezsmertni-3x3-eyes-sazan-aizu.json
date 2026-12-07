@@ -1,9 +1,11 @@
 {
   "id": "3kh3-oka-bezsmertni-3x3-eyes-sazan-aizu",
-  "title": "3х3 Ока Безсмертні (3x3 Eyes Sazan aizu)",
+  "title": "3х3 Ока",
   "names": [
-    "3х3 Ока",
-    "3х3 Eyes Sazan aizu"
+    "3х3 Ока Безсмертні (3x3 Eyes Sazan aizu)",
+    "3х3 Ока Легенда про Божественного Демона (3x3 Eyes Seima Densetsu)",
+    "3х3 Eyes Sazan aizu",
+    "3х3 Seima Densetsu"
   ],
   "tags": [
     "Бойовик",
@@ -21,11 +23,14 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
-      "kind": "season",
+      "id": "ova-1",
+      "title": "Безсмертні",
+      "kind": "ova",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "3х3 Ока Безсмертні",
+        "3х3 Ока Безсмертні (3x3 Eyes Sazan aizu)"
+      ],
       "links": [
         {
           "label": "FEX",
@@ -61,6 +66,63 @@
       "poster": "assets/posters/official-mal-300.jpg",
       "posterSource": "https://myanimelist.net/anime/300",
       "teamPublishedOn": "2023-04-26"
+    },
+    {
+      "id": "ova-2",
+      "title": "Легенда про Божественного Демона",
+      "kind": "ova",
+      "brand": "robota-holosom",
+      "names": [
+        "3х3 Ока Легенда про Божественного Демона",
+        "3х3 Ока Легенда про Божественного Демона (3x3 Eyes Seima Densetsu)"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/r5k9cfp"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "malnormalulo",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/941"
+      ],
+      "premiere": {
+        "year": 1995,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/1225"
+      },
+      "poster": "assets/posters/official-mal-1225.jpg",
+      "posterSource": "https://myanimelist.net/anime/1225",
+      "teamPublishedOn": "2023-10-04"
     }
-  ]
+  ],
+  "originalTitle": "3x3 Eyes",
+  "redirects": [
+    "3kh3-oka-lehenda-pro-bozhestvennoho-demona-3x3-eyes-seima-densetsu"
+  ],
+  "releaseRedirects": {
+    "3kh3-oka-bezsmertni-3x3-eyes-sazan-aizu": {
+      "season-1": "ova-1"
+    },
+    "3kh3-oka-lehenda-pro-bozhestvennoho-demona-3x3-eyes-seima-densetsu": {
+      "season-1": "ova-2"
+    }
+  }
 }

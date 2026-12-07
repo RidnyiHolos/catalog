@@ -1,8 +1,8 @@
 {
   "id": "ianhol-po-susidstvu-mene-rozbeshchuie-2",
-  "title": "Янгол по сусідству мене розбещує 2",
+  "title": "Янгол по сусідству мене розбещує",
   "names": [
-    "Янгол по сусідству мене розбещує"
+    "Янгол по сусідству мене розбещує 2"
   ],
   "tags": [
     "Комедія",
@@ -13,11 +13,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Янгол по сусідству мене розбещує 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -77,7 +79,6 @@
       "sources": [
         "https://t.me/ridnyiholos/9272"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2026,
         "season": "spring",
@@ -88,5 +89,10 @@
       "teamPublishedOn": "2026-06-19"
     }
   ],
-  "originalTitle": "Otonari no Tenshi"
+  "originalTitle": "Otonari no Tenshi",
+  "releaseRedirects": {
+    "ianhol-po-susidstvu-mene-rozbeshchuie-2": {
+      "season-1": "season-2"
+    }
+  }
 }

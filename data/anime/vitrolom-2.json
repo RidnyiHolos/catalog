@@ -1,7 +1,9 @@
 {
   "id": "vitrolom-2",
-  "title": "Вітролом 2",
-  "names": [],
+  "title": "Вітролом",
+  "names": [
+    "Вітролом 2"
+  ],
   "tags": [
     "Бойовик",
     "Бойові мистецтва",
@@ -14,11 +16,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Вітролом 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -82,7 +86,6 @@
       "sources": [
         "https://t.me/ridnyiholos/4336"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2025,
         "season": "spring",
@@ -93,5 +96,10 @@
       "teamPublishedOn": "2025-06-19"
     }
   ],
-  "originalTitle": "Wind Breaker 2"
+  "originalTitle": "Wind Breaker 2",
+  "releaseRedirects": {
+    "vitrolom-2": {
+      "season-1": "season-2"
+    }
+  }
 }

@@ -1,7 +1,8 @@
 {
   "id": "tobi-bezsmertnyy-3",
-  "title": "Тобі безсмертний 3",
+  "title": "Тобі безсмертний",
   "names": [
+    "Тобі безсмертний 3",
     "Fumetsu no Anata e Season 3",
     "Хлопчик в кожушку 3"
   ],
@@ -19,11 +20,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Тобі безсмертний 3"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -91,7 +94,6 @@
       "sources": [
         "https://t.me/ridnyiholos/8442"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -102,5 +104,10 @@
       "teamPublishedOn": "2026-04-27"
     }
   ],
-  "originalTitle": "To You Eternity Season 3"
+  "originalTitle": "To You Eternity Season 3",
+  "releaseRedirects": {
+    "tobi-bezsmertnyy-3": {
+      "season-1": "season-3"
+    }
+  }
 }

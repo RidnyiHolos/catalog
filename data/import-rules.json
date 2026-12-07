@@ -156,6 +156,495 @@
   },
   "anime": [
     {
+      "id": "blakytnyy-orkestr-2",
+      "title": "Блакитний оркестр",
+      "originalTitle": "Ao no Orchestra",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Блакитний оркестр 2",
+            "Блакитний оркестр (2 сезон)",
+            "Блакитний оркестр 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dandadan",
+      "title": "Дандадан",
+      "originalTitle": "Dandadan",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Дандадан"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Дандадан (Частина 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dorokhedoro-2",
+      "title": "Дорохедоро",
+      "originalTitle": "Dorohedoro",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Дорохедоро 2",
+            "Дорохедоро (2 сезон)",
+            "Дорохедоро 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hertsoh-smerti-i-yoho-temna-pokoyivka",
+      "title": "Герцог Смерті і його темна покоївка",
+      "originalTitle": "Shinigami",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Герцог Смерті і його темна покоївка (частина 2)"
+          ]
+        },
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Герцог Смерті і його темна покоївка (частина 3)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotuvannia-prosto-neba-z-absurdnymy-zdibnostiamy-2",
+      "title": "Готування просто неба з абсурдними здібностями",
+      "originalTitle": "Tondemo Skill de Isekai Hourou Meshi 2",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Готування просто неба з абсурдними здібностями 2",
+            "Готування просто неба з абсурдними здібностями (2 сезон)",
+            "Готування просто неба з абсурдними здібностями 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ianhol-po-susidstvu-mene-rozbeshchuie-2",
+      "title": "Янгол по сусідству мене розбещує",
+      "originalTitle": "Otonari no Tenshi",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Янгол по сусідству мене розбещує 2",
+            "Янгол по сусідству мене розбещує (2 сезон)",
+            "Янгол по сусідству мене розбещує 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "isekaynyy-kvartet-3",
+      "title": "Ісекайний квартет",
+      "originalTitle": "Isekai Quartet 3",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Ісекайний квартет 3",
+            "Ісекайний квартет (3 сезон)",
+            "Ісекайний квартет 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "korolivstvo-6",
+      "title": "Королівство",
+      "originalTitle": "Kingdom 6th",
+      "entries": [
+        {
+          "id": "season-6",
+          "title": "Сезон 6",
+          "matches": [
+            "Королівство 6",
+            "Королівство (6 сезон)",
+            "Королівство 6 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mahichna-bytva-3",
+      "title": "Магічна битва",
+      "originalTitle": "Jujutsu Kaisen",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Магічна битва 3",
+            "Магічна битва (3 сезон)",
+            "Магічна битва 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moia-heroyska-akademiia-8",
+      "title": "Моя геройська академія",
+      "originalTitle": "My Hero Academia Final Season",
+      "entries": [
+        {
+          "id": "season-8",
+          "title": "Сезон 8",
+          "matches": [
+            "Моя геройська академія 8",
+            "Моя геройська академія (8 сезон)",
+            "Моя геройська академія 8 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nezbahnenna-akharen-2",
+      "title": "Незбагненна Ахарен",
+      "originalTitle": "Aharen san wa hakarenai 2",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Незбагненна Ахарен 2",
+            "Незбагненна Ахарен (2 сезон)",
+            "Незбагненна Ахарен 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pekelnyy-ray-2",
+      "title": "Пекельний рай",
+      "originalTitle": "Jigokuraku",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Пекельний рай 2",
+            "Пекельний рай (2 сезон)",
+            "Пекельний рай 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polumiani-vohnebortsi-3",
+      "title": "Полум'яні вогнеборці",
+      "originalTitle": "Enen no Shoubouta",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Полум'яні вогнеборці 3",
+            "Полум'яні вогнеборці (3 сезон)",
+            "Полум'яні вогнеборці 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pro-moie-pererodzhennia-v-slayma-4",
+      "title": "Про моє переродження в слайма",
+      "originalTitle": "Tensei Shitara Suraimu Datta Ken",
+      "entries": [
+        {
+          "id": "season-4",
+          "title": "Сезон 4",
+          "matches": [
+            "Про моє переродження в слайма 4",
+            "Про моє переродження в слайма (4 сезон)",
+            "Про моє переродження в слайма 4 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puniru-myla-slaymka",
+      "title": "Пуніру — мила слаймка",
+      "originalTitle": "Puniru wa Kawaii Slime",
+      "entries": [
+        {
+          "id": "season-1",
+          "title": "Сезон 1",
+          "matches": [
+            "Пуніру — мила слаймка"
+          ]
+        },
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Пуніру — мила слаймка (Частина 2)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rab-osoblyvoho-pryznachennia-2",
+      "title": "Раб особливого призначення",
+      "originalTitle": "Mato Seihei no Slave",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Раб особливого призначення 2",
+            "Раб особливого призначення (2 сезон)",
+            "Раб особливого призначення 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simia-shpyhuna-3",
+      "title": "Сім'я шпигуна",
+      "originalTitle": "Spy x Family",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Сім'я шпигуна 3",
+            "Сім'я шпигуна (3 сезон)",
+            "Сім'я шпигуна 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skhodzhennia-heroia-shchyta-4",
+      "title": "Сходження героя щита",
+      "originalTitle": "The rising of the shield hero season 4",
+      "entries": [
+        {
+          "id": "season-4",
+          "title": "Сезон 4",
+          "matches": [
+            "Сходження героя щита 4",
+            "Сходження героя щита (4 сезон)",
+            "Сходження героя щита 4 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobi-bezsmertnyy-3",
+      "title": "Тобі безсмертний",
+      "originalTitle": "To You Eternity Season 3",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Тобі безсмертний 3",
+            "Тобі безсмертний (3 сезон)",
+            "Тобі безсмертний 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trigan-zorehliad-2",
+      "title": "Тріґан Зорегляд",
+      "originalTitle": "Trigan Stargaze 2",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Тріґан Зорегляд 2",
+            "Тріґан Зорегляд (2 сезон)",
+            "Тріґан Зорегляд 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vanpanchmen-3",
+      "title": "Ванпанчмен",
+      "originalTitle": "OnePunchMan",
+      "entries": [
+        {
+          "id": "season-3",
+          "title": "Сезон 3",
+          "matches": [
+            "Ванпанчмен 3",
+            "Ванпанчмен (3 сезон)",
+            "Ванпанчмен 3 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vbyvaiuchy-slaymiv-300-rokiv-ia-dosiahla-maksymalnoho-rivnia-2",
+      "title": "Вбиваючи слаймів 300 років, я досягла максимального рівня",
+      "originalTitle": "Slime Taoshite 300 nen Shiranai Uchi ni Level MAX ni Nattemashita",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Вбиваючи слаймів 300 років, я досягла максимального рівня 2",
+            "Вбиваючи слаймів 300 років, я досягла максимального рівня (2 сезон)",
+            "Вбиваючи слаймів 300 років, я досягла максимального рівня 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vitrolom-2",
+      "title": "Вітролом",
+      "originalTitle": "Wind Breaker 2",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Вітролом 2",
+            "Вітролом (2 сезон)",
+            "Вітролом 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zavtrashniy-dzho-2",
+      "title": "ЗАВТРАШНІЙ ДЖО",
+      "originalTitle": "Ashita no Joe 2",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "ЗАВТРАШНІЙ ДЖО 2",
+            "ЗАВТРАШНІЙ ДЖО (2 сезон)",
+            "ЗАВТРАШНІЙ ДЖО 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bereznevyy-lev-ii-3-gatsu-no-lion",
+      "title": "Березневий лев",
+      "originalTitle": "3-gatsu no Lion",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Березневий лев II",
+            "Березневий лев II (3-gatsu no Lion )",
+            "Березневий лев (2 сезон)",
+            "Березневий лев 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nehidnyky-ne-mriiut-pro-santa-klausa",
+      "title": "Негідники не мріють про Санта Клауса",
+      "originalTitle": "Seishun Buta",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Сезон 2",
+          "matches": [
+            "Негідники не мріють про Санта Клауса",
+            "Негідники не мріють про Санта Клауса (2 сезон)",
+            "Негідники не мріють про Санта Клауса 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rubaky-next",
+      "title": "Рубаки",
+      "originalTitle": "Slayers Next",
+      "entries": [
+        {
+          "id": "season-2",
+          "title": "Next",
+          "matches": [
+            "Рубаки Next",
+            "Рубаки (2 сезон)",
+            "Рубаки 2 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zolote-bozhestvo-final",
+      "title": "Золоте Божество",
+      "originalTitle": "Golden Kamuy Saishuushou",
+      "entries": [
+        {
+          "id": "season-5",
+          "title": "Фінал",
+          "matches": [
+            "Золоте Божество: Фінал",
+            "Золоте Божество (5 сезон)",
+            "Золоте Божество 5 сезон"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3kh3-oka-bezsmertni-3x3-eyes-sazan-aizu",
+      "title": "3х3 Ока",
+      "originalTitle": "3x3 Eyes",
+      "entries": [
+        {
+          "id": "ova-1",
+          "title": "Безсмертні",
+          "kind": "ova",
+          "matches": [
+            "3х3 Ока Безсмертні",
+            "3х3 Ока Безсмертні (3x3 Eyes Sazan aizu)"
+          ]
+        },
+        {
+          "id": "ova-2",
+          "title": "Легенда про Божественного Демона",
+          "kind": "ova",
+          "matches": [
+            "3х3 Ока Легенда про Божественного Демона",
+            "3х3 Ока Легенда про Божественного Демона (3x3 Eyes Seima Densetsu)"
+          ]
+        }
+      ]
+    },
+    {
       "id": "tougen-anki-lehenda-pro-prokliatu-krov",
       "title": "Тоуґен Анкі",
       "originalTitle": "Tougen Anki",

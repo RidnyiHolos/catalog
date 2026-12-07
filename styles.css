@@ -736,7 +736,8 @@ select:focus-visible {
   line-height: 1.35;
 }
 
-.card-release {
+.card-release,
+.card-season {
   margin: .38rem 0 0;
   color: #244ab1;
   font-size: .83rem;

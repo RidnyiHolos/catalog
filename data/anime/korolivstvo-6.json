@@ -1,7 +1,8 @@
 {
   "id": "korolivstvo-6",
-  "title": "Королівство 6",
+  "title": "Королівство",
   "names": [
+    "Королівство 6",
     "Kingdom Season 6",
     "Китайський хлопчик 6"
   ],
@@ -16,11 +17,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-6",
+      "title": "Сезон 6",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Королівство 6"
+      ],
       "links": [
         {
           "label": "ТГ · субтитри",
@@ -40,7 +43,6 @@
       "sources": [
         "https://t.me/ridnyiholos/6787"
       ],
-      "seasonNumber": 6,
       "premiere": {
         "year": 2025,
         "season": "fall",
@@ -51,5 +53,10 @@
       "teamPublishedOn": "2025-12-28"
     }
   ],
-  "originalTitle": "Kingdom 6th"
+  "originalTitle": "Kingdom 6th",
+  "releaseRedirects": {
+    "korolivstvo-6": {
+      "season-1": "season-6"
+    }
+  }
 }

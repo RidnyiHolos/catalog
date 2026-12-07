@@ -20,8 +20,8 @@
   ],
   "releases": [
     {
-      "id": "season-1-part-2",
-      "title": "Сезон 1, частина 2",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
       "names": [
@@ -58,7 +58,6 @@
       "sources": [
         "https://t.me/ridnyiholos/1050"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2023,
         "season": "summer",
@@ -67,8 +66,8 @@
       "teamPublishedOn": "2023-12-02"
     },
     {
-      "id": "season-1-part-3",
-      "title": "Сезон 1, частина 3",
+      "id": "season-3",
+      "title": "Сезон 3",
       "kind": "season",
       "brand": "robota-holosom",
       "names": [
@@ -105,7 +104,6 @@
       "sources": [
         "https://t.me/ridnyiholos/1661"
       ],
-      "seasonNumber": 3,
       "premiere": {
         "year": 2024,
         "season": "spring",
@@ -116,5 +114,11 @@
       "teamPublishedOn": "2024-07-08"
     }
   ],
-  "originalTitle": "Shinigami"
+  "originalTitle": "Shinigami",
+  "releaseRedirects": {
+    "hertsoh-smerti-i-yoho-temna-pokoyivka": {
+      "season-1-part-2": "season-2",
+      "season-1-part-3": "season-3"
+    }
+  }
 }

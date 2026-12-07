@@ -1,7 +1,9 @@
 {
   "id": "skhodzhennia-heroia-shchyta-4",
-  "title": "Сходження героя щита 4",
-  "names": [],
+  "title": "Сходження героя щита",
+  "names": [
+    "Сходження героя щита 4"
+  ],
   "tags": [
     "Аристократія",
     "Бойовик",
@@ -19,11 +21,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-4",
+      "title": "Сезон 4",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Сходження героя щита 4"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -96,7 +100,6 @@
         "https://t.me/ridnyiholos/5589",
         "https://t.me/ridnyiholos/5503"
       ],
-      "seasonNumber": 4,
       "premiere": {
         "year": 2025,
         "season": "summer",
@@ -107,5 +110,10 @@
       "teamPublishedOn": "2025-10-01"
     }
   ],
-  "originalTitle": "The rising of the shield hero season 4"
+  "originalTitle": "The rising of the shield hero season 4",
+  "releaseRedirects": {
+    "skhodzhennia-heroia-shchyta-4": {
+      "season-1": "season-4"
+    }
+  }
 }

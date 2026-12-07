@@ -1,7 +1,9 @@
 {
   "id": "nezbahnenna-akharen-2",
-  "title": "Незбагненна Ахарен 2",
-  "names": [],
+  "title": "Незбагненна Ахарен",
+  "names": [
+    "Незбагненна Ахарен 2"
+  ],
   "tags": [
     "Комедія",
     "Романтика",
@@ -12,11 +14,13 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
+      "id": "season-2",
+      "title": "Сезон 2",
       "kind": "season",
       "brand": "robota-holosom",
-      "names": [],
+      "names": [
+        "Незбагненна Ахарен 2"
+      ],
       "links": [
         {
           "label": "ТГ · озвучення",
@@ -64,7 +68,6 @@
       "sources": [
         "https://t.me/ridnyiholos/4672"
       ],
-      "seasonNumber": 2,
       "premiere": {
         "year": 2025,
         "season": "spring",
@@ -75,5 +78,10 @@
       "teamPublishedOn": "2025-07-22"
     }
   ],
-  "originalTitle": "Aharen san wa hakarenai 2"
+  "originalTitle": "Aharen san wa hakarenai 2",
+  "releaseRedirects": {
+    "nezbahnenna-akharen-2": {
+      "season-1": "season-2"
+    }
+  }
 }
