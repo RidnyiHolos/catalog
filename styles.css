@@ -899,14 +899,29 @@ select:focus-visible {
 }
 
 .detail-copy h1 {
+  --detail-title-size: clamp(2.6rem, 6vw, 5.7rem);
   max-width: 800px;
   margin: 0;
   color: var(--plum);
-  font-size: clamp(2.6rem, 6vw, 5.7rem);
+  font-size: max(1.5rem, calc(var(--detail-title-size) * var(--detail-title-scale, 1)));
   font-weight: 880;
   letter-spacing: -.025em;
   line-height: 1.14;
   overflow-wrap: anywhere;
+}
+
+.detail-copy h1[data-title-size="medium"] {
+  --detail-title-scale: .75;
+}
+
+.detail-copy h1[data-title-size="small"] {
+  --detail-title-scale: .55;
+  text-wrap: balance;
+}
+
+.detail-copy h1[data-title-size="compact"] {
+  --detail-title-scale: .44;
+  text-wrap: balance;
 }
 
 .detail-copy > p {
@@ -1460,7 +1475,7 @@ select:focus-visible {
   }
 
   .detail-copy h1 {
-    font-size: clamp(2.3rem, 9vw, 3.7rem);
+    --detail-title-size: clamp(2.3rem, 9vw, 3.7rem);
   }
 
   .release-grid {

@@ -426,10 +426,12 @@ function descriptions(anime) {
 function renderAnime(anime, active) {
   const movie = anime.releases.find(release => release.kind === 'movie' && release.id === active);
   const featured = movie ?? cover(anime);
+  const titleLength = [...anime.title].length;
+  const titleSize = titleLength > 120 ? 'compact' : titleLength > 80 ? 'small' : titleLength > 45 ? 'medium' : 'default';
   main.innerHTML = `<section class="detail"><div class="shell">
     ${crumbs('Каталог', anime.title)}
     <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, 'eager')}</div>
-    <div class="detail-copy"><h1>${escape(anime.title)}</h1>
+    <div class="detail-copy"><h1 data-title-size="${titleSize}">${escape(anime.title)}</h1>
     ${anime.originalTitle ? `<p class="alternate-names" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
     ${descriptions(anime)}
     ${anime.tags?.length ? `<div class="chips">${anime.tags.map(tag => `<button type="button" class="chip" data-tag="${escape(tag)}">${escape(tag)}</button>`).join('')}</div>` : ''}</div></div>
