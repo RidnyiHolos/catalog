@@ -118,14 +118,12 @@ function animeCard(anime, release, work = false) {
   const laterSeason = cardRelease?.kind === 'season' && season > 1;
   const info = work || laterSeason ? releaseHeading(cardRelease) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
-  const premiere = !work && (release ?? (laterSeason ? cardRelease : null))?.premiere;
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
     ${poster(featured, isMovie ? release.title : anime.title)}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
       ${releaseCaption ? `<p class="${work ? 'card-release' : 'card-season'}">${escape(releaseCaption)}</p>` : ''}
-      ${premiere ? `<p class="card-release">${escape([premiereSeasonNames[premiere.season], premiere.year].filter(Boolean).join(' '))}</p>` : ''}
     </div></a></article>`;
 }
 
@@ -331,10 +329,11 @@ function renderTeamResults() {
     (!query || [person.name, ...person.aliases].some(name => normalize(name).includes(query))))
     .map(person => {
       const works = workByPerson.get(person.id) ?? [];
-      const count = browse.teamRole ? works.filter(work => work.roles.includes(browse.teamRole)).length : works.length;
-      return { person, count, roles: orderedRoles(works.flatMap(work => work.roles)) };
+      const selectedWorks = browse.teamRole ? works.filter(work => work.roles.includes(browse.teamRole)) : works;
+      const sortCount = browse.teamRole === 'poster' ? 0 : selectedWorks.filter(work => work.roles.some(role => role !== 'poster')).length;
+      return { person, count: selectedWorks.length, sortCount, roles: orderedRoles(works.flatMap(work => work.roles)) };
     }).filter(({ count }) => !browse.teamRole || count > 0);
-  const countDifference = (a, b) => a.count - b.count;
+  const countDifference = (a, b) => a.sortCount - b.sortCount;
   const sort = {
     'works-desc': (a, b) => countDifference(b, a), 'works-asc': countDifference,
     name: (a, b) => collator.compare(a.person.name, b.person.name),

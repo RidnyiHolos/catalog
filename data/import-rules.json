@@ -24,6 +24,7 @@
     "Ультрамен"
   ],
   "people": {
+    "yamaha373": "Yamaha 373",
     "atomic": "ȺŧØmɨȻ",
     "AckyBolt": "AckiyBolt",
     "Ainari": "Ainary",
@@ -144,9 +145,52 @@
     "Ас Діаманта. Акт": "Ас Діаманта. Акт II"
   },
   "excludeCreditsByPost": {
-    "9574": [["RazyRx", "sound"]]
+    "9574": [["RazyRx", "sound"]],
+    "11244": [["Andrekriv", "voice"]]
+  },
+  "fexLinkOverrides": {
+    "xzd5vcz": null,
+    "c4lbpbc": null,
+    "2encefr": null,
+    "1vxtddv": null,
+    "t75v9oo": "https://fex.net/uk/s/rorfprt",
+    "yootm4c": null,
+    "ckyypnx": null,
+    "vo4znbb": null,
+    "ldnmffm": null,
+    "lxalnxp": null,
+    "rarbocb": null,
+    "xo3v19n": null,
+    "cnesde5": null,
+    "nv8osdp": null,
+    "7ldk6ll": null,
+    "f7bcbob": null,
+    "1pca1od": null,
+    "bmsbfnk": null,
+    "sxsll1k": null,
+    "oyvfsxo": null,
+    "ekksmfz": null,
+    "r50yrbv": null,
+    "vtkvyc7": null
   },
   "postTitles": {
+    "1041": "Каворай",
+    "1957": "Я хочу стати п’ятою",
+    "1779": "Повість про Ґенджі",
+    "1085": "Космічний лінкор Ямато 2199: Зоряний ковчег",
+    "684": "Мистецтво Меча Онлайн Прогресія - Скерцо глибокої ночі",
+    "574": "Мистецтво Меча Онлайн Прогресія - Скерцо глибокої ночі",
+    "2539": "Тунель у літо, прощальний вихід",
+    "596": "Тунель у літо, прощальний вихід",
+    "2487": "Консьєржка з магазину Хокьоку",
+    "2287": "Сутінки",
+    "2160": "Озирнися",
+    "816": "Історія Марі",
+    "1642": "Як ти поживаєш (Хлопчик і Чапля)",
+    "193": "Картоловка Сакура Прозорі Карти Пролог",
+    "155": "Коколорс",
+    "1964": "Леді Баґ і Супер-кіт: Лондон на краю часу",
+    "2054": "Ван Піс: Лист від шанувальниці",
     "1205": "Мій сусід Секі-кун (1 сезон)",
     "10146": "Made in Abyss: Світанок мандрівки",
     "9697": "MF Ghost (3 сезон)",
@@ -155,6 +199,604 @@
     "3445": "Життя з отаку куноїчі-дармоїдкою OVA"
   },
   "anime": [
+    {
+      "id": "kavoray",
+      "title": "Каворай",
+      "originalTitle": "Watashi no Coffee Samurai",
+      "names": [
+        "Coffee Samurai",
+        "My Coffee Samurai"
+      ],
+      "tags": [
+        "Романтика",
+        "Фентезі"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Каворай",
+          "kind": "movie",
+          "matches": [
+            "Каворай"
+          ],
+          "poster": "assets/posters/official-coffee-samurai.webp",
+          "posterSource": "https://www.anisearch.com/anime/5445,coffee-samurai"
+        }
+      ],
+      "description": "У сучасному Сеулі студентка Хемі зустрічає самурая Джіна, який переродився у кавовий автомат."
+    },
+    {
+      "id": "ia-khochu-staty-piatoiu",
+      "title": "Я хочу стати п’ятою",
+      "originalTitle": "Gotou ni Naritai.",
+      "names": [
+        "5-tou ni Naritai."
+      ],
+      "tags": [
+        "Драма",
+        "Школа"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Я хочу стати п’ятою",
+          "kind": "movie",
+          "matches": [
+            "Я хочу стати п’ятою"
+          ],
+          "poster": "assets/posters/official-mal-8120.jpg",
+          "posterSource": "https://myanimelist.net/anime/8120"
+        }
+      ],
+      "description": "Ріцуко мріє ходити до школи та знайти друзів. Через вроджену особливість ноги їй доводиться долати упередження однокласників."
+    },
+    {
+      "id": "povist-pro-gendzhi",
+      "title": "Повість про Ґенджі",
+      "originalTitle": "Genji Monogatari",
+      "names": [
+        "The Tale of Genji"
+      ],
+      "tags": [
+        "Історія",
+        "Драма",
+        "Романтика"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Повість про Ґенджі",
+          "kind": "movie",
+          "matches": [
+            "Повість про Ґенджі"
+          ],
+          "poster": "assets/posters/official-mal-3488.jpg",
+          "posterSource": "https://myanimelist.net/anime/3488"
+        }
+      ],
+      "description": "Екранізація класичного твору Мурасакі Шікібу про принца Ґенджі та його стосунки при імператорському дворі доби Хейан."
+    },
+    {
+      "id": "kosmichnyy-linkor-iamato-2199",
+      "title": "Космічний лінкор Ямато 2199",
+      "originalTitle": "Uchuu Senkan Yamato 2199",
+      "names": [
+        "Uchuu Senkan Yamato 2199: Hoshimeguru Hakobune"
+      ],
+      "tags": [
+        "Фантастика",
+        "Пригоди",
+        "Космос"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Зоряний ковчег",
+          "kind": "movie",
+          "matches": [
+            "Космічний лінкор Ямато 2199: Зоряний ковчег"
+          ],
+          "poster": "assets/posters/official-mal-23249.jpg",
+          "posterSource": "https://myanimelist.net/anime/23249"
+        }
+      ],
+      "description": "На шляху до Землі екіпаж «Ямато» опиняється біля загадкової планети. Щоб повернутися додому, йому доводиться порозумітися з іншими мандрівниками."
+    },
+    {
+      "id": "mystetstvo-mecha-onlayn-prohresiia",
+      "title": "Мистецтво меча онлайн: Прогресія",
+      "originalTitle": "Sword Art Online: Progressive",
+      "names": [
+        "Sword Art Online: Progressive Movie - Kuraki Yuuyami no Scherzo"
+      ],
+      "tags": [
+        "Бойовик",
+        "Пригоди",
+        "Віртуальна реальність"
+      ],
+      "entries": [
+        {
+          "id": "movie-2",
+          "title": "Скерцо глибокої ночі",
+          "kind": "movie",
+          "matches": [
+            "Мистецтво Меча Онлайн Прогресія - Скерцо глибокої ночі"
+          ],
+          "poster": "assets/posters/official-mal-50275.jpg",
+          "posterSource": "https://myanimelist.net/anime/50275"
+        }
+      ],
+      "description": "Асуна й Кіріто дістаються п’ятого поверху Айнкраду. Поки гільдії змагаються за перевагу, героям доводиться вирішити, кому довіряти."
+    },
+    {
+      "id": "tunel-u-lito-proshchalnyy-vykhid",
+      "title": "Тунель у літо, прощальний вихід",
+      "originalTitle": "Natsu e no Tunnel, Sayonara no Deguchi",
+      "names": [],
+      "tags": [
+        "Драма",
+        "Романтика",
+        "Надприродне"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Тунель у літо, прощальний вихід",
+          "kind": "movie",
+          "matches": [
+            "Тунель у літо, прощальний вихід"
+          ],
+          "poster": "assets/posters/official-mal-50593.jpg",
+          "posterSource": "https://myanimelist.net/anime/50593"
+        }
+      ],
+      "description": "Каору й Андзу знаходять тунель, що, за легендою, виконує бажання. За кожну хвилину всередині вони ризикують втратити роки зовнішнього світу."
+    },
+    {
+      "id": "konsierzhka-z-mahazynu-khokoku",
+      "title": "Консьєржка з магазину Хокьоку",
+      "originalTitle": "Hokkyoku Hyakkaten no Concierge-san",
+      "names": [
+        "The Concierge at Hokkyoku Department Store"
+      ],
+      "tags": [
+        "Фентезі",
+        "Щодення"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Консьєржка з магазину Хокьоку",
+          "kind": "movie",
+          "matches": [
+            "Консьєржка з магазину Хокьоку"
+          ],
+          "poster": "assets/posters/official-mal-55115.jpg",
+          "posterSource": "https://myanimelist.net/anime/55115"
+        }
+      ],
+      "description": "Акіно стажується в універмазі, де всі покупці — тварини. Щоб стати консьєржкою, їй треба навчитися розуміти їхні дуже різні потреби."
+    },
+    {
+      "id": "sutinky",
+      "title": "Сутінки",
+      "originalTitle": "Hakubo",
+      "names": [],
+      "tags": [
+        "Драма",
+        "Романтика",
+        "Музика"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Сутінки",
+          "kind": "movie",
+          "matches": [
+            "Сутінки"
+          ],
+          "poster": "assets/posters/official-mal-34972.jpg",
+          "posterSource": "https://myanimelist.net/anime/34972"
+        }
+      ],
+      "description": "Школярка, яка грає на скрипці, знайомиться з юним художником. Їх зближують вечірні краєвиди міста Івакі."
+    },
+    {
+      "id": "ozyrnysia",
+      "title": "Озирнися",
+      "originalTitle": "Look Back",
+      "names": [],
+      "tags": [
+        "Драма",
+        "Дружба",
+        "Мистецтво"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Озирнися",
+          "kind": "movie",
+          "matches": [
+            "Озирнися"
+          ],
+          "poster": "assets/posters/official-mal-58125.jpg",
+          "posterSource": "https://myanimelist.net/anime/58125"
+        }
+      ],
+      "description": "Упевнена у своєму таланті Фуджіно знайомиться із замкненою Кьомото. Спільна любов до малювання манґи змінює життя обох."
+    },
+    {
+      "id": "istoriia-mari",
+      "title": "Історія Марі",
+      "originalTitle": "Mari Iyagi",
+      "names": [],
+      "tags": [
+        "Фентезі",
+        "Драма",
+        "Дружба"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Історія Марі",
+          "kind": "movie",
+          "matches": [
+            "Історія Марі"
+          ],
+          "poster": "assets/posters/official-mal-2133.jpg",
+          "posterSource": "https://myanimelist.net/anime/2133"
+        }
+      ],
+      "description": "Спогади повертають Нам У до дитинства в приморському містечку, де він знайшов шлях до дивовижного світу й познайомився з Марі."
+    },
+    {
+      "id": "khlopchyk-i-chaplia",
+      "title": "Хлопчик і чапля",
+      "originalTitle": "Kimitachi wa Dou Ikiru ka",
+      "names": [
+        "The Boy and the Heron",
+        "Як ти поживаєш?"
+      ],
+      "tags": [
+        "Пригоди",
+        "Драма",
+        "Фентезі"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Хлопчик і чапля",
+          "kind": "movie",
+          "matches": [
+            "Як ти поживаєш (Хлопчик і Чапля)"
+          ],
+          "poster": "assets/posters/official-mal-36699.jpg",
+          "posterSource": "https://myanimelist.net/anime/36699"
+        }
+      ],
+      "description": "Махіто втрачає матір і переїжджає до нового дому. Зустріч із сірою чаплею приводить його до загадкової вежі й іншого світу."
+    },
+    {
+      "id": "kokolors",
+      "title": "Коколорс",
+      "originalTitle": "Cocolors",
+      "names": [],
+      "tags": [
+        "Фантастика",
+        "Драма"
+      ],
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Коколорс",
+          "kind": "movie",
+          "matches": [
+            "Коколорс"
+          ],
+          "poster": "assets/posters/official-mal-34167.jpg",
+          "posterSource": "https://myanimelist.net/anime/34167"
+        }
+      ],
+      "description": "Акі та Фую живуть під землею, де люди змушені носити захисні костюми через небезпечний попіл на поверхні. Друзі мріють побачити справжнє небо."
+    },
+    {
+      "id": "ledi-bag-i-super-kit",
+      "title": "Леді Баґ і Супер-кіт",
+      "originalTitle": "Miraculous: Tales of Ladybug & Cat Noir",
+      "names": [
+        "Miraculous World: London, at the Edge of Time"
+      ],
+      "tags": [],
+      "entries": [
+        {
+          "id": "season-6",
+          "title": "Сезон 6",
+          "matches": [
+            "Леді Баґ і Супер-кіт (6-й сезон)",
+            "Леді Баґ і Супер-кіт 6 сезон"
+          ]
+        },
+        {
+          "id": "movie-london",
+          "title": "Лондон на краю часу",
+          "kind": "movie",
+          "matches": [
+            "Леді Баґ і Супер-кіт: Лондон на краю часу"
+          ],
+          "poster": "assets/posters/official-miraculous-london.jpg",
+          "posterSource": "https://newsroom.disney.fr/photos/miraculous-world-londres-4x5-jpg-98a0f-dc71f.html",
+          "description": "Марінетт стає Хронобаґ і разом із Баннікс намагається врятувати майбутнє та з’ясувати, хто викрив її таємну особу."
+        }
+      ]
+    },
+    {
+      "id": "van-pis-lyst-vid-shanuvalnytsi",
+      "title": "Ван Піс: Лист від шанувальниці",
+      "originalTitle": "One Piece Fan Letter",
+      "names": [],
+      "tags": [
+        "Пригоди",
+        "Фентезі"
+      ],
+      "entries": [
+        {
+          "id": "special",
+          "title": "Лист від шанувальниці",
+          "kind": "special",
+          "matches": [
+            "Ван Піс: Лист від шанувальниці"
+          ],
+          "poster": "assets/posters/official-mal-60022.jpg",
+          "posterSource": "https://myanimelist.net/anime/60022"
+        }
+      ],
+      "description": "Під час повернення команди Солом’яного Капелюха на архіпелаг Сабаоді юна шанувальниця Намі намагається передати їй листа."
+    },
+    {
+      "id": "seriia-rozpovidey",
+      "title": "Серія розповідей",
+      "originalTitle": "Monogatari Series: Off & Monster Season",
+      "names": [
+        "Monogatari Series: Off and Monster Season",
+        "Серія Розповідей: Побічні Розповіді і Сезон Монстрів",
+        "Серія Розповідей: Кінець і Сезон Монстрів",
+        "Серія Розповідей: Вимкнено і Сезон Монстрів"
+      ],
+      "tags": [
+        "Надприродне",
+        "Таємниця"
+      ],
+      "description": "Після випуску Койомі Арараґі в центрі оповіді опиняються героїні попередніх історій. Вони продовжують стикатися з дивними явищами й розбиратися з наслідками колишніх рішень.",
+      "entries": [
+        {
+          "id": "season-off-monster",
+          "title": "Побічні розповіді і сезон монстрів",
+          "kind": "season",
+          "matches": [
+            "Серія Розповідей: Побічні Розповіді і Сезон Монстрів",
+            "Серія Розповідей: Кінець і Сезон Монстрів",
+            "Серія Розповідей: Вимкнено і Сезон Монстрів"
+          ],
+          "poster": "assets/posters/official-mal-57864.jpg",
+          "posterSource": "https://myanimelist.net/anime/57864"
+        }
+      ]
+    },
+    {
+      "id": "heroyinia-zi-strichkoiu",
+      "title": "Героїня зі стрічкою",
+      "originalTitle": "The Ribbon Hero",
+      "names": [],
+      "tags": [
+        "Бойовик",
+        "Пригоди",
+        "Драма",
+        "Фентезі"
+      ],
+      "description": "Принцеса Сапфіра втрачає королівство й дістається Ґолдленду. Коли катастрофа, що знищила її батьківщину, загрожує новому дому, Сапфіра мусить стати на його захист.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Героїня зі стрічкою",
+          "kind": "movie",
+          "matches": [
+            "Героїня зі стрічкою"
+          ],
+          "poster": "assets/posters/official-mal-64012.jpg",
+          "posterSource": "https://myanimelist.net/anime/64012"
+        }
+      ]
+    },
+    {
+      "id": "literaturna-divchyna",
+      "title": "Літературна дівчина",
+      "originalTitle": "Bungaku Shoujo Movie",
+      "names": [],
+      "tags": [
+        "Драма",
+        "Школа"
+      ],
+      "description": "Школяр Коноха Іноуе вступає до літературного клубу. Його очільниця Токо має дивну звичку їсти сторінки книжок, а нова загадка змушує Коноху згадати своє минуле.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Літературна дівчина",
+          "kind": "movie",
+          "matches": [
+            "Літературна дівчина"
+          ],
+          "poster": "assets/posters/official-mal-6408.jpg",
+          "posterSource": "https://myanimelist.net/anime/6408"
+        }
+      ]
+    },
+    {
+      "id": "bosonohyy-gen",
+      "title": "Босоногий Ґен",
+      "originalTitle": "Hadashi no Gen",
+      "names": [
+        "Hadashi no Gen 2"
+      ],
+      "tags": [
+        "Драма",
+        "Історія",
+        "Війна"
+      ],
+      "description": "Через три роки після атомного бомбардування Хірошіми Ґен і Рюта намагаються вижити серед руїн та допомагають дітям, яких війна залишила самих.",
+      "entries": [
+        {
+          "id": "movie-2",
+          "title": "Босоногий Ґен 2",
+          "kind": "movie",
+          "matches": [
+            "Босоногий Ґен 2"
+          ],
+          "poster": "assets/posters/official-mal-1825.jpg",
+          "posterSource": "https://myanimelist.net/anime/1825"
+        }
+      ]
+    },
+    {
+      "id": "z-alisoiu-v-krayini-dyv",
+      "title": "З Алісою в Країні Див: Занурення у Дивокрай",
+      "originalTitle": "Fushigi no Kuni de Alice to: Dive in Wonderland",
+      "names": [
+        "Alice in Wonderland: Dive in Wonderland"
+      ],
+      "tags": [
+        "Фентезі",
+        "Пригоди"
+      ],
+      "description": "Студентка Ліса Адзуміно отримує несподіване запрошення від покійної бабусі. Воно приводить її до Країни Див, де вона знайомиться з Алісою.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "З Алісою в Країні Див: Занурення у Дивокрай",
+          "kind": "movie",
+          "matches": [
+            "З Алісою в Країні Див: Занурення у Дивокрай"
+          ],
+          "poster": "assets/posters/official-mal-60778.jpg",
+          "posterSource": "https://myanimelist.net/anime/60778"
+        }
+      ]
+    },
+    {
+      "id": "use-shcho-vam-potribno-tse-vbyvaty",
+      "title": "Усе, що вам потрібно, — це вбивати",
+      "originalTitle": "All You Need Is Kill",
+      "names": [],
+      "tags": [
+        "Фантастика",
+        "Бойовик",
+        "Драма",
+        "Часова петля"
+      ],
+      "description": "Після появи на Землі небезпечної позаземної істоти Ріта опиняється в часовій петлі. Щоразу повертаючись до початку того самого дня, вона намагається зрозуміти, як вижити й розірвати цикл.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Усе, що вам потрібно, — це вбивати",
+          "kind": "movie",
+          "matches": [
+            "ALL YOU NEED IS KILL"
+          ],
+          "poster": "assets/posters/official-mal-61192.jpg",
+          "posterSource": "https://myanimelist.net/anime/61192"
+        }
+      ]
+    },
+    {
+      "id": "korol-oleniv",
+      "title": "Король оленів",
+      "originalTitle": "Shika no Ou: Yuna to Yakusoku no Tabi",
+      "names": [
+        "The Deer King"
+      ],
+      "tags": [
+        "Фентезі",
+        "Драма",
+        "Пригоди"
+      ],
+      "description": "Колишній воїн Ван і дівчинка Юна виживають після нападу диких псів. Коли шириться смертельна хвороба, лікар Хосалле шукає Вана, чия кров може допомогти знайти ліки.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Король оленів",
+          "kind": "movie",
+          "matches": [
+            "Король оленів"
+          ],
+          "poster": "assets/posters/official-mal-38015.jpg",
+          "posterSource": "https://myanimelist.net/anime/38015"
+        }
+      ]
+    },
+    {
+      "id": "zavidna-divchyna",
+      "title": "Завідна дівчина",
+      "originalTitle": "Virgin Punk: Clockwork Girl",
+      "names": [],
+      "tags": [
+        "Фантастика",
+        "Бойовик"
+      ],
+      "description": "У майбутньому біомеханічні технології змінюють людське тіло й породжують нові види злочинів. Мисливиця за головами Убу береться за завдання, у якому на кону опиняється її власне життя.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Завідна дівчина",
+          "kind": "movie",
+          "matches": [
+            "Virgin Punk: Завідна Дівчина"
+          ],
+          "poster": "assets/posters/official-mal-59848.jpg",
+          "posterSource": "https://myanimelist.net/anime/59848"
+        }
+      ]
+    },
+    {
+      "id": "boyovyy-kontynent",
+      "title": "Бойовий континент",
+      "originalTitle": "Douluo Dalu",
+      "names": [
+        "Douluo Dalu: Jiandao Chen Xin",
+        "Soul Land: Sword Dao Chen Xin"
+      ],
+      "tags": [
+        "Фентезі",
+        "Бойовик"
+      ],
+      "description": "Історія майстра меча Чень Сіня зі світу Бойового континенту. Фільм розповідає про його шлях як мечника та випробування, що визначили його долю.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Майстер меча Чень Сінь",
+          "kind": "movie",
+          "matches": [
+            "Бойовий Континент — Майстер Меча Чень Сінь"
+          ],
+          "poster": "assets/posters/official-mal-61748.jpg",
+          "posterSource": "https://myanimelist.net/anime/61748"
+        }
+      ]
+    },
+    {
+      "id": "hrotesk",
+      "title": "Гротеск",
+      "originalTitle": "Grotesqqque",
+      "names": ["Grotesque", "グロテスク"],
+      "tags": ["Антологія", "Комедія", "Бойовик", "Вампіри"],
+      "description": "Три історії про дівчат із різних світів. Прибулиця шукає друзів на Землі, учасниці небезпечної гри змагаються за титул королеви, а вампірки мандрують світом після зникнення людства.",
+      "entries": [
+        {
+          "id": "movie",
+          "title": "Гротеск",
+          "kind": "movie",
+          "matches": ["Гротеск"]
+        }
+      ]
+    },
     {
       "id": "blakytnyy-orkestr-2",
       "title": "Блакитний оркестр",
@@ -322,6 +964,14 @@
             "Моя геройська академія (8 сезон)",
             "Моя геройська академія 8 сезон"
           ]
+        },
+        {
+          "id": "special-more",
+          "title": "Більше",
+          "kind": "special",
+          "matches": ["Моя геройська академія: Більше"],
+          "poster": "assets/posters/official-mal-63130.jpg",
+          "posterSource": "https://myanimelist.net/anime/63130"
         }
       ]
     },
@@ -1080,6 +1730,14 @@
             "Картоловка Сакура: Чисті Карти",
             "Картоловка Сакура Прозорі Карти"
           ]
+        },
+        {
+          "id": "ova-prologue",
+          "title": "Пролог — Сакура і два ведмедики",
+          "kind": "ova",
+          "matches": ["Картоловка Сакура Прозорі Карти Пролог"],
+          "poster": "assets/posters/official-mal-35320.jpg",
+          "posterSource": "https://myanimelist.net/anime/35320"
         }
       ],
       "originalTitle": "Cardcaptor Sakura Clear Card"

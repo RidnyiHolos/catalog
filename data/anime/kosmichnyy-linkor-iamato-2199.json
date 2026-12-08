@@ -1,0 +1,56 @@
+{
+  "id": "kosmichnyy-linkor-iamato-2199",
+  "title": "Космічний лінкор Ямато 2199",
+  "names": [
+    "Космічний лінкор Ямато 2199: Зоряний ковчег",
+    "Зоряний Ковчег",
+    "Uchuu Senkan Yamato 2199",
+    "Uchuu Senkan Yamato 2199 Hoshimeguru Hakobune",
+    "Uchuu Senkan Yamato 2199: Hoshimeguru Hakobune"
+  ],
+  "tags": [
+    "Фантастика",
+    "Пригоди",
+    "Космос"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Зоряний ковчег",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Космічний лінкор Ямато 2199: Зоряний ковчег",
+        "Uchuu Senkan Yamato 2199: Hoshimeguru Hakobune"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "romix",
+          "role": "translation"
+        },
+        {
+          "personId": "keten",
+          "role": "voice"
+        },
+        {
+          "personId": "subrik",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1085"
+      ],
+      "teamPublishedOn": "2024-01-01",
+      "poster": "assets/posters/official-mal-23249.jpg",
+      "posterSource": "https://myanimelist.net/anime/23249",
+      "premiere": {
+        "year": 2014,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/23249"
+      }
+    }
+  ],
+  "originalTitle": "Uchuu Senkan Yamato 2199",
+  "description": "На шляху до Землі екіпаж «Ямато» опиняється біля загадкової планети. Щоб повернутися додому, йому доводиться порозумітися з іншими мандрівниками."
+}

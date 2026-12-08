@@ -1,0 +1,64 @@
+{
+  "id": "ozyrnysia",
+  "title": "Озирнися",
+  "names": [
+    "Look Back"
+  ],
+  "tags": [
+    "драма",
+    "Драма",
+    "Дружба",
+    "Мистецтво"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Озирнися",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kmv5p0l"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2160"
+      ],
+      "description": "Четвертокласниця Аюму Фуджіно регулярно малює короткі манґи для шкільної газети і вважається найкращою художницею у своєму класі. Одного разу вчитель просить її поступитися одним зі своїх місць у газеті для учениці на ім'я Кьомото. Коли манґа Кьомото з'являється поруч із манґою Фуджіно, її високо оцінюють за деталізовані малюнки, що викликає у Фуджіно шалену заздрість.",
+      "teamPublishedOn": "2024-11-07",
+      "poster": "assets/posters/official-mal-58125.jpg",
+      "posterSource": "https://myanimelist.net/anime/58125",
+      "premiere": {
+        "year": 2024,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/58125"
+      }
+    }
+  ],
+  "originalTitle": "Look Back",
+  "description": "Упевнена у своєму таланті Фуджіно знайомиться із замкненою Кьомото. Спільна любов до малювання манґи змінює життя обох."
+}

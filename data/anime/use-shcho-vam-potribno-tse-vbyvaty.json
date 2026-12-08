@@ -1,0 +1,101 @@
+{
+  "id": "use-shcho-vam-potribno-tse-vbyvaty",
+  "title": "Усе, що вам потрібно, — це вбивати",
+  "names": [
+    "ALL YOU NEED IS KILL"
+  ],
+  "tags": [
+    "Фантастика",
+    "екшн",
+    "драма",
+    "часова петля",
+    "Бойовик",
+    "Драма",
+    "Часова петля"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Усе, що вам потрібно, — це вбивати",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "ALL YOU NEED IS KILL"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ocmya3a"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8359"
+      ],
+      "description": "Рівно рік тому на Землі з'явилося загадкове велетенське створіння з космосу, яке назвали Даролом. Воно принесло із собою руйнування та хаос, змусивши людей ховатися у сховищах.",
+      "teamPublishedOn": "2026-04-21",
+      "poster": "assets/posters/official-mal-61192.jpg",
+      "posterSource": "https://myanimelist.net/anime/61192",
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/61192"
+      }
+    }
+  ],
+  "originalTitle": "All You Need Is Kill",
+  "description": "Після появи на Землі небезпечної позаземної істоти Ріта опиняється в часовій петлі. Щоразу повертаючись до початку того самого дня, вона намагається зрозуміти, як вижити й розірвати цикл."
+}

@@ -1,0 +1,103 @@
+{
+  "id": "hrotesk",
+  "title": "Гротеск",
+  "names": [
+    "Grotesqqque",
+    "Grotesque",
+    "グロテスク"
+  ],
+  "tags": [
+    "Антологія",
+    "Комедія",
+    "Бойовик",
+    "Вампіри"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Гротеск",
+      "kind": "movie",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Grotesqqque"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення (частина 2)",
+          "url": "https://t.me/mediareser/14212"
+        },
+        {
+          "label": "ТГ · субтитри (частина 2)",
+          "url": "https://t.me/mediareser/14210"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "akane",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/11966"
+      ],
+      "posterSource": "https://t.me/ridnyiholos/11966",
+      "poster": "assets/posters/tg-11966.jpg",
+      "teamPublishedOn": "2026-11-19",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://www.aniplex.co.jp/lineup/movie-gtq123/news/detail/?id=70747"
+      }
+    }
+  ],
+  "originalTitle": "Grotesqqque",
+  "description": "Три історії про дівчат із різних світів. Прибулиця шукає друзів на Землі, учасниці небезпечної гри змагаються за титул королеви, а вампірки мандрують світом після зникнення людства."
+}

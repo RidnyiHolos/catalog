@@ -1,0 +1,60 @@
+{
+  "id": "povist-pro-gendzhi",
+  "title": "Повість про Ґенджі",
+  "names": [
+    "Genji monogatari",
+    "The Tale of Genji"
+  ],
+  "tags": [
+    "Історія",
+    "Драма",
+    "Романтика"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Повість про Ґенджі",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/azcerrs"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "error",
+          "role": "translation"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "editing"
+        },
+        {
+          "personId": "artlisa",
+          "role": "voice"
+        },
+        {
+          "personId": "ogirok",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1779"
+      ],
+      "description": "Це екранізація першої частини шедевра японської класичної літератури оповідає про життя сяючого Ґенджі до свого вигнання зі столичного Кіото. Неймовірно красивий і талановитий юнак, який втратив матір в ранньому дитинстві і виріс без материнського тепла і ласки, безперервно перебуває в пошуках ідеальної жінки, здатної вгамувати його чуттєву і витончену натуру. Пошук, свідомо приречений на невдачу, обертається довгою низкою розбитих жіночих сердець, гіркими сльозами і муками ревнощів покинутих красунь. Завдані страждання чорною хмарою висять над долею Ґенджі, пророкуючи щось погане",
+      "teamPublishedOn": "2024-08-22",
+      "poster": "assets/posters/official-mal-3488.jpg",
+      "posterSource": "https://myanimelist.net/anime/3488",
+      "premiere": {
+        "year": 1987,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/3488"
+      }
+    }
+  ],
+  "originalTitle": "Genji Monogatari",
+  "description": "Екранізація класичного твору Мурасакі Шікібу про принца Ґенджі та його стосунки при імператорському дворі доби Хейан."
+}

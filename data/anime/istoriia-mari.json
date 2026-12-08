@@ -1,0 +1,74 @@
+{
+  "id": "istoriia-mari",
+  "title": "Історія Марі",
+  "names": [
+    "Mari Iyagi"
+  ],
+  "tags": [
+    "Фентезі",
+    "Драма",
+    "Дружба"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Історія Марі",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · перегляд",
+          "url": "https://t.me/RH_Anime_film/7"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/aodok5m"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "sashi-chak",
+          "role": "translation"
+        },
+        {
+          "personId": "wildfire",
+          "role": "translation"
+        },
+        {
+          "personId": "yamaha-373",
+          "role": "translation"
+        },
+        {
+          "personId": "keten",
+          "role": "voice"
+        },
+        {
+          "personId": "subrik",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/816"
+      ],
+      "teamPublishedOn": "2023-08-14",
+      "poster": "assets/posters/official-mal-2133.jpg",
+      "posterSource": "https://myanimelist.net/anime/2133",
+      "premiere": {
+        "year": 2002,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/2133"
+      }
+    }
+  ],
+  "originalTitle": "Mari Iyagi",
+  "description": "Спогади повертають Нам У до дитинства в приморському містечку, де він знайшов шлях до дивовижного світу й познайомився з Марі."
+}

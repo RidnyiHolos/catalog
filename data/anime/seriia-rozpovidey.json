@@ -1,0 +1,100 @@
+{
+  "id": "seriia-rozpovidey",
+  "title": "Серія розповідей",
+  "names": [
+    "Серія Розповідей: Побічні Розповіді і Сезон Монстрів",
+    "Monogatari Series Off and Monster Season",
+    "Серія Розповідей Кінець і Сезон Монстрів",
+    "Серія Розповідей: Вимкнено і Сезон Монстрів",
+    "Серія Розповідей: Кінець і Сезон Монстрів",
+    "Monogatari Series: Off and Monster Season"
+  ],
+  "tags": [
+    "Надприродне",
+    "Таємниця"
+  ],
+  "releases": [
+    {
+      "id": "season-off-monster",
+      "title": "Побічні розповіді і сезон монстрів",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "Серія Розповідей: Побічні Розповіді і Сезон Монстрів",
+        "Серія Розповідей: Вимкнено і Сезон Монстрів",
+        "Серія Розповідей: Кінець і Сезон Монстрів"
+      ],
+      "links": [
+        {
+          "label": "FEX · серії 1–3 з 14",
+          "url": "https://fex.net/uk/s/6ylsk9c"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "rey-rey",
+          "role": "editing"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "artlisa",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "ton-ton",
+          "role": "voice"
+        },
+        {
+          "personId": "vicky",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "yoshivaru-aychi",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10420",
+        "https://t.me/ridnyiholos/3917"
+      ],
+      "teamPublishedOn": "2026-08-26",
+      "description": "Після закінчення школи історія Койомі Арараґі добігла кінця. Цього разу вона справді закінчилася. Однак історія дівчат, яких врятувала Арараґі, не закінчилася. Це приквел, або, можливо, продовження їхньої боротьби в юності.",
+      "poster": "assets/posters/official-mal-57864.jpg",
+      "posterSource": "https://myanimelist.net/anime/57864",
+      "premiere": {
+        "year": 2024,
+        "season": "summer",
+        "source": "https://www.aniplex.co.jp/lineup/OFMs/"
+      }
+    }
+  ],
+  "originalTitle": "Monogatari Series: Off & Monster Season",
+  "description": "Після випуску Койомі Арараґі в центрі оповіді опиняються героїні попередніх історій. Вони продовжують стикатися з дивними явищами й розбиратися з наслідками колишніх рішень."
+}

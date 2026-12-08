@@ -1,0 +1,49 @@
+{
+  "id": "kokolors",
+  "title": "Коколорс",
+  "names": [
+    "Cocolors"
+  ],
+  "tags": [
+    "Фантастика",
+    "Драма"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Коколорс",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/o8d6cbr"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "artymko",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/155"
+      ],
+      "teamPublishedOn": "2022-09-25",
+      "poster": "assets/posters/official-mal-34167.jpg",
+      "posterSource": "https://myanimelist.net/anime/34167",
+      "premiere": {
+        "year": 2017,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/34167"
+      }
+    }
+  ],
+  "originalTitle": "Cocolors",
+  "description": "Акі та Фую живуть під землею, де люди змушені носити захисні костюми через небезпечний попіл на поверхні. Друзі мріють побачити справжнє небо."
+}

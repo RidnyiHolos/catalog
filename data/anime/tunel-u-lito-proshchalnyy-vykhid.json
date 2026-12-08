@@ -1,0 +1,88 @@
+{
+  "id": "tunel-u-lito-proshchalnyy-vykhid",
+  "title": "Тунель у літо, прощальний вихід",
+  "names": [
+    "Тунель у літо",
+    "Natsu e no Tunnel"
+  ],
+  "tags": [
+    "Драма",
+    "Романтика",
+    "Надприродне"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Тунель у літо, прощальний вихід",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tb1pa1y"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "apolinor",
+          "role": "voice"
+        },
+        {
+          "personId": "astrolev",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "nixie",
+          "role": "voice"
+        },
+        {
+          "personId": "opium",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "redhotmama",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2539",
+        "https://t.me/ridnyiholos/596"
+      ],
+      "teamPublishedOn": "2024-12-31",
+      "poster": "assets/posters/official-mal-50593.jpg",
+      "posterSource": "https://myanimelist.net/anime/50593",
+      "premiere": {
+        "year": 2022,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/50593"
+      }
+    }
+  ],
+  "originalTitle": "Natsu e no Tunnel, Sayonara no Deguchi",
+  "description": "Каору й Андзу знаходять тунель, що, за легендою, виконує бажання. За кожну хвилину всередині вони ризикують втратити роки зовнішнього світу."
+}

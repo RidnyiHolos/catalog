@@ -1,0 +1,94 @@
+{
+  "id": "korol-oleniv",
+  "title": "Король оленів",
+  "names": [
+    "The Deer King"
+  ],
+  "tags": [
+    "Фентезі",
+    "Драма",
+    "Пригоди"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Король оленів",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/bml5pbr"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lea",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8300"
+      ],
+      "teamPublishedOn": "2026-04-17",
+      "poster": "assets/posters/official-mal-38015.jpg",
+      "posterSource": "https://myanimelist.net/anime/38015",
+      "premiere": {
+        "year": 2022,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/38015"
+      }
+    }
+  ],
+  "originalTitle": "Shika no Ou: Yuna to Yakusoku no Tabi",
+  "description": "Колишній воїн Ван і дівчинка Юна виживають після нападу диких псів. Коли шириться смертельна хвороба, лікар Хосалле шукає Вана, чия кров може допомогти знайти ліки."
+}

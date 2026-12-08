@@ -1,0 +1,109 @@
+{
+  "id": "heroyinia-zi-strichkoiu",
+  "title": "Героїня зі стрічкою",
+  "names": [
+    "The Ribbon Hero"
+  ],
+  "tags": [
+    "бойовик",
+    "пригоди",
+    "драма",
+    "фентезі",
+    "романтика",
+    "Бойовик",
+    "Пригоди",
+    "Драма",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Героїня зі стрічкою",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/ribbon_hero_rh/5"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/ribbon_hero_rh/4"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kom3rmx"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10111"
+      ],
+      "description": "Сапфіра — принцеса королівства, якого більше не існує. Втративши все на батьківщині, у Сільверленді, через катастрофу, відому як «Нерґал», вона блукає у відчаї, аж поки зрештою не дістається Ґолдленду.",
+      "teamPublishedOn": "2026-08-08",
+      "poster": "assets/posters/official-mal-64012.jpg",
+      "posterSource": "https://myanimelist.net/anime/64012",
+      "premiere": {
+        "year": 2026,
+        "season": "summer",
+        "source": "https://about.netflix.com/en/news/final-trailer-ribbon-hero"
+      }
+    }
+  ],
+  "originalTitle": "The Ribbon Hero",
+  "description": "Принцеса Сапфіра втрачає королівство й дістається Ґолдленду. Коли катастрофа, що знищила її батьківщину, загрожує новому дому, Сапфіра мусить стати на його захист."
+}

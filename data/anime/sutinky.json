@@ -1,0 +1,65 @@
+{
+  "id": "sutinky",
+  "title": "Сутінки",
+  "names": [
+    "Hakubo"
+  ],
+  "tags": [
+    "романтика",
+    "Школа",
+    "Драма",
+    "Романтика",
+    "Музика"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Сутінки",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/mcfvoo6"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2287"
+      ],
+      "description": "\"Сутінки\" — це історія про Кояму Сачі, старшокласницю, яка знаходить втіху в самотності та спогляданні краси сутінкового неба. Її розмірене життя змінюється після зустрічі з Кіджінамі Юске, хлопцем з іншої школи, який малює пейзажі. Їх об'єднує любов до мистецтва та пошук краси у світі, що змінився після землетрусу та евакуації.",
+      "teamPublishedOn": "2024-11-27",
+      "poster": "assets/posters/official-mal-34972.jpg",
+      "posterSource": "https://myanimelist.net/anime/34972",
+      "premiere": {
+        "year": 2019,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/34972"
+      }
+    }
+  ],
+  "originalTitle": "Hakubo",
+  "description": "Школярка, яка грає на скрипці, знайомиться з юним художником. Їх зближують вечірні краєвиди міста Івакі."
+}

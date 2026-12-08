@@ -1,0 +1,74 @@
+{
+  "id": "ia-khochu-staty-piatoiu",
+  "title": "Я хочу стати п’ятою",
+  "names": [
+    "Я хочу стати п ятою",
+    "5 tou ni naritai",
+    "5-tou ni Naritai."
+  ],
+  "tags": [
+    "драма",
+    "щоденність",
+    "Драма",
+    "Школа"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Я хочу стати п’ятою",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ylo6rto"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1957"
+      ],
+      "description": "Історія дівчинки, яка народилася з хворою ногою. Ріцуко мріє піти до школи і завести багато друзів, але це не так просто. Мати дуже опікується нею, а в школі однокласники дражнять її за дивну ходу. Чи вдасться їй зберегти свою посмішку?",
+      "teamPublishedOn": "2024-10-09",
+      "poster": "assets/posters/official-mal-8120.jpg",
+      "posterSource": "https://myanimelist.net/anime/8120",
+      "premiere": {
+        "year": 1995,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/8120"
+      }
+    }
+  ],
+  "originalTitle": "Gotou ni Naritai.",
+  "description": "Ріцуко мріє ходити до школи та знайти друзів. Через вроджену особливість ноги їй доводиться долати упередження однокласників."
+}

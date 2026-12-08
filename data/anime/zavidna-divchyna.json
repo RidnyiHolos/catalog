@@ -1,0 +1,81 @@
+{
+  "id": "zavidna-divchyna",
+  "title": "Завідна дівчина",
+  "names": [
+    "Virgin Punk: Завідна Дівчина",
+    "Virgin Punk Clockwork Girl",
+    "Virgin Punk Завідна Дівчина"
+  ],
+  "tags": [
+    "Фантастика",
+    "Бойовик"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Завідна дівчина",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Virgin Punk: Завідна Дівчина"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/sppsnnk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/7991"
+      ],
+      "teamPublishedOn": "2026-03-27",
+      "poster": "assets/posters/official-mal-59848.jpg",
+      "posterSource": "https://myanimelist.net/anime/59848",
+      "premiere": {
+        "year": 2025,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/59848"
+      }
+    }
+  ],
+  "originalTitle": "Virgin Punk: Clockwork Girl",
+  "description": "У майбутньому біомеханічні технології змінюють людське тіло й породжують нові види злочинів. Мисливиця за головами Убу береться за завдання, у якому на кону опиняється її власне життя."
+}

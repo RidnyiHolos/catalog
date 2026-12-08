@@ -112,6 +112,91 @@
       "poster": "assets/posters/official-mal-60098.jpg",
       "posterSource": "https://myanimelist.net/anime/60098",
       "teamPublishedOn": "2025-12-13"
+    },
+    {
+      "id": "special-more",
+      "title": "Більше",
+      "kind": "special",
+      "brand": "robota-holosom",
+      "names": [
+        "Моя геройська академія: Більше",
+        "My Hero Academia: More"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/65yylb9"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "atomi",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8495"
+      ],
+      "teamPublishedOn": "2026-05-02",
+      "poster": "assets/posters/official-mal-63130.jpg",
+      "posterSource": "https://myanimelist.net/anime/63130",
+      "premiere": {
+        "year": 2026,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/63130"
+      }
     }
   ],
   "originalTitle": "My Hero Academia Final Season",

@@ -1,0 +1,100 @@
+{
+  "id": "bosonohyy-gen",
+  "title": "Босоногий Ґен",
+  "names": [
+    "Босоногий Ґен 2",
+    "Hadashi no Gen 2"
+  ],
+  "tags": [
+    "Драма",
+    "Історія",
+    "Війна"
+  ],
+  "releases": [
+    {
+      "id": "movie-2",
+      "title": "Босоногий Ґен 2",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/myxoca2"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "dennyprout",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "naturaldrifter",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8521"
+      ],
+      "description": "Дія розгортається через три роки після трагічного атомного бомбардування Хірошіми. Головний герой, хлопчик на ім'я Ґен, разом зі своїм названим братом Рютою намагається вижити в руїнах зруйнованого міста. Щодня вони шукають брухт і хапаються за будь-яку можливість заробити на їжу",
+      "teamPublishedOn": "2026-05-03",
+      "poster": "assets/posters/official-mal-1825.jpg",
+      "posterSource": "https://myanimelist.net/anime/1825",
+      "premiere": {
+        "year": 1986,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/1825"
+      }
+    }
+  ],
+  "originalTitle": "Hadashi no Gen",
+  "description": "Через три роки після атомного бомбардування Хірошіми Ґен і Рюта намагаються вижити серед руїн та допомагають дітям, яких війна залишила самих."
+}

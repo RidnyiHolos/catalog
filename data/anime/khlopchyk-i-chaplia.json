@@ -1,0 +1,92 @@
+{
+  "id": "khlopchyk-i-chaplia",
+  "title": "Хлопчик і чапля",
+  "names": [
+    "Як ти поживаєш (Хлопчик і Чапля)",
+    "Як ти поживаєш",
+    "The Boy and the Heron",
+    "Kimitachi wa Dou Ikiru ka",
+    "Як ти поживаєш?"
+  ],
+  "tags": [
+    "Пригоди",
+    "Драма",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Хлопчик і чапля",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Як ти поживаєш (Хлопчик і Чапля)"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/atszze5"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "behappy",
+          "role": "voice"
+        },
+        {
+          "personId": "diadko-grey",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lil-che",
+          "role": "voice"
+        },
+        {
+          "personId": "opium",
+          "role": "voice"
+        },
+        {
+          "personId": "subrik",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "valentyn-hlushko",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1642"
+      ],
+      "teamPublishedOn": "2024-06-28",
+      "poster": "assets/posters/official-mal-36699.jpg",
+      "posterSource": "https://myanimelist.net/anime/36699",
+      "premiere": {
+        "year": 2023,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/36699"
+      }
+    }
+  ],
+  "originalTitle": "Kimitachi wa Dou Ikiru ka",
+  "description": "Махіто втрачає матір і переїжджає до нового дому. Зустріч із сірою чаплею приводить його до загадкової вежі й іншого світу."
+}

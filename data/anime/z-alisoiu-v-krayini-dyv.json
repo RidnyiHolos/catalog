@@ -1,0 +1,96 @@
+{
+  "id": "z-alisoiu-v-krayini-dyv",
+  "title": "З Алісою в Країні Див: Занурення у Дивокрай",
+  "names": [
+    "Fushigi no Kuni de Alice to Dive in Wonderland",
+    "Alice in Wonderland: Dive in Wonderland"
+  ],
+  "tags": [
+    "фентезі",
+    "Фентезі",
+    "Пригоди"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "З Алісою в Країні Див: Занурення у Дивокрай",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/rorfprt"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8377"
+      ],
+      "description": "Ліса Адзуміно — звичайна студентка, яка понад усе прагне відповідати очікуванням суспільства. Виснажливі пошуки роботи в сучасному мегаполісі та постійний тиск «бути як усі» змушують її почуватися лише гвинтиком у системі. Але все змінюється, коли дівчина отримує загадкове послання від своєї покійної бабусі — запрошення стати першою гостею в особливому місці.",
+      "teamPublishedOn": "2026-04-22",
+      "poster": "assets/posters/official-mal-60778.jpg",
+      "posterSource": "https://myanimelist.net/anime/60778",
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/60778"
+      }
+    }
+  ],
+  "originalTitle": "Fushigi no Kuni de Alice to: Dive in Wonderland",
+  "description": "Студентка Ліса Адзуміно отримує несподіване запрошення від покійної бабусі. Воно приводить її до Країни Див, де вона знайомиться з Алісою."
+}

@@ -15,8 +15,9 @@ ROLE_PATTERN = re.compile(
     r'(?:ролі\s+)?озвуч(?:или|ували|ував|ила|ення)|звук(?:ар|орежисер)?|'
     r'робота (?:зі|із|з|над) звуком|редактор(?:ка)?|редактура|редагування|'
     r'постер|прев[’\']?ю|таймінг|робота (?:з|над) відео)\s*\**\s*:\s*(.*)$', re.I)
-PROGRESS = re.compile(r'\[\s*\d{1,3}\s*(?:[-–—,]\s*\d{1,3}\s*)?(?:з|із|of|/)\s*(?:\d{1,3}|x{1,3}|х{1,3}|\?{1,3})(?:\s*\+\s*OVA)?\s*\]', re.I)
+PROGRESS = re.compile(r'\[\s*\d{1,3}\s*(?:[-–—,]\s*\d{1,3}\s*)*(?:з|із|of|/)\s*(?:\d{1,3}|x{1,3}|х{1,3}|\?{1,3})(?:\s*\+\s*OVA)?\s*\]', re.I)
 EPISODE = re.compile(r'(?:сері[яїю]|епізод)\s*(?:№\s*)?\d{1,3}\s*(?:із|з)\s*(?:\d+|x{1,3}|х{1,3})', re.I)
+FIRST_EPISODE = re.compile(r'^\s*[^\w\n]{0,8}додано\s+(?:першу\s+серію|перший\s+епізод)\b', re.I | re.M)
 SEASON = re.compile(r'(?:\b(\d{1,2})\s*(?:[-–]\s*(?:й|ий))?\s*(?:сезон|season)\b|\b(?:сезон|season)\s*(\d{1,2})\b|\b(\d{1,2})(?:st|nd|rd|th)\s+season\b)', re.I)
 PART = re.compile(r'(?:\b(?:частина|часть|part|cour)\s*(\d{1,2})\b|\b(\d{1,2})\s*частина\b)', re.I)
 MARKDOWN_LINK = re.compile(r'\[([^\]]+)\]\((https?://[^)]+)\)')
@@ -82,7 +83,7 @@ def parse_title(text):
         match = PROGRESS.search(raw)
         if match:
             title = clean_title(raw[:match.start()])
-            if len(title) >= 3 and not re.match(r'^(?:додан|серія\b|епізод\b|вийш|озвучен|завантаж)', title, re.I):
+            if len(title) >= 3 and not re.match(r'^(?:додан|(?:серія|епізод)\s*(?:№\s*)?\d|вийш|озвучен|завантаж)', title, re.I):
                 return title
     lines = [line.strip() for line in text.splitlines() if line.strip()]
     special = re.search(r'(?:додано|реліз|повнометраж\w*).{0,24}(?:фільм|\bOVA\b)|\bповнометраж\w*', text[:550], re.I)
@@ -95,10 +96,22 @@ def parse_title(text):
             title = re.sub(r'^.{0,3}назва\s*:', '', plain(line), flags=re.I)
             if EPISODE.search(text) or len(title) < 125:
                 return clean_title(title)
+    for line in lines[:12]:
+        if line != lines[0] and not re.match(r'^\[(?:РГ|RG|Робота Голосом)\]', line, re.I):
+            continue
+        file_header = re.match(r'^(.+?)\s+\[(?:WEB|BDRip|DVDRip)[^\]]*\].*\[(?:UKR|DUB|SUB|MVO|DVO)\b',
+                               plain(line), re.I)
+        if file_header:
+            return clean_title(file_header[1])
     if lines:
         first = clean_title(lines[0])
+        complete_release = re.match(r'^[🎙️💬]+\s*\S', lines[0]) and any(
+            re.fullmatch(r'Додано з (?:озвученням(?: (?:та|і) субтитрами)?|субтитрами)[!.]?', line, re.I)
+            for line in lines[1:5]
+        )
         if 2 < len(first) < 170 and (
             EPISODE.search(text)
+            or complete_release
             or (re.search(r'(^|\W)(?:повнометражний фільм|ova|компіляція — повний сезон)\b', text[:460], re.I)
                 and not first.startswith('Реліз'))
             or (re.search(r'\[(?:UKR|WEB|BDRip|DVDRip)', lines[0], re.I)
@@ -191,6 +204,10 @@ def release_links(post, mode):
             continue
         if host == 'fex.net' and re.match(r'^/(?:[a-z]{2}/)?s/[^/]+$', path, flags=re.I):
             choices.append(('FEX', address))
+        elif host == 'coani.net' and path.startswith('/catalog/') and any(
+            url in line for line in text.splitlines() if re.match(r'переглянути можна', line, re.I)
+        ):
+            choices.append(('Coani.net', address))
         elif host in ('t.me', 'telegram.me') and path.startswith('/mediareser_smartphone/'):
             choices.append(('ТГ · смартфони', address))
         elif host in ('t.me', 'telegram.me') and path.startswith('/mediareser/'):
@@ -271,6 +288,7 @@ def run(args):
     numbered_seasons = {normalize(title) for title in rules.get('numberedSeasons', [])}
     title_aliases = {normalize(title): replacement for title, replacement in rules.get('titleAliases', {}).items()}
     fixed_posts = {int(post_id): title for post_id, title in rules.get('postTitles', {}).items()}
+    fex_link_overrides = rules.get('fexLinkOverrides', {})
     poster_manifest = json.loads(args.posters.read_text(encoding='utf-8')) if args.posters and args.posters.exists() else []
     posters = {p['post_id']: p['file'] for p in poster_manifest if p.get('post_id') and p['channel'] == 'ridnyiholos'}
     anime_by_key, people_by_key = {}, {}
@@ -303,8 +321,16 @@ def run(args):
         compilation = bool(re.search(r'^\s*компіляція\s*[-–—:]\s*повний сезон\b', plain(text), re.I | re.M))
         if compilation:
             links = [(f'{label} · компіляція' if label.startswith('ТГ ·') else label, url) for label, url in links]
-        if not (links or PROGRESS.search(text) or EPISODE.search(text)):
+        if not (links or PROGRESS.search(text) or EPISODE.search(text) or post['id'] in fixed_posts):
             continue
+        available_links = []
+        for label, url in links:
+            if label == 'FEX':
+                share_key = urlsplit(url).path.rsplit('/', 1)[-1]
+                url = fex_link_overrides.get(share_key, url)
+            if url:
+                available_links.append((label, url))
+        links = available_links
         era_brand = 'ridnyi-holos' if post['date'] >= args.brand_since else 'robota-holosom'
         candidate_names = [name.strip() for name in re.split(r'\s+/\s+', title, maxsplit=1) if name.strip()]
         if not candidate_names:
@@ -321,7 +347,7 @@ def run(args):
             number = int(suffix[2]) if suffix[2].isdigit() else roman[suffix[2].upper()]
             if season in (None, number):
                 base, season = suffix[1], number
-        if len(base) < 2 or normalize(base) in excluded or re.search(r'^(?:а от і |додано\b|серія\b|вийшла\b)', base, re.I):
+        if len(base) < 2 or normalize(base) in excluded or re.search(r'^(?:а от і |додано\b|серія\s*(?:№\s*)?\d|вийшла\b)', base, re.I):
             continue
         base = title_aliases.get(normalize(base), base)
         custom = manual.get(normalize(raw_primary)) or manual.get(normalize(base))
@@ -337,7 +363,8 @@ def run(args):
             primary = base
             kind = 'ova' if re.search(r'\b(?:OVA|OAD)\b', raw_primary, re.I) else 'movie' if (
                 re.search(r'\b(?:фільм|movie)\b', raw_primary, re.I) or re.search(r'додано\s+(?:повнометражний\s+)?фільм|повнометражка', text[:420], re.I)
-            ) else 'season' if (season or part or compilation or PROGRESS.search(text) or EPISODE.search(text)) else 'other'
+            ) else 'season' if (season or part or compilation or PROGRESS.search(text) or EPISODE.search(text)
+                                or FIRST_EPISODE.search(text)) else 'other'
             release_id = f'season-{season or 1}' if kind == 'season' else kind
             if part and kind == 'season':
                 release_id += f'-part-{part}'

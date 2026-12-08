@@ -70,6 +70,68 @@
       "poster": "assets/posters/official-ladybug-six.jpg",
       "posterSource": "https://en.wikipedia.org/wiki/File:Miraculous-_Tales_of_Ladybug_%26_Cat_Noir_season_6.jpg",
       "teamPublishedOn": "2025-04-09"
+    },
+    {
+      "id": "movie-london",
+      "title": "Лондон на краю часу",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Леді Баґ і Супер-кіт: Лондон на краю часу",
+        "Miraculous World: London, at the Edge of Time"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/myeb8pv"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "lbcn-ua",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "pinhvin-a",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1964"
+      ],
+      "teamPublishedOn": "2024-10-10",
+      "poster": "assets/posters/official-miraculous-london.jpg",
+      "posterSource": "https://newsroom.disney.fr/photos/miraculous-world-londres-4x5-jpg-98a0f-dc71f.html",
+      "description": "Марінетт стає Хронобаґ і разом із Баннікс намагається врятувати майбутнє та з’ясувати, хто викрив її таємну особу.",
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://newsroom.disney.fr/photos/miraculous-world-londres-4x5-jpg-98a0f-dc71f.html"
+      }
     }
   ],
   "originalTitle": "Miraculous World"

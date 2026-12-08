@@ -1,0 +1,104 @@
+{
+  "id": "mystetstvo-mecha-onlayn-prohresiia",
+  "title": "Мистецтво меча онлайн: Прогресія",
+  "names": [
+    "Мистецтво Меча Онлайн Прогресія - Скерцо глибокої ночі",
+    "SAO",
+    "Sword Art Online: Progressive Movie - Kuraki Yuuyami no Scherzo"
+  ],
+  "tags": [
+    "Бойовик",
+    "Пригоди",
+    "Віртуальна реальність"
+  ],
+  "releases": [
+    {
+      "id": "movie-2",
+      "title": "Скерцо глибокої ночі",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Мистецтво Меча Онлайн Прогресія - Скерцо глибокої ночі",
+        "Sword Art Online: Progressive Movie - Kuraki Yuuyami no Scherzo"
+      ],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/km4kz0o"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "apolinor",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lev",
+          "role": "voice"
+        },
+        {
+          "personId": "nixie",
+          "role": "voice"
+        },
+        {
+          "personId": "redhotmama",
+          "role": "voice"
+        },
+        {
+          "personId": "smile2you",
+          "role": "voice"
+        },
+        {
+          "personId": "subrik",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "valentyn-hlushko",
+          "role": "voice"
+        },
+        {
+          "personId": "volodymyr-vovk",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/684",
+        "https://t.me/ridnyiholos/574"
+      ],
+      "teamPublishedOn": "2023-06-25",
+      "poster": "assets/posters/official-mal-50275.jpg",
+      "posterSource": "https://myanimelist.net/anime/50275",
+      "premiere": {
+        "year": 2022,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/50275"
+      }
+    }
+  ],
+  "originalTitle": "Sword Art Online: Progressive",
+  "description": "Асуна й Кіріто дістаються п’ятого поверху Айнкраду. Поки гільдії змагаються за перевагу, героям доводиться вирішити, кому довіряти."
+}

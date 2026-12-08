@@ -1,0 +1,60 @@
+{
+  "id": "kavoray",
+  "title": "Каворай",
+  "names": [
+    "Watashi no Coffee Samurai",
+    "My Coffee Samurai",
+    "Coffee Samurai"
+  ],
+  "tags": [
+    "Романтика",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Каворай",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/ccctpdk"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "anchovy",
+          "role": "translation"
+        },
+        {
+          "personId": "bodya",
+          "role": "voice"
+        },
+        {
+          "personId": "inna",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/1041"
+      ],
+      "description": "Після поразки в битві стародавній воїн Джин бажає перевтілитися в металеве тіло, але врешті-решт перевтілюється в кавовий автомат. Він продовжує свої битви з іншими воїнами, які також перевтілилися в різні речі, і знаходить кохання до сучасної дівчини Хемі.",
+      "teamPublishedOn": "2023-11-28",
+      "poster": "assets/posters/official-coffee-samurai.webp",
+      "posterSource": "https://www.anisearch.com/anime/5445,coffee-samurai",
+      "premiere": {
+        "year": 2009,
+        "season": "spring",
+        "source": "https://www.cwfilms.jp/coffee/"
+      }
+    }
+  ],
+  "originalTitle": "Watashi no Coffee Samurai",
+  "description": "У сучасному Сеулі студентка Хемі зустрічає самурая Джіна, який переродився у кавовий автомат."
+}

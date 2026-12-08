@@ -1,0 +1,101 @@
+{
+  "id": "literaturna-divchyna",
+  "title": "Літературна дівчина",
+  "names": [
+    "Bungaku Shoujo"
+  ],
+  "tags": [
+    "Драма",
+    "Школа"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Літературна дівчина",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення й субтитри",
+          "url": "https://t.me/mediareser/2811"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/tzzkylx"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "ainary",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "mironium",
+          "role": "voice"
+        },
+        {
+          "personId": "nesty",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "vaal",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/10051"
+      ],
+      "teamPublishedOn": "2026-08-04",
+      "poster": "assets/posters/official-mal-6408.jpg",
+      "posterSource": "https://myanimelist.net/anime/6408",
+      "premiere": {
+        "year": 2010,
+        "season": "spring",
+        "source": "https://myanimelist.net/anime/6408"
+      }
+    }
+  ],
+  "originalTitle": "Bungaku Shoujo Movie",
+  "description": "Школяр Коноха Іноуе вступає до літературного клубу. Його очільниця Токо має дивну звичку їсти сторінки книжок, а нова загадка змушує Коноху згадати своє минуле."
+}

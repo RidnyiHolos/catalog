@@ -84,6 +84,64 @@
       "poster": "assets/posters/official-mal-33354.jpg",
       "posterSource": "https://myanimelist.net/anime/33354",
       "teamPublishedOn": "2024-02-29"
+    },
+    {
+      "id": "ova-prologue",
+      "title": "Пролог — Сакура і два ведмедики",
+      "kind": "ova",
+      "brand": "robota-holosom",
+      "names": [
+        "Картоловка Сакура Прозорі Карти Пролог",
+        "Cardcaptor Sakura: Clear Card-hen Prologue - Sakura to Futatsu no Kuma"
+      ],
+      "links": [
+        {
+          "label": "FEX · Пролог у папці сезону",
+          "url": "https://fex.net/uk/s/axxlpca"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aspid",
+          "role": "translation"
+        },
+        {
+          "personId": "diadko-grey",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "iuta",
+          "role": "voice"
+        },
+        {
+          "personId": "smile2you",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/193"
+      ],
+      "teamPublishedOn": "2022-10-30",
+      "poster": "assets/posters/official-mal-35320.jpg",
+      "posterSource": "https://myanimelist.net/anime/35320",
+      "premiere": {
+        "year": 2017,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/35320"
+      },
+      "description": "Пролог до «Чистих Карт», у якому Сакура прощається із Сяоланом перед його від’їздом і дізнається, яке місце він посідає в її житті."
     }
   ],
   "redirects": [

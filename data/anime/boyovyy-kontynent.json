@@ -1,0 +1,85 @@
+{
+  "id": "boyovyy-kontynent",
+  "title": "Бойовий континент",
+  "names": [
+    "Бойовий Континент — Майстер Меча Чень Сінь",
+    "Douluo Dalu",
+    "Douluo Dalu: Jiandao Chen Xin",
+    "Soul Land: Sword Dao Chen Xin"
+  ],
+  "tags": [
+    "Фентезі",
+    "Бойовик"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Майстер меча Чень Сінь",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Бойовий Континент — Майстер Меча Чень Сінь"
+      ],
+      "links": [],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "jercy",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "patelnia",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "tibrick",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/8013"
+      ],
+      "teamPublishedOn": "2026-03-28",
+      "poster": "assets/posters/official-mal-61748.jpg",
+      "posterSource": "https://myanimelist.net/anime/61748",
+      "premiere": {
+        "year": 2025,
+        "season": "summer",
+        "source": "https://myanimelist.net/anime/61748"
+      }
+    }
+  ],
+  "originalTitle": "Douluo Dalu",
+  "description": "Історія майстра меча Чень Сіня зі світу Бойового континенту. Фільм розповідає про його шлях як мечника та випробування, що визначили його долю."
+}

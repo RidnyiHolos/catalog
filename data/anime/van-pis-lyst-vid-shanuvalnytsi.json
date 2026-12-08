@@ -1,0 +1,79 @@
+{
+  "id": "van-pis-lyst-vid-shanuvalnytsi",
+  "title": "Ван Піс: Лист від шанувальниці",
+  "names": [
+    "Ван Піс",
+    "One Piece"
+  ],
+  "tags": [
+    "Пригоди",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "special",
+      "title": "Лист від шанувальниці",
+      "kind": "special",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/1cob4my"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        },
+        {
+          "personId": "platvra",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2054"
+      ],
+      "teamPublishedOn": "2024-10-21",
+      "poster": "assets/posters/official-mal-60022.jpg",
+      "posterSource": "https://myanimelist.net/anime/60022",
+      "premiere": {
+        "year": 2024,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/60022"
+      },
+      "description": "Під час повернення команди Солом’яного Капелюха на архіпелаг Сабаоді юна шанувальниця Намі намагається передати їй листа."
+    }
+  ],
+  "originalTitle": "One Piece Fan Letter",
+  "description": "Під час повернення команди Солом’яного Капелюха на архіпелаг Сабаоді юна шанувальниця Намі намагається передати їй листа."
+}

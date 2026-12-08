@@ -1,0 +1,79 @@
+{
+  "id": "konsierzhka-z-mahazynu-khokoku",
+  "title": "Консьєржка з магазину Хокьоку",
+  "names": [
+    "Hokkyoku",
+    "The Concierge at Hokkyoku Department Store"
+  ],
+  "tags": [
+    "Фентезі",
+    "Щодення"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Консьєржка з магазину Хокьоку",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [],
+      "links": [
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/nepzv8o"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "alitrix",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hornist",
+          "role": "voice"
+        },
+        {
+          "personId": "kotyavr",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "orchei",
+          "role": "voice"
+        },
+        {
+          "personId": "tenebris",
+          "role": "voice"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/2487"
+      ],
+      "description": "У великому магазині \"Хокьоку\" є все, що забажає душа. Але цей магазин незвичайний: його клієнти — різноманітні тварини.",
+      "teamPublishedOn": "2024-12-24",
+      "poster": "assets/posters/official-mal-55115.jpg",
+      "posterSource": "https://myanimelist.net/anime/55115",
+      "premiere": {
+        "year": 2023,
+        "season": "fall",
+        "source": "https://myanimelist.net/anime/55115"
+      }
+    }
+  ],
+  "originalTitle": "Hokkyoku Hyakkaten no Concierge-san",
+  "description": "Акіно стажується в універмазі, де всі покупці — тварини. Щоб стати консьєржкою, їй треба навчитися розуміти їхні дуже різні потреби."
+}
