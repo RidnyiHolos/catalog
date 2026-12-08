@@ -220,10 +220,19 @@ if (existing) {
 }
 await mkdir(join(output, 'data'), { recursive: true });
 await mkdir(join(output, 'assets'), { recursive: true });
+if (teamMark) {
+  const avatar = (await readFile(join(root, teamMarkPath))).toString('base64');
+  const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 36 440 440">
+  <clipPath id="circle"><circle cx="256" cy="256" r="220"/></clipPath>
+  <image width="512" height="512" clip-path="url(#circle)" href="data:image/webp;base64,${avatar}"/>
+</svg>`;
+  await writeFile(join(output, 'favicon.svg'), favicon);
+}
 const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs'];
 const [html, css, app, search] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
 const version = createHash('sha256').update(css).update(app).update(search).digest('hex').slice(0, 12);
-const versionedHtml = html.replace('./styles.css', `./styles.css?v=${version}`).replace('./app.mjs', `./app.mjs?v=${version}`);
+const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
+const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`).replace('./app.mjs', `./app.mjs?v=${version}`);
 const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`);
 await Promise.all([...usedAssets].map(async name => {
   const target = join(output, name);
