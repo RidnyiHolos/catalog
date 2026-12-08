@@ -20,7 +20,12 @@
       "names": [
         "Бойовий Континент — Майстер Меча Чень Сінь"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t695381"
+        }
+      ],
       "credits": [
         {
           "personId": "eydzh",

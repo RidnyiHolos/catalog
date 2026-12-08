@@ -12,6 +12,33 @@
   ],
   "releases": [
     {
+      "id": "movie-1",
+      "title": "Босоногий Ґен",
+      "kind": "movie",
+      "brand": "robota-holosom",
+      "names": [
+        "Barefoot Gen",
+        "Hadashi no Gen"
+      ],
+      "links": [
+        {
+          "label": "Toloka · 1080p",
+          "url": "https://toloka.to/t129440"
+        },
+        {
+          "label": "Toloka · 720p",
+          "url": "https://toloka.to/t75250"
+        }
+      ],
+      "credits": [],
+      "sources": [],
+      "premiere": {
+        "year": 1983,
+        "season": "summer",
+        "source": "https://madhouse.co.jp/english/works/movie_hadashi/"
+      }
+    },
+    {
       "id": "movie-2",
       "title": "Босоногий Ґен 2",
       "kind": "movie",
@@ -21,6 +48,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/myxoca2"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t696503"
         }
       ],
       "credits": [

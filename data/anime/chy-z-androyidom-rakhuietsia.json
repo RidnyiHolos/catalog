@@ -21,7 +21,12 @@
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t695520"
+        }
+      ],
       "credits": [
         {
           "personId": "tsytsimnist",
