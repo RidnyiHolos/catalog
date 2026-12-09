@@ -10,6 +10,7 @@ concurrency:
 
 permissions:
   contents: read
+  pages: read
 
 jobs:
   build:
@@ -21,7 +22,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Read GitHub Pages URL
+        if: github.ref_name == github.event.repository.default_branch
+        id: pages
+        uses: actions/configure-pages@v5
       - run: npm run check
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v4
         if: github.ref_name == github.event.repository.default_branch
         with:

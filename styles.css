@@ -459,6 +459,14 @@ select:focus-visible {
   font-weight: 750;
 }
 
+.localization-facet {
+  flex-wrap: wrap;
+}
+
+.localization-facet .filters {
+  justify-content: flex-start;
+}
+
 .facet-select select {
   min-height: 42px;
   padding: .55rem 2rem .55rem .8rem;
@@ -1139,6 +1147,60 @@ body:has(.tag-dialog[open]) {
   font-weight: 700;
   line-height: 1.4;
   overflow-wrap: anywhere;
+}
+
+.release-localization {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-top: -.35rem;
+}
+
+.localization-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .42rem;
+  min-height: 30px;
+  padding: .38rem .68rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-size: .68rem;
+  font-weight: 820;
+  letter-spacing: .015em;
+  line-height: 1.15;
+}
+
+.localization-badge::before {
+  width: .48rem;
+  height: .48rem;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 15%, transparent);
+  content: "";
+}
+
+.localization-dub {
+  border-color: rgba(38, 103, 184, .2);
+  background: linear-gradient(135deg, #e8f5ff, #d9ecff);
+  color: #15528f;
+}
+
+.localization-sub {
+  border-color: rgba(184, 114, 29, .22);
+  background: linear-gradient(135deg, #fff4d9, #ffedc1);
+  color: #8b5713;
+}
+
+.localization-both {
+  border-color: rgba(87, 51, 204, .2);
+  background: linear-gradient(135deg, #eee8ff, #e5dcff);
+  color: var(--violet-dark);
+}
+
+.localization-unknown {
+  border-color: rgba(75, 64, 93, .16);
+  background: rgba(75, 64, 93, .06);
+  color: var(--ink-muted);
 }
 
 .release-tile .release-head {

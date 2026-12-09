@@ -1,0 +1,84 @@
+import { mkdir, writeFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { animePath, cover, escape, localizationNames, releaseLocalization } from '../anime-page.mjs';
+
+const siteName = 'Рідний Голос';
+const catalogTitle = `Каталог аніме · ${siteName}`;
+const catalogDescription = 'Каталог українських аніме-релізів команди «Рідний Голос». Знайдіть аніме, озвучення, субтитри й учасників команди.';
+
+function metadata({ title, description, image, imageAlt, url, canonical = url }) {
+  const property = (name, value) => `  <meta property="og:${name}" content="${escape(value)}">`;
+  return [
+    `  <title>${escape(title)}</title>`,
+    `  <meta name="description" content="${escape(description)}">`,
+    `  <link rel="canonical" href="${escape(canonical)}">`,
+    property('title', title),
+    property('description', description),
+    property('type', 'website'),
+    property('site_name', siteName),
+    property('locale', 'uk_UA'),
+    property('url', url),
+    ...(image ? [property('image', image), property('image:alt', imageAlt)] : []),
+  ].join('\n');
+}
+
+function documentHtml(template, depth, head, content, route = './') {
+  const base = depth ? '../'.repeat(depth) : './';
+  return template
+    .replace(/^  <title>[^\n]+\n/mu, '')
+    .replace(/  <meta name="description"[^\n]+/u, () => head)
+    .replace(/(<meta charset="utf-8">)/u, `$1\n  <base href="${base}">`)
+    .replace('class="skip-link" href="#main"', `class="skip-link" href="${route}#main"`)
+    .replace(/(<main\b[^>]*>)[\s\S]*?(<\/main>)/u, (_, start, end) => start + content + end);
+}
+
+function releaseLinks(anime) {
+  return `<ul>${anime.releases.map(release => {
+    const type = releaseLocalization(release);
+    return `<li><a href="${animePath(anime, release)}">${escape(release.title)}</a>${type === 'unknown' ? '' : ` · ${localizationNames[type]}`}</li>`;
+  }).join('')}</ul>`;
+}
+
+export async function writeAnimePages(output, template, anime, teamMark, siteUrl) {
+  const root = new URL(siteUrl);
+  if (!['https:', 'http:'].includes(root.protocol) || root.username || root.password || root.search || root.hash) {
+    throw new Error('SITE_URL must be an absolute HTTP(S) URL without credentials, query or fragment');
+  }
+  if (!root.pathname.endsWith('/')) root.pathname += '/';
+  const absolute = path => new URL(path, root).href;
+  const defaultImage = teamMark ? absolute(teamMark) : undefined;
+  const siteHead = metadata({ title: catalogTitle, description: catalogDescription, url: root.href, image: defaultImage, imageAlt: siteName });
+  const links = anime.map(item => `<li><a href="${animePath(item)}">${escape(item.title)}</a></li>`).join('');
+  const catalogHtml = documentHtml(template, 0, siteHead,
+    `<section class="shell"><h1>Каталог аніме</h1><p>${escape(catalogDescription)}</p><ul>${links}</ul></section>`);
+
+  const urls = [root.href];
+  for (const item of anime) {
+    const canonical = absolute(animePath(item));
+    urls.push(canonical);
+    for (const release of [null, ...item.releases]) {
+      const route = animePath(item, release);
+      const title = release && release.title !== item.title ? `${item.title} · ${release.title}` : item.title;
+      const synopsis = release?.description || item.description || item.releases.find(entry => entry.description)?.description;
+      const description = (synopsis || `${title} у каталозі команди «Рідний Голос». Випуски, посилання й учасники локалізації.`).replace(/\s+/gu, ' ').trim();
+      const summary = [...description].length > 240 ? `${[...description].slice(0, 237).join('').replace(/\s+\S*$/u, '')}…` : description;
+      const poster = release?.poster || cover(item).poster;
+      const head = metadata({ title: `${title} · ${siteName}`, description: summary, url: absolute(route),
+        canonical, image: poster ? absolute(poster) : defaultImage, imageAlt: poster ? title : siteName });
+      const content = `<section class="detail"><div class="shell"><h1>${escape(title)}</h1>
+        ${item.originalTitle ? `<p>${escape(item.originalTitle)}</p>` : ''}
+        ${poster ? `<div class="detail-cover"><div class="poster"><img class="poster-image" src="${escape(poster)}" alt="${escape(title)}"></div></div>` : ''}
+        <p class="description">${escape(description)}</p>
+        ${item.tags?.length ? `<p>${item.tags.map(escape).join(' · ')}</p>` : ''}
+        <h2>Сезони та релізи</h2>${releaseLinks(item)}</div></section>`;
+      const file = join(output, route, 'index.html');
+      await mkdir(dirname(file), { recursive: true });
+      await writeFile(file, documentHtml(template, release ? 3 : 2, head, content, route));
+    }
+  }
+  await Promise.all([
+    writeFile(join(output, 'index.html'), catalogHtml),
+    writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${absolute('sitemap.xml')}\n`),
+    writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(url => `  <url><loc>${escape(url)}</loc></url>`).join('\n')}\n</urlset>\n`),
+  ]);
+}

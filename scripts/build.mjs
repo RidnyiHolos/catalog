@@ -4,6 +4,7 @@ import { cp, lstat, mkdir, readFile, readdir, realpath, rm, writeFile } from 'no
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as simpleIcons from 'simple-icons';
+import { writeAnimePages } from './anime-pages.mjs';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const output = join(root, 'dist');
@@ -228,19 +229,24 @@ if (teamMark) {
 </svg>`;
   await writeFile(join(output, 'favicon.svg'), favicon);
 }
-const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs'];
-const [html, css, app, search] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
-const version = createHash('sha256').update(css).update(app).update(search).digest('hex').slice(0, 12);
+const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs'];
+const [html, css, app, search, animePage] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
+const version = createHash('sha256').update(css).update(app).update(search).update(animePage).digest('hex').slice(0, 12);
 const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
 const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`).replace('./app.mjs', `./app.mjs?v=${version}`);
-const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`);
+const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
+  .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`);
 await Promise.all([...usedAssets].map(async name => {
   const target = join(output, name);
   await mkdir(dirname(target), { recursive: true });
   await cp(join(root, name), target);
 }));
 await Promise.all([
-  ...[versionedHtml, css, versionedApp, search].map((content, index) => writeFile(join(output, frontEnd[index]), content)),
+  ...[css, versionedApp, search, animePage].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
+  writeAnimePages(output, versionedHtml, anime, catalog.teamMark,
+    process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/'),
+  cp(join(root, 'manifest.webmanifest'), join(output, 'manifest.webmanifest')),
+  cp(join(root, 'assets/pwa'), join(output, 'assets/pwa'), { recursive: true }),
   writeFile(join(output, 'data', 'catalog.json'), JSON.stringify(catalog)),
   writeFile(join(output, '.nojekyll'), ''),
 ]);

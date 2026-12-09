@@ -63,7 +63,7 @@
         "season": "summer",
         "source": "https://myanimelist.net/anime/300"
       },
-      "poster": "assets/posters/official-mal-300.jpg",
+      "poster": "assets/posters/official-mal-300.webp",
       "posterSource": "https://myanimelist.net/anime/300",
       "teamPublishedOn": "2023-04-26"
     },
@@ -108,7 +108,7 @@
         "season": "summer",
         "source": "https://myanimelist.net/anime/1225"
       },
-      "poster": "assets/posters/official-mal-1225.jpg",
+      "poster": "assets/posters/official-mal-1225.webp",
       "posterSource": "https://myanimelist.net/anime/1225",
       "teamPublishedOn": "2023-10-04"
     }

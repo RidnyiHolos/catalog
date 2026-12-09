@@ -4,8 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Каталог українських аніме-релізів команди «Рідний Голос». Знайдіть аніме, озвучення, субтитри й учасників команди.">
+  <meta name="theme-color" content="#21164b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Рідний Голос">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Каталог аніме · Рідний Голос</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" sizes="192x192" href="./assets/pwa/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.mjs"></script>
 </head>
@@ -13,13 +20,13 @@
   <a class="skip-link" href="#main">Перейти до вмісту</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="#/">
+      <a class="wordmark" href="./#/">
         <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h3m2-5v10m4-13v16m4-13v10m4-5h3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
         <span>Рідний Голос</span>
       </a>
       <nav class="main-nav" aria-label="Головне меню">
-        <a href="#/" data-nav="catalog" aria-current="page">Каталог</a>
-        <a href="#/team" data-nav="team">Команда</a>
+        <a href="./#/" data-nav="catalog" aria-current="page">Каталог</a>
+        <a href="./#/team" data-nav="team">Команда</a>
         <a href="https://base.monobank.ua/EtUwD5aeeKXKWD#subscriptions" target="_blank" rel="noopener noreferrer">Підтримати</a>
       </nav>
     </div>
@@ -34,6 +41,6 @@
       </div>
     </div>
   </footer>
-  <noscript><p class="shell">Увімкніть JavaScript, щоб переглядати каталог.</p></noscript>
+  <noscript><p class="shell">Для пошуку та фільтрів увімкніть JavaScript.</p></noscript>
 </body>
 </html>
