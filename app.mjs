@@ -25,7 +25,8 @@ const pageSize = 24;
 const browse = { query: '', kind: '', localization: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: 'member', teamSort: 'works-desc', teamRole: '' };
 
 let data;
-const usingSavedCatalog = document.documentElement.hasAttribute('data-offline');
+const offline = !navigator.onLine;
+const usingSavedCatalog = offline || document.documentElement.hasAttribute('data-offline');
 let byAnime;
 let animeRedirects;
 let byPerson;
@@ -78,9 +79,9 @@ function groupBy(items, keyFor) {
   return groups;
 }
 
-function poster({ poster: ref, posterHasWordmark }, title, loading = 'lazy') {
+function poster({ poster: ref, posterHasWordmark }, title, loading = 'lazy', priority = false) {
   const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
-  const image = ref && !usingSavedCatalog ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async">` : '';
+  const image = ref && !offline ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async"${priority ? ' fetchpriority="high"' : ''}>` : '';
   return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}</div>`;
 }
 
@@ -104,7 +105,7 @@ function localizationBadges(release) {
   return `<div class="release-localization" role="group" aria-label="Тип локалізації">${badges}</div>`;
 }
 
-function animeCard(anime, release, work = false) {
+function animeCard(anime, release, work = false, index = Infinity) {
   const isMovie = release?.kind === 'movie';
   const hasDateFilter = browse.year || browse.season;
   const featured = (isMovie || ((work || hasDateFilter) && release?.poster)) ? release : cover(anime);
@@ -114,7 +115,7 @@ function animeCard(anime, release, work = false) {
   const info = work || laterSeason ? releaseHeading(cardRelease) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
-    ${poster(featured, isMovie ? release.title : anime.title)}
+    ${poster(featured, isMovie ? release.title : anime.title, index < 4 ? 'eager' : 'lazy', index === 0)}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
@@ -254,7 +255,7 @@ function renderCatalogResults() {
   main.querySelector('#results-heading').textContent = heading;
   main.querySelector('#catalog-count').textContent = quantity(found.length, 'тайтл', 'тайтли', 'тайтлів');
   const results = main.querySelector('#catalog-results');
-  results.innerHTML = found.length ? `<div class="card-grid">${found.slice(0, browse.count).map(({ anime, release }) => animeCard(anime, release)).join('')}</div>
+  results.innerHTML = found.length ? `<div class="card-grid">${found.slice(0, browse.count).map(({ anime, release }, index) => animeCard(anime, release, false, index)).join('')}</div>
     ${found.length > browse.count ? '<div class="more-row"><button class="more-button" id="show-more" type="button">Показати ще</button></div>' : ''}` :
     '<div class="empty-state"><h3>Нічого не знайдено</h3><p>Спробуй іншу назву або зміни фільтр.</p></div>';
   results.querySelector('#show-more')?.addEventListener('click', () => {
@@ -452,7 +453,7 @@ function renderAnime(anime, active) {
   const titleSize = titleLength > 120 ? 'compact' : titleLength > 80 ? 'small' : titleLength > 45 ? 'medium' : 'default';
   main.innerHTML = `<section class="detail"><div class="shell">
     ${crumbs('Каталог', anime.title)}
-    <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, 'eager')}</div>
+    <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, 'eager', true)}</div>
     <div class="detail-copy"><h1 data-title-size="${titleSize}">${escape(anime.title)}</h1>
     ${anime.originalTitle ? `<p class="alternate-names" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
     ${descriptions(anime)}

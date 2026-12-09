@@ -237,7 +237,9 @@ const siteUrl = process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/'
 const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, worker, catalogJson, siteUrl]))
   .digest('hex').slice(0, 12);
 const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
-const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`).replace('./app.mjs', `./app.mjs?v=${version}`);
+const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`)
+  .replace('./app.mjs', `./app.mjs?v=${version}`)
+  .replace('./data/catalog.json', `./data/catalog.json?v=${version}`);
 const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
   .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`);
 await Promise.all([...usedAssets].map(async name => {

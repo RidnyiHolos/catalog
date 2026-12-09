@@ -3,6 +3,7 @@ const scope = new URL(self.registration.scope);
 const cachePrefix = `rh-catalog:${scope.pathname}:`;
 const cacheName = cachePrefix + version;
 const shellUrl = scope.href;
+const navigationTimeout = 1000;
 const shellAssets = ['styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'data/catalog.json']
   .map(file => new URL(`${file}?v=${version}`, scope).href);
 
@@ -23,18 +24,23 @@ self.addEventListener('activate', event => {
 });
 
 async function navigate(request) {
-  try {
-    const response = await fetch(request);
-    if (response.status < 500) return response;
-  } catch {
-    // Serve the saved app shell when the network is unavailable.
-  }
   const cache = await caches.open(cacheName);
   const shell = await cache.match(shellUrl);
-  if (!shell) return Response.error();
-  const html = (await shell.text())
-    .replace('<base href="./">', () => `<base href="${scope.href}">`)
-    .replace('<html lang="uk">', '<html lang="uk" data-offline>');
+  if (!shell) return fetch(request);
+
+  let timer;
+  let disconnected = false;
+  try {
+    const deadline = new Promise(resolve => { timer = setTimeout(resolve, navigationTimeout); });
+    const response = await Promise.race([fetch(request), deadline]);
+    if (response && response.status < 500) return response;
+  } catch {
+    disconnected = true;
+  } finally {
+    clearTimeout(timer);
+  }
+  let html = (await shell.text()).replace('<base href="./">', () => `<base href="${scope.href}">`);
+  if (disconnected) html = html.replace('<html lang="uk">', '<html lang="uk" data-offline>');
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
