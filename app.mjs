@@ -25,7 +25,7 @@ const pageSize = 24;
 const browse = { query: '', kind: '', localization: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: 'member', teamSort: 'works-desc', teamRole: '' };
 
 let data;
-let usingSavedCatalog = false;
+const usingSavedCatalog = document.documentElement.hasAttribute('data-offline');
 let byAnime;
 let animeRedirects;
 let byPerson;
@@ -589,10 +589,11 @@ function route(focus = false) {
 
 async function start() {
   try {
-    const response = await fetch('./data/catalog.json', { cache: 'no-cache' });
+    const catalogUrl = new URL('data/catalog.json', siteRoot);
+    catalogUrl.search = new URL(import.meta.url).search;
+    const response = await fetch(catalogUrl);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
-    usingSavedCatalog = response.headers.get('X-Catalog-Offline') === '1';
     document.querySelector('#offline-catalog').hidden = !usingSavedCatalog;
     if (data.teamMark && !usingSavedCatalog) {
       document.querySelector('.brand-icon').innerHTML = `<img class="header-logo" src="./${escape(data.teamMark)}" alt="">`;
@@ -649,9 +650,9 @@ main.addEventListener('error', event => {
   if (event.target.matches('.poster img')) event.target.hidden = true;
 }, true);
 
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register(new URL('service-worker.js', siteRoot), { updateViaCache: 'none' })
-    .catch(error => console.warn('Offline catalog setup failed:', error));
-}
-
-start();
+start().then(() => {
+  if ('serviceWorker' in navigator && !usingSavedCatalog) {
+    navigator.serviceWorker.register(new URL('service-worker.js', siteRoot), { updateViaCache: 'none' })
+      .catch(error => console.warn('Offline catalog setup failed:', error));
+  }
+});
