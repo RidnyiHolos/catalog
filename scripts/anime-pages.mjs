@@ -34,8 +34,8 @@ function documentHtml(template, depth, head, content, route = './') {
 
 function releaseLinks(anime) {
   return `<ul>${anime.releases.map(release => {
-    const type = releaseLocalization(release);
-    return `<li><a href="${animePath(anime, release)}">${escape(release.title)}</a>${type === 'unknown' ? '' : ` · ${localizationNames[type]}`}</li>`;
+    const formats = releaseLocalization(release).map(format => localizationNames[format]);
+    return `<li><a href="${animePath(anime, release)}">${escape(release.title)}</a>${formats.map(name => ` · ${name}`).join('')}</li>`;
   }).join('')}</ul>`;
 }
 

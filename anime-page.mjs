@@ -20,7 +20,7 @@ export function cover(anime) {
 }
 
 export const localizationNames = {
-  dub: 'Озвучення', sub: 'Субтитри', both: 'Озвучення + субтитри', unknown: 'Формат не вказано',
+  dub: 'Озвучення', sub: 'Субтитри', unknown: 'Формат не вказано',
 };
 
 export function releaseLocalization(release) {
@@ -29,8 +29,8 @@ export function releaseLocalization(release) {
   const hasSubLabel = labels.some(label => /субтитри/iu.test(label));
   const hasVoiceCredit = release.credits?.some(credit => credit.role === 'voice');
   const hasDub = hasDubLabel || hasVoiceCredit;
-  if (hasDub && hasSubLabel) return 'both';
-  if (hasDub) return 'dub';
-  if (hasSubLabel) return 'sub';
-  return 'unknown';
+  const formats = [];
+  if (hasDub) formats.push('dub');
+  if (hasSubLabel) formats.push('sub');
+  return formats;
 }

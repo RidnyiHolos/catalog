@@ -96,9 +96,11 @@ function releaseHeading(release) {
   return { label, name: normalize(name) === normalize(label) ? '' : name };
 }
 
-function localizationBadge(release) {
-  const kind = releaseLocalization(release);
-  return `<div class="release-localization" aria-label="Формат локалізації"><span class="localization-badge localization-${kind}">${localizationNames[kind]}</span></div>`;
+function localizationBadges(release) {
+  const formats = releaseLocalization(release);
+  const badges = (formats.length ? formats : ['unknown']).map(format =>
+    `<span class="localization-badge localization-${format}">${localizationNames[format]}</span>`).join('');
+  return `<div class="release-localization" role="group" aria-label="Тип локалізації">${badges}</div>`;
 }
 
 function animeCard(anime, release, work = false) {
@@ -143,7 +145,7 @@ function fieldsFor(anime) {
 
 function releaseMatches(release) {
   return (!browse.kind || release.kind === browse.kind) &&
-    (!browse.localization || releaseLocalization(release) === browse.localization) &&
+    (!browse.localization || releaseLocalization(release).includes(browse.localization)) &&
     (!browse.year || release.premiere?.year === Number(browse.year)) &&
     (!browse.season || release.premiere?.season === browse.season);
 }
@@ -271,7 +273,7 @@ function renderCatalog() {
     <section class="catalog"><div class="shell">
     <div class="catalog-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва, тема або сезон виходу')}
     <div class="catalog-facets">${filterButtons('Тип релізу', browse.kind, [['', 'Усі'], ['season', 'Серіали'], ['movie', 'Фільми'], ['ova', 'OVA']], 'kind')}
-    <div class="facet-select localization-facet"><span>Тип локалізації</span>${filterButtons('Тип локалізації', browse.localization, [['', 'Усі формати'], ['dub', 'Озвучення'], ['sub', 'Субтитри'], ['both', 'Озвучення + субтитри']], 'localization')}</div>${premiereFilters()}${tagFilters()}</div></div>
+    <div class="facet-select localization-facet"><span>Тип локалізації</span>${filterButtons('Тип локалізації', browse.localization, [['', 'Усі'], ['dub', localizationNames.dub], ['sub', localizationNames.sub]], 'localization')}</div>${premiereFilters()}${tagFilters()}</div></div>
     <div class="section-heading"><h2 id="results-heading">Усі тайтли</h2><span id="catalog-count" role="status"></span></div>
     <div id="catalog-results"></div></div></section>`;
   main.querySelector('#catalog-search').addEventListener('input', event => {
@@ -418,7 +420,7 @@ function renderRelease(anime, release, active) {
   return `<article class="release release-tile" id="release-${release.id}" tabindex="-1"${active ? ' data-active="true"' : ''}>
     <div class="release-head"><div><h3>${escape(label)}</h3>
     ${name ? `<p class="release-name">${escape(name)}</p>` : ''}</div><a class="release-permalink" href="${animeHref(anime, release)}" aria-label="Посилання на ${escape([label, name].filter(Boolean).join(' · '))}">${icon('link')}</a></div>
-    ${localizationBadge(release)}
+    ${localizationBadges(release)}
     ${year ? `<div class="chips" aria-label="Прем’єра"><button type="button" class="chip" data-premiere-year="${year}">${year}</button>${season ? `<button type="button" class="chip" data-premiere-season="${season}">${premiereSeasonNames[season]}</button>` : ''}</div>` : ''}
     ${release.kind === 'movie' || (release.poster && release.poster !== cover(anime).poster) ? `<div class="release-cover${release.kind === 'movie' ? ' film-cover' : ''}">${poster(release, release.title)}</div>` : ''}
     ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}

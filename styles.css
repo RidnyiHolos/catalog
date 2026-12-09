@@ -1191,12 +1191,6 @@ body:has(.tag-dialog[open]) {
   color: #8b5713;
 }
 
-.localization-both {
-  border-color: rgba(87, 51, 204, .2);
-  background: linear-gradient(135deg, #eee8ff, #e5dcff);
-  color: var(--violet-dark);
-}
-
 .localization-unknown {
   border-color: rgba(75, 64, 93, .16);
   background: rgba(75, 64, 93, .06);
