@@ -30,8 +30,9 @@ async function navigate(request) {
 
   let timer;
   let disconnected = false;
+  const reconnecting = new URL(request.url).searchParams.has('rh-reconnect');
   try {
-    const deadline = new Promise(resolve => { timer = setTimeout(resolve, navigationTimeout); });
+    const deadline = new Promise(resolve => { timer = setTimeout(resolve, reconnecting ? 5000 : navigationTimeout); });
     const response = await Promise.race([fetch(request), deadline]);
     if (response && response.status < 500) return response;
   } catch {
@@ -40,7 +41,7 @@ async function navigate(request) {
     clearTimeout(timer);
   }
   let html = (await shell.text()).replace('<base href="./">', () => `<base href="${scope.href}">`);
-  if (disconnected) html = html.replace('<html lang="uk">', '<html lang="uk" data-offline>');
+  if (disconnected || reconnecting) html = html.replace('<html lang="uk">', '<html lang="uk" data-offline>');
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 

@@ -23,6 +23,13 @@ const collator = new Intl.Collator('uk', { numeric: true });
 const plural = new Intl.PluralRules('uk');
 const pageSize = 24;
 const browse = { query: '', kind: '', localization: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: 'member', teamSort: 'works-desc', teamRole: '' };
+const reconnectUrl = new URL(location.href);
+if (reconnectUrl.searchParams.has('rh-reconnect')) {
+  reconnectUrl.searchParams.delete('rh-reconnect');
+  const { catalogBrowse, ...state } = history.state ?? {};
+  Object.assign(browse, catalogBrowse);
+  history.replaceState(state, '', reconnectUrl);
+}
 
 let data;
 const offline = !navigator.onLine;
@@ -651,7 +658,45 @@ main.addEventListener('error', event => {
   if (event.target.matches('.poster img')) event.target.hidden = true;
 }, true);
 
+function watchConnection() {
+  let needsRefresh = usingSavedCatalog || !data;
+  let checking = false;
+
+  async function refreshWhenReachable() {
+    if (!needsRefresh || checking || !navigator.onLine || document.hidden) return;
+    if (Date.now() - (history.state?.catalogReconnectAt ?? 0) < 10000) return;
+    checking = true;
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 4000);
+    try {
+      const url = new URL('data/catalog.json', siteRoot);
+      const response = await fetch(url, { method: 'HEAD', cache: 'no-store', signal: controller.signal });
+      if (!response.ok || response.redirected) return;
+      const page = new URL(location.href);
+      page.searchParams.set('rh-reconnect', '1');
+      history.replaceState({ ...history.state, catalogBrowse: browse, catalogReconnectAt: Date.now() }, '', page);
+      needsRefresh = false;
+      location.reload();
+    } catch {
+      // The device may report a connection before the catalog is reachable.
+    } finally {
+      clearTimeout(timeout);
+      checking = false;
+    }
+  }
+
+  window.addEventListener('offline', () => { needsRefresh = true; });
+  window.addEventListener('online', () => {
+    needsRefresh = true;
+    refreshWhenReachable();
+  });
+  window.addEventListener('pageshow', refreshWhenReachable);
+  document.addEventListener('visibilitychange', refreshWhenReachable);
+  setInterval(refreshWhenReachable, 8000);
+}
+
 start().then(() => {
+  watchConnection();
   if ('serviceWorker' in navigator && !usingSavedCatalog) {
     navigator.serviceWorker.register(new URL('service-worker.js', siteRoot), { updateViaCache: 'none' })
       .catch(error => console.warn('Offline catalog setup failed:', error));
