@@ -231,7 +231,11 @@ if (teamMark) {
 }
 const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs'];
 const [html, css, app, search, animePage] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
-const version = createHash('sha256').update(css).update(app).update(search).update(animePage).digest('hex').slice(0, 12);
+const worker = await readFile(join(root, 'service-worker.js'), 'utf8');
+const catalogJson = JSON.stringify(catalog);
+const siteUrl = process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/';
+const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, worker, catalogJson, siteUrl]))
+  .digest('hex').slice(0, 12);
 const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
 const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`).replace('./app.mjs', `./app.mjs?v=${version}`);
 const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
@@ -243,11 +247,11 @@ await Promise.all([...usedAssets].map(async name => {
 }));
 await Promise.all([
   ...[css, versionedApp, search, animePage].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
-  writeAnimePages(output, versionedHtml, anime, catalog.teamMark,
-    process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/'),
+  writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl),
+  writeFile(join(output, 'service-worker.js'), worker.replace('__CATALOG_VERSION__', version)),
   cp(join(root, 'manifest.webmanifest'), join(output, 'manifest.webmanifest')),
   cp(join(root, 'assets/pwa'), join(output, 'assets/pwa'), { recursive: true }),
-  writeFile(join(output, 'data', 'catalog.json'), JSON.stringify(catalog)),
+  writeFile(join(output, 'data', 'catalog.json'), catalogJson),
   writeFile(join(output, '.nojekyll'), ''),
 ]);
 console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів і ${people.length} профілів.`);

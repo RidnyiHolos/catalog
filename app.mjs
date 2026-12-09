@@ -25,6 +25,7 @@ const pageSize = 24;
 const browse = { query: '', kind: '', localization: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: 'member', teamSort: 'works-desc', teamRole: '' };
 
 let data;
+let usingSavedCatalog = false;
 let byAnime;
 let animeRedirects;
 let byPerson;
@@ -79,7 +80,7 @@ function groupBy(items, keyFor) {
 
 function poster({ poster: ref, posterHasWordmark }, title, loading = 'lazy') {
   const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
-  const image = ref ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async">` : '';
+  const image = ref && !usingSavedCatalog ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async">` : '';
   return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}</div>`;
 }
 
@@ -268,7 +269,7 @@ function renderCatalog() {
   main.innerHTML = `<section class="hero"><div class="shell hero-inner">
     <div class="hero-copy"><h1>Аніме <em>українською</em></h1>
     <p class="hero-description">Озвучення, субтитри й люди, які над ними працювали.</p></div>
-    <div class="hero-art" aria-hidden="true">${data.teamMark ? `<img src="./${escape(data.teamMark)}" alt="">` : '<svg viewBox="0 0 240 160" fill="none"><path d="M20 80h20m18-25v50m25-74v98m25-116v134m25-111v84m25-64v43m25-32v21m20-10h17" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>'}</div>
+    <div class="hero-art" aria-hidden="true">${data.teamMark && !usingSavedCatalog ? `<img src="./${escape(data.teamMark)}" alt="">` : '<svg viewBox="0 0 240 160" fill="none"><path d="M20 80h20m18-25v50m25-74v98m25-116v134m25-111v84m25-64v43m25-32v21m20-10h17" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>'}</div>
     </div></section>
     <section class="catalog"><div class="shell">
     <div class="catalog-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва, тема або сезон виходу')}
@@ -469,7 +470,7 @@ function renderAnime(anime, active) {
 }
 
 function socialIcon(social) {
-  if (social.icon) return `<img alt="" src="./${escape(social.icon)}" width="22" height="22">`;
+  if (social.icon && !usingSavedCatalog) return `<img alt="" src="./${escape(social.icon)}" width="22" height="22">`;
   const path = data.socialIcons?.[social.iconId];
   if (path) return `<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="${escape(path)}"/></svg>`;
   return icon('link');
@@ -591,7 +592,9 @@ async function start() {
     const response = await fetch('./data/catalog.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
-    if (data.teamMark) {
+    usingSavedCatalog = response.headers.get('X-Catalog-Offline') === '1';
+    document.querySelector('#offline-catalog').hidden = !usingSavedCatalog;
+    if (data.teamMark && !usingSavedCatalog) {
       document.querySelector('.brand-icon').innerHTML = `<img class="header-logo" src="./${escape(data.teamMark)}" alt="">`;
     }
     data.people.sort((a, b) => collator.compare(a.name, b.name));
@@ -645,5 +648,10 @@ document.querySelector('.skip-link').addEventListener('click', event => {
 main.addEventListener('error', event => {
   if (event.target.matches('.poster img')) event.target.hidden = true;
 }, true);
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register(new URL('service-worker.js', siteRoot), { updateViaCache: 'none' })
+    .catch(error => console.warn('Offline catalog setup failed:', error));
+}
 
 start();
