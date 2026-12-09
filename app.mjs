@@ -187,8 +187,16 @@ function sortContributorWorks(works, currentPeriod) {
 function tagFilters() {
   const tags = [...new Set(data.anime.flatMap(anime => anime.tags ?? []))].sort(collator.compare);
   if (!tags.length) return '';
-  return `<details class="tag-filters"><summary>${tagFilterLabel()}</summary><div class="tag-filter-list">${tags.map(tag =>
-    `<label><input type="checkbox" data-tag-filter="${escape(tag)}"${browse.tags.includes(tag) ? ' checked' : ''}><span>${escape(tag)}</span></label>`).join('')}</div></details>`;
+  return `<div class="tag-picker">
+    <details class="tag-filters"><summary data-tag-label>${tagFilterLabel()}</summary><div class="tag-filter-list">${tags.map(tag =>
+      `<label><input type="checkbox" data-tag-filter="${escape(tag)}"${browse.tags.includes(tag) ? ' checked' : ''}><span>${escape(tag)}</span></label>`).join('')}</div></details>
+    <button class="tag-filter-open" type="button" aria-haspopup="dialog" aria-controls="tag-dialog" data-tag-label>${tagFilterLabel()}</button>
+    <dialog class="tag-dialog" id="tag-dialog" aria-labelledby="tag-dialog-title">
+      <header class="tag-dialog-header"><h2 id="tag-dialog-title">Теми</h2>
+        <form method="dialog"><button type="submit" autofocus>Готово</button></form>
+      </header>
+    </dialog>
+  </div>`;
 }
 
 function tagFilterLabel() {
@@ -291,10 +299,20 @@ function renderCatalog() {
       renderCatalogResults();
     });
   }
-  main.querySelector('.tag-filters')?.addEventListener('change', event => {
+  const tagPicker = main.querySelector('.tag-picker');
+  const tagDialog = tagPicker?.querySelector('.tag-dialog');
+  const tagFiltersMenu = tagPicker?.querySelector('.tag-filters');
+  const tagList = tagPicker?.querySelector('.tag-filter-list');
+  tagPicker?.querySelector('.tag-filter-open').addEventListener('click', () => {
+    tagFiltersMenu.open = false;
+    tagDialog.append(tagList);
+    tagDialog.showModal();
+  });
+  tagDialog?.addEventListener('close', () => tagFiltersMenu.append(tagList));
+  tagPicker?.addEventListener('change', event => {
     if (!event.target.matches('[data-tag-filter]')) return;
-    browse.tags = [...main.querySelectorAll('[data-tag-filter]:checked')].map(input => input.dataset.tagFilter);
-    main.querySelector('.tag-filters summary').textContent = tagFilterLabel();
+    browse.tags = [...tagList.querySelectorAll(':checked')].map(input => input.dataset.tagFilter);
+    tagPicker.querySelectorAll('[data-tag-label]').forEach(label => { label.textContent = tagFilterLabel(); });
     browse.count = pageSize;
     renderCatalogResults();
   });

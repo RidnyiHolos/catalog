@@ -38,6 +38,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/vnetbcd"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t693360"
         }
       ],
       "credits": [

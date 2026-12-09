@@ -24,7 +24,12 @@
       "names": [
         "Isekai Shokudou"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t82939"
+        }
+      ],
       "credits": [
         {
           "personId": "wildfire",

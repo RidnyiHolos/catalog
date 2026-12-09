@@ -46,6 +46,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/cdnolc4"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t683877"
         }
       ],
       "credits": [
@@ -118,6 +122,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/v2naeaa"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t689418"
         }
       ],
       "credits": [

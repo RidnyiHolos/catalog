@@ -24,7 +24,12 @@
       "names": [
         "Tsuredure Children / 徒然チルドレン"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t82792"
+        }
+      ],
       "credits": [
         {
           "personId": "sensetivity",

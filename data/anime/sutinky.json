@@ -5,10 +5,9 @@
     "Hakubo"
   ],
   "tags": [
-    "романтика",
+    "Романтика",
     "Школа",
     "Драма",
-    "Романтика",
     "Музика"
   ],
   "releases": [
@@ -22,6 +21,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/mcfvoo6"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t683427"
         }
       ],
       "credits": [

@@ -20,6 +20,37 @@
   ],
   "releases": [
     {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "robota-holosom",
+      "names": [
+        "3-gatsu no Lion",
+        "March Comes in Like a Lion"
+      ],
+      "links": [
+        {
+          "label": "Toloka · 720p",
+          "url": "https://toloka.to/t76572"
+        },
+        {
+          "label": "Toloka · 1080p",
+          "url": "https://toloka.to/t76576"
+        }
+      ],
+      "credits": [],
+      "sources": [
+        "https://t.me/ridnyiholos/80",
+        "https://t.me/ridnyiholos/79"
+      ],
+      "teamPublishedOn": "2017-03-16",
+      "premiere": {
+        "year": 2016,
+        "season": "fall",
+        "source": "https://aniplexusa.com/pdf/PR_093017_MCLL.pdf"
+      }
+    },
+    {
       "id": "season-2",
       "title": "Сезон 2",
       "kind": "season",
@@ -32,6 +63,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/xpszaof"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t84626"
         }
       ],
       "credits": [

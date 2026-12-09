@@ -35,6 +35,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/oecoafs"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t692849"
         }
       ],
       "credits": [

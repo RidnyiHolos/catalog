@@ -14,12 +14,39 @@
   ],
   "releases": [
     {
+      "id": "movie",
+      "title": "Галактичний експрес «Чумацьке☆метро» — фільм",
+      "kind": "movie",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Milky☆Subway: The Galactic Limited Express – the Movie"
+      ],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t699304"
+        }
+      ],
+      "credits": [],
+      "sources": [],
+      "premiere": {
+        "year": 2026,
+        "season": "winter",
+        "source": "https://www.youtube.com/watch?v=nFsdOuj0FPo"
+      }
+    },
+    {
       "id": "season-1",
       "title": "Сезон 1",
       "kind": "season",
       "brand": "robota-holosom",
       "names": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t690579"
+        }
+      ],
       "credits": [
         {
           "personId": "deeman",

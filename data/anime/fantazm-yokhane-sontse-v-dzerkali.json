@@ -30,6 +30,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/mkmfkey"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t670150"
         }
       ],
       "credits": [

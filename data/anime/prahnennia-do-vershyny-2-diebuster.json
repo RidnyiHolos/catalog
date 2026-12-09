@@ -1,6 +1,6 @@
 {
   "id": "prahnennia-do-vershyny-2-diebuster",
-  "title": "Прагнення до вершини 2! Diebuster",
+  "title": "Прагнення до вершини!",
   "names": [
     "Прагнення до вершини 2! Diebuster",
     "Top wo Nerae 2! Diebuster",
@@ -24,9 +24,56 @@
   ],
   "releases": [
     {
-      "id": "season-1",
-      "title": "Сезон 1",
-      "kind": "season",
+      "id": "ova-gunbuster",
+      "title": "Gunbuster",
+      "kind": "ova",
+      "brand": "robota-holosom",
+      "names": [
+        "Прагнення до вершини! Gunbuster",
+        "Top wo Nerae! Gunbuster"
+      ],
+      "links": [
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t77189"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "mikola-sat",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "mylusia",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "sigridmarialer",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/136"
+      ],
+      "teamPublishedOn": "2022-08-08",
+      "premiere": {
+        "year": 1988,
+        "season": "fall",
+        "source": "https://www.crunchyroll.com/news/latest/2023/3/30/hideaki-annos-first-directorial-anime-work-gunbuster-heads-back-to-japanese-theaters-for-35th-anniversary"
+      }
+    },
+    {
+      "id": "ova-diebuster",
+      "title": "Diebuster",
+      "kind": "ova",
       "brand": "robota-holosom",
       "names": [
         "Top wo Nerae 2! Diebuster"
@@ -35,6 +82,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/s8npyvf"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t662639"
         }
       ],
       "credits": [
@@ -68,5 +119,10 @@
       "teamPublishedOn": "2022-10-17"
     }
   ],
-  "originalTitle": "Top wo Nerae 2! Diebuster"
+  "originalTitle": "Top wo Nerae!",
+  "releaseRedirects": {
+    "prahnennia-do-vershyny-2-diebuster": {
+      "season-1": "ova-diebuster"
+    }
+  }
 }

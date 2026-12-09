@@ -49,6 +49,11 @@ def unique(items):
     return list(dict.fromkeys(items))
 
 
+def canonical_genre(genre):
+    genre = genre.strip().capitalize()
+    return {'Щоденність': 'Щодення', 'Екшн': 'Бойовик'}.get(genre, genre)
+
+
 def role_for(label):
     label = label.lower()
     if label.startswith('переклад'):
@@ -481,7 +486,7 @@ def run(args):
 
     for anime in anime_by_key.values():
         anime['names'] = unique(anime['names'])[:22]
-        anime['tags'] = unique(anime['tags'])[:20]
+        anime['tags'] = unique(canonical_genre(tag) for tag in anime['tags'])[:20]
         anime['releases'] = sorted(anime['releases'].values(), key=lambda release: (
             {'season': 0, 'movie': 1, 'ova': 2, 'special': 3, 'other': 4}[release['kind']],
             tuple(int(value) for value in re.findall(r'\d+', release['id'])), release['id']))

@@ -473,7 +473,9 @@ select:focus-visible {
   position: relative;
 }
 
-.tag-filters summary {
+.tag-filters summary,
+.tag-filter-open,
+.tag-dialog-header button {
   min-height: 42px;
   padding: .64rem 1rem;
   border: 1px solid var(--line);
@@ -483,6 +485,77 @@ select:focus-visible {
   font-size: .78rem;
   font-weight: 750;
   list-style: none;
+}
+
+.tag-filter-open {
+  display: none;
+  background: var(--paper);
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.tag-dialog[open] {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+html:has(.tag-dialog[open]),
+body:has(.tag-dialog[open]) {
+  overflow: hidden;
+}
+
+.tag-dialog-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: calc(.75rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right)) .75rem calc(1rem + env(safe-area-inset-left));
+  border-bottom: 1px solid var(--line);
+}
+
+.tag-dialog-header h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.tag-dialog-header button {
+  min-height: 44px;
+  border-color: var(--violet);
+  background: var(--violet);
+  color: white;
+  font-family: inherit;
+}
+
+.tag-dialog .tag-filter-list {
+  position: static;
+  flex: 1;
+  align-content: start;
+  width: auto;
+  min-height: 0;
+  max-height: none;
+  padding: .5rem calc(.75rem + env(safe-area-inset-right)) calc(.75rem + env(safe-area-inset-bottom)) calc(.75rem + env(safe-area-inset-left));
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.tag-dialog .tag-filter-list label {
+  min-height: 44px;
+  font-size: .95rem;
 }
 
 .tag-filters summary::-webkit-details-marker {
@@ -1448,9 +1521,13 @@ select:focus-visible {
     justify-content: flex-start;
   }
 
-  .tag-filter-list {
-    left: 0;
-    right: auto;
+  .tag-filters {
+    display: none;
+  }
+
+  .tag-filter-open {
+    display: inline-flex;
+    align-items: center;
   }
 
   .filters button,
