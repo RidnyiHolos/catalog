@@ -40,8 +40,10 @@ async function navigate(request) {
   } finally {
     clearTimeout(timer);
   }
-  let html = (await shell.text()).replace('<base href="./">', () => `<base href="${scope.href}">`);
-  if (disconnected || reconnecting) html = html.replace('<html lang="uk">', '<html lang="uk" data-offline>');
+  const html = (await shell.text())
+    .replace('<base href="./">', () => `<base href="${scope.href}">`)
+    .replace('<html lang="uk">', `<html lang="uk" data-cached-shell${disconnected || reconnecting ? ' data-offline' : ''}>`)
+    .replace(/^  <link rel="preload" as="image"[^\n]+\n/gmu, '');
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 

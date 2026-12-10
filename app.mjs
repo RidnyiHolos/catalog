@@ -34,7 +34,7 @@ if (reconnecting) {
 
 let data;
 const servedSavedPage = document.documentElement.hasAttribute('data-offline');
-let offline = !navigator.onLine && (!reconnecting || servedSavedPage);
+let offline = !navigator.onLine && document.documentElement.hasAttribute('data-cached-shell');
 const usingSavedCatalog = offline || servedSavedPage;
 const posterRetries = new WeakMap();
 let byAnime;
@@ -266,14 +266,17 @@ function renderCatalogResults() {
   main.querySelector('#results-heading').textContent = heading;
   main.querySelector('#catalog-count').textContent = quantity(found.length, 'тайтл', 'тайтли', 'тайтлів');
   const results = main.querySelector('#catalog-results');
-  results.innerHTML = found.length ? `<div class="card-grid">${found.slice(0, browse.count).map(({ anime, release }, index) => animeCard(anime, release, false, index)).join('')}</div>
+  const renderCards = entries => entries.map(({ anime, release }, index) => animeCard(anime, release, false, index)).join('');
+  results.innerHTML = found.length ? `<div class="card-grid">${renderCards(found.slice(0, browse.count))}</div>
     ${found.length > browse.count ? '<div class="more-row"><button class="more-button" id="show-more" type="button">Показати ще</button></div>' : ''}` :
     '<div class="empty-state"><h3>Нічого не знайдено</h3><p>Спробуй іншу назву або зміни фільтр.</p></div>';
-  results.querySelector('#show-more')?.addEventListener('click', () => {
+  results.querySelector('#show-more')?.addEventListener('click', event => {
+    const grid = results.querySelector('.card-grid');
     const previousCount = browse.count;
     browse.count += pageSize;
-    renderCatalogResults();
-    results.querySelectorAll('.anime-card a')[previousCount]?.focus();
+    grid.insertAdjacentHTML('beforeend', renderCards(found.slice(previousCount, browse.count)));
+    grid.children[previousCount]?.querySelector('a').focus({ preventScroll: true });
+    if (browse.count >= found.length) event.currentTarget.closest('.more-row').remove();
   });
 }
 

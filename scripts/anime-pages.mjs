@@ -5,6 +5,17 @@ import { animePath, cover, escape, localizationNames, releaseLocalization } from
 const siteName = 'Рідний Голос';
 const catalogTitle = `Каталог аніме · ${siteName}`;
 const catalogDescription = 'Каталог українських аніме-релізів команди «Рідний Голос». Знайдіть аніме, озвучення, субтитри й учасників команди.';
+const titleOrder = new Intl.Collator('uk', { numeric: true });
+
+function firstPosterPreloads(anime) {
+  const ordered = anime.map(item => ({
+    item,
+    published: item.releases.reduce((latest, release) =>
+      release.teamPublishedOn > latest ? release.teamPublishedOn : latest, ''),
+  })).sort((a, b) => b.published.localeCompare(a.published) || titleOrder.compare(a.item.title, b.item.title));
+  const posters = new Set(ordered.slice(0, 2).map(({ item }) => cover(item).poster).filter(Boolean));
+  return [...posters].map(path => `  <link rel="preload" as="image" href="./${escape(path)}">`);
+}
 
 function metadata({ title, description, image, imageAlt, url, canonical = url }) {
   const property = (name, value) => `  <meta property="og:${name}" content="${escape(value)}">`;
@@ -47,7 +58,8 @@ export async function writeAnimePages(output, template, anime, teamMark, siteUrl
   if (!root.pathname.endsWith('/')) root.pathname += '/';
   const absolute = path => new URL(path, root).href;
   const defaultImage = teamMark ? absolute(teamMark) : undefined;
-  const siteHead = metadata({ title: catalogTitle, description: catalogDescription, url: root.href, image: defaultImage, imageAlt: siteName });
+  const siteHead = [metadata({ title: catalogTitle, description: catalogDescription, url: root.href,
+    image: defaultImage, imageAlt: siteName }), ...firstPosterPreloads(anime)].join('\n');
   const links = anime.map(item => `<li><a href="${animePath(item)}">${escape(item.title)}</a></li>`).join('');
   const catalogHtml = documentHtml(template, 0, siteHead,
     `<section class="shell"><h1>Каталог аніме</h1><p>${escape(catalogDescription)}</p><ul>${links}</ul></section>`);
