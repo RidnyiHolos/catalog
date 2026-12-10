@@ -24,7 +24,8 @@ const plural = new Intl.PluralRules('uk');
 const pageSize = 24;
 const browse = { query: '', kind: '', localization: '', year: '', season: '', tags: [], count: pageSize, teamQuery: '', status: 'member', teamSort: 'works-desc', teamRole: '' };
 const reconnectUrl = new URL(location.href);
-if (reconnectUrl.searchParams.has('rh-reconnect')) {
+const reconnecting = reconnectUrl.searchParams.has('rh-reconnect');
+if (reconnecting) {
   reconnectUrl.searchParams.delete('rh-reconnect');
   const { catalogBrowse, ...state } = history.state ?? {};
   Object.assign(browse, catalogBrowse);
@@ -32,8 +33,10 @@ if (reconnectUrl.searchParams.has('rh-reconnect')) {
 }
 
 let data;
-const offline = !navigator.onLine;
-const usingSavedCatalog = offline || document.documentElement.hasAttribute('data-offline');
+const servedSavedPage = document.documentElement.hasAttribute('data-offline');
+let offline = !navigator.onLine && (!reconnecting || servedSavedPage);
+const usingSavedCatalog = offline || servedSavedPage;
+const posterRetries = new WeakMap();
 let byAnime;
 let animeRedirects;
 let byPerson;
@@ -88,7 +91,8 @@ function groupBy(items, keyFor) {
 
 function poster({ poster: ref, posterHasWordmark }, title, loading = 'lazy', priority = false) {
   const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
-  const image = ref && !offline ? `<img class="poster-image" src="./${escape(ref)}" alt="" loading="${loading}" decoding="async"${priority ? ' fetchpriority="high"' : ''}>` : '';
+  const source = ref ? `./${escape(ref)}` : '';
+  const image = source ? `<img class="poster-image" data-poster-src="${source}" ${offline ? 'hidden' : `src="${source}"`} alt="" loading="${loading}" decoding="async"${priority ? ' fetchpriority="high"' : ''}>` : '';
   return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}</div>`;
 }
 
@@ -655,15 +659,29 @@ document.querySelector('.skip-link').addEventListener('click', event => {
 });
 
 main.addEventListener('error', event => {
-  if (event.target.matches('.poster img')) event.target.hidden = true;
+  if (event.target.matches('[data-poster-src]')) event.target.hidden = true;
 }, true);
+
+function retryPosters(reset = false) {
+  if (offline || document.hidden) return;
+  for (const image of main.querySelectorAll('[data-poster-src][hidden]')) {
+    const attempts = reset ? 0 : posterRetries.get(image) ?? 0;
+    if (attempts >= 2) continue;
+    const url = new URL(image.dataset.posterSrc, siteRoot);
+    if (image.hasAttribute('src')) url.searchParams.set('rh-poster-retry', Date.now());
+    posterRetries.set(image, attempts + 1);
+    image.src = url.href;
+    image.hidden = false;
+  }
+}
 
 function watchConnection() {
   let needsRefresh = usingSavedCatalog || !data;
   let checking = false;
 
   async function refreshWhenReachable() {
-    if (!needsRefresh || checking || !navigator.onLine || document.hidden) return;
+    retryPosters();
+    if (!needsRefresh || checking || document.hidden) return;
     if (Date.now() - (history.state?.catalogReconnectAt ?? 0) < 10000) return;
     checking = true;
     const controller = new AbortController();
@@ -672,6 +690,8 @@ function watchConnection() {
       const url = new URL('data/catalog.json', siteRoot);
       const response = await fetch(url, { method: 'HEAD', cache: 'no-store', signal: controller.signal });
       if (!response.ok || response.redirected) return;
+      offline = false;
+      retryPosters(true);
       const page = new URL(location.href);
       page.searchParams.set('rh-reconnect', '1');
       history.replaceState({ ...history.state, catalogBrowse: browse, catalogReconnectAt: Date.now() }, '', page);
@@ -685,14 +705,20 @@ function watchConnection() {
     }
   }
 
-  window.addEventListener('offline', () => { needsRefresh = true; });
-  window.addEventListener('online', () => {
+  window.addEventListener('offline', () => {
+    offline = true;
     needsRefresh = true;
+  });
+  window.addEventListener('online', () => {
+    offline = false;
+    needsRefresh = true;
+    retryPosters(true);
     refreshWhenReachable();
   });
   window.addEventListener('pageshow', refreshWhenReachable);
   document.addEventListener('visibilitychange', refreshWhenReachable);
   setInterval(refreshWhenReachable, 8000);
+  refreshWhenReachable();
 }
 
 start().then(() => {
