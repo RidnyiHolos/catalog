@@ -1,0 +1,12 @@
+{
+  "id": "one-piece",
+  "title": "Ван Піс",
+  "originalTitle": "The One Piece",
+  "description": "Нова телевізійна адаптація манґи Ейтіро Оди розповідає про початок подорожі Луффі та його команди піратів до легендарного скарбу.",
+  "tags": ["Бойовик", "Комедія", "Пригоди", "Фентезі", "Пірати", "Шьонен"],
+  "kind": "season",
+  "period": {"year": 2027, "season": "winter"},
+  "formats": ["dub", "sub"],
+  "poster": "assets/posters/winter-2027/one-piece.webp",
+  "metadataSource": "https://myanimelist.net/anime/57557"
+}

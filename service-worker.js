@@ -6,6 +6,7 @@ const shellUrl = scope.href;
 const navigationTimeout = 1000;
 const shellAssets = ['styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'data/catalog.json']
   .map(file => new URL(`${file}?v=${version}`, scope).href);
+shellAssets.push(...[26, 52, 78].map(size => new URL(`assets/icons/telegram-localization-${size}.webp`, scope).href));
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {

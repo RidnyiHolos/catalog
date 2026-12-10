@@ -1,0 +1,14 @@
+{
+  "id": "everyday-host-season-2",
+  "title": "Хост щодня (2 сезон)",
+  "originalTitle": "Everyday Host (Zoku-hen)",
+  "description": "Продовження абсурдних буднів клубу One. Колишній страховий агент Хаджіме й далі вчиться виживати серед ексцентричних хостів, використовуючи свої навички продажу в найнесподіванішій роботі.",
+  "tags": ["Комедія", "Повсякденність", "Робота", "Гумор", "Дорослі"],
+  "kind": "season",
+  "period": { "year": 2027, "season": "winter" },
+  "formats": ["dub", "sub"],
+  "poster": "assets/posters/winter-2027/everyday-host-season-2.webp",
+  "metadataSource": "https://myanimelist.net/anime/63035/Everyday_Host_Zoku-hen",
+  "seasonNumber": 2,
+  "posterHasWordmark": true
+}

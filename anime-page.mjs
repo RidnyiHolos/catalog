@@ -19,6 +19,28 @@ export function cover(anime) {
     (anime.poster ? anime : published[published.length - 1]) ?? {};
 }
 
+export const posterWidths = [160, 320, 640];
+const desktopShell = 'min(1240px, 100vw - 2 * clamp(1.25rem, 3vw, 3rem))';
+const desktopGap = 'clamp(1rem, 2vw, 1.65rem)';
+export const posterSizes = {
+  card: `(max-width: 720px) calc((100vw - 3.1rem) / 2), (max-width: 980px) calc((${desktopShell} - 2 * ${desktopGap}) / 3), calc((${desktopShell} - 3 * ${desktopGap}) / 4)`,
+  detail: `(max-width: 720px) min(310px, calc((100vw - 2.3rem) * .72)), min(360px, max(220px, calc((${desktopShell} - clamp(2rem, 6vw, 6.5rem)) * .324324)))`,
+  release: '(max-width: 720px) 125px, 132px',
+  film: '(max-width: 720px) 125px, 176px',
+};
+
+export function posterVariantPath(ref, width) {
+  return `assets/poster-variants/${ref.slice('assets/posters/'.length)}-${width}.webp`;
+}
+
+export function posterSrcset({ poster, posterWidth }) {
+  if (!poster || !Number.isInteger(posterWidth) || posterWidth <= 0) return '';
+  const candidates = posterWidths.filter(width => width < posterWidth)
+    .map(width => [posterVariantPath(poster, width), width]);
+  candidates.push([poster, posterWidth]);
+  return candidates.map(([path, width]) => `./${path.split('/').map(encodeURIComponent).join('/')} ${width}w`).join(', ');
+}
+
 export const localizationNames = {
   dub: 'Озвучення', sub: 'Субтитри', unknown: 'Формат не вказано',
 };

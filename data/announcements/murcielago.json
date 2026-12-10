@@ -1,0 +1,15 @@
+{
+  "id": "murcielago",
+  "title": "Murciélago",
+  "originalTitle": "Murciélago",
+  "description": "Колишня засуджена до смертної кари Куроко Коморі стає державною каткою. Разом зі своєю напарницею Хінако, яка майстерно кермує, вона розслідує жорстокі злочини й протистоїть темряві суспільства.",
+  "tags": ["Екшен", "Кримінал", "Психологічне", "Темне фентезі", "Дорослі"],
+  "kind": "season",
+  "period": { "year": 2027, "season": "winter" },
+  "formats": ["sub"],
+  "poster": "assets/posters/winter-2027/murcielago.webp",
+  "metadataSource": "https://myanimelist.net/anime/64555",
+  "premiereDate": "2027-01-09",
+  "seasonNumber": 1,
+  "posterHasWordmark": true
+}

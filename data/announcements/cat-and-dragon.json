@@ -1,0 +1,14 @@
+{
+  "id": "cat-and-dragon",
+  "title": "Кіт і дракон",
+  "originalTitle": "Neko to Ryuu",
+  "description": "Осиротілого вогнедишного дракона виховує матір-кішка. Він стає захисником лісових котів у теплій, інколи сумній антології про родину, людей і магічних істот.",
+  "tags": ["Антологія", "Дружба", "Пригоди", "Фентезі", "Щодення"],
+  "kind": "season",
+  "period": {"year": 2027, "season": "winter"},
+  "formats": ["dub", "sub"],
+  "poster": "assets/posters/winter-2027/cat-and-dragon.webp",
+  "metadataSource": "https://myanimelist.net/anime/65025/Neko_to_Ryuu_2nd_Season",
+  "seasonNumber": 2,
+  "posterHasWordmark": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "spice-and-wolf",
+  "title": "Вовчиця та прянощі",
+  "originalTitle": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
+  "description": "Мандрівний купець Лоуренс і вовчиця Холо прибувають до портового міста, сідають на корабель і вирушають назустріч новій торгівлі, містам та випробуванням довіри.",
+  "tags": ["Драма", "Економіка", "Комедія", "Надприродне", "Пригоди", "Романтика", "Середньовіччя", "Фентезі", "Щодення", "Подорожі"],
+  "kind": "season",
+  "period": {"year": 2027, "season": "winter"},
+  "formats": ["dub", "sub"],
+  "poster": "assets/posters/winter-2027/spice-and-wolf.webp",
+  "metadataSource": "https://myanimelist.net/anime/59928/Ookami_to_Koushinryou__Merchant_Meets_the_Wise_Wolf_2nd_Season",
+  "premiereDate": "2027-01-13",
+  "seasonNumber": 2,
+  "posterHasWordmark": true
+}

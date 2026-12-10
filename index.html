@@ -10,6 +10,19 @@
   <meta name="apple-mobile-web-app-title" content="Рідний Голос">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Каталог аніме · Рідний Голос</title>
+  <script>
+    (() => {
+      const key = 'rh-theme';
+      let theme = 'light';
+      try {
+        const saved = localStorage.getItem(key);
+        if (saved === 'dark' || saved === 'light') theme = saved;
+      } catch {
+        // Storage can be unavailable in private or embedded contexts.
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="apple-touch-icon" sizes="192x192" href="./assets/pwa/icon-192.png">
   <link rel="manifest" href="./manifest.webmanifest">
@@ -25,11 +38,19 @@
         <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><path d="M4 14h3m2-5v10m4-13v16m4-13v10m4-5h3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
         <span>Рідний Голос</span>
       </a>
-      <nav class="main-nav" aria-label="Головне меню">
-        <a href="./#/" data-nav="catalog" aria-current="page">Каталог</a>
-        <a href="./#/team" data-nav="team">Команда</a>
-        <a href="https://base.monobank.ua/EtUwD5aeeKXKWD#subscriptions" target="_blank" rel="noopener noreferrer">Підтримати</a>
-      </nav>
+      <div class="header-tools">
+        <nav class="main-nav" aria-label="Головне меню">
+          <a href="./#/" data-nav="catalog" aria-current="page">Каталог</a>
+          <a href="./#/announcements" data-nav="announcements">Анонси</a>
+          <a href="./#/team" data-nav="team">Команда</a>
+          <a href="https://base.monobank.ua/EtUwD5aeeKXKWD#subscriptions" target="_blank" rel="noopener noreferrer">Підтримати</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Увімкнути темну тему">
+          <svg class="theme-toggle-icon theme-toggle-sun" data-theme-icon="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="theme-toggle-icon theme-toggle-moon" data-theme-icon="moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.4 15.5A8.5 8.5 0 0 1 8.5 3.6 8.5 8.5 0 1 0 20.4 15.5Z"/></svg>
+          <span data-theme-label>Темна тема</span>
+        </button>
+      </div>
     </div>
   </header>
   <p id="offline-catalog" class="shell offline-notice" role="status" hidden>Збережений каталог · Постери доступні онлайн</p>
@@ -44,5 +65,29 @@
     </div>
   </footer>
   <noscript><p class="shell">Для пошуку та фільтрів увімкніть JavaScript.</p></noscript>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const button = document.querySelector('[data-theme-toggle]');
+      if (!button) return;
+      const key = 'rh-theme';
+      const setTheme = theme => {
+        const dark = theme === 'dark';
+        root.dataset.theme = dark ? 'dark' : 'light';
+        button.setAttribute('aria-label', dark ? 'Увімкнути світлу тему' : 'Увімкнути темну тему');
+        button.querySelector('[data-theme-label]').textContent = dark ? 'Світла тема' : 'Темна тема';
+      };
+      setTheme(root.dataset.theme);
+      button.addEventListener('click', () => {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        setTheme(next);
+        try {
+          localStorage.setItem(key, next);
+        } catch {
+          // The theme still applies for this visit when storage is unavailable.
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

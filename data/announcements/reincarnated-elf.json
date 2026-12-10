@@ -1,0 +1,16 @@
+{
+  "id": "reincarnated-elf",
+  "title": "Ельфійська вічність: мандри переродженого ельфа на шляху до легенди",
+  "originalTitle": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+  "description": "Після нещасного випадку звичайний чоловік перероджується ельфом із тисячолітньою тривалістю життя. Шкодуючи про нездійснене минуле, Лізе вирушає в мандри, щоб опанувати магію та залишити по собі живу легенду.",
+  "tags": ["Пригоди", "Фентезі", "Ісекай", "Магія", "Переродження"],
+  "kind": "season",
+  "period": { "year": 2027, "season": "winter" },
+  "formats": ["dub", "sub"],
+  "poster": "assets/posters/winter-2027/reincarnated-elf.webp",
+  "metadataSource": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+  "premiereDate": "2027-01-06",
+  "seasonNumber": 1,
+  "episodes": 12,
+  "posterHasWordmark": true
+}

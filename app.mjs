@@ -1,4 +1,4 @@
-import { animePath, cover, escape, localizationNames, releaseLocalization } from './anime-page.mjs';
+import { animePath, cover, escape, localizationNames, posterSizes, posterSrcset, releaseLocalization } from './anime-page.mjs';
 import { matchFields, normalize } from './search.mjs';
 
 const main = document.querySelector('main');
@@ -19,6 +19,7 @@ const teamSortNames = {
 const kindNames = { season: 'Сезон', movie: 'Фільм', ova: 'OVA', special: 'Спецвипуск', other: 'Реліз' };
 const premiereSeasonNames = { winter: 'Зима', spring: 'Весна', summer: 'Літо', fall: 'Осінь' };
 const premiereSeasons = Object.keys(premiereSeasonNames);
+const premiereDate = new Intl.DateTimeFormat('uk', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const collator = new Intl.Collator('uk', { numeric: true });
 const plural = new Intl.PluralRules('uk');
 const pageSize = 24;
@@ -89,11 +90,18 @@ function groupBy(items, keyFor) {
   return groups;
 }
 
-function poster({ poster: ref, posterHasWordmark }, title, loading = 'lazy', priority = false) {
+function poster(item, title, { loading = 'lazy', priority = false, slot = 'card', formats = [] } = {}) {
+  const { poster: ref, posterHasWordmark } = item;
   const theme = [...title].reduce((hash, char) => (hash + char.codePointAt(0)) % 4, 0);
   const source = ref ? `./${escape(ref)}` : '';
-  const image = source ? `<img class="poster-image" data-poster-src="${source}" ${offline ? 'hidden' : `src="${source}"`} alt="" loading="${loading}" decoding="async"${priority ? ' fetchpriority="high"' : ''}>` : '';
-  return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}</div>`;
+  const srcset = posterSrcset(item);
+  const responsive = srcset ? `srcset="${escape(srcset)}"` : '';
+  const image = source ? `<img class="poster-image" data-poster-src="${source}" data-poster-srcset="${escape(srcset)}" sizes="${posterSizes[slot]}" ${offline ? 'hidden' : `src="${source}" ${responsive}`} alt="" loading="${loading}" decoding="async"${priority ? ' fetchpriority="high"' : ''}>` : '';
+  const markers = formats.map(format => {
+    const label = localizationNames[format];
+    return `<span class="poster-marker poster-marker-${format}" role="img" aria-label="${label}" title="${label}"></span>`;
+  }).join('');
+  return `<div class="poster poster-tone-${theme}${posterHasWordmark ? ' poster-with-wordmark' : ''}"><div class="poster-placeholder" aria-hidden="true"><span>${escape(title)}</span></div>${image}${markers ? `<div class="poster-localization">${markers}</div>` : ''}</div>`;
 }
 
 function releaseHeading(release) {
@@ -111,9 +119,14 @@ function releaseHeading(release) {
 
 function localizationBadges(release) {
   const formats = releaseLocalization(release);
-  const badges = (formats.length ? formats : ['unknown']).map(format =>
+  const visibleFormats = formats.length ? formats : ['unknown'];
+  const badges = visibleFormats.map(format =>
     `<span class="localization-badge localization-${format}">${localizationNames[format]}</span>`).join('');
   return `<div class="release-localization" role="group" aria-label="Тип локалізації">${badges}</div>`;
+}
+
+function cardFormats(anime, release) {
+  return release ? releaseLocalization(release) : [...new Set(anime.releases.flatMap(releaseLocalization))];
 }
 
 function animeCard(anime, release, work = false, index = Infinity) {
@@ -125,8 +138,9 @@ function animeCard(anime, release, work = false, index = Infinity) {
   const laterSeason = cardRelease?.kind === 'season' && season > 1;
   const info = work || laterSeason ? releaseHeading(cardRelease) : null;
   const releaseCaption = info && [info.label, info.name].filter(Boolean).join(' · ');
+  const formats = cardFormats(anime, cardRelease);
   return `<article class="anime-card${work ? ' work-card' : ''}"><a href="${animeHref(anime, release)}">
-    ${poster(featured, isMovie ? release.title : anime.title, index < 4 ? 'eager' : 'lazy', index === 0)}
+    ${poster(featured, isMovie ? release.title : anime.title, { loading: index < 4 ? 'eager' : 'lazy', priority: index === 0, formats })}
     <div class="card-body">
       <${work ? 'h4' : 'h3'} class="card-title">${escape(anime.title)}</${work ? 'h4' : 'h3'}>
       ${anime.originalTitle ? `<p class="card-subtitle" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
@@ -282,14 +296,15 @@ function renderCatalogResults() {
 
 function renderCatalog() {
   main.innerHTML = `<section class="hero"><div class="shell hero-inner">
-    <div class="hero-copy"><h1>Аніме <em>українською</em></h1>
+    <div class="hero-copy"><h1>Аніме українською</h1>
     <p class="hero-description">Озвучення, субтитри й люди, які над ними працювали.</p></div>
     <div class="hero-art" aria-hidden="true">${data.teamMark && !usingSavedCatalog ? `<img src="./${escape(data.teamMark)}" alt="">` : '<svg viewBox="0 0 240 160" fill="none"><path d="M20 80h20m18-25v50m25-74v98m25-116v134m25-111v84m25-64v43m25-32v21m20-10h17" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>'}</div>
     </div></section>
     <section class="catalog"><div class="shell">
-    <div class="catalog-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва, тема або сезон виходу')}
+    <div class="catalog-toolbar anime-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва, тема або сезон виходу')}
     <div class="catalog-facets">${filterButtons('Тип релізу', browse.kind, [['', 'Усі'], ['season', 'Серіали'], ['movie', 'Фільми'], ['ova', 'OVA']], 'kind')}
-    <div class="facet-select localization-facet"><span>Тип локалізації</span>${filterButtons('Тип локалізації', browse.localization, [['', 'Усі'], ['dub', localizationNames.dub], ['sub', localizationNames.sub]], 'localization')}</div>${premiereFilters()}${tagFilters()}</div></div>
+    <div class="facet-select localization-facet"><span>Тип локалізації</span>${filterButtons('Тип локалізації', browse.localization, [['', 'Усі'], ['dub', localizationNames.dub], ['sub', localizationNames.sub]], 'localization')}</div></div>
+    <div class="catalog-secondary-filters">${premiereFilters()}${tagFilters()}</div></div>
     <div class="section-heading"><h2 id="results-heading">Усі тайтли</h2><span id="catalog-count" role="status"></span></div>
     <div id="catalog-results"></div></div></section>`;
   main.querySelector('#catalog-search').addEventListener('input', event => {
@@ -332,6 +347,62 @@ function renderCatalog() {
     renderCatalogResults();
   });
   renderCatalogResults();
+}
+
+function announcementCard(item, index) {
+  const date = item.premiereDate;
+  const kind = item.seasonNumber ? `Сезон ${item.seasonNumber}` : kindNames[item.kind];
+  const episodes = item.episodes ? quantity(item.episodes, 'епізод', 'епізоди', 'епізодів') : '';
+  return `<article class="announcement-card">
+    ${poster(item, item.title, { loading: index < 4 ? 'eager' : 'lazy', priority: index === 0, formats: item.formats })}
+    <div class="card-body">
+      <h3 class="card-title">${escape(item.title)}</h3>
+      ${item.originalTitle !== item.title ? `<p class="card-subtitle" dir="auto">${escape(item.originalTitle)}</p>` : ''}
+      <p class="announcement-meta">${escape(kind)}${episodes ? ` · ${episodes}` : ''}</p>
+      <details>
+        <summary>Опис і жанри</summary>
+        ${date ? `<p>Прем’єра оригіналу <time datetime="${date}">${premiereDate.format(new Date(date))}</time></p>` : ''}
+        <p>${escape(item.description)}</p>
+        <ul class="chips" aria-label="Жанри">${item.tags.map(tag => `<li class="chip">${escape(tag)}</li>`).join('')}</ul>
+      </details>
+    </div>
+  </article>`;
+}
+
+function renderAnnouncements() {
+  const announcements = data.announcements ?? [];
+  const groups = groupBy(announcements, ({ period }) => `${period.year}-${period.season}`);
+  const sections = [...groups.values()].sort(([a], [b]) =>
+    b.period.year - a.period.year || premiereSeasons.indexOf(b.period.season) - premiereSeasons.indexOf(a.period.season));
+  main.innerHTML = `<section class="announcements"><div class="shell">
+    <header class="announcements-heading"><h1>Зима 2027</h1><p>Майбутні проєкти команди «Рідний Голос»</p></header>
+    <section class="season-support" aria-labelledby="season-support-heading">
+      <div>
+        <h2 id="season-support-heading">Підтримайте зимовий сезон</h2>
+        <p>Хочете побачити ще одне аніме українською? Долучайтеся до збору на обраний тайтл. Коли зберемо потрібну суму, заплануємо його локалізацію.</p>
+        <ul>
+          <li><strong>Субтитри</strong> — 4 000 грн за тайтл.</li>
+          <li><strong>Озвучення</strong> — 6 000 грн за тайтл у першій десятці, 7 000 грн у другій і 8 000 грн у третій. Кожна наступна десятка додає 1 000 грн до суми за тайтл.</li>
+          <li>Перед донатом перевірте статус у таблиці. <strong>У коментарі до переказу вкажіть назву аніме.</strong></li>
+        </ul>
+      </div>
+      <div class="season-support-links">
+        ${outbound('https://base.monobank.ua/g/6oYdsVMfrdDzjF', 'Задонатити через Монобазу', 'class="season-donate"')}
+        ${outbound('https://www.privat24.ua/send/kv7v3', 'Конверт ПриватБанку')}
+        ${outbound('https://docs.google.com/spreadsheets/d/1YWCgKuVtZW4cEboKxrtvvVS2ItVNtzLE0sbnAqcFJSw/edit?gid=246064030#gid=246064030', 'Перевірити статус тайтлу')}
+        ${outbound('https://t.me/ridnyiholos/12059', 'Повні правила в Telegram')}
+      </div>
+    </section>
+    ${sections.map(items => {
+      const { year, season } = items[0].period;
+      items.sort((a, b) => collator.compare(a.title, b.title));
+      const heading = year === 2027 && season === 'winter' ? 'Підтверджені проєкти' : `${premiereSeasonNames[season]} ${year}`;
+      return `<section class="announcement-season" aria-labelledby="season-${year}-${season}">
+        <div class="section-heading"><h2 id="season-${year}-${season}">${heading}</h2></div>
+        <div class="card-grid">${items.map(announcementCard).join('')}</div>
+      </section>`;
+    }).join('') || '<div class="empty-state"><p>Анонсів поки немає.</p></div>'}
+  </div></section>`;
 }
 
 function teamStatus(person) {
@@ -438,7 +509,7 @@ function renderRelease(anime, release, active) {
     ${name ? `<p class="release-name">${escape(name)}</p>` : ''}</div><a class="release-permalink" href="${animeHref(anime, release)}" aria-label="Посилання на ${escape([label, name].filter(Boolean).join(' · '))}">${icon('link')}</a></div>
     ${localizationBadges(release)}
     ${year ? `<div class="chips" aria-label="Прем’єра"><button type="button" class="chip" data-premiere-year="${year}">${year}</button>${season ? `<button type="button" class="chip" data-premiere-season="${season}">${premiereSeasonNames[season]}</button>` : ''}</div>` : ''}
-    ${release.kind === 'movie' || (release.poster && release.poster !== cover(anime).poster) ? `<div class="release-cover${release.kind === 'movie' ? ' film-cover' : ''}">${poster(release, release.title)}</div>` : ''}
+    ${release.kind === 'movie' || (release.poster && release.poster !== cover(anime).poster) ? `<div class="release-cover${release.kind === 'movie' ? ' film-cover' : ''}">${poster(release, release.title, { slot: release.kind === 'movie' ? 'film' : 'release', formats: releaseLocalization(release) })}</div>` : ''}
     ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}
     ${release.credits.length ? `<dl class="credit-list">${creditGroups(release.credits)}</dl>` : ''}
   </article>`;
@@ -467,7 +538,7 @@ function renderAnime(anime, active) {
   const titleSize = titleLength > 120 ? 'compact' : titleLength > 80 ? 'small' : titleLength > 45 ? 'medium' : 'default';
   main.innerHTML = `<section class="detail"><div class="shell">
     ${crumbs('Каталог', anime.title)}
-    <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, 'eager', true)}</div>
+    <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, { loading: 'eager', priority: true, slot: 'detail', formats: cardFormats(anime, movie) })}</div>
     <div class="detail-copy"><h1 data-title-size="${titleSize}">${escape(anime.title)}</h1>
     ${anime.originalTitle ? `<p class="alternate-names" dir="auto">${escape(anime.originalTitle)}</p>` : ''}
     ${descriptions(anime)}
@@ -579,6 +650,9 @@ function route(focus = false) {
   } else if (page === 'team') {
     label = 'Команда';
     renderTeam();
+  } else if (page === 'announcements') {
+    label = 'Зима 2027 · Анонси';
+    renderAnnouncements();
   } else if (!page) {
     renderCatalog();
   } else {
@@ -586,7 +660,7 @@ function route(focus = false) {
     main.innerHTML = '<section class="shell empty-state"><h1>Сторінку не знайдено</h1><a href="./#/">До каталогу</a></section>';
   }
   document.title = `${label} · Рідний Голос`;
-  const currentNav = ['team', 'person'].includes(page) ? 'team' : 'catalog';
+  const currentNav = ['team', 'person'].includes(page) ? 'team' : page === 'announcements' ? page : 'catalog';
   document.querySelectorAll('[data-nav]').forEach(link => {
     if (link.dataset.nav === currentNav) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -662,7 +736,14 @@ document.querySelector('.skip-link').addEventListener('click', event => {
 });
 
 main.addEventListener('error', event => {
-  if (event.target.matches('[data-poster-src]')) event.target.hidden = true;
+  const image = event.target;
+  if (!image.matches('[data-poster-src]')) return;
+  if (image.hasAttribute('srcset') && image.currentSrc !== image.src) {
+    image.removeAttribute('srcset');
+    image.dataset.posterFallback = '1';
+    return;
+  }
+  image.hidden = true;
 }, true);
 
 function retryPosters(reset = false) {
@@ -673,6 +754,9 @@ function retryPosters(reset = false) {
     const url = new URL(image.dataset.posterSrc, siteRoot);
     if (image.hasAttribute('src')) url.searchParams.set('rh-poster-retry', Date.now());
     posterRetries.set(image, attempts + 1);
+    if (image.dataset.posterFallback !== '1' && image.dataset.posterSrcset) {
+      image.setAttribute('srcset', image.dataset.posterSrcset);
+    }
     image.src = url.href;
     image.hidden = false;
   }

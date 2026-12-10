@@ -5,6 +5,7 @@ import { basename, dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as simpleIcons from 'simple-icons';
 import { writeAnimePages } from './anime-pages.mjs';
+import { generatePosterSet } from './generate-posters.mjs';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const output = join(root, 'dist');
@@ -21,10 +22,14 @@ const usedAssets = new Set();
 const cyrillic = /\p{Script=Cyrillic}/u;
 const originalScript = /[\p{Script=Latin}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}\p{Script=Hangul}]/u;
 
-async function records(folder) {
+async function records(folder, optional = false) {
   const directory = join(root, 'data', folder);
-  const files = (await readdir(directory)).filter(file => file.endsWith('.json')).sort();
-  assert(files.length, `No JSON files in data/${folder}`);
+  const entries = await readdir(directory).catch(error => {
+    if (optional && error.code === 'ENOENT') return [];
+    throw error;
+  });
+  const files = entries.filter(file => file.endsWith('.json')).sort();
+  assert(optional || files.length, `No JSON files in data/${folder}`);
   const ids = new Set();
   return Promise.all(files.map(async file => {
     try {
@@ -121,7 +126,9 @@ function isCalendarDate(value) {
   return Number.isFinite(date.getTime()) && date.toISOString().startsWith(`${value}T`);
 }
 
-const [anime, people] = await Promise.all([records('anime'), records('people')]);
+const [anime, people, announcements] = await Promise.all([
+  records('anime'), records('people'), records('announcements', true),
+]);
 const peopleIds = new Set(people.map(person => person.id));
 const animeIds = new Set(anime.map(item => item.id));
 const animeRedirects = new Set();
@@ -201,14 +208,48 @@ for (const item of anime) {
   fillDisplayTitles(item);
 }
 
+for (const item of announcements) {
+  const owner = `announcement ${item.id}`;
+  assert([item.title, item.originalTitle, item.description].every(nonempty), `${owner}: requires titles and description`);
+  assert(strings(item.tags) && item.tags.length, `${owner}: requires tags`);
+  assert(['season', 'movie', 'ova', 'special', 'other'].includes(item.kind), `${owner}: invalid kind`);
+  assert(Array.isArray(item.formats) && item.formats.length === new Set(item.formats).size &&
+    item.formats.length > 0 && item.formats.every(format => ['dub', 'sub'].includes(format)),
+    `${owner}: requires a confirmed localization format`);
+  const { year, season } = item.period ?? {};
+  assert(Number.isInteger(year) && year >= 1900 && year < 2100 &&
+    ['winter', 'spring', 'summer', 'fall'].includes(season), `${owner}: invalid announcement period`);
+  assert(item.premiereDate === undefined || isCalendarDate(item.premiereDate),
+    `${owner}: invalid premiere date`);
+  assert(item.episodes === undefined || (Number.isInteger(item.episodes) && item.episodes > 0),
+    `${owner}: invalid episode count`);
+  assert(item.seasonNumber === undefined || (item.kind === 'season' && Number.isInteger(item.seasonNumber) && item.seasonNumber > 0),
+    `${owner}: invalid season number`);
+  assert(nonempty(item.poster) && item.poster.endsWith('.webp'), `${owner}: requires a WebP poster`);
+  assert(item.posterHasWordmark === undefined || typeof item.posterHasWordmark === 'boolean',
+    `${owner}: invalid posterHasWordmark`);
+  await asset(item.poster, 'posters', owner);
+  for (const field of ['metadataSource', 'posterSource']) {
+    assert(item[field] === undefined || isPublicUrl(item[field]), `${owner}: invalid ${field}`);
+  }
+}
+
 const teamMarkPath = 'assets/posters/team-mark.webp';
 const teamMark = await lstat(join(root, teamMarkPath)).catch(error => {
   if (error.code !== 'ENOENT') throw error;
   return null;
 });
 if (teamMark) await asset(teamMarkPath, 'posters', 'team mark');
+for (const size of [26, 52, 78]) {
+  await asset(`assets/icons/telegram-localization-${size}.webp`, 'icons', 'Telegram localization markers');
+}
 
-const catalog = { anime, people, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
+const catalog = { anime, people, announcements, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
+const posterRecords = [
+  ...anime.flatMap(item => [item, ...item.releases]),
+  ...announcements,
+];
+const posterRefs = [...new Set(posterRecords.map(record => record.poster).filter(Boolean))];
 
 assert(dirname(output) === root && basename(output) === 'dist', 'unexpected build directory');
 const existing = await lstat(output).catch(error => {
@@ -221,6 +262,10 @@ if (existing) {
 }
 await mkdir(join(output, 'data'), { recursive: true });
 await mkdir(join(output, 'assets'), { recursive: true });
+const posterMeasurements = await generatePosterSet({ sourceRoot: root, outputRoot: output, assetPaths: posterRefs });
+for (const record of posterRecords) {
+  if (record.poster) record.posterWidth = posterMeasurements.get(record.poster);
+}
 if (teamMark) {
   const avatar = (await readFile(join(root, teamMarkPath))).toString('base64');
   const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 36 440 440">
@@ -256,4 +301,4 @@ await Promise.all([
   writeFile(join(output, 'data', 'catalog.json'), catalogJson),
   writeFile(join(output, '.nojekyll'), ''),
 ]);
-console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів і ${people.length} профілів.`);
+console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів, ${people.length} профілів і ${announcements.length} анонсів.`);

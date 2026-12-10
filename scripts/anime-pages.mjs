@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
-import { animePath, cover, escape, localizationNames, releaseLocalization } from '../anime-page.mjs';
+import { animePath, cover, escape, localizationNames, posterSizes, posterSrcset, releaseLocalization } from '../anime-page.mjs';
 
 const siteName = 'Рідний Голос';
 const catalogTitle = `Каталог аніме · ${siteName}`;
@@ -13,8 +13,12 @@ function firstPosterPreloads(anime) {
     published: item.releases.reduce((latest, release) =>
       release.teamPublishedOn > latest ? release.teamPublishedOn : latest, ''),
   })).sort((a, b) => b.published.localeCompare(a.published) || titleOrder.compare(a.item.title, b.item.title));
-  const posters = new Set(ordered.slice(0, 2).map(({ item }) => cover(item).poster).filter(Boolean));
-  return [...posters].map(path => `  <link rel="preload" as="image" href="./${escape(path)}">`);
+  const posters = new Map(ordered.slice(0, 2).map(({ item }) => cover(item)).filter(({ poster }) => poster)
+    .map(cover => [cover.poster, cover]));
+  return [...posters.values()].map(cover => {
+    const srcset = posterSrcset(cover);
+    return srcset ? `  <link rel="preload" as="image" imagesrcset="${escape(srcset)}" imagesizes="${posterSizes.card}">` : '';
+  }).filter(Boolean);
 }
 
 function metadata({ title, description, image, imageAlt, url, canonical = url }) {
@@ -74,12 +78,14 @@ export async function writeAnimePages(output, template, anime, teamMark, siteUrl
       const synopsis = release?.description || item.description || item.releases.find(entry => entry.description)?.description;
       const description = (synopsis || `${title} у каталозі команди «Рідний Голос». Випуски, посилання й учасники локалізації.`).replace(/\s+/gu, ' ').trim();
       const summary = [...description].length > 240 ? `${[...description].slice(0, 237).join('').replace(/\s+\S*$/u, '')}…` : description;
-      const poster = release?.poster || cover(item).poster;
+      const featured = release?.poster ? release : cover(item);
+      const poster = featured.poster;
+      const srcset = posterSrcset(featured);
       const head = metadata({ title: `${title} · ${siteName}`, description: summary, url: absolute(route),
         canonical, image: poster ? absolute(poster) : defaultImage, imageAlt: poster ? title : siteName });
       const content = `<section class="detail"><div class="shell"><h1>${escape(title)}</h1>
         ${item.originalTitle ? `<p>${escape(item.originalTitle)}</p>` : ''}
-        ${poster ? `<div class="detail-cover"><div class="poster"><img class="poster-image" src="${escape(poster)}" alt="${escape(title)}"></div></div>` : ''}
+        ${poster ? `<div class="detail-cover"><div class="poster"><img class="poster-image" src="${escape(poster)}" srcset="${escape(srcset)}" sizes="${posterSizes.detail}" alt="${escape(title)}"></div></div>` : ''}
         <p class="description">${escape(description)}</p>
         ${item.tags?.length ? `<p>${item.tags.map(escape).join(' · ')}</p>` : ''}
         <h2>Сезони та релізи</h2>${releaseLinks(item)}</div></section>`;
