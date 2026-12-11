@@ -362,7 +362,7 @@ function announcementCard(item, index) {
       <details>
         <summary>Опис і жанри</summary>
         ${date ? `<p>Прем’єра оригіналу <time datetime="${date}">${premiereDate.format(new Date(date))}</time></p>` : ''}
-        <p>${escape(item.description)}</p>
+        <p class="announcement-description">${escape(item.description)}</p>
         <ul class="chips" aria-label="Жанри">${item.tags.map(tag => `<li class="chip">${escape(tag)}</li>`).join('')}</ul>
       </details>
     </div>
@@ -389,7 +389,7 @@ function renderAnnouncements() {
       <div class="season-support-links">
         ${outbound('https://base.monobank.ua/g/6oYdsVMfrdDzjF', 'Задонатити через Монобазу', 'class="season-donate"')}
         ${outbound('https://www.privat24.ua/send/kv7v3', 'Конверт ПриватБанку')}
-        ${outbound('https://docs.google.com/spreadsheets/d/1YWCgKuVtZW4cEboKxrtvvVS2ItVNtzLE0sbnAqcFJSw/edit?gid=246064030#gid=246064030', 'Перевірити статус тайтлу')}
+        ${outbound('https://docs.google.com/spreadsheets/d/1-IRh5MTv8jQ6v5-dE0cGZx06ta8PJNzBSK_CHjKiefA/edit?gid=0#gid=0', 'Перевірити статус тайтлу')}
         ${outbound('https://t.me/ridnyiholos/12059', 'Повні правила в Telegram')}
       </div>
     </section>
