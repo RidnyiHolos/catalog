@@ -12,7 +12,7 @@
   <title>Каталог аніме · Рідний Голос</title>
   <script>
     (() => {
-      const key = 'rh-theme';
+      const key = document.documentElement.hasAttribute('data-telegram-catalog') ? 'rh-telegram-theme' : 'rh-theme';
       let theme = 'light';
       try {
         const saved = localStorage.getItem(key);
@@ -70,7 +70,8 @@
       const root = document.documentElement;
       const button = document.querySelector('[data-theme-toggle]');
       if (!button) return;
-      const key = 'rh-theme';
+      const isTelegramCatalog = root.hasAttribute('data-telegram-catalog');
+      const key = isTelegramCatalog ? 'rh-telegram-theme' : 'rh-theme';
       const setTheme = theme => {
         const dark = theme === 'dark';
         root.dataset.theme = dark ? 'dark' : 'light';
@@ -78,8 +79,26 @@
         button.querySelector('[data-theme-label]').textContent = dark ? 'Світла тема' : 'Темна тема';
       };
       setTheme(root.dataset.theme);
+      let preferredTheme;
+      if (isTelegramCatalog) {
+        try {
+          preferredTheme = localStorage.getItem(key);
+        } catch {
+          // Storage can be unavailable in embedded contexts.
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+          const telegram = window.Telegram?.WebApp;
+          if (!telegram || telegram.platform === 'unknown') return;
+          const syncTheme = () => {
+            if (!['light', 'dark'].includes(preferredTheme)) setTheme(telegram.colorScheme);
+          };
+          syncTheme();
+          telegram.onEvent('themeChanged', syncTheme);
+        });
+      }
       button.addEventListener('click', () => {
         const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        preferredTheme = next;
         setTheme(next);
         try {
           localStorage.setItem(key, next);

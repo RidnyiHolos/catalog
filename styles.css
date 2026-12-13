@@ -2171,3 +2171,311 @@ html[data-theme="dark"] .site-footer {
     color: #000;
   }
 }
+
+/* Telegram Mini App */
+[data-telegram-catalog] {
+  --tg-safe-top: calc(max(env(safe-area-inset-top, 0px), var(--tg-safe-area-inset-top, 0px)) + var(--tg-content-safe-area-inset-top, 0px));
+  --tg-safe-right: calc(max(env(safe-area-inset-right, 0px), var(--tg-safe-area-inset-right, 0px)) + var(--tg-content-safe-area-inset-right, 0px));
+  --tg-safe-bottom: calc(max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px)) + var(--tg-content-safe-area-inset-bottom, 0px));
+  --tg-safe-left: calc(max(env(safe-area-inset-left, 0px), var(--tg-safe-area-inset-left, 0px)) + var(--tg-content-safe-area-inset-left, 0px));
+  --gutter: clamp(.82rem, 3.5vw, 1.35rem);
+  --shell: 1040px;
+}
+
+[data-telegram-catalog] body {
+  min-width: 0;
+  padding-top: var(--tg-safe-top);
+  padding-right: var(--tg-safe-right);
+  padding-bottom: max(.55rem, var(--tg-safe-bottom));
+  padding-left: var(--tg-safe-left);
+  background: var(--paper);
+}
+
+[data-telegram-catalog] .site-header {
+  position: sticky;
+  top: var(--tg-safe-top);
+  background: color-mix(in srgb, var(--paper-bright) 91%, transparent);
+  box-shadow: 0 1px 0 var(--line);
+}
+
+[data-telegram-catalog] .header-inner {
+  min-height: 58px;
+  gap: .75rem;
+}
+
+[data-telegram-catalog] .wordmark {
+  gap: .55rem;
+  font-size: .74rem;
+  letter-spacing: .06em;
+}
+
+[data-telegram-catalog] .brand-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px 9px 9px 2px;
+  box-shadow: 3px 3px 0 var(--plum);
+  font-size: .95rem;
+}
+
+[data-telegram-catalog] .header-tools {
+  gap: .45rem;
+}
+
+[data-telegram-catalog] .main-nav {
+  gap: .7rem;
+}
+
+[data-telegram-catalog] .main-nav a {
+  padding: .45rem 0;
+  font-size: .65rem;
+  letter-spacing: .045em;
+}
+
+[data-telegram-catalog] .theme-toggle {
+  min-height: 36px;
+  padding: .4rem .6rem;
+  font-size: .62rem;
+}
+
+[data-telegram-catalog] .hero {
+  min-height: 0;
+}
+
+[data-telegram-catalog] .hero-inner {
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(96px, 150px);
+  gap: 1rem;
+  padding-block: clamp(1.35rem, 5vw, 2.2rem);
+}
+
+[data-telegram-catalog] .hero h1 {
+  max-width: 640px;
+  font-size: clamp(2rem, 7vw, 3.8rem);
+}
+
+[data-telegram-catalog] .hero-description {
+  margin-top: .8rem;
+  font-size: .9rem;
+  line-height: 1.45;
+}
+
+[data-telegram-catalog] .hero-art {
+  min-height: 132px;
+}
+
+[data-telegram-catalog] .hero-art::before {
+  width: 125px;
+  height: 112px;
+}
+
+[data-telegram-catalog] .hero-art::after {
+  width: 72px;
+  height: 72px;
+  transform: translate(20px, -18px);
+}
+
+[data-telegram-catalog] .hero-art > svg,
+[data-telegram-catalog] .hero-art > img {
+  width: 70px;
+  height: 70px;
+}
+
+[data-telegram-catalog] .hero-art > img {
+  width: 78px;
+  height: 78px;
+}
+
+[data-telegram-catalog] .catalog,
+[data-telegram-catalog] .detail,
+[data-telegram-catalog] .announcements {
+  padding-block: clamp(1.35rem, 4vw, 2.6rem);
+}
+
+[data-telegram-catalog] .catalog-toolbar {
+  gap: .7rem;
+  margin-bottom: 1.25rem;
+}
+
+[data-telegram-catalog] .anime-toolbar {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+[data-telegram-catalog] .search-box {
+  width: 100%;
+}
+
+[data-telegram-catalog] .search-box input {
+  min-height: 46px;
+  font-size: max(1rem, 16px);
+  background: color-mix(in srgb, var(--paper-bright) 88%, transparent);
+}
+
+[data-telegram-catalog] .catalog-facets,
+[data-telegram-catalog] .catalog-secondary-filters {
+  justify-content: flex-start;
+}
+
+[data-telegram-catalog] .catalog-facets {
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-block: .08rem .25rem;
+  scrollbar-width: none;
+}
+
+[data-telegram-catalog] .catalog-facets::-webkit-scrollbar {
+  display: none;
+}
+
+[data-telegram-catalog] .filters {
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+}
+
+[data-telegram-catalog] .filters button,
+[data-telegram-catalog] .filters select,
+[data-telegram-catalog] .facet-select select,
+[data-telegram-catalog] .tag-filter-open,
+[data-telegram-catalog] .tag-filters summary {
+  min-height: 44px;
+  padding-inline: .82rem;
+  white-space: nowrap;
+}
+
+[data-telegram-catalog] .facet-select {
+  flex: 0 0 auto;
+}
+
+[data-telegram-catalog] .catalog-secondary-filters {
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+[data-telegram-catalog] .section-heading {
+  margin-bottom: .9rem;
+}
+
+[data-telegram-catalog] .section-heading h2 {
+  font-size: clamp(1.35rem, 5vw, 2rem);
+}
+
+[data-telegram-catalog] .card-grid {
+  --card-columns: 2;
+  gap: 1.05rem .72rem;
+}
+
+[data-telegram-catalog] .card-body {
+  padding-top: .65rem;
+}
+
+[data-telegram-catalog] .card-title {
+  font-size: .94rem;
+  line-height: 1.28;
+}
+
+[data-telegram-catalog] .card-subtitle,
+[data-telegram-catalog] .card-release,
+[data-telegram-catalog] .card-season {
+  font-size: .76rem;
+}
+
+[data-telegram-catalog] .more-row {
+  padding-top: 1.35rem;
+}
+
+[data-telegram-catalog] .detail-intro {
+  grid-template-columns: minmax(110px, 31%) minmax(0, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+[data-telegram-catalog] .detail-cover {
+  border-radius: var(--radius-md);
+}
+
+[data-telegram-catalog] .detail-copy {
+  padding-top: .1rem;
+}
+
+[data-telegram-catalog] .detail-copy h1 {
+  --detail-title-size: clamp(1.8rem, 7vw, 3.4rem);
+}
+
+[data-telegram-catalog] .detail-copy > p {
+  margin-top: .8rem;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+[data-telegram-catalog] .release-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: .7rem;
+  margin-top: .9rem;
+}
+
+[data-telegram-catalog] .release-tile {
+  gap: .75rem;
+  padding: .9rem;
+}
+
+[data-telegram-catalog] .release-links a {
+  min-height: 44px;
+  padding-inline: .85rem;
+}
+
+[data-telegram-catalog] .release-links a[data-telegram-watch] {
+  border-color: transparent;
+  background: var(--violet);
+  color: #fff;
+}
+
+[data-telegram-catalog] .release-links a[data-telegram-watch]:hover {
+  background: var(--violet-dark);
+  color: #fff;
+}
+
+[data-telegram-catalog] .site-footer {
+  padding-block: 1.25rem;
+}
+
+[data-telegram-catalog] .site-footer .shell {
+  gap: .8rem;
+}
+
+@media (min-width: 700px) {
+  [data-telegram-catalog] .card-grid {
+    --card-columns: 3;
+  }
+}
+
+@media (max-width: 620px) {
+  [data-telegram-catalog] .hero-inner {
+    grid-template-columns: minmax(0, 1fr) 100px;
+  }
+
+  [data-telegram-catalog] .hero-art {
+    opacity: .68;
+  }
+
+  [data-telegram-catalog] .detail-intro {
+    grid-template-columns: minmax(92px, 28%) minmax(0, 1fr);
+    gap: .8rem;
+  }
+}
+
+@media (max-width: 390px) {
+  [data-telegram-catalog] .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  [data-telegram-catalog] .hero-art {
+    position: absolute;
+    right: -.8rem;
+    bottom: -.9rem;
+    width: 100px;
+    min-height: 100px;
+    opacity: .45;
+    transform: scale(.75);
+    transform-origin: bottom right;
+  }
+}

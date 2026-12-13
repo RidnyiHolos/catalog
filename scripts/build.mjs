@@ -285,6 +285,13 @@ const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n
 const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`)
   .replace('./app.mjs', `./app.mjs?v=${version}`)
   .replace('./data/catalog.json', `./data/catalog.json?v=${version}`);
+const telegramHtml = versionedHtml
+  .replace('<html lang="uk">', '<html lang="uk" data-telegram-catalog>')
+  .replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <base href="../">\n  <meta name="robots" content="noindex">')
+  .replace('initial-scale=1"', 'initial-scale=1, viewport-fit=cover"')
+  .replace(/^  <link rel="manifest"[^\r\n]+\r?\n/mu, '')
+  .replace('  <script>', '  <script defer src="https://telegram.org/js/telegram-web-app.js?65"></script>\n  <script>')
+  .replaceAll('href="./#/', 'href="./telegram/#/');
 const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
   .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`);
 await Promise.all([...usedAssets].map(async name => {
@@ -292,9 +299,11 @@ await Promise.all([...usedAssets].map(async name => {
   await mkdir(dirname(target), { recursive: true });
   await cp(join(root, name), target);
 }));
+await mkdir(join(output, 'telegram'), { recursive: true });
 await Promise.all([
   ...[css, versionedApp, search, animePage].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
   writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl),
+  writeFile(join(output, 'telegram', 'index.html'), telegramHtml),
   writeFile(join(output, 'service-worker.js'), worker.replace('__CATALOG_VERSION__', version)),
   cp(join(root, 'manifest.webmanifest'), join(output, 'manifest.webmanifest')),
   cp(join(root, 'assets/pwa'), join(output, 'assets/pwa'), { recursive: true }),

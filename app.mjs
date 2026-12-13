@@ -3,6 +3,11 @@ import { matchFields, normalize } from './search.mjs';
 
 const main = document.querySelector('main');
 const siteRoot = new URL('./', import.meta.url);
+const isTelegramCatalog = document.documentElement.hasAttribute('data-telegram-catalog');
+const telegramRoot = new URL('telegram/', siteRoot);
+const telegram = isTelegramCatalog && window.Telegram?.WebApp?.platform !== 'unknown'
+  ? window.Telegram?.WebApp
+  : undefined;
 const base = document.querySelector('base');
 if (base) base.href = siteRoot.href;
 const roleNames = {
@@ -73,11 +78,16 @@ function icon(name) {
 }
 
 function animeHref(anime, release) {
-  return animePath(anime, release);
+  const path = animePath(anime, release);
+  return isTelegramCatalog ? `./telegram/#/${path}` : path;
 }
 
 function personHref(person) {
-  return `./#/person/${person.id}`;
+  return sectionHref(`person/${person.id}`);
+}
+
+function sectionHref(section = '') {
+  return `${isTelegramCatalog ? './telegram/' : './'}#/${section}`;
 }
 
 function groupBy(items, keyFor) {
@@ -497,8 +507,31 @@ function creditGroups(credits) {
 }
 
 function crumbs(section, label) {
-  const href = section === 'Команда' ? './#/team' : './#/';
+  const href = sectionHref(section === 'Команда' ? 'team' : '');
   return `<nav class="breadcrumb" aria-label="Шлях"><a href="${href}">${section}</a><span aria-hidden="true">/</span><span>${escape(label)}</span></nav>`;
+}
+
+function isTelegramWatchLink({ url, label }) {
+  return /^https:\/\/t\.me\//iu.test(publicUrl(url)) &&
+    /^тг\s+(?:озвучення|субтитри|смартфони|перегляд)/u.test(normalize(label));
+}
+
+function releaseLinks(release) {
+  const links = release.links ?? [];
+  if (!links.length) return '';
+  if (!isTelegramCatalog) return `<div class="release-links">${links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>`;
+
+  const watch = [];
+  const other = [];
+  for (const link of links) {
+    if (isTelegramWatchLink(link)) {
+      const label = link.label.replace(/^ТГ(?=\s)/iu, 'Telegram');
+      watch.push(outbound(link.url, escape(label), 'data-telegram-watch'));
+    } else {
+      other.push(outbound(link.url, escape(link.label)));
+    }
+  }
+  return `<div class="release-links">${watch.join('')}${other.join('')}</div>`;
 }
 
 function renderRelease(anime, release, active) {
@@ -510,7 +543,7 @@ function renderRelease(anime, release, active) {
     ${localizationBadges(release)}
     ${year ? `<div class="chips" aria-label="Прем’єра"><button type="button" class="chip" data-premiere-year="${year}">${year}</button>${season ? `<button type="button" class="chip" data-premiere-season="${season}">${premiereSeasonNames[season]}</button>` : ''}</div>` : ''}
     ${release.kind === 'movie' || (release.poster && release.poster !== cover(anime).poster) ? `<div class="release-cover${release.kind === 'movie' ? ' film-cover' : ''}">${poster(release, release.title, { slot: release.kind === 'movie' ? 'film' : 'release', formats: releaseLocalization(release) })}</div>` : ''}
-    ${release.links?.length ? `<div class="release-links">${release.links.map(({ url, label }) => outbound(url, escape(label))).join('')}</div>` : ''}
+    ${releaseLinks(release)}
     ${release.credits.length ? `<dl class="credit-list">${creditGroups(release.credits)}</dl>` : ''}
   </article>`;
 }
@@ -551,7 +584,7 @@ function renderAnime(anime, active) {
     if (!chip) return;
     const { tag, premiereYear = '', premiereSeason = '' } = chip.dataset;
     Object.assign(browse, { query: '', kind: '', localization: '', year: premiereYear, season: premiereSeason, tags: tag ? [tag] : [], count: pageSize });
-    navigate('./#/');
+    navigate(sectionHref());
   });
 }
 
@@ -621,21 +654,30 @@ function renderPerson(person) {
 
 function navigate(href) {
   const url = new URL(href, siteRoot);
-  if (url.href !== location.href) history.pushState(null, '', url);
+  if (url.href !== location.href) {
+    let state = null;
+    if (isTelegramCatalog) {
+      history.replaceState({ ...history.state, catalogScrollY: window.scrollY }, '');
+      state = { catalogDepth: (history.state?.catalogDepth ?? 0) + 1 };
+    }
+    history.pushState(state, '', url);
+  }
   route(true);
 }
 
 function route(focus = false) {
   const path = location.pathname.slice(siteRoot.pathname.length).replace(/(?:\/?index\.html|\/)$/u, '');
   const legacy = location.hash.startsWith('#/');
-  const [page, id, requestedRelease] = (legacy ? location.hash.slice(2) : path).split('/');
+  const routePath = legacy ? location.hash.slice(2) : isTelegramCatalog ? '' : path;
+  const [page, id, requestedRelease] = routePath.split('/');
   let label = 'Каталог аніме';
   const redirect = page === 'anime' ? animeRedirects.get(id) : undefined;
   const anime = page === 'anime' && byAnime.get(redirect?.animeId ?? id);
   const redirectedRelease = redirect?.releases[requestedRelease] ?? anime?.releaseRedirects?.[anime.id]?.[requestedRelease];
   const targetRelease = redirectedRelease ?? requestedRelease;
   const active = redirect && !anime.releases.some(release => release.id === targetRelease) ? '' : targetRelease;
-  if (anime && (redirect || redirectedRelease || (legacy && (!active || anime.releases.some(release => release.id === active))))) {
+  const shouldNormalize = legacy && !isTelegramCatalog && (!active || anime?.releases.some(release => release.id === active));
+  if (anime && (redirect || redirectedRelease || shouldNormalize)) {
     history.replaceState(history.state, '', new URL(animeHref(anime, active ? { id: active } : null), siteRoot));
   }
   const person = page === 'person' && byPerson.get(id);
@@ -657,7 +699,12 @@ function route(focus = false) {
     renderCatalog();
   } else {
     label = 'Сторінку не знайдено';
-    main.innerHTML = '<section class="shell empty-state"><h1>Сторінку не знайдено</h1><a href="./#/">До каталогу</a></section>';
+    main.innerHTML = `<section class="shell empty-state"><h1>Сторінку не знайдено</h1><a href="${sectionHref()}">До каталогу</a></section>`;
+  }
+  const backButton = telegram?.BackButton;
+  if (backButton) {
+    if (page || history.state?.catalogDepth) backButton.show();
+    else backButton.hide();
   }
   document.title = `${label} · Рідний Голос`;
   const currentNav = ['team', 'person'].includes(page) ? 'team' : page === 'announcements' ? page : 'catalog';
@@ -709,12 +756,33 @@ async function start() {
     for (const works of workByPerson.values()) sortContributorWorks(works, currentPeriod);
     searchFields = data.anime.flatMap(fieldsFor);
     route();
-    window.addEventListener('popstate', () => route(true));
+    window.addEventListener('popstate', () => {
+      route(true);
+      const scrollY = history.state?.catalogScrollY;
+      if (isTelegramCatalog && Number.isFinite(scrollY)) requestAnimationFrame(() => window.scrollTo(0, scrollY));
+    });
     document.addEventListener('click', event => {
       if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       const link = event.target.closest('a[href]');
-      if (!link || link.target || link.hasAttribute('download')) return;
+      if (!link || link.hasAttribute('download')) return;
       const url = new URL(link.href);
+      if (telegram?.openTelegramLink && url.protocol === 'https:' && url.host === 't.me') {
+        try {
+          telegram.openTelegramLink(url.href);
+          event.preventDefault();
+        } catch {
+          // Let the original link handle clients without native Telegram navigation.
+        }
+        return;
+      }
+      if (link.target) return;
+      if (isTelegramCatalog) {
+        if (url.origin === telegramRoot.origin && url.pathname === telegramRoot.pathname && url.hash.startsWith('#/')) {
+          event.preventDefault();
+          navigate(url);
+        }
+        return;
+      }
       if (url.origin !== siteRoot.origin || !url.pathname.startsWith(siteRoot.pathname)) return;
       const path = url.pathname.slice(siteRoot.pathname.length);
       if (path.startsWith('anime/') || (!path && url.hash.startsWith('#/'))) {
@@ -808,9 +876,20 @@ function watchConnection() {
   refreshWhenReachable();
 }
 
+if (isTelegramCatalog) history.scrollRestoration = 'manual';
+telegram?.BackButton?.onClick(() => {
+  if (history.state?.catalogDepth) history.back();
+  else {
+    history.replaceState(history.state, '', new URL(sectionHref(), siteRoot));
+    route(true);
+  }
+});
+telegram?.expand();
+
 start().then(() => {
+  telegram?.ready();
   watchConnection();
-  if ('serviceWorker' in navigator && !usingSavedCatalog) {
+  if (!isTelegramCatalog && 'serviceWorker' in navigator && !usingSavedCatalog) {
     navigator.serviceWorker.register(new URL('service-worker.js', siteRoot), { updateViaCache: 'none' })
       .catch(error => console.warn('Offline catalog setup failed:', error));
   }
