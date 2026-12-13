@@ -44,6 +44,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t700920"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/105"
         }
       ],
       "credits": [
@@ -93,7 +97,9 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12210"
+        "https://t.me/ridnyiholos/12210",
+        "https://t.me/ridnyiholos/12363",
+        "https://t.me/ridnyiholos/12356"
       ],
       "posterSource": "https://t.me/ridnyiholos/12210",
       "poster": "assets/posters/tg-12210.webp",
@@ -102,7 +108,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/64084"
       },
-      "teamPublishedOn": "2026-12-02"
+      "teamPublishedOn": "2026-12-09"
     }
   ]
 }

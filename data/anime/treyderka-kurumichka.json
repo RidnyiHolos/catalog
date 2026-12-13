@@ -40,6 +40,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t700934"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/137"
         }
       ],
       "credits": [
@@ -85,7 +89,9 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12233"
+        "https://t.me/ridnyiholos/12233",
+        "https://t.me/ridnyiholos/12402",
+        "https://t.me/ridnyiholos/12383"
       ],
       "posterSource": "https://t.me/ridnyiholos/12233",
       "poster": "assets/posters/tg-12233.webp",
@@ -94,7 +100,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/63337"
       },
-      "teamPublishedOn": "2026-12-03"
+      "teamPublishedOn": "2026-12-11"
     }
   ],
   "description": "Після сімейної трагедії, пов’язаної з невдалими операціями на валютному ринку, школярка Фукуґа Курумі вирішує повернути втрачені гроші: «Я легко зароблю стільки ж!»"

@@ -200,6 +200,100 @@
       "teamPublishedOn": "2026-11-18"
     },
     {
+      "id": "season-5",
+      "title": "Сезон 5",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [
+        "Маг на повну ставку (5 сезон)",
+        "Quanzhi Fashi V",
+        "Quanzhi Fashi (5 сезон)"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/14545"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/ckcrdcl"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/119"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/14551"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "chemna",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "nastiaoks",
+          "role": "voice"
+        },
+        {
+          "personId": "nastyan",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12456",
+        "https://t.me/ridnyiholos/12451",
+        "https://t.me/ridnyiholos/12411",
+        "https://t.me/ridnyiholos/12373"
+      ],
+      "premiere": {
+        "year": 2021,
+        "season": "summer",
+        "source": "https://v.qq.com/x/cover/mzc00200dpv18be.html"
+      },
+      "teamPublishedOn": "2026-12-13",
+      "posterSource": "https://t.me/ridnyiholos/12373",
+      "poster": "assets/posters/tg-12373.webp",
+      "posterHasWordmark": true
+    },
+    {
       "id": "season-7",
       "title": "Сезон 7",
       "kind": "season",

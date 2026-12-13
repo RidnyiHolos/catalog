@@ -65,11 +65,20 @@
         {
           "personId": "optimist",
           "role": "poster"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "sound"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/8438",
-        "https://t.me/ridnyiholos/5392"
+        "https://t.me/ridnyiholos/5392",
+        "https://t.me/ridnyiholos/12326"
       ],
       "premiere": {
         "year": 2025,
@@ -78,7 +87,7 @@
       },
       "poster": "assets/posters/official-mal-60535.webp",
       "posterSource": "https://myanimelist.net/anime/60535",
-      "teamPublishedOn": "2026-04-27"
+      "teamPublishedOn": "2026-12-07"
     }
   ],
   "originalTitle": "Everyday Host"

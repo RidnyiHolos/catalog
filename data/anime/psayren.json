@@ -47,6 +47,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t700870"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/72"
         }
       ],
       "credits": [
@@ -92,7 +96,9 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/11910"
+        "https://t.me/ridnyiholos/11910",
+        "https://t.me/ridnyiholos/12316",
+        "https://t.me/ridnyiholos/12315"
       ],
       "posterSource": "https://t.me/ridnyiholos/11910",
       "poster": "assets/posters/tg-11910.webp",
@@ -101,7 +107,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/63098"
       },
-      "teamPublishedOn": "2026-11-16"
+      "teamPublishedOn": "2026-12-07"
     }
   ],
   "originalTitle": "Psyren"

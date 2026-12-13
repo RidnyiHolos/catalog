@@ -94,11 +94,17 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/12224",
-        "https://t.me/ridnyiholos/8244"
+        "https://t.me/ridnyiholos/8244",
+        "https://t.me/ridnyiholos/12428",
+        "https://t.me/ridnyiholos/12344"
       ],
       "posterSource": "https://t.me/ridnyiholos/12224",
       "poster": "assets/posters/tg-12224.webp",
@@ -107,7 +113,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/62126"
       },
-      "teamPublishedOn": "2026-12-03"
+      "teamPublishedOn": "2026-12-12"
     }
   ],
   "originalTitle": "SI-VIS: The Sound of Heroes"

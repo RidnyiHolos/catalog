@@ -112,6 +112,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t701979"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/135"
         }
       ],
       "credits": [
@@ -163,7 +167,9 @@
       "sources": [
         "https://t.me/ridnyiholos/12294",
         "https://t.me/ridnyiholos/12213",
-        "https://t.me/ridnyiholos/11923"
+        "https://t.me/ridnyiholos/11923",
+        "https://t.me/ridnyiholos/12441",
+        "https://t.me/ridnyiholos/12401"
       ],
       "posterSource": "https://t.me/ridnyiholos/12294",
       "poster": "assets/posters/hotel-inhumans-s2.webp",
@@ -172,7 +178,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/62590"
       },
-      "teamPublishedOn": "2026-12-06"
+      "teamPublishedOn": "2026-12-13"
     }
   ],
   "originalTitle": "Hotel Inhumans"

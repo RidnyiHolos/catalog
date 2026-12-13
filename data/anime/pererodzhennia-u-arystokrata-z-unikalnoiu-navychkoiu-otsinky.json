@@ -120,6 +120,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/MorysAnySub/403"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/121"
         }
       ],
       "credits": [
@@ -178,7 +182,10 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/12172",
-        "https://t.me/ridnyiholos/11070"
+        "https://t.me/ridnyiholos/11070",
+        "https://t.me/ridnyiholos/12446",
+        "https://t.me/ridnyiholos/12380",
+        "https://t.me/ridnyiholos/12320"
       ],
       "posterSource": "https://t.me/ridnyiholos/12172",
       "poster": "assets/posters/tg-12172.webp",
@@ -187,7 +194,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/60601"
       },
-      "teamPublishedOn": "2026-11-29"
+      "teamPublishedOn": "2026-12-13"
     }
   ]
 }

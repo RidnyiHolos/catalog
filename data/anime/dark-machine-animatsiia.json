@@ -32,6 +32,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/11848"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/126"
         }
       ],
       "credits": [
@@ -81,7 +85,9 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12212"
+        "https://t.me/ridnyiholos/12212",
+        "https://t.me/ridnyiholos/12385",
+        "https://t.me/ridnyiholos/12340"
       ],
       "posterSource": "https://t.me/ridnyiholos/12212",
       "poster": "assets/posters/tg-12212.webp",
@@ -90,7 +96,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/59415"
       },
-      "teamPublishedOn": "2026-12-02"
+      "teamPublishedOn": "2026-12-10"
     }
   ],
   "description": "У недалекому майбутньому кіберспорт Dark Machine стає світовим феноменом, що змінює навіть економіку Японії. Єдине спеціальне економічне місто, присвячене грі, — Ґолден-Веллі, яким править найкращий гравець Аджіма, сьомий носій титулу Сенкі — найсильнішого гравця в грі."

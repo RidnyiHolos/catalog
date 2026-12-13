@@ -135,6 +135,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t700138"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/96"
         }
       ],
       "credits": [
@@ -193,7 +197,10 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/12201",
-        "https://t.me/ridnyiholos/12078"
+        "https://t.me/ridnyiholos/12078",
+        "https://t.me/ridnyiholos/12394",
+        "https://t.me/ridnyiholos/12375",
+        "https://t.me/ridnyiholos/12342"
       ],
       "posterSource": "https://t.me/ridnyiholos/12201",
       "poster": "assets/posters/tg-12201.webp",
@@ -202,7 +209,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/48569"
       },
-      "teamPublishedOn": "2026-12-02"
+      "teamPublishedOn": "2026-12-11"
     }
   ],
   "originalTitle": "Eighty Six",

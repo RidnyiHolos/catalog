@@ -31,6 +31,10 @@
         {
           "label": "ТГ · смартфони",
           "url": "https://t.me/mediareser_smartphone/47"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/14665"
         }
       ],
       "credits": [
@@ -72,7 +76,11 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12287"
+        "https://t.me/ridnyiholos/12287",
+        "https://t.me/ridnyiholos/12362",
+        "https://t.me/ridnyiholos/12360",
+        "https://t.me/ridnyiholos/12347",
+        "https://t.me/ridnyiholos/12339"
       ],
       "posterSource": "https://t.me/ridnyiholos/12287",
       "poster": "assets/posters/future-kid-takara.webp",
@@ -81,7 +89,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/54160"
       },
-      "teamPublishedOn": "2026-12-06"
+      "teamPublishedOn": "2026-12-09"
     }
   ]
 }

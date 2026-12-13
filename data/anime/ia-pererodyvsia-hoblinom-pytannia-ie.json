@@ -46,6 +46,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t700912"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/102"
         }
       ],
       "credits": [
@@ -96,7 +100,9 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/12198",
-        "https://t.me/ridnyiholos/11244"
+        "https://t.me/ridnyiholos/11244",
+        "https://t.me/ridnyiholos/12355",
+        "https://t.me/ridnyiholos/12314"
       ],
       "posterSource": "https://t.me/ridnyiholos/12198",
       "poster": "assets/posters/tg-12198.webp",
@@ -105,7 +111,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/63712"
       },
-      "teamPublishedOn": "2026-12-01"
+      "teamPublishedOn": "2026-12-09"
     }
   ],
   "originalTitle": "Tensei Goblin dakedo Shitsumon Aru?"

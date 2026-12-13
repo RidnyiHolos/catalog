@@ -29,6 +29,10 @@
         {
           "label": "FEX",
           "url": "https://fex.net/uk/s/5zdcven"
+        },
+        {
+          "label": "AniTube",
+          "url": "https://anitube.in.ua/6124-betl-sprts-re-bezodnya-vdchayu.html"
         }
       ],
       "credits": [
@@ -86,7 +90,8 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12292"
+        "https://t.me/ridnyiholos/12292",
+        "https://t.me/ridnyiholos/12458"
       ],
       "posterSource": "https://t.me/ridnyiholos/12292",
       "poster": "assets/posters/battle-spirits-re.webp",
@@ -95,7 +100,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/63818"
       },
-      "teamPublishedOn": "2026-12-06"
+      "teamPublishedOn": "2026-12-13"
     }
   ]
 }

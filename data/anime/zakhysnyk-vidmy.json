@@ -78,11 +78,32 @@
         {
           "personId": "patelnia",
           "role": "poster"
+        },
+        {
+          "personId": "golderen",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/6630",
-        "https://t.me/ridnyiholos/4922"
+        "https://t.me/ridnyiholos/4922",
+        "https://t.me/ridnyiholos/12353"
       ],
       "premiere": {
         "year": 2025,
@@ -91,7 +112,7 @@
       },
       "poster": "assets/posters/official-mal-59597.webp",
       "posterSource": "https://myanimelist.net/anime/59597",
-      "teamPublishedOn": "2025-12-15"
+      "teamPublishedOn": "2026-12-09"
     }
   ],
   "originalTitle": "Witch Watch"

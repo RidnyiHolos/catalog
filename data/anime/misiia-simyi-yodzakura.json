@@ -180,6 +180,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t697697"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/83"
         }
       ],
       "credits": [
@@ -230,7 +234,9 @@
       ],
       "sources": [
         "https://t.me/ridnyiholos/12276",
-        "https://t.me/ridnyiholos/12171"
+        "https://t.me/ridnyiholos/12171",
+        "https://t.me/ridnyiholos/12436",
+        "https://t.me/ridnyiholos/12324"
       ],
       "posterSource": "https://t.me/ridnyiholos/12276",
       "poster": "assets/posters/yozakura-family-s2.webp",
@@ -239,7 +245,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/64503"
       },
-      "teamPublishedOn": "2026-12-06"
+      "teamPublishedOn": "2026-12-13"
     }
   ]
 }

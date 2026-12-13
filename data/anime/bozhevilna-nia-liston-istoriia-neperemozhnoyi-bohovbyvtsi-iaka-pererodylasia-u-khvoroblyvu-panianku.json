@@ -46,6 +46,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t701449"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/123"
         }
       ],
       "credits": [
@@ -91,7 +95,9 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12191"
+        "https://t.me/ridnyiholos/12191",
+        "https://t.me/ridnyiholos/12382",
+        "https://t.me/ridnyiholos/12335"
       ],
       "posterSource": "https://t.me/ridnyiholos/12191",
       "poster": "assets/posters/tg-12191.webp",
@@ -100,7 +106,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/63382"
       },
-      "teamPublishedOn": "2026-12-01"
+      "teamPublishedOn": "2026-12-10"
     }
   ],
   "originalTitle": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku"

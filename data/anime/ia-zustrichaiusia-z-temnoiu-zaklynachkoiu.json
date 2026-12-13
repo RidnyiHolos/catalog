@@ -78,7 +78,9 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12293"
+        "https://t.me/ridnyiholos/12293",
+        "https://t.me/ridnyiholos/12454",
+        "https://t.me/ridnyiholos/12448"
       ],
       "posterSource": "https://t.me/ridnyiholos/12293",
       "poster": "assets/posters/dark-summoner.webp",
@@ -87,7 +89,7 @@
         "season": "fall",
         "source": "https://kitsu.app/anime/50990"
       },
-      "teamPublishedOn": "2026-12-06"
+      "teamPublishedOn": "2026-12-13"
     }
   ],
   "originalTitle": "Dark Summoner to Dekiteiru"
