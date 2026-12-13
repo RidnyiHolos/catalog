@@ -6,7 +6,7 @@
   "tags": ["Бойовик", "Відеоігри", "Ігри", "Комедія", "Пригоди", "Фентезі", "Шьонен"],
   "kind": "season",
   "period": {"year": 2027, "season": "winter"},
-  "formats": ["sub"],
+  "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/shangri-la-frontier-season-3.webp",
   "metadataSource": "https://myanimelist.net/anime/61338",
   "premiereDate": "2027-01-10",
