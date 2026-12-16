@@ -120,7 +120,8 @@
           "role": "testing"
         },
         {
-          "personId": "zwip-zwap-zapony",
+          "name": "Zwip-Zwap Zapony",
+          "url": "https://github.com/ZwipZwapZapony",
           "role": "loader"
         }
       ]

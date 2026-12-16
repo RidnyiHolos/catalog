@@ -265,6 +265,13 @@ select:focus-visible {
   transform: translateX(-50%);
 }
 
+/* Keep the pointer inside the menu while crossing the gap below the trigger. */
+.nav-menu-panel::before {
+  position: absolute;
+  inset: calc(-.55rem - 1px) 0 100%;
+  content: "";
+}
+
 .nav-menu-panel[hidden] {
   display: none;
 }

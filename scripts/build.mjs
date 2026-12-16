@@ -265,9 +265,14 @@ for (const game of games) {
     assert(Array.isArray(edition.credits), `${editionOwner}: expected a list of credits`);
     const credits = new Set();
     for (const credit of edition.credits) {
-      assert(credit && peopleIds.has(credit.personId) && nonempty(credit.role),
-        `${editionOwner}: invalid credit`);
-      const key = `${credit.personId}:${credit.role}`;
+      assert(nonempty(credit?.role), `${editionOwner}: invalid credit role`);
+      if (credit.personId === undefined) {
+        assert(nonempty(credit.name) && isPublicUrl(credit.url), `${editionOwner}: invalid external credit`);
+      } else {
+        assert(peopleIds.has(credit.personId) && credit.url === undefined && credit.name === undefined,
+          `${editionOwner}: invalid profile credit`);
+      }
+      const key = `${credit.personId ?? credit.url}:${credit.role}`;
       assert(!credits.has(key), `${editionOwner}: duplicate credit ${key}`);
       credits.add(key);
     }

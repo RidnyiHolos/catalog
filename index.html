@@ -124,28 +124,39 @@
       const trigger = menu.querySelector('.nav-menu-trigger');
       const panel = menu.querySelector('.nav-menu-panel');
       const items = [...menu.querySelectorAll('[role="menuitem"]')];
-      let restoringFocus = false;
+      const animeLink = menu.querySelector('[data-nav="catalog"]');
+      let pointerType;
 
       const setOpen = (open, focusItem = false) => {
         trigger.setAttribute('aria-expanded', String(open));
         panel.hidden = !open;
         menu.classList.toggle('is-open', open);
         if (open && focusItem) items[0]?.focus();
-        if (!open && restoringFocus) {
-          restoringFocus = false;
-          trigger.focus();
-        }
       };
 
       const close = (restore = false) => {
-        restoringFocus = restore;
         setOpen(false);
+        if (restore) trigger.focus();
       };
 
-      trigger.addEventListener('click', () => {
-        const open = trigger.getAttribute('aria-expanded') !== 'true';
-        if (open) setOpen(true);
-        else close();
+      menu.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') setOpen(true);
+      });
+      menu.addEventListener('pointerleave', event => {
+        if (event.pointerType === 'mouse' && !panel.contains(document.activeElement)) close();
+      });
+      menu.addEventListener('focusout', event => {
+        if (event.relatedTarget && !menu.contains(event.relatedTarget)) close();
+      });
+      trigger.addEventListener('pointerdown', event => {
+        pointerType = event.pointerType;
+      });
+      trigger.addEventListener('click', event => {
+        if (event.detail && (event.pointerType || pointerType) === 'mouse') {
+          animeLink.click();
+        } else {
+          setOpen(panel.hidden);
+        }
       });
 
       trigger.addEventListener('keydown', event => {

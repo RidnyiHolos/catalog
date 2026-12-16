@@ -505,7 +505,8 @@ function renderTeam() {
 
 function creditGroups(credits) {
   const grouped = groupBy(credits, credit => credit.role);
-  return [...grouped].map(([role, items]) => `<div><dt>${escape(roleNames[role] ?? role)}</dt><dd>${items.map(({ personId }) => {
+  return [...grouped].map(([role, items]) => `<div><dt>${escape(roleNames[role] ?? role)}</dt><dd>${items.map(({ personId, name, url }) => {
+    if (!personId) return outbound(url, escape(name));
     const person = byPerson.get(personId);
     return `<a href="${personHref(person)}">${escape(person.name)}</a>`;
   }).join(', ')}</dd></div>`).join('');
@@ -770,7 +771,8 @@ async function start() {
     for (const works of workByPerson.values()) sortContributorWorks(works, currentPeriod);
     for (const game of data.games) {
       for (const release of game.editions) {
-        for (const [personId, credits] of groupBy(release.credits, credit => credit.personId)) {
+        const contributors = release.credits.filter(credit => credit.personId);
+        for (const [personId, credits] of groupBy(contributors, credit => credit.personId)) {
           if (!workByPerson.has(personId)) workByPerson.set(personId, []);
           workByPerson.get(personId).unshift({ game, release, roles: credits.map(credit => credit.role) });
         }
