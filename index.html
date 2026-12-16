@@ -40,7 +40,16 @@
       </a>
       <div class="header-tools">
         <nav class="main-nav" aria-label="Головне меню">
-          <a href="./#/" data-nav="catalog" aria-current="page">Каталог</a>
+          <div class="nav-menu" data-nav-menu>
+            <button class="nav-menu-trigger" type="button" aria-expanded="false" aria-haspopup="menu" aria-controls="catalog-menu">
+              <span>Каталоги</span>
+              <svg aria-hidden="true" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m1 1.5 5 5 5-5"/></svg>
+            </button>
+            <div class="nav-menu-panel" id="catalog-menu" role="menu" hidden>
+              <a href="./#/" data-nav="catalog" aria-current="page" role="menuitem">Аніме</a>
+              <a href="./games/" data-nav="games" role="menuitem">Українізатори ігор</a>
+            </div>
+          </div>
           <a href="./#/announcements" data-nav="announcements">Анонси</a>
           <a href="./#/team" data-nav="team">Команда</a>
           <a href="https://base.monobank.ua/EtUwD5aeeKXKWD#subscriptions" target="_blank" rel="noopener noreferrer">Підтримати</a>
@@ -106,6 +115,76 @@
           // The theme still applies for this visit when storage is unavailable.
         }
       });
+    })();
+  </script>
+  <script>
+    (() => {
+      const menu = document.querySelector('[data-nav-menu]');
+      if (!menu) return;
+      const trigger = menu.querySelector('.nav-menu-trigger');
+      const panel = menu.querySelector('.nav-menu-panel');
+      const items = [...menu.querySelectorAll('[role="menuitem"]')];
+      let restoringFocus = false;
+
+      const setOpen = (open, focusItem = false) => {
+        trigger.setAttribute('aria-expanded', String(open));
+        panel.hidden = !open;
+        menu.classList.toggle('is-open', open);
+        if (open && focusItem) items[0]?.focus();
+        if (!open && restoringFocus) {
+          restoringFocus = false;
+          trigger.focus();
+        }
+      };
+
+      const close = (restore = false) => {
+        restoringFocus = restore;
+        setOpen(false);
+      };
+
+      trigger.addEventListener('click', () => {
+        const open = trigger.getAttribute('aria-expanded') !== 'true';
+        if (open) setOpen(true);
+        else close();
+      });
+
+      trigger.addEventListener('keydown', event => {
+        if (event.key === 'ArrowDown' || event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          setOpen(true, event.key === 'ArrowDown' || event.key === ' ');
+        } else if (event.key === 'Escape') {
+          event.preventDefault();
+          close();
+        }
+      });
+
+      items.forEach((item, index) => {
+        item.addEventListener('click', () => close());
+        item.addEventListener('keydown', event => {
+          if (event.key === 'Escape') {
+            event.preventDefault();
+            close(true);
+            return;
+          }
+          if (event.key === 'ArrowDown' || event.key === 'ArrowUp' || event.key === 'Home' || event.key === 'End') {
+            event.preventDefault();
+            const next = event.key === 'Home' ? 0 : event.key === 'End' ? items.length - 1 : (index + (event.key === 'ArrowUp' ? -1 : 1) + items.length) % items.length;
+            items[next]?.focus();
+          }
+        });
+      });
+
+      document.addEventListener('click', event => {
+        if (!menu.contains(event.target)) close();
+      });
+
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && trigger.getAttribute('aria-expanded') === 'true') {
+          event.preventDefault();
+          close(true);
+        }
+      });
+
     })();
   </script>
 </body>

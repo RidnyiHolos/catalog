@@ -4,8 +4,9 @@ import { cp, lstat, mkdir, readFile, readdir, realpath, rm, writeFile } from 'no
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as simpleIcons from 'simple-icons';
-import { writeAnimePages } from './anime-pages.mjs';
+import { writeAnimePages, writeGamePages } from './anime-pages.mjs';
 import { generatePosterSet } from './generate-posters.mjs';
+import { gameFormats } from '../games.mjs';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const output = join(root, 'dist');
@@ -126,8 +127,8 @@ function isCalendarDate(value) {
   return Number.isFinite(date.getTime()) && date.toISOString().startsWith(`${value}T`);
 }
 
-const [anime, people, announcements] = await Promise.all([
-  records('anime'), records('people'), records('announcements', true),
+const [anime, people, announcements, games] = await Promise.all([
+  records('anime'), records('people'), records('announcements', true), records('games', true),
 ]);
 const peopleIds = new Set(people.map(person => person.id));
 const animeIds = new Set(anime.map(item => item.id));
@@ -234,6 +235,53 @@ for (const item of announcements) {
   }
 }
 
+for (const game of games) {
+  const owner = `game ${game.id}`;
+  game.names ??= [];
+  game.tags ??= [];
+  assert(nonempty(game.title) && strings(game.names) && strings(game.tags),
+    `${owner}: invalid title, names or tags`);
+  assert(nonempty(game.description) && nonempty(game.poster), `${owner}: requires a description and poster`);
+  await asset(game.poster, 'posters', owner);
+  assert(game.posterSource === undefined || isPublicUrl(game.posterSource), `${owner}: invalid poster source`);
+  assert(Array.isArray(game.editions) && game.editions.length, `${owner}: requires an edition`);
+  const editionIds = new Set();
+  for (const edition of game.editions) {
+    const editionOwner = `${owner}/${edition.id}`;
+    assert(idPattern.test(edition.id) && !editionIds.has(edition.id),
+      `${editionOwner}: invalid or duplicate edition id`);
+    editionIds.add(edition.id);
+    assert(nonempty(edition.title), `${editionOwner}: invalid title`);
+    assert(Number.isInteger(edition.year) && edition.year >= 1970 && edition.year < 2100,
+      `${editionOwner}: invalid year`);
+    assert(edition.version === undefined || nonempty(edition.version), `${editionOwner}: invalid version`);
+    assert(strings(edition.platforms) && edition.platforms.length, `${editionOwner}: requires platforms`);
+    assert(strings(edition.formats) && edition.formats.length &&
+      edition.formats.every(format => Object.hasOwn(gameFormats, format)),
+      `${editionOwner}: invalid formats`);
+    assert(Array.isArray(edition.links) && edition.links.length &&
+      edition.links.every(({ label, url }) => nonempty(label) && isPublicUrl(url)),
+      `${editionOwner}: invalid links`);
+    assert(Array.isArray(edition.credits), `${editionOwner}: expected a list of credits`);
+    const credits = new Set();
+    for (const credit of edition.credits) {
+      assert(credit && peopleIds.has(credit.personId) && nonempty(credit.role),
+        `${editionOwner}: invalid credit`);
+      const key = `${credit.personId}:${credit.role}`;
+      assert(!credits.has(key), `${editionOwner}: duplicate credit ${key}`);
+      credits.add(key);
+    }
+    assert(Array.isArray(edition.sources) && edition.sources.every(isPublicUrl),
+      `${editionOwner}: invalid source URL`);
+    assert(edition.teamPublishedOn === undefined || isCalendarDate(edition.teamPublishedOn),
+      `${editionOwner}: invalid team publication date`);
+    assert(edition.notes === undefined || nonempty(edition.notes), `${editionOwner}: invalid notes`);
+    assert(edition.supportUrl === undefined || isPublicUrl(edition.supportUrl),
+      `${editionOwner}: invalid support URL`);
+    await asset(edition.poster, 'posters', editionOwner);
+  }
+}
+
 const teamMarkPath = 'assets/posters/team-mark.webp';
 const teamMark = await lstat(join(root, teamMarkPath)).catch(error => {
   if (error.code !== 'ENOENT') throw error;
@@ -244,10 +292,11 @@ for (const size of [26, 52, 78]) {
   await asset(`assets/icons/telegram-localization-${size}.webp`, 'icons', 'Telegram localization markers');
 }
 
-const catalog = { anime, people, announcements, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
+const catalog = { anime, games, people, announcements, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
 const posterRecords = [
   ...anime.flatMap(item => [item, ...item.releases]),
   ...announcements,
+  ...games.flatMap(item => [item, ...item.editions]),
 ];
 const posterRefs = [...new Set(posterRecords.map(record => record.poster).filter(Boolean))];
 
@@ -274,12 +323,12 @@ if (teamMark) {
 </svg>`;
   await writeFile(join(output, 'favicon.svg'), favicon);
 }
-const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs'];
-const [html, css, app, search, animePage] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
+const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'games.mjs'];
+const [html, css, app, search, animePage, gamesModule] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
 const worker = await readFile(join(root, 'service-worker.js'), 'utf8');
 const catalogJson = JSON.stringify(catalog);
 const siteUrl = process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/';
-const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, worker, catalogJson, siteUrl]))
+const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, gamesModule, worker, catalogJson, siteUrl]))
   .digest('hex').slice(0, 12);
 const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
 const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`)
@@ -291,9 +340,11 @@ const telegramHtml = versionedHtml
   .replace('initial-scale=1"', 'initial-scale=1, viewport-fit=cover"')
   .replace(/^  <link rel="manifest"[^\r\n]+\r?\n/mu, '')
   .replace('  <script>', '  <script defer src="https://telegram.org/js/telegram-web-app.js?65"></script>\n  <script>')
-  .replaceAll('href="./#/', 'href="./telegram/#/');
+  .replaceAll('href="./#/', 'href="./telegram/#/')
+  .replace('href="./games/"', 'href="./telegram/#/games/"');
 const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
-  .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`);
+  .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`)
+  .replace('./games.mjs', `./games.mjs?v=${version}`);
 await Promise.all([...usedAssets].map(async name => {
   const target = join(output, name);
   await mkdir(dirname(target), { recursive: true });
@@ -301,8 +352,9 @@ await Promise.all([...usedAssets].map(async name => {
 }));
 await mkdir(join(output, 'telegram'), { recursive: true });
 await Promise.all([
-  ...[css, versionedApp, search, animePage].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
-  writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl),
+  ...[css, versionedApp, search, animePage, gamesModule].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
+  writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl, games),
+  writeGamePages(output, versionedHtml, games, catalog.teamMark, siteUrl),
   writeFile(join(output, 'telegram', 'index.html'), telegramHtml),
   writeFile(join(output, 'service-worker.js'), worker.replace('__CATALOG_VERSION__', version)),
   cp(join(root, 'manifest.webmanifest'), join(output, 'manifest.webmanifest')),
@@ -310,4 +362,4 @@ await Promise.all([
   writeFile(join(output, 'data', 'catalog.json'), catalogJson),
   writeFile(join(output, '.nojekyll'), ''),
 ]);
-console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів, ${people.length} профілів і ${announcements.length} анонсів.`);
+console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів, ${games.length} ігор, ${people.length} профілів і ${announcements.length} анонсів.`);

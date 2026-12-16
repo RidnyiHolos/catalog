@@ -4,7 +4,7 @@ const cachePrefix = `rh-catalog:${scope.pathname}:`;
 const cacheName = cachePrefix + version;
 const shellUrl = scope.href;
 const navigationTimeout = 1000;
-const shellAssets = ['styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'data/catalog.json']
+const shellAssets = ['styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'games.mjs', 'data/catalog.json']
   .map(file => new URL(`${file}?v=${version}`, scope).href);
 shellAssets.push(...[26, 52, 78].map(size => new URL(`assets/icons/telegram-localization-${size}.webp`, scope).href));
 
@@ -53,7 +53,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !request.url.startsWith(scope.href)) return;
   if (request.mode === 'navigate') {
     const path = new URL(request.url).pathname.slice(scope.pathname.length);
-    if (path === '' || path === 'index.html' || path.startsWith('anime/')) event.respondWith(navigate(request));
+    if (path === '' || path === 'index.html' || path.startsWith('anime/') || path === 'games' || path.startsWith('games/')) event.respondWith(navigate(request));
   } else if (shellAssets.includes(request.url)) {
     event.respondWith((async () => {
       const cache = await caches.open(cacheName);

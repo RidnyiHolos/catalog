@@ -1,0 +1,129 @@
+{
+  "id": "doom-2016",
+  "title": "DOOM (2016)",
+  "names": [
+    "DOOM",
+    "Дум",
+    "Дум 2016"
+  ],
+  "tags": [
+    "Шутер від першої особи",
+    "Наукова фантастика",
+    "Демони",
+    "Марс"
+  ],
+  "poster": "assets/posters/doom-2016.jpg",
+  "posterSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379720/library_600x900_2x.jpg",
+  "description": "Для версії 2.0 команда «Рідного Голосу» заново переклала гру та перезаписала українське озвучення. Інсталятор дає змогу вибрати окремі складники локалізації або встановити їх усі.",
+  "editions": [
+    {
+      "id": "original",
+      "title": "Оригінальне видання",
+      "year": 2016,
+      "platforms": [
+        "Windows"
+      ],
+      "formats": [
+        "interface",
+        "sub",
+        "dub",
+        "textures"
+      ],
+      "version": "2.0",
+      "teamPublishedOn": "2026-12-15",
+      "notes": "Завантаж українізатор з одного з джерел, запусти інсталятор і вибери потрібні складники. Далі дотримуйся підказок інсталятора.",
+      "links": [
+        {
+          "label": "Google Drive",
+          "url": "https://drive.google.com/drive/folders/13a5W6Z98QF29nt4gelZ3qsamgo3HENqs?usp=sharing"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/oncvcvx"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t701955"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12486"
+      ],
+      "supportUrl": "https://send.monobank.ua/jar/5efRo2AgC7",
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "organization"
+        },
+        {
+          "personId": "razyrx",
+          "role": "organization"
+        },
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "vivienne",
+          "role": "direction"
+        },
+        {
+          "personId": "razyrx",
+          "role": "technical"
+        },
+        {
+          "personId": "razyrx",
+          "role": "sound"
+        },
+        {
+          "personId": "razyrx",
+          "role": "testing"
+        },
+        {
+          "personId": "eydzh",
+          "role": "testing"
+        },
+        {
+          "personId": "goderig",
+          "role": "testing"
+        },
+        {
+          "personId": "nokimono",
+          "role": "testing"
+        },
+        {
+          "personId": "zwip-zwap-zapony",
+          "role": "loader"
+        }
+      ]
+    }
+  ]
+}

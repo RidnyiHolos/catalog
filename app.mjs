@@ -1,5 +1,6 @@
 import { animePath, cover, escape, localizationNames, posterSizes, posterSrcset, releaseLocalization } from './anime-page.mjs';
 import { matchFields, normalize } from './search.mjs';
+import { createGameViews } from './games.mjs';
 
 const main = document.querySelector('main');
 const siteRoot = new URL('./', import.meta.url);
@@ -11,6 +12,8 @@ const telegram = isTelegramCatalog && window.Telegram?.WebApp?.platform !== 'unk
 const base = document.querySelector('base');
 if (base) base.href = siteRoot.href;
 const roleNames = {
+  organization: 'Організація проєкту', direction: 'Контроль озвучення',
+  technical: 'Технічна робота', testing: 'Тестування', loader: 'Автор завантажувача модів',
   translation: 'Переклад', voice: 'Озвучення', sound: 'Робота зі звуком',
   editing: 'Редактура', poster: 'Постер',
   subtitles: 'Субтитри', timing: 'Таймінг', adaptation: 'Адаптація',
@@ -47,6 +50,8 @@ let byAnime;
 let animeRedirects;
 let byPerson;
 let workByPerson;
+const games = createGameViews({ main, escape, poster, searchInput, matchFields, quantity, icon,
+  creditGroups, releaseLinks, outbound, navigate, isTelegramCatalog, sectionHref });
 let searchFields;
 
 function quantity(value, one, few, many) {
@@ -603,7 +608,8 @@ function personWorks(works) {
     return `<section class="work-role">
     <h3 class="work-role-heading"><span id="work-role-${index}">${escape(profileRoleName(role))}</span>
       <small>${quantity(roleWorks.length, 'робота', 'роботи', 'робіт')}</small></h3>
-    <div class="card-grid work-grid" id="work-grid-${index}">${roleWorks.map(({ anime, release }) => animeCard(anime, release, true)).join('')}</div>
+    <div class="card-grid work-grid" id="work-grid-${index}">${roleWorks.map(({ anime, game, release }) =>
+      game ? games.card(game, release, true) : animeCard(anime, release, true)).join('')}</div>
     <div class="work-more-row" hidden><button type="button" class="more-button" id="work-more-${index}"
       aria-controls="work-grid-${index}" aria-labelledby="work-more-${index} work-role-${index}" aria-expanded="false">Показати ще</button></div>
     </section>`;
@@ -669,7 +675,9 @@ function route(focus = false) {
   const path = location.pathname.slice(siteRoot.pathname.length).replace(/(?:\/?index\.html|\/)$/u, '');
   const legacy = location.hash.startsWith('#/');
   const routePath = legacy ? location.hash.slice(2) : isTelegramCatalog ? '' : path;
-  const [page, id, requestedRelease] = routePath.split('/');
+  const [page, id, requestedRelease, extra] = routePath.split('/');
+  const game = page === 'games' && data.games.find(item => item.id === id);
+  const edition = game && game.editions.find(item => item.id === requestedRelease);
   let label = 'Каталог аніме';
   const redirect = page === 'anime' ? animeRedirects.get(id) : undefined;
   const anime = page === 'anime' && byAnime.get(redirect?.animeId ?? id);
@@ -686,6 +694,12 @@ function route(focus = false) {
     const release = anime.releases.find(entry => entry.id === active);
     label = release && release.title !== anime.title ? `${anime.title} · ${release.title}` : anime.title;
     renderAnime(anime, active);
+  } else if (page === 'games' && !id && !requestedRelease) {
+    label = 'Українізатори ігор';
+    games.catalog(data.games);
+  } else if (game && (!requestedRelease || edition) && !extra) {
+    label = `${game.title} · ${edition ? edition.title : 'Українізатор'}`;
+    games.detail(game, edition);
   } else if (person) {
     label = person.name;
     renderPerson(person);
@@ -707,13 +721,13 @@ function route(focus = false) {
     else backButton.hide();
   }
   document.title = `${label} · Рідний Голос`;
-  const currentNav = ['team', 'person'].includes(page) ? 'team' : page === 'announcements' ? page : 'catalog';
+  const currentNav = ['team', 'person'].includes(page) ? 'team' : ['announcements', 'games'].includes(page) ? page : 'catalog';
   document.querySelectorAll('[data-nav]').forEach(link => {
     if (link.dataset.nav === currentNav) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
 
-  const target = anime && active ? main.querySelector(`[id="release-${CSS.escape(active)}"]`) : null;
+  const target = (anime || game) && active ? main.querySelector(`[id="release-${CSS.escape(active)}"]`) : null;
   if (target) {
     if (focus) target.focus({ preventScroll: true });
     requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
@@ -754,6 +768,14 @@ async function start() {
     const today = new Date();
     const currentPeriod = today.getFullYear() * (premiereSeasons.length + 1) + Math.floor(today.getMonth() / 3);
     for (const works of workByPerson.values()) sortContributorWorks(works, currentPeriod);
+    for (const game of data.games) {
+      for (const release of game.editions) {
+        for (const [personId, credits] of groupBy(release.credits, credit => credit.personId)) {
+          if (!workByPerson.has(personId)) workByPerson.set(personId, []);
+          workByPerson.get(personId).unshift({ game, release, roles: credits.map(credit => credit.role) });
+        }
+      }
+    }
     searchFields = data.anime.flatMap(fieldsFor);
     route();
     window.addEventListener('popstate', () => {
@@ -785,7 +807,7 @@ async function start() {
       }
       if (url.origin !== siteRoot.origin || !url.pathname.startsWith(siteRoot.pathname)) return;
       const path = url.pathname.slice(siteRoot.pathname.length);
-      if (path.startsWith('anime/') || (!path && url.hash.startsWith('#/'))) {
+      if (path.startsWith('anime/') || path.startsWith('games/') || (!path && url.hash.startsWith('#/'))) {
         event.preventDefault();
         navigate(url);
       }
