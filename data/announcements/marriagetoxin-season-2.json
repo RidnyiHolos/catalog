@@ -8,6 +8,7 @@
   "period": {"year": 2027, "season": "winter"},
   "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/marriagetoxin-season-2.webp",
+  "posterHasWordmark": true,
   "metadataSource": "https://myanimelist.net/anime/64524",
   "seasonNumber": 2
 }

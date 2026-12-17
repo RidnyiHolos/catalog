@@ -6,7 +6,7 @@
   "tags": ["Бойовик", "Фентезі", "Романтика"],
   "kind": "season",
   "period": {"year": 2027, "season": "winter"},
-  "formats": ["sub"],
+  "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/worlds-finest-assassin-season-2.webp",
   "metadataSource": "https://myanimelist.net/anime/56732",
   "seasonNumber": 2
