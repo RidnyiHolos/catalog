@@ -1,0 +1,13 @@
+{
+  "id": "sekiro-no-defeat",
+  "title": "Sekiro: без поразок",
+  "originalTitle": "Sekiro: No Defeat",
+  "description": "У гірському краї Асіна, охопленому війною, викрадають юного Божественного спадкоємця Куро. Його відданий охоронець, шинобі Секіро, вирушає на пошуки хлопця.",
+  "tags": ["Бойовик", "Пригоди", "Фентезі"],
+  "kind": "season",
+  "period": {"year": 2027, "season": "winter"},
+  "formats": ["dub", "sub"],
+  "poster": "assets/posters/winter-2027/sekiro-no-defeat.webp",
+  "metadataSource": "https://myanimelist.net/anime/65066/Sekiro__No_Defeat_TV",
+  "episodes": 8
+}

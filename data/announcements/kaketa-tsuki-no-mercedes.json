@@ -6,7 +6,7 @@
   "tags": ["Пригоди", "Фентезі"],
   "kind": "season",
   "period": {"year": 2027, "season": "winter"},
-  "formats": ["sub"],
+  "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/kaketa-tsuki-no-mercedes.webp",
   "metadataSource": "https://myanimelist.net/anime/62188"
 }

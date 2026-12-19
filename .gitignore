@@ -2,6 +2,7 @@
 /node_modules/
 /.preview/
 /.playwright-mcp/
+__pycache__/
 *.session
 *.session-*
 .env

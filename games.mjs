@@ -1,8 +1,12 @@
 export const gameFormats = { interface: 'Інтерфейс', sub: 'Субтитри', dub: 'Озвучення', textures: 'Текстури' };
 
 export function createGameViews({ main, escape, poster, searchInput, matchFields, quantity, icon,
-  creditGroups, releaseLinks, outbound, navigate, isTelegramCatalog, sectionHref }) {
+  creditGroups, releaseLinks, outbound, navigate, isTelegramCatalog, sectionHref, crumbs }) {
   const filters = { query: '', platform: '', year: '', format: '', tags: [] };
+
+  function search() {
+    return searchInput('game-search', filters.query, 'Пошук ігор', 'Назва гри або видання');
+  }
 
   function href(game, edition) {
     const path = ['games', game?.id, edition?.id].filter(Boolean).join('/') + '/';
@@ -27,13 +31,33 @@ export function createGameViews({ main, escape, poster, searchInput, matchFields
       <option value="">Усі</option>${options.join('')}</select></label>`;
   }
 
+  function results(items) {
+    const output = [];
+    for (const game of items) {
+      if (!filters.tags.every(tag => game.tags.includes(tag))) continue;
+      const matches = game.editions.filter(item => {
+        if (filters.platform && !item.platforms.includes(filters.platform)) return false;
+        if (filters.year && String(item.year) !== filters.year) return false;
+        if (filters.format && !item.formats.some(key => gameFormats[key] === filters.format)) return false;
+        if (!filters.query.trim()) return true;
+        const fields = [game.title, ...game.names, item.title, `${game.title} ${item.title}`];
+        const found = matchFields(fields.map(value => ({ value })), filters.query);
+        return found.exact.length || found.similar.length;
+      });
+      if (!matches.length) continue;
+      const selected = game.editions.length > 1 && matches.length === 1 ? matches[0] : undefined;
+      output.push({ game: { ...game, editions: matches }, edition: selected });
+    }
+    return output;
+  }
+
   function catalog(items) {
     const editions = items.flatMap(game => game.editions);
     const tags = [...new Set(items.flatMap(game => game.tags))].sort((a, b) => a.localeCompare(b, 'uk'));
     main.innerHTML = `<section class="catalog game-catalog"><div class="shell">
       <h1>Українізатори ігор</h1>
       <div class="catalog-toolbar">
-        ${searchInput('game-search', filters.query, 'Пошук ігор', 'Назва гри або видання')}
+        ${search()}
         <div class="catalog-facets">
           ${select('platform', 'Платформа', editions.flatMap(item => item.platforms))}
           ${select('year', 'Рік виходу', editions.map(item => item.year).sort((a, b) => b - a))}
@@ -48,25 +72,10 @@ export function createGameViews({ main, escape, poster, searchInput, matchFields
       <div id="game-results"></div></div></section>`;
 
     function update() {
-      const results = [];
-      for (const game of items) {
-        if (!filters.tags.every(tag => game.tags.includes(tag))) continue;
-        const matches = game.editions.filter(item => {
-          if (filters.platform && !item.platforms.includes(filters.platform)) return false;
-          if (filters.year && String(item.year) !== filters.year) return false;
-          if (filters.format && !item.formats.some(key => gameFormats[key] === filters.format)) return false;
-          if (!filters.query.trim()) return true;
-          const fields = [game.title, ...game.names, item.title, `${game.title} ${item.title}`];
-          const found = matchFields(fields.map(value => ({ value })), filters.query);
-          return found.exact.length || found.similar.length;
-        });
-        if (!matches.length) continue;
-        const selected = game.editions.length > 1 && matches.length === 1 ? matches[0] : undefined;
-        results.push(card({ ...game, editions: matches }, selected));
-      }
-      main.querySelector('[role="status"]').textContent = quantity(results.length, 'гра', 'гри', 'ігор');
-      main.querySelector('#game-results').innerHTML = results.length
-        ? `<div class="card-grid">${results.join('')}</div>`
+      const matches = results(items);
+      main.querySelector('[role="status"]').textContent = quantity(matches.length, 'гра', 'гри', 'ігор');
+      main.querySelector('#game-results').innerHTML = matches.length
+        ? `<div class="card-grid">${matches.map(({ game, edition }) => card(game, edition)).join('')}</div>`
         : '<p class="empty-state">Ігор не знайдено. Зміни запит або скинь фільтри.</p>';
     }
     main.querySelector('#game-search').addEventListener('input', event => {
@@ -107,20 +116,20 @@ export function createGameViews({ main, escape, poster, searchInput, matchFields
     </article>`;
   }
 
-  function detail(game, active) {
-    main.innerHTML = `<section class="detail game-detail"><div class="shell">
-      <nav class="breadcrumb" aria-label="Шлях"><a href="${href()}">Українізатори ігор</a><span>/</span><span>${escape(game.title)}</span></nav>
+  function detail(game, active, container = main) {
+    container.innerHTML = `<section class="detail game-detail"><div class="shell">
+      ${crumbs('Українізатори ігор', game.title, href())}
       <div class="detail-intro"><div class="detail-cover">${poster(active?.poster ? active : game, game.title, { loading: 'eager', priority: true, slot: 'detail' })}</div>
       <div class="detail-copy"><h1>${escape(game.title)}</h1><p class="description">${escape(game.description)}</p>
         <div class="chips">${game.tags.map(tag => `<button class="chip" data-tag="${escape(tag)}">${escape(tag)}</button>`).join('')}</div>
         <h2 class="sr-only">Видання</h2>
         <div class="release-list">${game.editions.map(item => editionView(game, item, active === item)).join('')}</div>
       </div></div></div></section>`;
-    main.querySelectorAll('[data-tag]').forEach(button => button.addEventListener('click', () => {
+    container.querySelectorAll('[data-tag]').forEach(button => button.addEventListener('click', () => {
       Object.assign(filters, { query: '', platform: '', year: '', format: '', tags: [button.dataset.tag] });
       navigate(href());
     }));
   }
 
-  return { card, catalog, detail };
+  return { card, catalog, detail, results, href, search, filters };
 }

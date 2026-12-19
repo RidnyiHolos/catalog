@@ -23,6 +23,7 @@ export const posterWidths = [160, 320, 640];
 const desktopShell = 'min(1240px, 100vw - 2 * clamp(1.25rem, 3vw, 3rem))';
 const desktopGap = 'clamp(1rem, 2vw, 1.65rem)';
 export const posterSizes = {
+  rail: '42px',
   card: `(max-width: 720px) calc((100vw - 3.1rem) / 2), (max-width: 980px) calc((${desktopShell} - 2 * ${desktopGap}) / 3), calc((${desktopShell} - 3 * ${desktopGap}) / 4)`,
   detail: `(max-width: 720px) min(310px, calc((100vw - 2.3rem) * .72)), min(360px, max(220px, calc((${desktopShell} - clamp(2rem, 6vw, 6.5rem)) * .324324)))`,
   release: '(max-width: 720px) 125px, 132px',

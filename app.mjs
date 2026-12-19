@@ -5,6 +5,7 @@ import { createGameViews } from './games.mjs';
 const main = document.querySelector('main');
 const siteRoot = new URL('./', import.meta.url);
 const isTelegramCatalog = document.documentElement.hasAttribute('data-telegram-catalog');
+const desktop = window.matchMedia('(min-width: 981px)');
 const telegramRoot = new URL('telegram/', siteRoot);
 const telegram = isTelegramCatalog && window.Telegram?.WebApp?.platform !== 'unknown'
   ? window.Telegram?.WebApp
@@ -51,8 +52,9 @@ let animeRedirects;
 let byPerson;
 let workByPerson;
 const games = createGameViews({ main, escape, poster, searchInput, matchFields, quantity, icon,
-  creditGroups, releaseLinks, outbound, navigate, isTelegramCatalog, sectionHref });
+  creditGroups, releaseLinks, outbound, navigate, isTelegramCatalog, sectionHref, crumbs });
 let searchFields;
+let catalogTransition;
 
 function quantity(value, one, few, many) {
   return `${value} ${{ one, few, many }[plural.select(value)] ?? many}`;
@@ -75,6 +77,7 @@ function outbound(url, label, extra = '') {
 
 function icon(name) {
   const icons = {
+    back: '<path d="M20 12H4m7-7-7 7 7 7"/>',
     search: '<circle cx="10.8" cy="10.8" r="5.8"/><path d="m15 15 4.5 4.5"/>',
     link: '<path d="M13.5 7.5 15 6a3.5 3.5 0 0 1 5 5l-3 3a3.5 3.5 0 0 1-5 0m-1.5 2.5L9 18a3.5 3.5 0 0 1-5-5l3-3a3.5 3.5 0 0 1 5 0"/>',
     play: '<path d="m9 6 10 6-10 6z"/>',
@@ -273,7 +276,7 @@ function distinctAnime(matches) {
   });
 }
 
-function renderCatalogResults() {
+function animeResults() {
   const dateFiltered = browse.year || browse.season;
   const selected = ({ anime, release }) => release ? releaseMatches(release) && animeMatchesTags(anime) : matchingReleases(anime).length > 0;
   const query = normalize(browse.query);
@@ -292,6 +295,11 @@ function renderCatalogResults() {
   const similar = matches && direct.length === 0 && !dateQuery ? distinctAnime(matches.similar).slice(0, 8).map(catalogEntry) : [];
   const found = direct.length ? direct : similar;
   const heading = similar.length ? 'Схожі назви' : browse.query.trim() ? 'Результати пошуку' : 'Усі тайтли';
+  return { found, heading };
+}
+
+function renderCatalogResults() {
+  const { found, heading } = animeResults();
   main.querySelector('#results-heading').textContent = heading;
   main.querySelector('#catalog-count').textContent = quantity(found.length, 'тайтл', 'тайтли', 'тайтлів');
   const results = main.querySelector('#catalog-results');
@@ -309,6 +317,10 @@ function renderCatalogResults() {
   });
 }
 
+function animeSearch(placeholder = 'Назва, тема або сезон виходу') {
+  return searchInput('catalog-search', browse.query, 'Пошук аніме', placeholder);
+}
+
 function renderCatalog() {
   main.innerHTML = `<section class="hero"><div class="shell hero-inner">
     <div class="hero-copy"><h1>Аніме українською</h1>
@@ -316,7 +328,7 @@ function renderCatalog() {
     <div class="hero-art" aria-hidden="true">${data.teamMark && !usingSavedCatalog ? `<img src="./${escape(data.teamMark)}" alt="">` : '<svg viewBox="0 0 240 160" fill="none"><path d="M20 80h20m18-25v50m25-74v98m25-116v134m25-111v84m25-64v43m25-32v21m20-10h17" stroke="currentColor" stroke-width="11" stroke-linecap="round"/></svg>'}</div>
     </div></section>
     <section class="catalog"><div class="shell">
-    <div class="catalog-toolbar anime-toolbar">${searchInput('catalog-search', browse.query, 'Пошук аніме', 'Назва, тема або сезон виходу')}
+    <div class="catalog-toolbar anime-toolbar">${animeSearch()}
     <div class="catalog-facets">${filterButtons('Тип релізу', browse.kind, [['', 'Усі'], ['season', 'Серіали'], ['movie', 'Фільми'], ['ova', 'OVA']], 'kind')}
     <div class="facet-select localization-facet"><span>Тип локалізації</span>${filterButtons('Тип локалізації', browse.localization, [['', 'Усі'], ['dub', localizationNames.dub], ['sub', localizationNames.sub]], 'localization')}</div></div>
     <div class="catalog-secondary-filters">${premiereFilters()}${tagFilters()}</div></div>
@@ -512,8 +524,10 @@ function creditGroups(credits) {
   }).join(', ')}</dd></div>`).join('');
 }
 
-function crumbs(section, label) {
-  const href = sectionHref(section === 'Команда' ? 'team' : '');
+function crumbs(section, label, href = sectionHref()) {
+  if (section !== 'Команда' && desktop.matches && !isTelegramCatalog) {
+    return `<a class="grid-back" href="${href}">${icon('back')}До сітки</a>`;
+  }
   return `<nav class="breadcrumb" aria-label="Шлях"><a href="${href}">${section}</a><span aria-hidden="true">/</span><span>${escape(label)}</span></nav>`;
 }
 
@@ -570,12 +584,12 @@ function descriptions(anime) {
   return `<p class="description">${escape(text)}</p>${additional.length ? `<details class="release-descriptions"><summary>Описи окремих релізів</summary><dl>${additional.join('')}</dl></details>` : ''}`;
 }
 
-function renderAnime(anime, active) {
+function renderAnime(anime, active, container = main) {
   const movie = anime.releases.find(release => release.kind === 'movie' && release.id === active);
   const featured = movie ?? cover(anime);
   const titleLength = [...anime.title].length;
   const titleSize = titleLength > 120 ? 'compact' : titleLength > 80 ? 'small' : titleLength > 45 ? 'medium' : 'default';
-  main.innerHTML = `<section class="detail"><div class="shell">
+  container.innerHTML = `<section class="detail"><div class="shell">
     ${crumbs('Каталог', anime.title)}
     <div class="detail-intro"><div class="detail-cover">${poster(featured, movie?.title ?? anime.title, { loading: 'eager', priority: true, slot: 'detail', formats: cardFormats(anime, movie) })}</div>
     <div class="detail-copy"><h1 data-title-size="${titleSize}">${escape(anime.title)}</h1>
@@ -585,7 +599,7 @@ function renderAnime(anime, active) {
     <div class="section-heading"><h2>Сезони та релізи</h2></div>
     <div class="release-list release-grid">${[...anime.releases].sort(byTeamPublication).map(release => renderRelease(anime, release, release.id === active)).join('')}</div>
     </div></section>`;
-  main.querySelector('.detail').addEventListener('click', event => {
+  container.querySelector('.detail').addEventListener('click', event => {
     const chip = event.target.closest('[data-tag], [data-premiere-year], [data-premiere-season]');
     if (!chip) return;
     const { tag, premiereYear = '', premiereSeason = '' } = chip.dataset;
@@ -635,7 +649,7 @@ function updateWorkRows() {
 function renderPerson(person) {
   const works = workByPerson.get(person.id) ?? [];
   main.innerHTML = `<section class="detail person-detail"><div class="shell">
-    ${crumbs('Команда', person.name)}
+    ${crumbs('Команда', person.name, sectionHref('team'))}
     <div class="person-intro"><div class="avatar" aria-hidden="true">${escape(initials(person.name))}</div><div>
     <h1>${escape(person.name)}</h1>${statusBadge(person)}
     ${person.socials.length ? `<div class="social-list" aria-label="Соцмережі">${person.socials.map(social => {
@@ -659,20 +673,155 @@ function renderPerson(person) {
   });
 }
 
-function navigate(href) {
+function railItem({ anime, release, game, edition }) {
+  const item = anime ?? game;
+  const href = anime ? animeHref(anime, release) : games.href(game, edition);
+  const image = anime ? (release?.poster ? release : cover(anime)) : (edition?.poster ? edition : game);
+  const single = release ?? (anime?.releases.length === 1 ? anime.releases[0] : null);
+  const caption = game ? (edition?.title ?? [...new Set(game.editions.flatMap(entry => entry.platforms))].join(', '))
+    : single ? [releaseHeading(single).label, single.premiere?.year].filter(Boolean).join(' · ')
+    : quantity(anime.releases.length, 'реліз', 'релізи', 'релізів');
+  return `<a class="rail-item" data-item="${item.id}" href="${href}">
+    ${poster(image, item.title, { slot: 'rail' })}
+    <span class="rail-copy"><span class="rail-title"><span>${escape(item.title)}</span></span>
+    <small>${escape(caption)}</small></span></a>`;
+}
+
+function measureRailTitle(event) {
+  const row = event.target.closest('.rail-item');
+  if (!row || row.contains(event.relatedTarget)) return;
+  const title = row.querySelector('.rail-title');
+  const overflow = title.firstElementChild.offsetWidth - title.clientWidth;
+  if (overflow > 0) {
+    title.style.setProperty('--travel', `-${overflow}px`);
+    title.style.setProperty('--duration', `${Math.max(2, overflow / 45)}s`);
+  } else {
+    title.style.removeProperty('--travel');
+    title.style.removeProperty('--duration');
+  }
+}
+
+function selectRailItem(list, id, reveal) {
+  list.dataset.selected = id;
+  list.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const selected = list.querySelector(`[data-item="${CSS.escape(id)}"]`);
+  if (!selected) return;
+  selected.setAttribute('aria-current', 'page');
+  if (!reveal) return;
+  const top = selected.getBoundingClientRect().top - list.getBoundingClientRect().top;
+  if (top < 0 || top + selected.offsetHeight > list.clientHeight) {
+    list.scrollTop += top - (list.clientHeight - selected.offsetHeight) / 2;
+  }
+}
+
+function renderSplit(page) {
+  const anime = page === 'anime';
+  const label = anime ? 'Аніме' : 'Ігри';
+  main.innerHTML = `<div class="shell catalog-split" data-catalog="${page}">
+    <div class="split-content"></div>
+    <nav class="catalog-rail" aria-label="${label}">
+      <h2>${label} <span role="status"></span></h2>
+      ${anime ? animeSearch('Назва, тема або сезон') : games.search()}
+      <div class="rail-list"></div>
+    </nav></div>`;
+  const list = main.querySelector('.rail-list');
+  const filters = anime ? browse : games.filters;
+  const { query, count } = filters;
+  function update() {
+    const entries = anime ? animeResults().found : games.results(data.games);
+    main.querySelector('.catalog-rail [role="status"]').textContent = entries.length;
+    list.innerHTML = entries.length ? entries.map(railItem).join('') : '<p>Нічого не знайдено</p>';
+    list.scrollTop = 0;
+  }
+  list.addEventListener('pointerover', measureRailTitle);
+  list.addEventListener('focusin', measureRailTitle);
+  main.querySelector('.catalog-rail input').addEventListener('input', event => {
+    filters.query = event.target.value;
+    if (anime) browse.count = filters.query === query ? count : pageSize;
+    update();
+    selectRailItem(list, list.dataset.selected, false);
+  });
+  update();
+}
+
+function detailContainer(page, item) {
+  if (isTelegramCatalog || !desktop.matches) return main;
+  // Keep the list, search field and scroll position when switching titles.
+  if (!main.querySelector(`.catalog-split[data-catalog="${page}"]`)) renderSplit(page);
+  selectRailItem(main.querySelector('.rail-list'), item.id, true);
+  return main.querySelector('.split-content');
+}
+
+// Only pair a grid cover with the same visible title, even after browsing the list.
+function transitionCatalog(card, render) {
+  // A quick Back can arrive before the previous transition has even rendered.
+  catalogTransition?.skipTransition();
+  catalogTransition = null;
+  if (!card || !desktop.matches || !document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    render();
+    return;
+  }
+  function markCover() {
+    const selected = main.querySelector('.rail-item[aria-current]');
+    const cover = selected ? main.querySelector('.detail-cover')
+      : main.querySelector(`.catalog a[href="${CSS.escape(card)}"] .poster`);
+    if (!cover || (selected && selected.getAttribute('href') !== card)) return;
+    const bounds = cover.getBoundingClientRect();
+    if (bounds.bottom <= 65 || bounds.top >= innerHeight) return;
+    cover.style.viewTransitionName = 'catalog-cover';
+    return cover;
+  }
+  markCover();
+  let nextCover;
+  const transition = document.startViewTransition(() => {
+    if (transition !== catalogTransition) return;
+    render();
+    nextCover = markCover();
+  });
+  catalogTransition = transition;
+  transition.ready.catch(() => {}); // Skipped transitions reject ready but still finish.
+  transition.finished.then(() => {
+    if (transition !== catalogTransition) return;
+    nextCover?.style.removeProperty('view-transition-name');
+    catalogTransition = null;
+  });
+}
+
+function navigate(href, link) {
   const url = new URL(href, siteRoot);
+  const fromGrid = !isTelegramCatalog && desktop.matches && link?.closest('.catalog .anime-card')
+    ? link.getAttribute('href') : null;
+  const inSplit = link?.closest('.catalog-split');
+  const toGrid = link?.matches('.grid-back');
+  if (toGrid && history.state?.fromGrid) {
+    history.back();
+    return;
+  }
   if (url.href !== location.href) {
     let state = null;
     if (isTelegramCatalog) {
       history.replaceState({ ...history.state, catalogScrollY: window.scrollY }, '');
       state = { catalogDepth: (history.state?.catalogDepth ?? 0) + 1 };
     }
-    history.pushState(state, '', url);
+    if (fromGrid) {
+      // The grid must be at its saved position before the browser captures the return animation.
+      history.scrollRestoration = 'manual';
+      const gridQuery = main.querySelector('.catalog input[type="search"]').value;
+      history.replaceState({ ...history.state, catalogScrollY: window.scrollY, card: fromGrid, gridQuery }, '');
+      state = { fromGrid };
+    }
+    // A selection inside the open catalogue is still one step from the grid.
+    if (inSplit && link.matches('.rail-item, .release-permalink')) history.replaceState(history.state, '', url);
+    else {
+      history.pushState(state, '', url);
+      if (!isTelegramCatalog && !fromGrid) history.scrollRestoration = 'auto';
+    }
   }
-  route(true);
+  const card = toGrid ? main.querySelector('.rail-item[aria-current]')?.getAttribute('href') : fromGrid;
+  transitionCatalog(card, () => route(true, Boolean(fromGrid || link?.matches('.rail-item'))));
 }
 
-function route(focus = false) {
+function route(focus = false, showIntro = false) {
   const path = location.pathname.slice(siteRoot.pathname.length).replace(/(?:\/?index\.html|\/)$/u, '');
   const legacy = location.hash.startsWith('#/');
   const routePath = legacy ? location.hash.slice(2) : isTelegramCatalog ? '' : path;
@@ -694,13 +843,13 @@ function route(focus = false) {
   if (anime && (!active || anime.releases.some(release => release.id === active))) {
     const release = anime.releases.find(entry => entry.id === active);
     label = release && release.title !== anime.title ? `${anime.title} · ${release.title}` : anime.title;
-    renderAnime(anime, active);
+    renderAnime(anime, active, detailContainer(page, anime));
   } else if (page === 'games' && !id && !requestedRelease) {
     label = 'Українізатори ігор';
     games.catalog(data.games);
   } else if (game && (!requestedRelease || edition) && !extra) {
     label = `${game.title} · ${edition ? edition.title : 'Українізатор'}`;
-    games.detail(game, edition);
+    games.detail(game, edition, detailContainer(page, game));
   } else if (person) {
     label = person.name;
     renderPerson(person);
@@ -728,13 +877,13 @@ function route(focus = false) {
     else link.removeAttribute('aria-current');
   });
 
-  const target = (anime || game) && active ? main.querySelector(`[id="release-${CSS.escape(active)}"]`) : null;
+  const target = !showIntro && (anime || game) && active ? main.querySelector(`[id="release-${CSS.escape(active)}"]`) : null;
   if (target) {
     if (focus) target.focus({ preventScroll: true });
     requestAnimationFrame(() => target.scrollIntoView({ block: 'start' }));
   } else if (focus) {
-    main.focus({ preventScroll: true });
-    window.scrollTo(0, 0);
+    if (!document.activeElement.closest('.rail-item')) main.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: 'instant' });
   }
 }
 
@@ -780,10 +929,21 @@ async function start() {
     }
     searchFields = data.anime.flatMap(fieldsFor);
     route();
+    if (!isTelegramCatalog) desktop.addEventListener('change', () => {
+      if (main.querySelector('.detail:not(.person-detail)')) route();
+    });
     window.addEventListener('popstate', () => {
-      route(true);
-      const scrollY = history.state?.catalogScrollY;
-      if (isTelegramCatalog && Number.isFinite(scrollY)) requestAnimationFrame(() => window.scrollTo(0, scrollY));
+      const { catalogScrollY, card, fromGrid, gridQuery } = history.state ?? {};
+      const pairedCard = main.querySelector('.catalog-split') ? card : main.querySelector('.catalog') && fromGrid;
+      transitionCatalog(pairedCard, () => {
+        route(true, Boolean(fromGrid));
+        if (card && gridQuery !== main.querySelector('.catalog input[type="search"]')?.value) {
+          main.querySelector('.catalog-toolbar')?.scrollIntoView({ behavior: 'instant' });
+          return;
+        }
+        if (card) main.querySelector(`.catalog a[href="${CSS.escape(card)}"]`)?.focus({ preventScroll: true });
+        if (Number.isFinite(catalogScrollY)) window.scrollTo({ top: catalogScrollY, behavior: 'instant' });
+      });
     });
     document.addEventListener('click', event => {
       if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
@@ -811,7 +971,7 @@ async function start() {
       const path = url.pathname.slice(siteRoot.pathname.length);
       if (path.startsWith('anime/') || path.startsWith('games/') || (!path && url.hash.startsWith('#/'))) {
         event.preventDefault();
-        navigate(url);
+        navigate(url, link);
       }
     });
     window.addEventListener('resize', updateWorkRows);
