@@ -1,0 +1,31 @@
+{
+  "id": "sviata-iaka-prykhovuie-svoiu-sutnist",
+  "title": "Свята, яка приховує свою сутність",
+  "names": [
+    "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+    "A Tale of the Secret Saint"
+  ],
+  "tags": [
+    "Фентезі",
+    "Переродження",
+    "Магія",
+    "Пригоди"
+  ],
+  "description": "Основну історію та приквел перекладено з японської, за винятком десятого тому основної історії й томів 4–6 приквелу, які перекладено з англійської. Команда використовувала допоміжні інструменти, тому в перекладі можливі неточності.",
+  "poster": "assets/posters/ranobe-12579.jpg",
+  "posterSource": "https://t.me/ridnyiholos/12579",
+  "source": "https://t.me/ridnyiholos/12579",
+  "teamPublishedOn": "2026-12-20",
+  "parts": [
+    {
+      "title": "Основна історія",
+      "count": 10,
+      "url": "https://t.me/RhRanobe/98/100"
+    },
+    {
+      "title": "Приквел",
+      "count": 6,
+      "url": "https://t.me/RhRanobe/98/100"
+    }
+  ]
+}

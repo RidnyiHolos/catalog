@@ -495,29 +495,29 @@ select:focus-visible {
 }
 
 /* Catalogue */
-.game-catalog h1 {
+:is(.game-catalog, .ranobe-catalog) h1 {
   margin: 0 0 1.6rem;
   font-size: clamp(1.8rem, 4vw, 3.4rem);
   line-height: 1.12;
   color: var(--plum);
 }
 
-.game-catalog .catalog-toolbar {
+:is(.game-catalog, .ranobe-catalog) .catalog-toolbar {
   flex-wrap: wrap;
   margin-bottom: 1rem;
 }
 
-.game-catalog .catalog-facets {
+:is(.game-catalog, .ranobe-catalog) .catalog-facets {
   flex-wrap: wrap;
   justify-content: flex-start;
 }
 
-.game-catalog .chip[aria-pressed="true"] {
+:is(.game-catalog, .ranobe-catalog) .chip[aria-pressed="true"] {
   color: white;
   background: #5733cc;
 }
 
-.game-catalog [data-reset] {
+:is(.game-catalog, .ranobe-catalog) [data-reset] {
   background: transparent;
   color: var(--ink-soft);
 }

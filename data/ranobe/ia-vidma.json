@@ -1,0 +1,25 @@
+{
+  "id": "ia-vidma",
+  "title": "Я — відьма, небайдужий мені лицар замовив приготувати зілля кохання",
+  "names": [
+    "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu",
+    "Hello, I am a Witch, and my Crush Wants me to Make a Love Potion!"
+  ],
+  "tags": [
+    "Романтика",
+    "Магія",
+    "Фентезі"
+  ],
+  "description": "Історія відьми та лицаря завершена у двох томах. Переклад з японської. Команда використовувала допоміжні інструменти, тому в перекладі можливі неточності.",
+  "poster": "assets/posters/ranobe-12593.jpg",
+  "posterSource": "https://t.me/ridnyiholos/12593",
+  "source": "https://t.me/ridnyiholos/12593",
+  "teamPublishedOn": "2026-12-21",
+  "parts": [
+    {
+      "title": "Основна історія",
+      "count": 2,
+      "url": "https://t.me/RhRanobe/144"
+    }
+  ]
+}

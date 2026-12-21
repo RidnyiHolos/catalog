@@ -4,7 +4,7 @@ import { cp, lstat, mkdir, readFile, readdir, realpath, rm, writeFile } from 'no
 import { basename, dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as simpleIcons from 'simple-icons';
-import { writeAnimePages, writeGamePages } from './anime-pages.mjs';
+import { writeAnimePages, writeGamePages, writeRanobePages } from './anime-pages.mjs';
 import { generatePosterSet } from './generate-posters.mjs';
 import { gameFormats } from '../games.mjs';
 
@@ -127,8 +127,8 @@ function isCalendarDate(value) {
   return Number.isFinite(date.getTime()) && date.toISOString().startsWith(`${value}T`);
 }
 
-const [anime, people, announcements, games] = await Promise.all([
-  records('anime'), records('people'), records('announcements', true), records('games', true),
+const [anime, people, announcements, games, ranobe] = await Promise.all([
+  records('anime'), records('people'), records('announcements', true), records('games', true), records('ranobe', true),
 ]);
 const peopleIds = new Set(people.map(person => person.id));
 const animeIds = new Set(anime.map(item => item.id));
@@ -287,6 +287,26 @@ for (const game of games) {
   }
 }
 
+for (const item of ranobe) {
+  const owner = `ranobe ${item.id}`;
+  item.names ??= [];
+  item.tags ??= [];
+  assert(nonempty(item.title) && strings(item.names) && strings(item.tags),
+    `${owner}: invalid title, names or tags`);
+  assert(nonempty(item.description) && nonempty(item.poster), `${owner}: requires a description and poster`);
+  await asset(item.poster, 'posters', owner);
+  assert(isPublicUrl(item.posterSource), `${owner}: invalid poster source`);
+  assert(isCalendarDate(item.teamPublishedOn), `${owner}: invalid team publication date`);
+  assert(isPublicUrl(item.source), `${owner}: invalid source URL`);
+  assert(Array.isArray(item.parts) && item.parts.length, `${owner}: expected at least one part`);
+  for (const [index, part] of item.parts.entries()) {
+    const partOwner = `${owner}/parts[${index}]`;
+    assert(nonempty(part?.title), `${partOwner}: invalid title`);
+    assert(Number.isInteger(part?.count) && part.count > 0, `${partOwner}: invalid count`);
+    assert(isPublicUrl(part?.url), `${partOwner}: invalid URL`);
+  }
+}
+
 const teamMarkPath = 'assets/posters/team-mark.webp';
 const teamMark = await lstat(join(root, teamMarkPath)).catch(error => {
   if (error.code !== 'ENOENT') throw error;
@@ -297,11 +317,12 @@ for (const size of [26, 52, 78]) {
   await asset(`assets/icons/telegram-localization-${size}.webp`, 'icons', 'Telegram localization markers');
 }
 
-const catalog = { anime, games, people, announcements, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
+const catalog = { anime, games, ranobe, people, announcements, socialIcons: Object.fromEntries(usedIcons), ...(teamMark ? { teamMark: teamMarkPath } : {}) };
 const posterRecords = [
   ...anime.flatMap(item => [item, ...item.releases]),
   ...announcements,
   ...games.flatMap(item => [item, ...item.editions]),
+  ...ranobe,
 ];
 const posterRefs = [...new Set(posterRecords.map(record => record.poster).filter(Boolean))];
 
@@ -328,12 +349,12 @@ if (teamMark) {
 </svg>`;
   await writeFile(join(output, 'favicon.svg'), favicon);
 }
-const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'games.mjs'];
-const [html, css, app, search, animePage, gamesModule] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
+const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'games.mjs', 'ranobe.mjs'];
+const [html, css, app, search, animePage, gamesModule, ranobeModule] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
 const worker = await readFile(join(root, 'service-worker.js'), 'utf8');
 const catalogJson = JSON.stringify(catalog);
 const siteUrl = process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/';
-const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, gamesModule, worker, catalogJson, siteUrl]))
+const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, gamesModule, ranobeModule, worker, catalogJson, siteUrl]))
   .digest('hex').slice(0, 12);
 const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
 const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`)
@@ -346,10 +367,12 @@ const telegramHtml = versionedHtml
   .replace(/^  <link rel="manifest"[^\r\n]+\r?\n/mu, '')
   .replace('  <script>', '  <script defer src="https://telegram.org/js/telegram-web-app.js?65"></script>\n  <script>')
   .replaceAll('href="./#/', 'href="./telegram/#/')
-  .replace('href="./games/"', 'href="./telegram/#/games/"');
+  .replace('href="./games/"', 'href="./telegram/#/games/"')
+  .replace('href="./ranobe/"', 'href="./telegram/#/ranobe/"');
 const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
   .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`)
-  .replace('./games.mjs', `./games.mjs?v=${version}`);
+  .replace('./games.mjs', `./games.mjs?v=${version}`)
+  .replace('./ranobe.mjs', `./ranobe.mjs?v=${version}`);
 await Promise.all([...usedAssets].map(async name => {
   const target = join(output, name);
   await mkdir(dirname(target), { recursive: true });
@@ -357,9 +380,10 @@ await Promise.all([...usedAssets].map(async name => {
 }));
 await mkdir(join(output, 'telegram'), { recursive: true });
 await Promise.all([
-  ...[css, versionedApp, search, animePage, gamesModule].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
-  writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl, games),
+  ...[css, versionedApp, search, animePage, gamesModule, ranobeModule].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
+  writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl, games, ranobe),
   writeGamePages(output, versionedHtml, games, catalog.teamMark, siteUrl),
+  writeRanobePages(output, versionedHtml, ranobe, catalog.teamMark, siteUrl),
   writeFile(join(output, 'telegram', 'index.html'), telegramHtml),
   writeFile(join(output, 'service-worker.js'), worker.replace('__CATALOG_VERSION__', version)),
   cp(join(root, 'manifest.webmanifest'), join(output, 'manifest.webmanifest')),
@@ -367,4 +391,4 @@ await Promise.all([
   writeFile(join(output, 'data', 'catalog.json'), catalogJson),
   writeFile(join(output, '.nojekyll'), ''),
 ]);
-console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів, ${games.length} ігор, ${people.length} профілів і ${announcements.length} анонсів.`);
+console.log(`Зібрано ${anime.length} карток, ${anime.reduce((n, item) => n + item.releases.length, 0)} релізів, ${games.length} ігор, ${ranobe.length} ранобе, ${people.length} профілів і ${announcements.length} анонсів.`);

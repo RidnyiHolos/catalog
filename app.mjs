@@ -1,6 +1,7 @@
 import { animePath, cover, escape, localizationNames, posterSizes, posterSrcset, releaseLocalization } from './anime-page.mjs';
 import { matchFields, normalize } from './search.mjs';
 import { createGameViews } from './games.mjs';
+import { createRanobeViews } from './ranobe.mjs';
 
 const main = document.querySelector('main');
 const siteRoot = new URL('./', import.meta.url);
@@ -51,6 +52,8 @@ let byAnime;
 let animeRedirects;
 let byPerson;
 let workByPerson;
+const ranobe = createRanobeViews({ main, escape, poster, searchInput, matchFields, quantity,
+  outbound, navigate, isTelegramCatalog, sectionHref, crumbs });
 const games = createGameViews({ main, escape, poster, searchInput, matchFields, quantity, icon,
   creditGroups, releaseLinks, outbound, navigate, isTelegramCatalog, sectionHref, crumbs });
 let searchFields;
@@ -673,7 +676,8 @@ function renderPerson(person) {
   });
 }
 
-function railItem({ anime, release, game, edition }) {
+function railItem({ anime, release, game, edition, book }) {
+  if (book) return railLink(book, ranobe.href(book), book, ranobe.caption(book));
   const item = anime ?? game;
   const href = anime ? animeHref(anime, release) : games.href(game, edition);
   const image = anime ? (release?.poster ? release : cover(anime)) : (edition?.poster ? edition : game);
@@ -681,6 +685,10 @@ function railItem({ anime, release, game, edition }) {
   const caption = game ? (edition?.title ?? [...new Set(game.editions.flatMap(entry => entry.platforms))].join(', '))
     : single ? [releaseHeading(single).label, single.premiere?.year].filter(Boolean).join(' · ')
     : quantity(anime.releases.length, 'реліз', 'релізи', 'релізів');
+  return railLink(item, href, image, caption);
+}
+
+function railLink(item, href, image, caption) {
   return `<a class="rail-item" data-item="${item.id}" href="${href}">
     ${poster(image, item.title, { slot: 'rail' })}
     <span class="rail-copy"><span class="rail-title"><span>${escape(item.title)}</span></span>
@@ -716,19 +724,20 @@ function selectRailItem(list, id, reveal) {
 
 function renderSplit(page) {
   const anime = page === 'anime';
-  const label = anime ? 'Аніме' : 'Ігри';
+  const label = { anime: 'Аніме', games: 'Ігри', ranobe: 'Ранобе' }[page];
+  const views = page === 'ranobe' ? ranobe : games;
   main.innerHTML = `<div class="shell catalog-split" data-catalog="${page}">
     <div class="split-content"></div>
     <nav class="catalog-rail" aria-label="${label}">
       <h2>${label} <span role="status"></span></h2>
-      ${anime ? animeSearch('Назва, тема або сезон') : games.search()}
+      ${anime ? animeSearch('Назва, тема або сезон') : views.search()}
       <div class="rail-list"></div>
     </nav></div>`;
   const list = main.querySelector('.rail-list');
-  const filters = anime ? browse : games.filters;
+  const filters = anime ? browse : views.filters;
   const { query, count } = filters;
   function update() {
-    const entries = anime ? animeResults().found : games.results(data.games);
+    const entries = anime ? animeResults().found : views.results(data[page]);
     main.querySelector('.catalog-rail [role="status"]').textContent = entries.length;
     list.innerHTML = entries.length ? entries.map(railItem).join('') : '<p>Нічого не знайдено</p>';
     list.scrollTop = 0;
@@ -827,6 +836,7 @@ function route(focus = false, showIntro = false) {
   const routePath = legacy ? location.hash.slice(2) : isTelegramCatalog ? '' : path;
   const [page, id, requestedRelease, extra] = routePath.split('/');
   const game = page === 'games' && data.games.find(item => item.id === id);
+  const book = page === 'ranobe' && data.ranobe.find(item => item.id === id);
   const edition = game && game.editions.find(item => item.id === requestedRelease);
   let label = 'Каталог аніме';
   const redirect = page === 'anime' ? animeRedirects.get(id) : undefined;
@@ -844,6 +854,12 @@ function route(focus = false, showIntro = false) {
     const release = anime.releases.find(entry => entry.id === active);
     label = release && release.title !== anime.title ? `${anime.title} · ${release.title}` : anime.title;
     renderAnime(anime, active, detailContainer(page, anime));
+  } else if (page === 'ranobe' && !id && !requestedRelease) {
+    label = 'Ранобе';
+    ranobe.catalog(data.ranobe);
+  } else if (book && !requestedRelease && !extra) {
+    label = `${book.title} · Ранобе`;
+    ranobe.detail(book, detailContainer(page, book));
   } else if (page === 'games' && !id && !requestedRelease) {
     label = 'Українізатори ігор';
     games.catalog(data.games);
@@ -871,7 +887,7 @@ function route(focus = false, showIntro = false) {
     else backButton.hide();
   }
   document.title = `${label} · Рідний Голос`;
-  const currentNav = ['team', 'person'].includes(page) ? 'team' : ['announcements', 'games'].includes(page) ? page : 'catalog';
+  const currentNav = ['team', 'person'].includes(page) ? 'team' : ['announcements', 'games', 'ranobe'].includes(page) ? page : 'catalog';
   document.querySelectorAll('[data-nav]').forEach(link => {
     if (link.dataset.nav === currentNav) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -969,7 +985,7 @@ async function start() {
       }
       if (url.origin !== siteRoot.origin || !url.pathname.startsWith(siteRoot.pathname)) return;
       const path = url.pathname.slice(siteRoot.pathname.length);
-      if (path.startsWith('anime/') || path.startsWith('games/') || (!path && url.hash.startsWith('#/'))) {
+      if (/^(anime|games|ranobe)\//u.test(path) || (!path && url.hash.startsWith('#/'))) {
         event.preventDefault();
         navigate(url, link);
       }
