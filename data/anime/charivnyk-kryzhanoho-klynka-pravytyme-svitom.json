@@ -42,6 +42,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/11890"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t702712"
         }
       ],
       "credits": [
@@ -90,7 +94,12 @@
         "https://t.me/ridnyiholos/12254",
         "https://t.me/ridnyiholos/12229",
         "https://t.me/ridnyiholos/12409",
-        "https://t.me/ridnyiholos/12388"
+        "https://t.me/ridnyiholos/12388",
+        "https://t.me/ridnyiholos/12657",
+        "https://t.me/ridnyiholos/12642",
+        "https://t.me/ridnyiholos/12530",
+        "https://t.me/ridnyiholos/12519",
+        "https://t.me/ridnyiholos/12657?comment=12913"
       ],
       "posterSource": "https://t.me/ridnyiholos/12254",
       "poster": "assets/posters/ice-blade-s2.webp",
@@ -99,7 +108,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/64254"
       },
-      "teamPublishedOn": "2026-12-11"
+      "teamPublishedOn": "2026-12-25"
     }
   ]
 }

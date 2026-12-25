@@ -141,13 +141,18 @@
         {
           "personId": "vortexd",
           "role": "poster"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
         }
       ],
       "sources": [
         "https://t.me/ridnyiholos/11980",
         "https://t.me/ridnyiholos/12390",
         "https://t.me/ridnyiholos/12374",
-        "https://t.me/ridnyiholos/12365"
+        "https://t.me/ridnyiholos/12365",
+        "https://t.me/ridnyiholos/12631"
       ],
       "posterSource": "https://t.me/ridnyiholos/11980",
       "poster": "assets/posters/tg-11980.webp",
@@ -156,7 +161,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/40733"
       },
-      "teamPublishedOn": "2026-12-11"
+      "teamPublishedOn": "2026-12-23"
     }
   ],
   "originalTitle": "Zhen Hun Jie"

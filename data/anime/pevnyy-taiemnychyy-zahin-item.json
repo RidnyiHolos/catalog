@@ -43,6 +43,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/11900"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t702711"
         }
       ],
       "credits": [
@@ -92,7 +96,12 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12272"
+        "https://t.me/ridnyiholos/12272",
+        "https://t.me/ridnyiholos/12659",
+        "https://t.me/ridnyiholos/12654",
+        "https://t.me/ridnyiholos/12578",
+        "https://t.me/ridnyiholos/12533",
+        "https://t.me/ridnyiholos/12659?comment=12908"
       ],
       "posterSource": "https://t.me/ridnyiholos/12272",
       "poster": "assets/posters/item.webp",
@@ -101,7 +110,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/61014"
       },
-      "teamPublishedOn": "2026-12-05"
+      "teamPublishedOn": "2026-12-25"
     }
   ],
   "originalTitle": "Toaru Anbu no Item"

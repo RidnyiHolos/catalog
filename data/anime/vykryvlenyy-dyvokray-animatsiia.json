@@ -97,6 +97,103 @@
       "poster": "assets/posters/official-mal-50139.webp",
       "posterSource": "https://myanimelist.net/anime/50139",
       "teamPublishedOn": "2025-12-17"
+    },
+    {
+      "id": "season-2",
+      "title": "Епізод Саванакло",
+      "kind": "season",
+      "seasonNumber": 2,
+      "brand": "ridnyi-holos",
+      "names": [
+        "Викривлений Дивокрай. Епізод Саванакло / Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (2 сезон)",
+        "Episode of Savanaclaw"
+      ],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/11929"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/talv8nx"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/286"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/11930"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "daosan",
+          "role": "voice"
+        },
+        {
+          "personId": "davust",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "quasar",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12634",
+        "https://t.me/ridnyiholos/12629"
+      ],
+      "poster": "assets/posters/tg-12634.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/12634",
+      "description": "Наближається турнір між гуртожитками, і Леона прагне привести Саванакло до перемоги. Тим часом серія загадкових нещасних випадків спонукає директора доручити Ю та Ґріму розслідування.",
+      "premiere": {
+        "year": 2026,
+        "season": "fall",
+        "source": "https://www.disneyplus.com/en-cx/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
+      },
+      "teamPublishedOn": "2026-12-24"
     }
   ],
   "originalTitle": "Twisted Wonderland"

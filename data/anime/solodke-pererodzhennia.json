@@ -44,6 +44,10 @@
         {
           "label": "Toloka",
           "url": "https://toloka.to/t700750"
+        },
+        {
+          "label": "Toloka · субтитри",
+          "url": "https://toloka.to/t700539"
         }
       ],
       "credits": [
@@ -93,7 +97,8 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/11211"
+        "https://t.me/ridnyiholos/11211",
+        "https://t.me/ridnyiholos/11082?comment=3775"
       ],
       "posterSource": "https://t.me/ridnyiholos/11211",
       "poster": "assets/posters/tg-11211.webp",

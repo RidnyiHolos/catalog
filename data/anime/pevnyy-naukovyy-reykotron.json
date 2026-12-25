@@ -41,6 +41,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/14674"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/23"
         }
       ],
       "credits": [
@@ -98,7 +102,8 @@
         }
       ],
       "sources": [
-        "https://t.me/ridnyiholos/12262"
+        "https://t.me/ridnyiholos/12262",
+        "https://t.me/ridnyiholos/12537"
       ],
       "posterSource": "https://t.me/ridnyiholos/12262",
       "poster": "assets/posters/railgun-t-s3.webp",
@@ -107,7 +112,7 @@
         "season": "winter",
         "source": "https://myanimelist.net/anime/38481"
       },
-      "teamPublishedOn": "2026-12-05"
+      "teamPublishedOn": "2026-12-18"
     }
   ]
 }

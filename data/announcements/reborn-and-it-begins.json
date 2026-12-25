@@ -6,7 +6,7 @@
   "tags": ["Фентезі", "Ісекай", "Пригоди", "Комедія", "Переродження"],
   "kind": "season",
   "period": { "year": 2027, "season": "winter" },
-  "formats": ["sub"],
+  "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/reborn-and-it-begins.webp",
   "metadataSource": "https://myanimelist.net/anime/63730/Isekai_Tensei_Soudouki",
   "premiereDate": "2027-01-06",
