@@ -126,6 +126,7 @@
       const panel = menu.querySelector('.nav-menu-panel');
       const items = [...menu.querySelectorAll('[role="menuitem"]')];
       const animeLink = menu.querySelector('[data-nav="catalog"]');
+      const canHover = window.matchMedia('(hover: hover)');
       let pointerType;
 
       const setOpen = (open, focusItem = false) => {
@@ -141,10 +142,10 @@
       };
 
       menu.addEventListener('pointerenter', event => {
-        if (event.pointerType === 'mouse') setOpen(true);
+        if (canHover.matches && event.pointerType === 'mouse') setOpen(true);
       });
       menu.addEventListener('pointerleave', event => {
-        if (event.pointerType === 'mouse' && !panel.contains(document.activeElement)) close();
+        if (canHover.matches && event.pointerType === 'mouse' && !panel.contains(document.activeElement)) close();
       });
       menu.addEventListener('focusout', event => {
         if (event.relatedTarget && !menu.contains(event.relatedTarget)) close();
@@ -153,7 +154,10 @@
         pointerType = event.pointerType;
       });
       trigger.addEventListener('click', event => {
-        if (event.detail && (event.pointerType || pointerType) === 'mouse') {
+        // Touch browsers can report a tap as a mouse click.
+        const mouseClick = canHover.matches && event.detail && (pointerType || event.pointerType) === 'mouse';
+        pointerType = undefined;
+        if (mouseClick) {
           animeLink.click();
         } else {
           setOpen(panel.hidden);

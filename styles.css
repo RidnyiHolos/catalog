@@ -2081,6 +2081,11 @@ body:has(.tag-dialog[open]) {
     gap: .9rem;
   }
 
+  .nav-menu-panel {
+    left: 0;
+    transform: none;
+  }
+
   .main-nav a {
     font-size: .68rem;
     letter-spacing: .055em;
@@ -2554,11 +2559,6 @@ html[data-theme="dark"] .site-footer {
     grid-row: 2;
     justify-content: space-between;
     gap: .45rem;
-  }
-
-  .nav-menu-panel {
-    left: 0;
-    transform: none;
   }
 
   .theme-toggle {
