@@ -9,5 +9,6 @@
   "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/isekai-cheat-skill-season-2.webp",
   "metadataSource": "https://myanimelist.net/anime/63822",
-  "seasonNumber": 2
+  "seasonNumber": 2,
+  "posterHasWordmark": true
 }

@@ -9,5 +9,6 @@
   "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/vulytsia-pryborkannia-dukhiv-season-5.webp",
   "metadataSource": "https://myanimelist.net/anime/62958/Zhen_Hun_Jie_5th_Season",
-  "seasonNumber": 5
+  "seasonNumber": 5,
+  "posterHasWordmark": true
 }

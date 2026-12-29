@@ -8,5 +8,6 @@
   "period": {"year": 2027, "season": "winter"},
   "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/kaketa-tsuki-no-mercedes.webp",
-  "metadataSource": "https://myanimelist.net/anime/62188"
+  "metadataSource": "https://myanimelist.net/anime/62188",
+  "posterHasWordmark": true
 }

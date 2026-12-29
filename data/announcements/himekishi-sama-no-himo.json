@@ -8,5 +8,6 @@
   "period": {"year": 2027, "season": "winter"},
   "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/himekishi-sama-no-himo.webp",
-  "metadataSource": "https://myanimelist.net/anime/61015"
+  "metadataSource": "https://myanimelist.net/anime/61015",
+  "posterHasWordmark": true
 }

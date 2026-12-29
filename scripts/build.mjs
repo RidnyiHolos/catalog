@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import * as simpleIcons from 'simple-icons';
 import { writeAnimePages, writeGamePages, writeRanobePages } from './anime-pages.mjs';
 import { generatePosterSet } from './generate-posters.mjs';
+import { wrappedAssets, writeWrapped } from '../wrapped/build.mjs';
 import { gameFormats } from '../games.mjs';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
@@ -352,9 +353,11 @@ if (teamMark) {
 const frontEnd = ['index.html', 'styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'games.mjs', 'ranobe.mjs'];
 const [html, css, app, search, animePage, gamesModule, ranobeModule] = await Promise.all(frontEnd.map(name => readFile(join(root, name), 'utf8')));
 const worker = await readFile(join(root, 'service-worker.js'), 'utf8');
+const wrapped = await wrappedAssets(root, people);
+catalog.wrapped2026 = wrapped.roster;
 const catalogJson = JSON.stringify(catalog);
 const siteUrl = process.env.SITE_URL || 'https://ridnyiholos.github.io/catalog/';
-const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, gamesModule, ranobeModule, worker, catalogJson, siteUrl]))
+const version = createHash('sha256').update(JSON.stringify([html, css, app, search, animePage, gamesModule, ranobeModule, worker, catalogJson, siteUrl, wrapped]))
   .digest('hex').slice(0, 12);
 const htmlWithIcon = teamMark ? html : html.replace(/^  <link rel="icon"[^\n]*\n/m, '');
 const versionedHtml = htmlWithIcon.replace('./styles.css', `./styles.css?v=${version}`)
@@ -369,7 +372,8 @@ const telegramHtml = versionedHtml
   .replaceAll('href="./#/', 'href="./telegram/#/')
   .replace('href="./games/"', 'href="./telegram/#/games/"')
   .replace('href="./ranobe/"', 'href="./telegram/#/ranobe/"');
-const versionedApp = app.replace('./search.mjs', `./search.mjs?v=${version}`)
+const versionedApp = app.replace('./wrapped/page.mjs', `./wrapped/page.mjs?v=${version}`)
+  .replace('./search.mjs', `./search.mjs?v=${version}`)
   .replace('./anime-page.mjs', `./anime-page.mjs?v=${version}`)
   .replace('./games.mjs', `./games.mjs?v=${version}`)
   .replace('./ranobe.mjs', `./ranobe.mjs?v=${version}`);
@@ -380,7 +384,8 @@ await Promise.all([...usedAssets].map(async name => {
 }));
 await mkdir(join(output, 'telegram'), { recursive: true });
 await Promise.all([
-  ...[css, versionedApp, search, animePage, gamesModule, ranobeModule].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
+  writeWrapped(output, wrapped, version),
+  ...[css + '\n' + wrapped.css, versionedApp, search, animePage, gamesModule, ranobeModule].map((content, index) => writeFile(join(output, frontEnd[index + 1]), content)),
   writeAnimePages(output, versionedHtml, anime, catalog.teamMark, siteUrl, games, ranobe),
   writeGamePages(output, versionedHtml, games, catalog.teamMark, siteUrl),
   writeRanobePages(output, versionedHtml, ranobe, catalog.teamMark, siteUrl),

@@ -41,6 +41,10 @@
         {
           "label": "ТГ · субтитри",
           "url": "https://t.me/mediareser/11882"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t702713"
         }
       ],
       "credits": [
@@ -96,7 +100,9 @@
         "https://t.me/ridnyiholos/12370",
         "https://t.me/ridnyiholos/12628",
         "https://t.me/ridnyiholos/12546",
-        "https://t.me/ridnyiholos/12503"
+        "https://t.me/ridnyiholos/12503",
+        "https://t.me/ridnyiholos/12666",
+        "https://t.me/ridnyiholos/12666?comment=12916"
       ],
       "posterSource": "https://t.me/ridnyiholos/12268",
       "poster": "assets/posters/returners-magic-s2.webp",
@@ -105,7 +111,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/57612"
       },
-      "teamPublishedOn": "2026-12-23"
+      "teamPublishedOn": "2026-12-26"
     }
   ]
 }

@@ -8,5 +8,6 @@
   "period": {"year": 2027, "season": "winter"},
   "formats": ["dub", "sub"],
   "poster": "assets/posters/winter-2027/doukyo-shiteiru-kensei.webp",
-  "metadataSource": "https://myanimelist.net/anime/63350"
+  "metadataSource": "https://myanimelist.net/anime/63350",
+  "posterHasWordmark": true
 }

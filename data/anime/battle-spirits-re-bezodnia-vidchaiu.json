@@ -33,6 +33,10 @@
         {
           "label": "AniTube",
           "url": "https://anitube.in.ua/6124-betl-sprts-re-bezodnya-vdchayu.html"
+        },
+        {
+          "label": "FEX · озвучення",
+          "url": "https://fex.net/s/xnn5b6r"
         }
       ],
       "credits": [
@@ -93,7 +97,8 @@
         "https://t.me/ridnyiholos/12292",
         "https://t.me/ridnyiholos/12458",
         "https://t.me/ridnyiholos/12615",
-        "https://t.me/ridnyiholos/12504"
+        "https://t.me/ridnyiholos/12504",
+        "https://t.me/ridnyiholos/12687"
       ],
       "posterSource": "https://t.me/ridnyiholos/12292",
       "poster": "assets/posters/battle-spirits-re.webp",
@@ -102,7 +107,7 @@
         "season": "fall",
         "source": "https://myanimelist.net/anime/63818"
       },
-      "teamPublishedOn": "2026-12-22"
+      "teamPublishedOn": "2026-12-27"
     }
   ]
 }

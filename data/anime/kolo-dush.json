@@ -1,0 +1,110 @@
+{
+  "id": "kolo-dush",
+  "title": "Коло душ",
+  "names": [
+    "Spirit Circle",
+    "スピリットサークル"
+  ],
+  "tags": [
+    "Пригоди",
+    "Бойовик",
+    "Драма",
+    "Романтика",
+    "Надприродне"
+  ],
+  "description": "Чотирнадцятирічний Фута Окея бачить привидів і ховає родиму пляму на щоці. До його класу переводиться Коко Ішіґамі, яку супроводжує привид. Фута хоче з нею подружитися, але, побачивши його пляму, Коко впізнає в ньому ворога з минулого життя. Після її нападу Фута починає згадувати свої попередні втілення.",
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/15540"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/kyp1s8z"
+        },
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/15539"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/326"
+        },
+        {
+          "label": "Toloka",
+          "url": "https://toloka.to/t702790"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "akula",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "tanchik",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "kairyu",
+          "role": "voice"
+        },
+        {
+          "personId": "noone",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12703",
+        "https://t.me/ridnyiholos/12704",
+        "https://t.me/ridnyiholos/12705",
+        "https://t.me/ridnyiholos/12711",
+        "https://t.me/ridnyiholos/12712",
+        "https://t.me/ridnyiholos/12703?comment=13112"
+      ],
+      "poster": "assets/posters/tg-12703.webp",
+      "posterHasWordmark": true,
+      "posterSource": "https://t.me/ridnyiholos/12703",
+      "premiere": {
+        "year": 2027,
+        "season": "winter",
+        "source": "https://anilist.co/anime/219548"
+      },
+      "teamPublishedOn": "2026-12-30"
+    }
+  ]
+}

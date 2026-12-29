@@ -1,0 +1,13 @@
+{
+  "id": "magical-buffs-support-caster",
+  "title": "Недооцінений маг нарешті пізнає власну силу",
+  "originalTitle": "Magical Buffs: The Support Caster is Stronger Than He Realized!",
+  "description": "Вім Штраус — маг підтримки, здатний посилювати здібності союзників за допомогою заклять. Та його команда не цінує таку магію, вважаючи її марною в бою, тож невдовзі хлопця виганяють із загону.\nНа щастя, подруга дитинства Гайдемарі допомагає йому пройти відбір до елітної команди пригодників рангу А — «Нахтлібелле». Тепер Віму випадає шанс довести всім, що маги підтримки здатні на значно більше, ніж просто допомагати з тилу!",
+  "tags": ["Бойовик", "Фентезі"],
+  "kind": "season",
+  "period": {"year": 2027, "season": "winter"},
+  "formats": ["sub"],
+  "poster": "assets/posters/winter-2027/magical-buffs-support-caster.webp",
+  "metadataSource": "https://myanimelist.net/anime/63763",
+  "posterHasWordmark": true
+}

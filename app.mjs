@@ -492,7 +492,8 @@ function renderTeam() {
     ['teamRole', 'Роль', [['', 'Усі ролі'], ...roleOptions]],
   ];
   main.innerHTML = `<section class="catalog team-catalog"><div class="shell">
-    <div class="section-heading"><h1>Команда</h1><span id="team-count" role="status"></span></div>
+    <div class="section-heading"><h1>Команда</h1><span id="team-count" role="status"></span>
+      <a class="wr-entry" href="${sectionHref('wrapped/2026')}">Wrapped 2026 ↗</a></div>
     <div class="catalog-toolbar">${searchInput('team-search', browse.teamQuery, 'Пошук профілів', 'Нік учасника')}
     <div class="catalog-facets">${filterButtons('Статус учасника', browse.status, [['member', 'Учасники команди'], ['invited', statusNames.invited]])}
     ${selects.map(([key, label, options]) => `<label class="facet-select"><span>${label}</span><select id="${key}" aria-label="${label}">${options.map(([value, name]) =>
@@ -655,6 +656,7 @@ function renderPerson(person) {
     ${crumbs('Команда', person.name, sectionHref('team'))}
     <div class="person-intro"><div class="avatar" aria-hidden="true">${escape(initials(person.name))}</div><div>
     <h1>${escape(person.name)}</h1>${statusBadge(person)}
+    ${Object.hasOwn(data.wrapped2026, person.id) ? `<a class="wr-entry" href="${sectionHref('wrapped/2026/' + person.id)}">Wrapped 2026 ↗</a>` : ''}
     ${person.socials.length ? `<div class="social-list" aria-label="Соцмережі">${person.socials.map(social => {
       const label = social.label ?? social.platform;
       return outbound(social.url, `${socialIcon(social)}<span class="sr-only">${escape(label)}</span>`, `class="social-link" title="${escape(label)}"`);
@@ -844,7 +846,7 @@ function route(focus = false, showIntro = false) {
   const redirectedRelease = redirect?.releases[requestedRelease] ?? anime?.releaseRedirects?.[anime.id]?.[requestedRelease];
   const targetRelease = redirectedRelease ?? requestedRelease;
   const active = redirect && !anime.releases.some(release => release.id === targetRelease) ? '' : targetRelease;
-  const shouldNormalize = legacy && !isTelegramCatalog && (!active || anime?.releases.some(release => release.id === active));
+  const shouldNormalize = legacy && !isTelegramCatalog && anime && (!active || anime.releases.some(release => release.id === active));
   if (anime && (redirect || redirectedRelease || shouldNormalize)) {
     history.replaceState(history.state, '', new URL(animeHref(anime, active ? { id: active } : null), siteRoot));
   }
@@ -872,6 +874,19 @@ function route(focus = false, showIntro = false) {
   } else if (page === 'team') {
     label = 'Команда';
     renderTeam();
+  } else if (page === 'wrapped' && id === '2026' && !extra) {
+    const name = Object.hasOwn(data.wrapped2026, requestedRelease) && data.wrapped2026[requestedRelease];
+    label = (name ? name + ' · ' : '') + 'Wrapped 2026';
+    main.innerHTML = '<section class="shell wrapped"><p role="status">Завантажуємо підсумки…</p></section>';
+    const host = main.firstElementChild;
+    import('./wrapped/page.mjs').then(module =>
+      module.renderWrapped(host, requestedRelease, { data, byAnime, sectionHref, animeHref, quantity, escape })
+    ).catch(error => {
+      if (!host.isConnected) return;
+      console.error(error);
+      host.innerHTML = '<p>Не вдалося відкрити підсумки.</p><button class="wr-action">Спробувати ще раз</button>';
+      host.querySelector('button').onclick = () => route();
+    });
   } else if (page === 'announcements') {
     label = 'Зима 2027 · Анонси';
     renderAnnouncements();
@@ -887,7 +902,7 @@ function route(focus = false, showIntro = false) {
     else backButton.hide();
   }
   document.title = `${label} · Рідний Голос`;
-  const currentNav = ['team', 'person'].includes(page) ? 'team' : ['announcements', 'games', 'ranobe'].includes(page) ? page : 'catalog';
+  const currentNav = ['team', 'person'].includes(page) ? 'team' : ['announcements', 'games', 'ranobe', 'wrapped'].includes(page) ? page : 'catalog';
   document.querySelectorAll('[data-nav]').forEach(link => {
     if (link.dataset.nav === currentNav) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
