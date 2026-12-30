@@ -230,3 +230,25 @@
   .wr-period [role=status] { flex-direction:column; align-items:start }
   .wr-period span { font-size:.8rem }
 }
+
+.wr-tags { container-type:inline-size }
+.wr-tags:not(.wr-show-all) .wr-tag:nth-child(n+6) { display:none }
+.wr-tags.wr-show-all { max-height:320px; overflow:auto; padding-right:6px; overscroll-behavior:contain }
+.wr-tag { align-items:center; margin-top:9px; padding-bottom:7px; gap:7px }
+.wr-tag span { flex:1; min-width:0 }
+.wrapped .wr-tag button,.wrapped .wr-toggle { font-size:.78rem; font-weight:750; color:var(--violet-dark); border-radius:10px }
+.wrapped .wr-tag button { display:inline-flex; align-items:center; justify-content:center; gap:5px; min-height:34px; padding:5px 9px; background:var(--violet-pale); border:1px solid transparent }
+.wr-tag svg { width:16px; height:16px }
+.wrapped .wr-toggle { margin-top:10px; padding:6px 2px }
+.wrapped .wr-toggle:hover { text-decoration:underline }
+.wrapped .wr-tag button:is(:hover,:focus-visible) { border-color:var(--wr-a); background:#5934cc; color:white }
+@container (max-width:300px) {
+  .wr-tag { display:grid; grid-template-columns:1fr auto; gap:2px 6px }
+  .wr-tag button { grid-area:1 / 2 / 3 / 3; min-height:38px }
+}
+.wr-genre img { display:block; max-height:calc(96dvh - 118px) }
+.wr-genre img[hidden],.wr-genre a:not([href]),.wr-genre p:empty { display:none }
+.wr-genre p:not(:empty) { padding:24px 16px }
+.wr-genre small:not([hidden]) { display:block; text-align:center; margin-top:8px; color:var(--wr-sub); font-size:.65rem; max-width:86vw }
+.wr-genre .wr-line { justify-content:flex-end }
+.wr-genre .wr-line a { margin-right:auto }

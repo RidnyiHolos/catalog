@@ -1,5 +1,6 @@
 import { activity, months, numbers, rank, roleLabels, rolesOf, runtime, summarize } from './stats.mjs';
 import { cardArt, paint, palettes, posterPool } from './card.mjs';
+import { genreImage, genrePicks } from './genre.mjs';
 
 const base = new URL('../', import.meta.url);
 const version = new URL(import.meta.url).search;
@@ -19,13 +20,13 @@ async function loadStats(data, byAnime) {
   if (!response.ok) throw new Error('Wrapped ' + response.status);
   const snapshot = await response.json();
   const forPeriod = period => summarize(snapshot, data.people, byAnime, data.wrapped2026, period);
-  return { ...forPeriod(''), forPeriod };
+  return { ...forPeriod(''), forPeriod, ratings: new Map(Object.entries(snapshot.ratings ?? {})) };
 }
 
 export async function renderWrapped(host, id, ctx) {
   const { data, byAnime, escape: esc, sectionHref, animeHref, quantity } = ctx;
   cached ??= loadStats(data, byAnime).catch(error => { cached = null; throw error; });
-  const { team, members, forPeriod } = await cached;
+  const { team, members, forPeriod, ratings } = await cached;
   if (!host.isConnected) return;
   const href = pid => sectionHref('wrapped/2026' + (pid ? '/' + pid : ''));
   const selected = id ? members.get(id) : team;
@@ -129,7 +130,12 @@ export async function renderWrapped(host, id, ctx) {
       <input autofocus type="search" aria-label="Знайти учасника" placeholder="Введіть нік">
       <div class="wr-choices"></div>
     </dialog>
-    <dialog class="wr-dialog wr-large" aria-label="Зображення картки"><div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div><img alt="Картка ${esc(name)}"></dialog>`;
+    <dialog class="wr-dialog wr-large" aria-label="Зображення картки"><div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div><img alt="Картка ${esc(name)}"></dialog>
+    <dialog class="wr-dialog wr-large wr-genre">
+      <div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div>
+      <p role="status"></p><img hidden alt="">
+      <small hidden>Information courtesy of IMDb (https://www.imdb.com). Used with permission.</small>
+    </dialog>`;
   const $ = selector => host.querySelector(selector);
   const all = selector => host.querySelectorAll(selector);
   let period = '';
@@ -253,19 +259,73 @@ export async function renderWrapped(host, id, ctx) {
     }).join('') || '<p>За цими умовами немає релізів.</p>';
     $('[data-more]').hidden = list.length <= limit;
   }
+  const genreDialog = $('.wr-genre');
+  let request = 0;
+  async function openGenre(tag) {
+    const picks = genrePicks(filtered, tag, ratings);
+    if (!picks.length) return;
+    const current = ++request;
+    const link = genreDialog.querySelector('[download]');
+    const image = genreDialog.querySelector('img');
+    const status = genreDialog.querySelector('p');
+    const label = period ? name + ' · ' + $('.wr-period strong').textContent : name;
+    genreDialog.setAttribute('aria-label', tag + ' · ' + label);
+    link.removeAttribute('href');
+    image.hidden = true;
+    status.textContent = 'Готуємо картку…';
+    genreDialog.querySelector('small').hidden = !picks.some(p => p.score != null);
+    genreDialog.showModal();
+    try {
+      const url = await genreImage({ picks, root: base, tag, label, units, theme: palette, story });
+      if (request !== current || !genreDialog.open) return;
+      image.alt = tag + ' · ' + label + '. ' + picks.map(p => p.name + ', ' + units(p.count) +
+        (p.score == null ? '' : ', IMDb ' + p.score.toFixed(1))).join('. ');
+      image.src = link.href = url;
+      link.download = ['RH-Wrapped-2026', id || 'team', period, tag.replace(/[^\p{L}\p{N}]+/gu, '-')].filter(Boolean).join('-') + '.png';
+      image.hidden = false;
+      status.textContent = '';
+    } catch {
+      if (request === current) status.textContent = 'Не вдалося створити картку. Спробуйте ще раз.';
+    }
+  }
+  genreDialog.onclose = () => {
+    genreDialog.querySelector('img').removeAttribute('src');
+    genreDialog.querySelector('[download]').removeAttribute('href');
+  };
+  function genreRows(rows) {
+    if (!rows.length) return '<p>Поки без жанрів</p>';
+    const icon = svg('M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1ZM3 17l5-5 4 4 4-5 5 5M8 8h.01');
+    const items = rows.map(([tag, count]) => `<div class="wr-rank wr-tag">
+      <span>${esc(tag)}</span><strong>${titles(count)}</strong>
+      <button data-genre="${esc(tag)}" aria-haspopup="dialog" aria-label="Відкрити картку «${esc(tag)}»">${icon}Картка</button>
+      <i style="width:${count / rows[0][1] * 100}%"></i></div>`).join('');
+    return '<div class="wr-tags" id="wr-tags">' + items + '</div>' + (rows.length > 5
+      ? '<button class="wr-toggle" aria-expanded="false" aria-controls="wr-tags">Усі жанри (' + rows.length + ')</button>' : '');
+  }
+  $('.wr-panels').onclick = event => {
+    const genre = event.target.closest('[data-genre]');
+    if (genre) return openGenre(genre.dataset.genre);
+    const toggle = event.target.closest('.wr-toggle');
+    if (!toggle) return;
+    const expanded = $('.wr-tags').classList.toggle('wr-show-all');
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? 'Згорнути' : 'Усі жанри (' + filtered.tags.size + ')';
+    $('.wr-tags').scrollTop = 0;
+  };
+
   function renderPanels() {
     const box = $('.wr-panels');
     box.hidden = !filtered.total;
     if (!filtered.total) { box.innerHTML = ''; return; }
     const roles = rank(filtered.byRole);
-    const stamps = rank(filtered.tags).slice(0, 5);
+    const stamps = rank(filtered.tags);
     const colleagues = rank(filtered.colleagues).slice(0, 5);
     const formats = [['Озвучення', filtered.dub], ['Субтитри', filtered.sub],
       ['В обох форматах', filtered.dub + filtered.sub - filtered.total]].sort((a, b) => b[1] - a[1]);
     box.innerHTML =
       panel(id ? 'Ролі в тайтлах' : 'Команда за ролями',
         ranking(roles, r => roleLabels[r], id ? titles : people) || '<p>Немає даних про ролі</p>') +
-      panel('Жанри й теми', ranking(stamps, tag => tag, titles) || '<p>Поки без жанрів</p>') +
+      panel('Жанри й теми', genreRows(stamps)) +
       (id && stats.colleagues.size
         ? panel('Спільні тайтли', ranking(colleagues, key => members.get(key).member.name, titles, true)
           || '<p>За цей період спільного озвучення немає.</p>')

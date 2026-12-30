@@ -6,13 +6,13 @@ export const palettes = [
   { title: 'Блакитна', bg: '#081e3d', mid: '#1657bd', ink: '#ebf9ff', pop: '#69f5d6' },
 ];
 
-function coverUrl(art, root) {
+export function coverUrl(art, root) {
   const path = art.posterWidth > 320
     ? art.poster.replace('assets/posters/', 'assets/poster-variants/') + '-320.webp' : art.poster;
   return new URL(path, root).href;
 }
 
-async function load(url) {
+export async function load(url) {
   const img = new Image();
   img.src = url;
   try {
@@ -57,7 +57,7 @@ export async function cardArt(pool, previous = []) {
 }
 
 // Draw the downloadable artwork directly at its target resolution.
-export function paint(canvas, group, team, images, theme, story) {
+export function cardFrame(canvas, theme, story) {
   const { bg, mid, ink, pop } = palettes[theme];
   const h = story ? 1920 : 1350;
   canvas.width = 1080;
@@ -65,7 +65,6 @@ export function paint(canvas, group, team, images, theme, story) {
   const ctx = canvas.getContext('2d');
   const pad = story ? 145 : 0;
   const y = value => value + pad;
-  const view = group;
   const text = (str, x, top, size, color = ink, weight = 800, width = 960, align = 'left') => {
     ctx.fillStyle = color;
     ctx.textAlign = align;
@@ -96,6 +95,12 @@ export function paint(canvas, group, team, images, theme, story) {
   [19, 42, 62, 31, 48, 24].forEach((a, i) => rect(60 + i * 13, y(80) - a / 2, 8, a, 5, pop));
   text('Рідний Голос', 154, y(80), 38);
   text('WRAPPED   /   2026', 1020, y(80), 34, ink, 850, 480, 'right');
+  return { ctx, text, rect, ink, pop, mid, bg, y, h };
+}
+
+export function paint(canvas, group, team, images, theme, story) {
+  const { ctx, text, rect, ink, pop, mid, bg, y, h } = cardFrame(canvas, theme, story);
+  const view = group;
   const name = group.member?.name ?? 'Вся команда';
   const roles = Object.keys(roleLabels).filter(key => group.releasesByRole.has(key));
   const solo = roles.length === 1 ? roles[0] : null;

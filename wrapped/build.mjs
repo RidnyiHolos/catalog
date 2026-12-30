@@ -5,9 +5,14 @@ import { roleLabels } from './stats.mjs';
 
 export async function wrappedAssets(root, people) {
   const read = file => readFile(join(root, 'wrapped', file), 'utf8');
-  const [raw, css, page, card, stats] = await Promise.all(
-    ['2026.json', 'page.css', 'page.mjs', 'card.mjs', 'stats.mjs'].map(read));
+  const [raw, css, page, card, stats, genre] = await Promise.all(
+    ['2026.json', 'page.css', 'page.mjs', 'card.mjs', 'stats.mjs', 'genre.mjs'].map(read));
   const snapshot = JSON.parse(raw);
+  // Optional local IMDb snapshot, keyed by title ID or title ID/edition ID.
+  const ratings = await readFile(join(root, '.preview', 'wrapped-imdb-2026.json'), 'utf8').catch(error => {
+    if (error.code !== 'ENOENT') throw error;
+  });
+  if (ratings) snapshot.ratings = JSON.parse(ratings);
   // Wrapped has its own credits list without changing the catalog's team profiles.
   const roster = Object.fromEntries(people
     .filter(p => p.id === 'atomi' || (p.status === 'member' && p.id !== 'zacard'))
@@ -44,17 +49,18 @@ export async function wrappedAssets(root, people) {
     }
   }
   for (const id of Object.keys(roster)) if (!active.has(id)) delete roster[id];
-  return { roster, page, css, card, stats, json: JSON.stringify(snapshot) };
+  return { roster, page, css, card, stats, genre, json: JSON.stringify(snapshot) };
 }
 
 export async function writeWrapped(output, assets, version) {
   const directory = join(output, 'wrapped');
   await mkdir(directory, { recursive: true });
-  const hashed = source => source.replace(/\.\/(stats|card)\.mjs/gu, path => path + '?v=' + version);
+  const hashed = source => source.replace(/\.\/(stats|card|genre)\.mjs/gu, path => path + '?v=' + version);
   await Promise.all([
     writeFile(join(directory, 'page.mjs'), hashed(assets.page)),
     writeFile(join(directory, 'card.mjs'), hashed(assets.card)),
     writeFile(join(directory, 'stats.mjs'), assets.stats),
+    writeFile(join(directory, 'genre.mjs'), hashed(assets.genre)),
     writeFile(join(output, 'data', 'wrapped-2026.json'), assets.json),
   ]);
 }
