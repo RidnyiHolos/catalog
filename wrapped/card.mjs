@@ -23,13 +23,14 @@ export async function load(url) {
 
 export function posterPool(works, root) {
   const ids = new Set();
-  const urls = new Set();
+  const urls = new Map();
   for (const work of works) {
     if (!work.art?.poster || ids.has(work.titleId)) continue;
-    urls.add(coverUrl(work.art, root));
+    const url = coverUrl(work.art, root);
+    if (!urls.has(url)) urls.set(url, { url, name: work.name, titleId: work.titleId });
     ids.add(work.titleId);
   }
-  return [...urls];
+  return urls;
 }
 
 function shuffle(items) {

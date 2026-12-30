@@ -1,30 +1,27 @@
 import { cardFrame, coverUrl, load } from './card.mjs';
 
 // Works are editions, while a genre counts each catalog title once.
-export function genrePicks(group, tag, ratings) {
+export function genrePicks(group, tag, order, limit = 5) {
   const titles = new Map();
   for (const work of group.works) {
     if (!work.title?.tags?.includes(tag)) continue;
     const { titleId, name, release, entries } = work;
-    const edition = ratings.get(titleId + '/' + release?.id);
-    const rating = edition ?? ratings.get(titleId);
-    const item = titles.get(titleId) ?? { titleId, name, count: 0, score: null, votes: 0 };
-    item.count += entries.length;
-    // For separately rated films, keep the poster and score from the same edition.
-    if (!item.art || (Number.isFinite(rating?.score) && rating.score > (item.score ?? 0))) {
-      item.art = work.art?.poster ? work.art : work.title.releases?.find(r => r.poster) ?? work.art;
-      if (Number.isFinite(rating?.score)) {
-        item.score = rating.score;
-        item.votes = rating.votes ?? 0;
-        if (edition && work.edition) item.name = name + ' · ' + work.edition;
-      }
+    const edition = order.get(titleId + '/' + release?.id);
+    const position = edition ?? order.get(titleId) ?? order.size;
+    const art = work.art?.poster ? work.art : work.title.releases?.find(r => r.poster) ?? work.art;
+    const item = titles.get(titleId);
+    if (!item) {
+      const label = edition != null && work.edition ? name + ' · ' + work.edition : name;
+      titles.set(titleId, { titleId, name: label, art, position, count: entries.length });
+    } else {
+      item.name = name;
+      item.count += entries.length;
+      if (position < item.position || !item.art?.poster) item.art = art;
+      item.position = Math.min(item.position, position);
     }
-    if (item.count > entries.length) item.name = name;
-    titles.set(titleId, item);
   }
-  return [...titles.values()].sort((a, b) =>
-    (b.score ?? -1) - (a.score ?? -1) || b.votes - a.votes ||
-    b.count - a.count || a.name.localeCompare(b.name, 'uk')).slice(0, 5);
+  return [...titles.values()].sort((a, b) => a.position - b.position ||
+    b.count - a.count || a.name.localeCompare(b.name, 'uk')).slice(0, limit);
 }
 
 function titleLines(ctx, name, width, size) {
@@ -50,7 +47,6 @@ export async function genreImage({ picks, root, tag, label, units, theme, story 
   const canvas = document.createElement('canvas');
   const { ctx, text, rect, ink, pop, mid, bg, y, h } = cardFrame(canvas, theme, story);
   const n = picks.length;
-  const rated = picks.some(p => p.score != null);
   const number = i => String(i + 1).padStart(2, '0');
   text(tag, 54, y(217), 140, ink, 900, 968);
   text(label, 60, y(323), 43, pop, 800);
@@ -92,7 +88,7 @@ export async function genreImage({ picks, root, tag, label, units, theme, story 
   const bottom = h - (story ? 188 : 63);
   const start = top + height + (story ? 90 : 59);
   const row = (bottom - 49 - start) / n;
-  const width = rated ? 753 : 887;
+  const width = 887;
   const size = Math.min(53, Math.floor(row * .365));
   picks.forEach((pick, i) => {
     const middle = start + row * (i + .5);
@@ -103,11 +99,8 @@ export async function genreImage({ picks, root, tag, label, units, theme, story 
     const offset = 17 + (lines.length - 1) * font * .52;
     lines.forEach((line, j) => text(line, 124, middle - offset + j * font * 1.04, font, ink, 800, width));
     text(units(pick.count), 124, middle + offset + (font - 30) * .4, 26, ink + 'ce', 610);
-    if (pick.score != null) {
-      text('★ ' + pick.score.toFixed(1).replace('.', ','), 1020, middle, 47, pop, 900, 134, 'right');
-    }
   });
-  text(rated ? 'Оцінки IMDb' : 'Рідний Голос', 60, bottom, 28, ink, 650);
+  text('Рідний Голос', 60, bottom, 28, ink, 650);
   text('t.me/ridnyiholos', 1020, bottom, 28, pop, 800, 450, 'right');
   return canvas.toDataURL('image/png');
 }

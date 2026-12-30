@@ -1,5 +1,6 @@
 import { activity, months, numbers, rank, roleLabels, rolesOf, runtime, summarize } from './stats.mjs';
-import { cardArt, paint, palettes, posterPool } from './card.mjs';
+import { cardArt, coverUrl, load, paint, palettes, posterPool } from './card.mjs';
+import { pickerMarkup, setupPicker } from './picker.mjs';
 import { genreImage, genrePicks } from './genre.mjs';
 
 const base = new URL('../', import.meta.url);
@@ -9,6 +10,9 @@ let palette = 0;
 let story = false;
 const monthLabel = m => months[m].slice(0, 3);
 const svg = path => '<svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="' + path + '"/></svg>';
+const editIcon = svg('m15 5 4 4M4 20l4.5-1L20 7.5a2.8 2.8 0 0 0-4-4L4.5 15Z');
+const editButton = attrs => `<button class="wr-edit-art" ${attrs} aria-label="Обрати тайтли"
+  title="Обрати тайтли" aria-haspopup="dialog">${editIcon}</button>`;
 const down = svg('M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5');
 const shuffleIcon = svg('M3 6h2c5 0 9 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3.5-1.6 5-3.5M14 9c1.5-1.9 3-3 5-3h2m-3-3 3 3-3 3');
 const arrow = svg('M5 12h14m-6-6 6 6-6 6');
@@ -20,13 +24,13 @@ async function loadStats(data, byAnime) {
   if (!response.ok) throw new Error('Wrapped ' + response.status);
   const snapshot = await response.json();
   const forPeriod = period => summarize(snapshot, data.people, byAnime, data.wrapped2026, period);
-  return { ...forPeriod(''), forPeriod, ratings: new Map(Object.entries(snapshot.ratings ?? {})) };
+  return { ...forPeriod(''), forPeriod, genreOrder: new Map(snapshot.genreOrder.map((key, i) => [key, i])) };
 }
 
 export async function renderWrapped(host, id, ctx) {
   const { data, byAnime, escape: esc, sectionHref, animeHref, quantity } = ctx;
   cached ??= loadStats(data, byAnime).catch(error => { cached = null; throw error; });
-  const { team, members, forPeriod, ratings } = await cached;
+  const { team, members, forPeriod, genreOrder } = await cached;
   if (!host.isConnected) return;
   const href = pid => sectionHref('wrapped/2026' + (pid ? '/' + pid : ''));
   const selected = id ? members.get(id) : team;
@@ -35,7 +39,8 @@ export async function renderWrapped(host, id, ctx) {
     return;
   }
   const stats = selected;
-  const posters = posterPool(stats.works, base);
+  const choicesByUrl = posterPool(stats.works, base);
+  const posters = [...choicesByUrl.keys()];
   const name = id ? selected.member.name : 'Вся команда';
   const participants = [team, ...members.values()];
   const pos = participants.indexOf(selected);
@@ -91,14 +96,16 @@ export async function renderWrapped(host, id, ctx) {
             <button data-size="post">Допис 4:5</button><button data-size="story">Історія 9:16</button>
           </div>
           ${posters.length > 1 ? `<button class="wr-quiet wr-shuffle" data-shuffle disabled>
-            ${shuffleIcon} ${posters.length > 5 ? 'Інші тайтли' : 'Перемішати постери'}
+            ${shuffleIcon} ${posters.length > 5 ? 'Інші тайтли' : 'Перемішати'}
           </button>` : ''}
         </div>
         <div class="wr-save"><button class="wr-action" data-save disabled>${down} Зберегти PNG</button>
           <button class="wr-quiet" data-open disabled>Збільшити</button></div>
         <div class="wr-message" role="status"></div>
       </div>
-      <div class="wr-preview"><canvas aria-label="Картка ${esc(name)}. ${cardRoles}. ${titles(stats.titles.size)}, ${units(stats.total)}, днів з релізами — ${stats.days.size}. Тривалість релізів — ${runtime(stats.seconds)}." width="1080" height="1350"></canvas></div>
+      <div class="wr-preview"><div class="wr-art-frame"><canvas aria-label="Картка ${esc(name)}. ${cardRoles}. ${titles(stats.titles.size)}, ${units(stats.total)}, днів з релізами — ${stats.days.size}. Тривалість релізів — ${runtime(stats.seconds)}." width="1080" height="1350"></canvas>
+        ${posters.length > 1 ? editButton('data-pick-art disabled') : ''}
+      </div></div>
     </div>
     <div class="wr-blocks">
       <section class="wr-box wr-months">
@@ -130,11 +137,17 @@ export async function renderWrapped(host, id, ctx) {
       <input autofocus type="search" aria-label="Знайти учасника" placeholder="Введіть нік">
       <div class="wr-choices"></div>
     </dialog>
-    <dialog class="wr-dialog wr-large" aria-label="Зображення картки"><div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div><img alt="Картка ${esc(name)}"></dialog>
+    <dialog class="wr-dialog wr-large" aria-label="Зображення картки"><div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div>
+      <div class="wr-art-frame"><img alt="Картка ${esc(name)}">
+        ${posters.length > 1 ? editButton('data-edit-expanded disabled') : ''}
+      </div>
+    </dialog>
+    ${pickerMarkup}
     <dialog class="wr-dialog wr-large wr-genre">
-      <div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div>
-      <p role="status"></p><img hidden alt="">
-      <small hidden>Information courtesy of IMDb (https://www.imdb.com). Used with permission.</small>
+      <div class="wr-line"><a download>Зберегти PNG</a>
+        <button data-close aria-label="Закрити">✕</button></div>
+      <p role="status"></p>
+      <div class="wr-art-frame"><img hidden alt="">${editButton('data-edit-genre hidden')}</div>
     </dialog>`;
   const $ = selector => host.querySelector(selector);
   const all = selector => host.querySelectorAll(selector);
@@ -199,6 +212,8 @@ export async function renderWrapped(host, id, ctx) {
   const save = $('[data-save]');
   const open = $('[data-open]');
   const expanded = $('.wr-large');
+  const pickArt = setupPicker($('[data-art-picker]'), esc, normalize, byAnime);
+  const pickButtons = all('[data-pick-art], [data-edit-expanded]');
   const shuffleButton = $('[data-shuffle]');
   let art = [];
   let ready = false;
@@ -209,20 +224,35 @@ export async function renderWrapped(host, id, ctx) {
     canvas.classList.toggle('wr-story', story);
     save.disabled = open.disabled = !ready;
     if (shuffleButton) shuffleButton.disabled = !ready;
+    for (const button of pickButtons) button.disabled = !ready;
     canvas.setAttribute('aria-busy', String(!ready));
   }
   for (const b of all('[data-size]')) b.onclick = () => { story = b.dataset.size === 'story'; redraw(); };
   for (const b of all('[data-palette]')) b.onclick = () => { palette = +b.dataset.palette; redraw(); };
-  async function updatePosters() {
+  async function updatePosters(manual) {
     ready = false;
     redraw();
-    const images = await cardArt(posters, art);
+    const images = manual
+      ? await Promise.all(manual.map(item => load(item.url)))
+      : await cardArt(posters, art);
     if (!host.isConnected) return;
-    art = images;
+    const failed = images.some(image => !image);
+    $('.wr-message').textContent = failed ? 'Не вдалося завантажити постер. Спробуйте інший тайтл.' : '';
+    if (!failed) art = images;
     ready = true;
     redraw();
+    if (expanded.open) exportCard(true);
   }
-  if (shuffleButton) shuffleButton.onclick = updatePosters;
+  if (shuffleButton) shuffleButton.onclick = () => updatePosters();
+  for (const button of pickButtons) button.onclick = () => {
+    const items = [...choicesByUrl.values()];
+    const selected = art.map(img => choicesByUrl.get(img.src));
+    for (const item of items) {
+      if (selected.length >= 5) break;
+      if (!selected.includes(item)) selected.push(item);
+    }
+    pickArt({ label: name + ' · 2026', items, selected, onApply: updatePosters });
+  };
   updatePosters();
   function exportCard(show) {
     const link = expanded.querySelector('a');
@@ -234,7 +264,7 @@ export async function renderWrapped(host, id, ctx) {
         return;
       }
       expanded.querySelector('img').src = link.href;
-      expanded.showModal();
+      if (!expanded.open) expanded.showModal();
     } catch {
       $('.wr-message').textContent = 'Не вдалося створити PNG. Оновіть сторінку та повторіть спробу.';
     }
@@ -260,10 +290,14 @@ export async function renderWrapped(host, id, ctx) {
     $('[data-more]').hidden = list.length <= limit;
   }
   const genreDialog = $('.wr-genre');
+  const editGenre = $('[data-edit-genre]');
+  const customGenres = new Map();
   let request = 0;
   async function openGenre(tag) {
-    const picks = genrePicks(filtered, tag, ratings);
-    if (!picks.length) return;
+    const items = genrePicks(filtered, tag, genreOrder, Infinity);
+    if (!items.length) return;
+    const key = period + '/' + tag;
+    const picks = customGenres.get(key) ?? items.slice(0, 5);
     const current = ++request;
     const link = genreDialog.querySelector('[download]');
     const image = genreDialog.querySelector('img');
@@ -273,13 +307,22 @@ export async function renderWrapped(host, id, ctx) {
     link.removeAttribute('href');
     image.hidden = true;
     status.textContent = 'Готуємо картку…';
-    genreDialog.querySelector('small').hidden = !picks.some(p => p.score != null);
-    genreDialog.showModal();
+    editGenre.hidden = items.length < 2;
+    editGenre.onclick = () => {
+      const options = items.map(item => ({
+        ...item, url: item.art?.poster ? coverUrl(item.art, base) : ''
+      }));
+      const selected = picks.map(p => options.find(o => o.titleId === p.titleId));
+      pickArt({ label: tag + ' · ' + label, items: options, selected, onApply: draft => {
+        customGenres.set(key, draft);
+        openGenre(tag);
+      } });
+    };
+    if (!genreDialog.open) genreDialog.showModal();
     try {
       const url = await genreImage({ picks, root: base, tag, label, units, theme: palette, story });
       if (request !== current || !genreDialog.open) return;
-      image.alt = tag + ' · ' + label + '. ' + picks.map(p => p.name + ', ' + units(p.count) +
-        (p.score == null ? '' : ', IMDb ' + p.score.toFixed(1))).join('. ');
+      image.alt = tag + ' · ' + label + '. ' + picks.map(p => p.name + ', ' + units(p.count)).join('. ');
       image.src = link.href = url;
       link.download = ['RH-Wrapped-2026', id || 'team', period, tag.replace(/[^\p{L}\p{N}]+/gu, '-')].filter(Boolean).join('-') + '.png';
       image.hidden = false;

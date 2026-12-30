@@ -5,7 +5,7 @@ const cacheName = cachePrefix + version;
 const shellUrl = scope.href;
 const navigationTimeout = 1000;
 const shellAssets = ['styles.css', 'app.mjs', 'search.mjs', 'anime-page.mjs', 'games.mjs', 'ranobe.mjs', 'data/catalog.json',
-  'wrapped/page.mjs', 'wrapped/stats.mjs', 'wrapped/card.mjs', 'wrapped/genre.mjs', 'data/wrapped-2026.json']
+  'wrapped/page.mjs', 'wrapped/stats.mjs', 'wrapped/card.mjs', 'wrapped/genre.mjs', 'wrapped/picker.mjs', 'data/wrapped-2026.json']
   .map(file => new URL(`${file}?v=${version}`, scope).href);
 shellAssets.push(...[26, 52, 78].map(size => new URL(`assets/icons/telegram-localization-${size}.webp`, scope).href));
 
