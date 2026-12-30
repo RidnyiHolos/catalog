@@ -836,7 +836,8 @@ function route(focus = false, showIntro = false) {
   const path = location.pathname.slice(siteRoot.pathname.length).replace(/(?:\/?index\.html|\/)$/u, '');
   const legacy = location.hash.startsWith('#/');
   const routePath = legacy ? location.hash.slice(2) : isTelegramCatalog ? '' : path;
-  const [page, id, requestedRelease, extra] = routePath.split('/');
+  const routeName = routePath.startsWith('wrapped/2026') ? routePath.split('?')[0] : routePath;
+  const [page, id, requestedRelease, extra] = routeName.split('/');
   const game = page === 'games' && data.games.find(item => item.id === id);
   const book = page === 'ranobe' && data.ranobe.find(item => item.id === id);
   const edition = game && game.editions.find(item => item.id === requestedRelease);

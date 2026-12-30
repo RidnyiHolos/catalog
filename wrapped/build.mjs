@@ -1,13 +1,16 @@
 import assert from 'node:assert/strict';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
+import { titleCodes } from './share.mjs';
 import { roleLabels } from './stats.mjs';
 
 export async function wrappedAssets(root, people) {
   const read = file => readFile(join(root, 'wrapped', file), 'utf8');
-  const [raw, css, page, card, stats, genre, picker] = await Promise.all(
-    ['2026.json', 'page.css', 'page.mjs', 'card.mjs', 'stats.mjs', 'genre.mjs', 'picker.mjs'].map(read));
+  const [raw, css, page, card, stats, genre, picker, share] = await Promise.all(
+    ['2026.json', 'page.css', 'page.mjs', 'card.mjs', 'stats.mjs', 'genre.mjs', 'picker.mjs', 'share.mjs'].map(read));
   const snapshot = JSON.parse(raw);
+  const codes = [...titleCodes(snapshot.projects).values()];
+  assert(codes.every(Number.isSafeInteger) && codes.length === new Set(codes).size, 'Invalid Wrapped share codes');
   // Only catalog keys are needed to order genre cards, including separately ranked editions.
   const order = JSON.parse(await read('genre-order.json'));
   const keys = new Set(snapshot.projects.flatMap(({ key }) => [key, key.split('/')[0]]));
@@ -50,18 +53,19 @@ export async function wrappedAssets(root, people) {
     }
   }
   for (const id of Object.keys(roster)) if (!active.has(id)) delete roster[id];
-  return { roster, page, css, card, stats, genre, picker, json: JSON.stringify(snapshot) };
+  return { roster, page, css, card, stats, genre, picker, share, json: JSON.stringify(snapshot) };
 }
 
 export async function writeWrapped(output, assets, version) {
   const directory = join(output, 'wrapped');
   await mkdir(directory, { recursive: true });
-  const hashed = source => source.replace(/\.\/(stats|card|genre|picker)\.mjs/gu, path => path + '?v=' + version);
+  const hashed = source => source.replace(/\.\/(stats|card|genre|picker|share)\.mjs/gu, path => path + '?v=' + version);
   await Promise.all([
     writeFile(join(directory, 'page.mjs'), hashed(assets.page)),
     writeFile(join(directory, 'card.mjs'), hashed(assets.card)),
     writeFile(join(directory, 'stats.mjs'), assets.stats),
     writeFile(join(directory, 'picker.mjs'), assets.picker),
+    writeFile(join(directory, 'share.mjs'), assets.share),
     writeFile(join(directory, 'genre.mjs'), hashed(assets.genre)),
     writeFile(join(output, 'data', 'wrapped-2026.json'), assets.json),
   ]);

@@ -2,6 +2,7 @@ import { activity, months, numbers, rank, roleLabels, rolesOf, runtime, summariz
 import { cardArt, coverUrl, load, paint, palettes, posterPool } from './card.mjs';
 import { pickerMarkup, setupPicker } from './picker.mjs';
 import { genreImage, genrePicks } from './genre.mjs';
+import { cardURL, setupShare, sharedPicks, shareMarkup, titleCodes } from './share.mjs';
 
 const base = new URL('../', import.meta.url);
 const version = new URL(import.meta.url).search;
@@ -14,6 +15,8 @@ const editIcon = svg('m15 5 4 4M4 20l4.5-1L20 7.5a2.8 2.8 0 0 0-4-4L4.5 15Z');
 const editButton = attrs => `<button class="wr-edit-art" ${attrs} aria-label="Обрати тайтли"
   title="Обрати тайтли" aria-haspopup="dialog">${editIcon}</button>`;
 const down = svg('M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5');
+const shareButton = `<button class="wr-quiet" data-share disabled aria-label="Поділитися" title="Поділитися">
+  ${svg('M12 15V3m-5 5 5-5 5 5M5 12H3v8h18v-8h-2')}<span>Поділитися</span></button>`;
 const shuffleIcon = svg('M3 6h2c5 0 9 12 14 12h2m-3-3 3 3-3 3M3 18h2c2 0 3.5-1.6 5-3.5M14 9c1.5-1.9 3-3 5-3h2m-3-3 3 3-3 3');
 const arrow = svg('M5 12h14m-6-6 6 6-6 6');
 const caret = svg('m6 9 6 6 6-6');
@@ -24,19 +27,26 @@ async function loadStats(data, byAnime) {
   if (!response.ok) throw new Error('Wrapped ' + response.status);
   const snapshot = await response.json();
   const forPeriod = period => summarize(snapshot, data.people, byAnime, data.wrapped2026, period);
-  return { ...forPeriod(''), forPeriod, genreOrder: new Map(snapshot.genreOrder.map((key, i) => [key, i])) };
+  return { ...forPeriod(''), forPeriod, codes: titleCodes(snapshot.projects),
+    genreOrder: new Map(snapshot.genreOrder.map((key, i) => [key, i])) };
 }
 
 export async function renderWrapped(host, id, ctx) {
   const { data, byAnime, escape: esc, sectionHref, animeHref, quantity } = ctx;
   cached ??= loadStats(data, byAnime).catch(error => { cached = null; throw error; });
-  const { team, members, forPeriod, genreOrder } = await cached;
+  const { team, members, forPeriod, genreOrder, codes } = await cached;
   if (!host.isConnected) return;
   const href = pid => sectionHref('wrapped/2026' + (pid ? '/' + pid : ''));
   const selected = id ? members.get(id) : team;
   if (!selected) {
     host.innerHTML = '<h1>Профіль недоступний</h1><a class="wr-action" href="' + href() + '">До підсумків команди</a>';
     return;
+  }
+  const incoming = new URLSearchParams(location.hash.split('?')[1]);
+  if (incoming.has('titles')) {
+    const color = Number(incoming.get('color'));
+    palette = Number.isInteger(color) && color >= 0 && color < palettes.length ? color : 0;
+    story = incoming.get('size') === 'story';
   }
   const stats = selected;
   const choicesByUrl = posterPool(stats.works, base);
@@ -100,7 +110,9 @@ export async function renderWrapped(host, id, ctx) {
           </button>` : ''}
         </div>
         <div class="wr-save"><button class="wr-action" data-save disabled>${down} Зберегти PNG</button>
-          <button class="wr-quiet" data-open disabled>Збільшити</button></div>
+          ${shareButton}
+          <button class="wr-quiet" data-open disabled title="Збільшити" aria-label="Збільшити">
+            ${svg('M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM15 15l6 6M10 7v6m-3-3h6')}</button></div>
         <div class="wr-message" role="status"></div>
       </div>
       <div class="wr-preview"><div class="wr-art-frame"><canvas aria-label="Картка ${esc(name)}. ${cardRoles}. ${titles(stats.titles.size)}, ${units(stats.total)}, днів з релізами — ${stats.days.size}. Тривалість релізів — ${runtime(stats.seconds)}." width="1080" height="1350"></canvas>
@@ -137,14 +149,15 @@ export async function renderWrapped(host, id, ctx) {
       <input autofocus type="search" aria-label="Знайти учасника" placeholder="Введіть нік">
       <div class="wr-choices"></div>
     </dialog>
-    <dialog class="wr-dialog wr-large" aria-label="Зображення картки"><div class="wr-line"><a download>Зберегти PNG</a><button data-close aria-label="Закрити">✕</button></div>
+    <dialog class="wr-dialog wr-large" aria-label="Зображення картки"><div class="wr-line"><a download>Зберегти PNG</a>${shareButton}<button data-close aria-label="Закрити">✕</button></div>
       <div class="wr-art-frame"><img alt="Картка ${esc(name)}">
         ${posters.length > 1 ? editButton('data-edit-expanded disabled') : ''}
       </div>
     </dialog>
+    ${shareMarkup}
     ${pickerMarkup}
     <dialog class="wr-dialog wr-large wr-genre">
-      <div class="wr-line"><a download>Зберегти PNG</a>
+      <div class="wr-line"><a download>Зберегти PNG</a>${shareButton}
         <button data-close aria-label="Закрити">✕</button></div>
       <p role="status"></p>
       <div class="wr-art-frame"><img hidden alt="">${editButton('data-edit-genre hidden')}</div>
@@ -212,6 +225,15 @@ export async function renderWrapped(host, id, ctx) {
   const save = $('[data-save]');
   const open = $('[data-open]');
   const expanded = $('.wr-large');
+  const share = setupShare($('[data-share-fallback]'));
+  const shareMain = $('.wr-save [data-share]');
+  const shareExpanded = expanded.querySelector('[data-share]');
+  const mainFile = () => 'RH-Wrapped-2026-' + (id || 'team') + (story ? '-story' : '') + '.png';
+  function shareCard(png, filename, picks, tag) {
+    const url = cardURL(base, codes, { id, story, palette, period, tag, picks });
+    const title = ['Рідний Голос Wrapped 2026', name, tag].filter(Boolean).join(' · ');
+    return share({ png, filename, url, title });
+  }
   const pickArt = setupPicker($('[data-art-picker]'), esc, normalize, byAnime);
   const pickButtons = all('[data-pick-art], [data-edit-expanded]');
   const shuffleButton = $('[data-shuffle]');
@@ -222,7 +244,7 @@ export async function renderWrapped(host, id, ctx) {
     for (const b of all('[data-palette]')) b.setAttribute('aria-pressed', String(palette === +b.dataset.palette));
     paint(canvas, selected, team, art, palette, story);
     canvas.classList.toggle('wr-story', story);
-    save.disabled = open.disabled = !ready;
+    save.disabled = open.disabled = shareMain.disabled = shareExpanded.disabled = !ready;
     if (shuffleButton) shuffleButton.disabled = !ready;
     for (const button of pickButtons) button.disabled = !ready;
     canvas.setAttribute('aria-busy', String(!ready));
@@ -253,10 +275,11 @@ export async function renderWrapped(host, id, ctx) {
     }
     pickArt({ label: name + ' · 2026', items, selected, onApply: updatePosters });
   };
-  updatePosters();
+  const sharedTag = incoming.get('genre');
+  updatePosters(sharedTag ? undefined : sharedPicks([...choicesByUrl.values()], incoming, codes));
   function exportCard(show) {
     const link = expanded.querySelector('a');
-    link.download = 'RH-Wrapped-2026-' + (id || 'team') + (story ? '-story' : '') + '.png';
+    link.download = mainFile();
     try {
       link.href = canvas.toDataURL('image/png');
       if (!show) {
@@ -269,6 +292,14 @@ export async function renderWrapped(host, id, ctx) {
       $('.wr-message').textContent = 'Не вдалося створити PNG. Оновіть сторінку та повторіть спробу.';
     }
   }
+  shareMain.onclick = shareExpanded.onclick = () => {
+    try {
+      const png = expanded.open ? expanded.querySelector('img').src : canvas.toDataURL('image/png');
+      return shareCard(png, mainFile(), art.map(img => choicesByUrl.get(img.src)));
+    } catch {
+      $('.wr-message').textContent = 'Не вдалося створити PNG. Оновіть сторінку та повторіть спробу.';
+    }
+  };
   save.onclick = () => exportCard(false);
   open.onclick = () => exportCard(true);
   canvas.onclick = () => { if (ready) exportCard(true); };
@@ -290,13 +321,18 @@ export async function renderWrapped(host, id, ctx) {
     $('[data-more]').hidden = list.length <= limit;
   }
   const genreDialog = $('.wr-genre');
+  const shareGenre = genreDialog.querySelector('[data-share]');
   const editGenre = $('[data-edit-genre]');
   const customGenres = new Map();
   let request = 0;
-  async function openGenre(tag) {
+  async function openGenre(tag, params) {
     const items = genrePicks(filtered, tag, genreOrder, Infinity);
     if (!items.length) return;
     const key = period + '/' + tag;
+    if (params) {
+      const restored = sharedPicks(items, params, codes);
+      if (restored) customGenres.set(key, restored);
+    }
     const picks = customGenres.get(key) ?? items.slice(0, 5);
     const current = ++request;
     const link = genreDialog.querySelector('[download]');
@@ -305,6 +341,7 @@ export async function renderWrapped(host, id, ctx) {
     const label = period ? name + ' · ' + $('.wr-period strong').textContent : name;
     genreDialog.setAttribute('aria-label', tag + ' · ' + label);
     link.removeAttribute('href');
+    shareGenre.disabled = true;
     image.hidden = true;
     status.textContent = 'Готуємо картку…';
     editGenre.hidden = items.length < 2;
@@ -325,6 +362,8 @@ export async function renderWrapped(host, id, ctx) {
       image.alt = tag + ' · ' + label + '. ' + picks.map(p => p.name + ', ' + units(p.count)).join('. ');
       image.src = link.href = url;
       link.download = ['RH-Wrapped-2026', id || 'team', period, tag.replace(/[^\p{L}\p{N}]+/gu, '-')].filter(Boolean).join('-') + '.png';
+      shareGenre.onclick = () => shareCard(url, link.download, picks, tag);
+      shareGenre.disabled = false;
       image.hidden = false;
       status.textContent = '';
     } catch {
@@ -426,5 +465,8 @@ export async function renderWrapped(host, id, ctx) {
   $('[data-all]').onclick = $('[data-reset]').onclick = () => choosePeriod('');
   search.oninput = () => { limit = 12; renderList(); };
   $('[data-more]').onclick = () => { limit += 24; renderList(); };
-  choosePeriod('');
+  const sharedPeriod = incoming.get('period');
+  choosePeriod(sharedPeriod && days.some(day => day === sharedPeriod || day.slice(0, 2) === sharedPeriod)
+    ? sharedPeriod : '');
+  if (sharedTag && filtered.tags.has(sharedTag)) openGenre(sharedTag, incoming);
 }
