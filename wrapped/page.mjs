@@ -77,7 +77,7 @@ export async function renderWrapped(host, id, ctx) {
     <div class="wr-top"><h1>Рідний Голос <em>Wrapped 2026</em></h1><span>${team.period}</span></div>
     <div class="wr-hero">
       <div class="wr-intro">
-        <div class="wr-picker"><button data-pick aria-haspopup="dialog">${bars}<span>${id ? 'Змінити учасника' : 'Знайти свою картку'}</span>${caret}</button>
+        <div class="wr-picker"><button data-pick aria-haspopup="dialog">${bars}<span>${id ? 'Змінити учасника' : 'Знайти картку учасника'}</span>${caret}</button>
           <a class="wr-prev" aria-label="Попередня картка" href="${next(-1)}">${arrow}</a>
           <a aria-label="Наступна картка" href="${next(1)}">${arrow}</a></div>
         <h2 class="wr-name" style="--name:${Math.min(78, 835 / Math.max(name.length, 1))}px">${esc(name)}</h2>
