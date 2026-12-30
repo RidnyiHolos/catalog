@@ -909,7 +909,8 @@ body:has(.tag-dialog[open]) {
   background-position: right center;
 }
 
-.poster-with-wordmark .poster-image {
+.poster-with-wordmark .poster-image,
+.announcement-card .poster-image {
   object-position: center bottom;
 }
 
