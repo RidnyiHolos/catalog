@@ -412,7 +412,7 @@ function renderAnnouncements() {
         <p>Хочете побачити ще одне аніме українською? Долучайтеся до збору на обраний тайтл. Коли зберемо потрібну суму, заплануємо його локалізацію.</p>
         <ul>
           <li><strong>Субтитри</strong> — 4 000 грн за тайтл.</li>
-          <li><strong>Озвучення</strong> — місця по 6 000 грн уже зайняті. Тепер збираємо по 7 000 грн за тайтл.</li>
+          <li><strong>Озвучення</strong> — станом на 30 грудня залишалося 4 місця по 7 000 грн за тайтл. Для наступних десяти тайтлів вартість озвучення становитиме 8 000 грн за тайтл.</li>
           <li>Перед донатом перевірте статус у таблиці. <strong>У коментарі до переказу вкажіть назву аніме.</strong></li>
         </ul>
       </div>
@@ -420,7 +420,7 @@ function renderAnnouncements() {
         ${outbound('https://base.monobank.ua/g/6oYdsVMfrdDzjF', 'Задонатити через Монобазу', 'class="season-donate"')}
         ${outbound('https://www.privat24.ua/send/kv7v3', 'Конверт ПриватБанку')}
         ${outbound('https://docs.google.com/spreadsheets/d/1-IRh5MTv8jQ6v5-dE0cGZx06ta8PJNzBSK_CHjKiefA/edit?gid=0#gid=0', 'Перевірити статус тайтлу')}
-        ${outbound('https://t.me/ridnyiholos/12059', 'Повні правила в Telegram')}
+        ${outbound('https://t.me/ridnyiholos/12714', 'Актуальні умови в Telegram')}
       </div>
     </section>
     ${sections.map(items => {

@@ -1,0 +1,95 @@
+{
+  "id": "reincarnated-elf",
+  "title": "Ельфійська вічність: мандри переродженого ельфа на шляху до легенди",
+  "originalTitle": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+  "tags": [
+    "Пригоди",
+    "Фентезі",
+    "Ісекай",
+    "Магія",
+    "Переродження"
+  ],
+  "description": "Після смерті 30-річний Мінору Кідо перероджується в ельфа з тисячолітньою тривалістю життя. Цього разу він вирішує прожити так, щоб залишити помітний слід в історії.\nДо 20 років він опановує цілющу магію, до 30 — усі стихії, а до 100 розшифровує стародавні заклинання. Попереду ще 900 років, тож Мінору вирушає у світ, аби стати легендою, чиє ім'я пам'ятатимуть навіть через століття.",
+  "names": [],
+  "releases": [
+    {
+      "id": "season-1",
+      "title": "Сезон 1",
+      "kind": "season",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/15506"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/s/97ontpd"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/336"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/15507"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "teya",
+          "role": "voice"
+        },
+        {
+          "personId": "eydzh",
+          "role": "sound"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12721",
+        "https://t.me/ridnyiholos/12719"
+      ],
+      "poster": "assets/posters/winter-2027/reincarnated-elf.webp",
+      "posterHasWordmark": true,
+      "premiere": {
+        "year": 2027,
+        "season": "winter",
+        "source": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru"
+      },
+      "teamPublishedOn": "2026-12-30"
+    }
+  ]
+}
