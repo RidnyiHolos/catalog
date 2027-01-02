@@ -1,0 +1,121 @@
+{
+  "id": "van-pis-film-z",
+  "title": "Ван Піс Фільм Z",
+  "originalTitle": "One Piece Film: Z",
+  "names": [
+    "Ван Піс: Фільм Z",
+    "One Piece Film Z"
+  ],
+  "tags": [
+    "Бойовик",
+    "Пригоди",
+    "Фентезі"
+  ],
+  "releases": [
+    {
+      "id": "movie",
+      "title": "Ван Піс Фільм Z",
+      "kind": "movie",
+      "brand": "ridnyi-holos",
+      "names": [],
+      "links": [
+        {
+          "label": "ТГ · озвучення",
+          "url": "https://t.me/mediareser/15630"
+        },
+        {
+          "label": "FEX",
+          "url": "https://fex.net/uk/s/5xalzcr"
+        },
+        {
+          "label": "ТГ · смартфони",
+          "url": "https://t.me/mediareser_smartphone/340"
+        },
+        {
+          "label": "ТГ · субтитри",
+          "url": "https://t.me/mediareser/15629"
+        },
+        {
+          "label": "Toloka · 1080p",
+          "url": "https://toloka.to/t702900"
+        },
+        {
+          "label": "Toloka · 4K",
+          "url": "https://toloka.to/t702901"
+        }
+      ],
+      "credits": [
+        {
+          "personId": "eydzh",
+          "role": "translation"
+        },
+        {
+          "personId": "eydzh",
+          "role": "voice"
+        },
+        {
+          "personId": "akula",
+          "role": "voice"
+        },
+        {
+          "personId": "aliceinhunterlnd",
+          "role": "voice"
+        },
+        {
+          "personId": "goderig",
+          "role": "voice"
+        },
+        {
+          "personId": "hajime",
+          "role": "voice"
+        },
+        {
+          "personId": "kvinzell",
+          "role": "voice"
+        },
+        {
+          "personId": "lea",
+          "role": "voice"
+        },
+        {
+          "personId": "madmax",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "voice"
+        },
+        {
+          "personId": "razyrx",
+          "role": "voice"
+        },
+        {
+          "personId": "reymon",
+          "role": "voice"
+        },
+        {
+          "personId": "nokimono",
+          "role": "sound"
+        },
+        {
+          "personId": "vortexd",
+          "role": "poster"
+        }
+      ],
+      "sources": [
+        "https://t.me/ridnyiholos/12727",
+        "https://t.me/ridnyiholos/12727?comment=13590"
+      ],
+      "description": "Луффі та його команда витягають із моря пораненого чоловіка з велетенською механічною рукою. Та варто йому дізнатися, що його врятували пірати, як він кидається на них. Незнайомець називає себе Зетом. Колись він був адміралом Морської Варти, а тепер готовий знищити весь Новий Світ, аби раз і назавжди покласти край піратству.",
+      "posterSource": "https://t.me/ridnyiholos/12727",
+      "poster": "assets/posters/tg-12727.webp",
+      "posterHasWordmark": true,
+      "premiere": {
+        "year": 2012,
+        "season": "fall",
+        "source": "https://one-piece.com/movie/o12/"
+      },
+      "teamPublishedOn": "2026-12-31"
+    }
+  ]
+}
